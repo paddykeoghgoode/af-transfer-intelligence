@@ -46,6 +46,7 @@ def fetch(feed):
         with urllib.request.urlopen(req,timeout=12) as r: raw=r.read(2000001)
         if len(raw)>2000000 or b"<!DOCTYPE" in raw.upper(): raise ValueError("unsafe or oversized XML")
         root=ET.fromstring(raw)
+        if root.tag.split('}')[-1] not in ('rss','feed','RDF'): raise ValueError('not a feed')
         for e in root.iter(): e.tag=e.tag.split("}")[-1]
         rows=[]
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
@@ -66,6 +67,9 @@ def fetch(feed):
         print(name,type(e).__name__,str(e)[:150])
         return [],dict(title=name,language=lang,url=url,status="failed",reports=0)
 def main():
+    state=Path('discovery-state.json')
+    if state.exists():
+        FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
