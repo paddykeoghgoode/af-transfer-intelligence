@@ -1,0 +1,54 @@
+{
+  "demo": true,
+  "items": [
+    {
+      "id": "demo1",
+      "title": "Example: United monitor a midfield target",
+      "club": "Manchester United",
+      "language": "Portuguese",
+      "source": "Illustrative report — not actual news",
+      "kind": "transfer"
+    },
+    {
+      "id": "demo2",
+      "title": "Example: United assess defensive options",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "Illustrative report — not actual news",
+      "kind": "transfer"
+    },
+    {
+      "id": "demo3",
+      "title": "Example: Madrid consider a summer signing",
+      "club": "Real Madrid",
+      "language": "Spanish",
+      "source": "Illustrative report — not actual news",
+      "kind": "transfer"
+    },
+    {
+      "id": "demo4",
+      "title": "Example: Milan explore a loan move",
+      "club": "AC Milan",
+      "language": "Italian",
+      "source": "Illustrative report — not actual news",
+      "kind": "transfer"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BBC Sport",
+      "language": "English",
+      "url": "https://www.bbc.com/sport/football"
+    },
+    {
+      "title": "A Bola",
+      "language": "Portuguese",
+      "url": "https://www.abola.pt/"
+    },
+    {
+      "title": "Marca",
+      "language": "Spanish",
+      "url": "https://www.marca.com/"
+    }
+  ]
+}
