@@ -3,6 +3,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 import socket, ipaddress
+import os
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
@@ -25,6 +26,7 @@ class Links(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=="link" and a.get("type") in ("application/rss+xml","application/atom+xml") and a.get("href"): self.urls.append(a["href"])
+        if tag=="a" and a.get("href") and re.search(r"(?:rss|atom|/feed)(?:[/?._-]|$)",a["href"],re.I): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
 def probe(domain, existing=(), language=None, extra=False):
     from collect import TRANSFER,date,NOW,CLUB_SOURCES
@@ -77,19 +79,23 @@ def main():
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
     ordered=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))
     priority=[d for d in ordered if d in failed or d in specialists][:36]
-    batch=(priority+[d for d in ordered if d not in priority])[:72]
+    limit=int(os.environ.get("AF_DISCOVERY_BATCH","72"))
+    batch=(priority+[d for d in ordered if d not in priority])[:limit]
     with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
     # Separate records allow additional topical feeds from already reachable publishers.
     byhost={}
     for f in previous.get("sources",[]):
         if f.get("status")=="reachable": byhost.setdefault(host(f["url"]),[]).append(f)
-    extra_domains=[d for d in sorted(byhost) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>7*86400 and not state.get("extra:"+d,{}).get("feed")][:16]
+    extra_domains=[d for d in sorted(byhost) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>7*86400  ][:int(os.environ.get("AF_EXTRA_BATCH","16"))]
     def extra_probe(d):
-        urls=[f["url"] for f in byhost[d]]+[f[2] for f in FEEDS if host(f[2])==d]
+        urls=[f["url"] for f in byhost[d]]+[f[2] for f in FEEDS if host(f[2])==d]+[v["feed"][2] for v in state.values() if v.get("feed") and host(v["feed"][2])==d]
         return probe(d,urls,byhost[d][0].get("language"),True)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for d,result in zip(extra_domains,pool.map(extra_probe,extra_domains)): state["extra:"+d]=result
+        for d,result in zip(extra_domains,pool.map(extra_probe,extra_domains)): 
+            if result.get("feed"):
+                state["feed:"+result["feed"][2]]=result
+            state["extra:"+d]={"checked":time.time(),"status":"checked"}
     path.write_text(json.dumps(state,indent=2))
     print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
 if __name__=="__main__": main()
