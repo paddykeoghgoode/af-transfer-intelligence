@@ -15,6 +15,7 @@ AF Transfer Intelligence is a multilingual football news and transfer-reporting 
 | Discover | Surfaces transfer reports from a variety of publishers, prioritising non-English sources. |
 | Transfer wire | Browse breaking transfer reports, latest headlines, transfer rumours and general club news. |
 | Manchester United | Dedicated coverage alongside searchable club and player profiles across football. |
+| Player reporting profiles | Ranked directory, unique report and publisher counts, clubs mentioned, languages, earliest/latest detected coverage and a filterable reporting timeline. Follow a player or open profiles directly from a transfer headline. |
 | Underground rumours & Uncovered | Explore international transfer reporting and stories for which no English-language match has been detected. |
 | Search & filters | Find reports by headline, player or club; filter by language, publisher, country and league. |
 | Translation | Read available English headline translations or switch to the original language. |
@@ -32,7 +33,7 @@ flowchart LR
     C --> D[Translate headlines]
     D --> E[Enrich and group reports]
     E --> F[data.json]
-    F --> G[Static dashboard]
+    F --> G[Static dashboard and player profiles]
 ```
 
 1. **Discover** — probes candidate publisher domains for relevant, recent RSS or Atom feeds and stores validation results.
@@ -48,6 +49,7 @@ The collector retains reports from the previous three days, up to 3,500 report r
 | File | Purpose |
 | --- | --- |
 | [`index.html`](index.html) | Frontend dashboard using HTML, CSS and vanilla JavaScript. |
+| [`profiles.js`](profiles.js) | Builds player reporting profiles and deduplicated timelines from the current snapshot in the browser. |
 | [`collect.py`](collect.py) | RSS/Atom collection, transfer classification, club tagging and deduplication. |
 | [`discover.py`](discover.py) | Discovers and validates candidate news feeds. |
 | [`translate.py`](translate.py) | Headline translation and translation-cache management. |
@@ -56,7 +58,8 @@ The collector retains reports from the previous three days, up to 3,500 report r
 | [`discovery-state.json`](discovery-state.json) | Persisted feed discovery and validation state. |
 | [`translation-cache.json`](translation-cache.json) | Cached English headline translations. |
 | [`data.json`](data.json) | Generated snapshot of reports, sources and collection metadata. |
-| [`.github/workflows/collect.yml`](.github/workflows/collect.yml) | Scheduled collection, snapshot commits and GitHub Pages deployment. |
+| [`.github/workflows/collect.yml`](.github/workflows/collect.yml) | Scheduled collection, offline checks, snapshot commits and GitHub Pages deployment. |
+| [`tests/`](tests/) | Network-free tests of RSS parsing/classification, club tags and player report grouping. |
 
 ## Run locally
 
@@ -105,15 +108,43 @@ Use environment variables locally or GitHub Actions repository secrets for trans
 
 ## Deployment
 
-The project uses **GitHub Actions and GitHub Pages**, with no separate application server or database. The `Collect and publish` workflow can also be started manually from the [Actions tab](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions). It collects and enriches the latest snapshot, attempts to commit generated data back to `main`, and publishes `index.html` and `data.json` to Pages.
+The project uses **GitHub Actions and GitHub Pages**, with no separate application server or database. The `Collect and publish` workflow can also be started manually from the [Actions tab](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions). It collects and enriches the latest snapshot, attempts to commit generated data back to `main`, and publishes `index.html`, `profiles.js` and `data.json` to Pages.
 
 For a stale or unavailable snapshot, check the dashboard's RSS Monitor and the workflow run logs.
+
+## Player reporting profiles
+
+Open **Players** to browse the current snapshot, ranked by distinct transfer articles. Search by name or mentioned club, or filter by language, country, league or publisher. Each player profile includes:
+
+- Distinct article and publisher-domain counts (one article can mention multiple clubs without inflating the profile total).
+- Club mentions and publisher-language coverage, along with earliest and latest detected reporting and links back to the original articles.
+- A chronological transfer-report timeline, with the same filters and save controls as the transfer wire.
+- A follow control stored in the browser; followed names remain accessible when no recent reports match.
+
+Profiles use exact known-name matches and possible names extracted from original or translated headlines, with accent/case normalisation, basic name validation and reporter/club-name filtering. They are **reporting profiles, not verified player records**: no age, position, current club, valuation or confirmed transfer status is assumed. The profile only covers the current collection window (up to three days).
+
+## Publisher coverage
+
+The configured feeds include additional transfer and football endpoints from Eyefootball, Maxifoot, Le Monde, myKhel, The Hindu, She Kicks, WSL Full-Time, Our Game Magazine, Scottish Women's Football and the Guardian's women's football and Championship feeds. Further candidate domains have been prioritised in the discovery queue, with a focus on Ireland, Canada, African and Asian football and women's football, including Extratime, Northern Tribune, Pepeta and Her Football Hub.
+
+Feed reachability, article relevance and discovery validation are checked at collection time. A configured feed or candidate domain is **not** a guarantee that the publisher's endpoint is currently reachable. Check **RSS Monitor** for observed results. Additional domestic club tags and regional/competition labels support finding these reports.
+
+## Tests
+
+Run offline checks before changing feed or profile logic (Python 3 and Node.js required):
+
+```bash
+python3 -m unittest discover -s tests
+node --test tests/test_profiles.js
+```
+
+These checks also run in the publishing workflow.
 
 ## Data and editorial limitations
 
 - AF is an aggregator of attributed public reporting, not a transfer confirmation service. Rumours are not verified deals.
 - Source coverage depends on accessible publisher feeds; individual feeds may fail or omit articles.
-- Country classifications are inferred from publisher domain suffixes and league classifications from mapped clubs. They are not exhaustive.
+- Country classifications are inferred from known publisher domains or their suffixes, and competition labels from mapped clubs and headline/source cues. They are not exhaustive.
 - Player extraction, related-story matching and English-language coverage detection use heuristics. The earliest detected source is the earliest within the collected data, not necessarily the origin of a story.
 - Machine-translated headlines may contain errors. Consult the linked original publication for context and accuracy.
 

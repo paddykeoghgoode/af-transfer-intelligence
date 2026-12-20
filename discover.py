@@ -29,7 +29,7 @@ class Links(HTMLParser):
         if tag=="a" and a.get("href") and re.search(r"(?:rss|atom|/feed)(?:[/?._-]|$)",a["href"],re.I): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
 def probe(domain, existing=(), language=None, extra=False):
-    from collect import TRANSFER,date,NOW,CLUB_SOURCES
+    from collect import is_transfer,date,NOW,CLUB_SOURCES
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
     deadline=time.monotonic()+35
@@ -60,7 +60,7 @@ def probe(domain, existing=(), language=None, extra=False):
                 lang=(root.get("{http://www.w3.org/XML/1998/namespace}lang") or (channel.findtext("language") if channel is not None else "") or "").lower().split("-")[0]
                 if lang not in LANG:
                     suffix=domain.split(".")[-1]
-                    lang={"uk":"en","ie":"en","au":"en","nz":"en","ng":"en","gh":"en","za":"en","ca":"en","at":"de","mx":"es","ar":"es","cl":"es","co":"es","uy":"es","pe":"es","pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
+                    lang={"uk":"en","ie":"en","au":"en","nz":"en","ng":"en","gh":"en","ke":"en","in":"en","lk":"en","np":"en","sg":"en","my":"en","us":"en","hn":"es","ni":"es","za":"en","ca":"en","at":"de","mx":"es","ar":"es","cl":"es","co":"es","uy":"es","pe":"es","pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
                 if lang not in LANG and language: lang=next((k for k,v in LANG.items() if v==language),"")
                 if lang not in LANG: continue
                 recent=set()
@@ -70,7 +70,7 @@ def probe(domain, existing=(), language=None, extra=False):
                     d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
                     link=e.findtext("link") or next((a.get("href","") for a in e.findall("link") if a.get("rel","alternate")=="alternate"),"")
                     if not link.startswith("https://") or host(link)!=domain: continue
-                    if d and 0<=(NOW-d).total_seconds()<14*86400 and (TRANSFER.search(title) or (specialist and transfer_words.search(title))):
+                    if d and 0<=(NOW-d).total_seconds()<14*86400 and (is_transfer(title,link,url) or (specialist and transfer_words.search(title))):
                         recent.add(title.lower())
                         if (NOW-d).total_seconds()<7*86400: fresh=True
                 if len(recent)>=2 and fresh: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}

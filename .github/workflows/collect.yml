@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'discovery-domains.txt', '.github/workflows/collect.yml']
+    paths: ['index.html', 'profiles.js', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
     - cron: '7,17,27,37,47,57 * * * *'
 permissions:
@@ -22,6 +22,10 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Test collection and profiles
+        run: |
+          python3 -m unittest discover -s tests
+          node --test tests/test_profiles.js
       - name: Validate publisher candidates
         timeout-minutes: 7
         continue-on-error: true
@@ -74,7 +78,7 @@ jobs:
       - name: Prepare public site
         run: |
           mkdir -p public
-          cp index.html data.json public/
+          cp index.html profiles.js data.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

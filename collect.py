@@ -31,17 +31,57 @@ FEEDS += [["foot-national.com","French","https://www.foot-national.com/rss"],["b
 FEEDS += [["CalcioNapoli24","Italian","https://www.calcionapoli24.it/feed/"],["Spazio Napoli","Italian","https://spazionapoli.it/feed"],["Tutto Napoli","Italian","https://www.tuttonapoli.net/rss/"],["Kicker","German","https://newsfeed.kicker.de/news/fussball"],["Cult of Calcio","English","https://cultofcalcio.com/feed"],["GialloRossi","Italian","https://www.giallorossi.net/feed/"],["Roma News","Italian","https://www.romanews.eu/feed"],["TeleRadioStereo","Italian","https://www.teleradiostereo.it/feed/"],["Transfermarkt de","German","https://www.transfermarkt.de/rss/news"],["Transfermarkt at","German","https://www.transfermarkt.at/rss/news"],["Transfermarkt ch","German","https://www.transfermarkt.ch/rss/news"],["Transfermarkt com.tr","Turkish","https://www.transfermarkt.com.tr/rss/news"],["Transfermarkt it","Italian","https://www.transfermarkt.it/rss/news"],["Transfermarkt pl","Polish","https://www.transfermarkt.pl/rss/news"],["Transfermarkt co.uk","English","https://www.transfermarkt.co.uk/rss/news"],["Transfermarkt es","Spanish","https://www.transfermarkt.es/rss/news"],["Transfermarkt nl","Dutch","https://www.transfermarkt.nl/rss/news"],["Transfermarkt pt","Portuguese","https://www.transfermarkt.pt/rss/news"]]
 FEEDS = [f for f in FEEDS if f[2] not in ("https://www.footmercato.net/feed","https://www.fussballtransfers.com/feed")]
 FEEDS += [("Foot Mercato","French","https://www.footmercato.net/flux-rss"),("Fussball Transfers","German","https://www.fussballtransfers.com/rss-feed")]
+# Additional publisher-published feeds. Unreachable endpoints are surfaced by RSS Monitor.
+FEEDS += [
+    ("Eyefootball Transfers", "English", "https://www.eyefootball.com/rss_news_transfers.xml"),
+    ("Maxifoot Transfers", "French", "https://rss.maxifoot.com/football-transfert.xml"),
+    ("Le Monde Football", "English", "https://www.lemonde.fr/en/football/rss_full.xml"),
+    ("myKhel Football", "English", "https://www.mykhel.com/rss/feeds/sports-football-fb.xml"),
+    ("The Hindu Football", "English", "https://www.thehindu.com/sport/football/feeder/default.rss"),
+    ("The Guardian Women's Football", "English", "https://www.theguardian.com/football/womensfootball/rss"),
+    ("She Kicks", "English", "https://shekicks.net/feed"),
+    ("WSL Full-Time", "English", "https://fawslfulltime.co.uk/feed"),
+    ("Our Game Magazine", "English", "https://www.ourgamemag.com/feed"),
+    ("Scottish Women's Football", "English", "https://scotwomensfootball.com/feed"),
+    ("The Guardian Championship", "English", "https://www.theguardian.com/football/championship/rss"),
+]
 FEEDS = list({f[2]: f for f in FEEDS}.values())
 CLUBS = {"Manchester United":r"manchester united|man utd|man united|manchester utd","Arsenal":r"\barsenal\b","Liverpool":r"\bliverpool\b","Chelsea":r"\bchelsea\b","Real Madrid":r"real madrid","Barcelona":r"\bbarcelona\b|\bbarça\b","AC Milan":r"\bac milan\b|(?<!inter )\bmilan\b","Juventus":r"\bjuventus\b","Bayern Munich":r"\bbayern\b","Manchester City":r"manchester city|man city","Tottenham":r"tottenham|\bspurs\b","Newcastle United":r"newcastle"}
 CLUBS.update({"Inter Milan":r"inter milan|internazionale|\binter\b(?! miami)","Napoli":r"\bnapoli\b","Roma":r"\bas roma\b|\broma\b","Lazio":r"\blazio\b","Fiorentina":r"\bfiorentina\b","Atalanta":r"\batalanta\b","Bologna":r"\bbologna\b","Atletico Madrid":r"atl[eé]tico(?: de)? madrid","Valencia":r"\bvalencia\b","Sevilla":r"\bsevilla\b","Real Betis":r"\bbetis\b","Villarreal":r"\bvillarreal\b","Paris Saint-Germain":r"\bpsg\b|paris saint.germain","Marseille":r"\bmarseille\b","Lyon":r"\blyon\b","Monaco":r"\bmonaco\b","Lille":r"\blosc\b|\blille\b","Borussia Dortmund":r"\bdortmund\b|\bbvb\b","Bayer Leverkusen":r"\bleverkusen\b","Benfica":r"\bbenfica\b","Sporting CP":r"sporting (?:cp|lisbon|clube de portugal)","Porto":r"\bfc porto\b","Ajax":r"\bajax\b","PSV":r"\bpsv\b","Feyenoord":r"\bfeyenoord\b","Celtic":r"\bceltic\b","Rangers":r"\brangers\b","Aston Villa":r"aston villa","West Ham":r"west ham","Everton":r"\beverton\b","Leeds United":r"leeds united","Brighton":r"\bbrighton\b","Fulham":r"\bfulham\b","Brentford":r"\bbrentford\b","Crystal Palace":r"crystal palace","Nottingham Forest":r"nottingham forest","Wolves":r"wolverhampton|\bwolves\b"})
 CLUB_SOURCES={"Manchester United":["thepeoplesperson.com","unitedinfocus.com","strettynews.com","utddistrict.co.uk","manutd.com","unitedrant.co.uk","stretfordpaddock.com"],"AC Milan":["milannews.it","milannews24.com","sempremilan.com","pianetamilan.it","milanlive.it","spaziomilan.it"],"Inter Milan":["fcinternews.it","fcinter1908.it","sempreinter.com","internews24.com","passioneinter.com"],"Juventus":["tuttojuve.com","juventusnews24.com","juventibus.com","spazioj.it"],"Napoli":["tuttonapoli.net","calcionapoli24.it","areanapoli.it","spazionapoli.it"],"Roma":["romanews.eu","vocegiallorossa.it","laroma24.it","forzaroma.info"],"Lazio":["lazionews24.com","lalaziosiamonoi.it","cittaceleste.it"],"Barcelona":["barcauniversal.com","barcablaugranes.com","fcbarcelonanoticias.com"],"Real Madrid":["madriduniversal.com","managingmadrid.com","bernabeudigital.com","defensacentral.com"],"Paris Saint-Germain":["culturepsg.com","parisfans.fr","canal-supporters.com"],"Marseille":["lephoceen.fr","omactu.fr"],"Liverpool":["thisisanfield.com","anfieldwatch.co.uk","empireofthekop.com","rousingthekop.com"],"Arsenal":["dailycannon.com","arseblog.news","goonertalk.com"],"Chelsea":["thechelseachronicle.com","talkchelsea.net","chelsea-news.co"],"Tottenham":["spurs-web.com","tothelaneandback.com"],"Newcastle United":["themag.co.uk","nufcblog.co.uk"]}
 CLUBS.update({"Eintracht Frankfurt":r"eintracht|frankfurt","RB Leipzig":r"rb leipzig|rasenballsport","VfB Stuttgart":r"stuttgart","Schalke":r"schalke","Werder Bremen":r"werder|bremen","Hamburg":r"hamburger sv|\bhsv\b","Borussia Monchengladbach":r"gladbach|mönchengladbach","Wolfsburg":r"wolfsburg","Galatasaray":r"galatasaray","Fenerbahce":r"fenerbah[çc]e","Besiktas":r"be[şs]ikta[şs]","Trabzonspor":r"trabzonspor","AZ Alkmaar":r"az alkmaar","FC Twente":r"\btwente\b","Club Brugge":r"club brugge|club bruges","Anderlecht":r"anderlecht","Genk":r"\bgenk\b","Gent":r"\bkaa gent\b","River Plate":r"river plate","Boca Juniors":r"boca juniors","Flamengo":r"flamengo","Palmeiras":r"palmeiras","Corinthians":r"corinthians","Santos":r"santos fc|santos futebol","Botafogo":r"botafogo","Fluminense":r"fluminense"})
 CLUB_SOURCES.update({"Bayern Munich":["bavarianfootballworks.com","fcbinside.de","fcbayern.com"],"Borussia Dortmund":["schwatzgelb.de","bvb.de","bvbwld.de"],"Bayer Leverkusen":["bayer04.de","werkself.de"],"Ajax":["ajaxshowtime.com","ajax1.nl","ajax.nl"],"PSV":["psvfans.nl","psv.nl","psvinside.nl"],"Feyenoord":["fr12.nl","feyenoordpings.nl","1908.nl","feyenoord.nl"],"Galatasaray":["habersarikirmizi.com","galatasaray.org"],"Fenerbahce":["fenerbahce.org","ajans1907.com"],"Besiktas":["haber1903.com","bjk.com.tr"],"River Plate":["lapaginamillonaria.com","riverelmasgrande.com","cariverplate.com.ar"],"Boca Juniors":["planetabj.com","lanumero12.com.ar","bocajuniors.com.ar"],"Flamengo":["colunadofla.com","mundorubronegro.com"],"Palmeiras":["nossopalestra.com.br","verdazzo.com.br"],"Corinthians":["meutimao.com.br","centraldotimao.com.br"]})
-TRANSFER = re.compile(r"transfer|signing|signs|loan|bid|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|target|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
+# Additional coverage for domestic leagues and clubs outside the original core.
+CLUBS.update({
+    "Shamrock Rovers": r"shamrock rovers", "Bohemians": r"\bbohemians(?: fc)?\b",
+    "St Patrick's Athletic": r"st\.? patrick[’']?s athletic|st pat[’']?s athletic",
+    "Derry City": r"derry city", "Shelbourne": r"\bshelbourne\b", "Dundalk": r"\bdundalk\b",
+    "Galway United": r"galway united", "Drogheda United": r"drogheda united", "Sligo Rovers": r"sligo rovers",
+    "Cork City": r"cork city", "Waterford": r"waterford (?:fc|united)", "Cobh Ramblers": r"cobh ramblers",
+    "Inter Miami": r"inter miami", "LA Galaxy": r"la galaxy", "LAFC": r"\blafc\b|los angeles fc",
+    "Toronto FC": r"toronto fc", "Vancouver Whitecaps": r"vancouver whitecaps",
+    "CF Montréal": r"cf montr[eé]al", "Seattle Sounders": r"seattle sounders",
+    "New York Red Bulls": r"new york red bulls", "New York City FC": r"new york city fc|\bnycfc\b",
+    "Forge FC": r"forge fc", "Halifax Wanderers": r"halifax wanderers", "Atlético Ottawa": r"atl[eé]tico ottawa",
+    "Winnipeg Ember": r"winnipeg ember", "AFC Toronto": r"afc toronto", "Montréal Roses": r"montr[eé]al roses",
+    "Gotham FC": r"gotham fc", "Portland Thorns": r"portland thorns",
+    "Washington Spirit": r"washington spirit", "San Diego Wave": r"san diego wave",
+    "Kaizer Chiefs": r"kaizer chiefs", "Orlando Pirates": r"orlando pirates",
+    "Mamelodi Sundowns": r"mamelodi sundowns", "Al Ahly": r"al ahly", "Zamalek": r"\bzamalek\b",
+    "Kerala Blasters": r"kerala blasters", "Mohun Bagan": r"mohun bagan", "Mumbai City": r"mumbai city",
+    "Bengaluru FC": r"bengaluru fc", "Vissel Kobe": r"vissel kobe", "Urawa Red Diamonds": r"urawa red diamonds"
+})
+TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b|\bloan(?:ed|s)?\b|\bbid\b|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
+TRANSFER_PATH = re.compile(r"(?:^|[/_-])(?:transfers?|transfer[-_]window|calciomercato|mercato|fichajes?|traspasos?|transferencias?|transfermarkt|transferts?|wechsel|transfery|transfernews)(?:[/_.-]|$)",re.I)
+TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign)|contract (?:renewal|extension)|renew(?:s|ed)? (?:his |her )?contract|(?:transfer|loan) move|(?:transfer|loan) interest|pista de fichaje|pr[eê]t[ée] par|recrutement|inter[eé]s por fichar)\b",re.I)
+def is_transfer(title,url="",feed_url=""):
+    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or
+        any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
+
 MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
 MATCH_EXTRA = re.compile(r"\b(?:en vivo|en directo|ao vivo|em direto|liv(e|e) ticker|liveticker|liveblog|live stream|live streaming|today live|free transmission|where to watch|d[oó]nde ver|onde assistir|diretta live|in diretta|en direct|live verslag|VI live)\b|,\s*live\s*:|^\w+\s+live\s*:|\b(?:defeats?|thrashes?|beats?|edges?|draws with|verslaat|besiegt|golea|derrota|vence)\b|\b\d+\s*[-:]\s*\d+\b",re.I)
 def excluded(title,url):
-    return bool(MATCH_NOISE.search(title) or (MATCH_EXTRA.search(title) and not TRANSFER.search(title)) or re.search(r"/(?:liveblog|live-blog|live-score|match-report)(?:/|$)|/report/\d+(?:/|$)",urllib.parse.urlsplit(url).path,re.I))
+    return bool(MATCH_NOISE.search(title) or (MATCH_EXTRA.search(title) and not is_transfer(title,url)) or re.search(r"/(?:liveblog|live-blog|live-score|match-report)(?:/|$)|/report/\d+(?:/|$)",urllib.parse.urlsplit(url).path,re.I))
 NOW = dt.datetime.now(dt.timezone.utc)
 def date(s):
     try:
@@ -70,16 +110,17 @@ def fetch(feed):
             if excluded(title,link): continue
             clubs=[c for c,p in CLUBS.items() if re.search(p,title,re.I)]
             feedhost=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
-            if TRANSFER.search(title):
+            transfer=is_transfer(title,link,url)
+            if transfer:
                 clubs=list(dict.fromkeys(clubs+[c for c,domains in CLUB_SOURCES.items() if feedhost in domains]))
             if not clubs and name in ("The Peoples Person","United in Focus","Stretty News"): clubs=["Manchester United"]
-            if not clubs and TRANSFER.search(title): clubs=["Other clubs"]
+            if not clubs and transfer: clubs=["Other clubs"]
             if not clubs: continue
             u=urllib.parse.urlsplit(link)
             query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(u.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')])
             canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,query,""))
             for club in clubs:
-                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if TRANSFER.search(title) else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
+                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if transfer else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
         return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])

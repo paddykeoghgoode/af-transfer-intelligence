@@ -3,32 +3,91 @@ from pathlib import Path
 from collections import defaultdict
 from urllib.parse import urlsplit
 from collect import CLUBS
-COUNTRIES={"uk":"United Kingdom","it":"Italy","es":"Spain","fr":"France","de":"Germany","pt":"Portugal","br":"Brazil","ar":"Argentina","nl":"Netherlands","be":"Belgium","tr":"Turkey","jp":"Japan","kr":"South Korea","mx":"Mexico","co":"Colombia","cl":"Chile","pl":"Poland","hr":"Croatia","rs":"Serbia","se":"Sweden","no":"Norway","dk":"Denmark","gr":"Greece","ro":"Romania","cz":"Czechia","ng":"Nigeria","gh":"Ghana","za":"South Africa"}
+COUNTRIES={"ie":"Ireland","ca":"Canada","ke":"Kenya","au":"Australia","nz":"New Zealand","in":"India","id":"Indonesia","vn":"Vietnam","my":"Malaysia","sg":"Singapore","th":"Thailand","lk":"Sri Lanka","np":"Nepal","uy":"Uruguay","py":"Paraguay","ec":"Ecuador","hn":"Honduras","ni":"Nicaragua","us":"United States","kr":"South Korea","uk":"United Kingdom","it":"Italy","es":"Spain","fr":"France","de":"Germany","pt":"Portugal","br":"Brazil","ar":"Argentina","nl":"Netherlands","be":"Belgium","tr":"Turkey","jp":"Japan","kr":"South Korea","mx":"Mexico","co":"Colombia","cl":"Chile","pl":"Poland","hr":"Croatia","rs":"Serbia","se":"Sweden","no":"Norway","dk":"Denmark","gr":"Greece","ro":"Romania","cz":"Czechia","ng":"Nigeria","gh":"Ghana","za":"South Africa"}
+DOMAIN_COUNTRIES = {
+    "northerntribune.ca": "Canada", "pepeta.co.ke": "Kenya", "extratime.com": "Ireland",
+    "canadasoccer.com": "Canada", "onesoccer.ca": "Canada", "mlssoccer.com": "United States",
+    "theblazingmusket.com": "United States", "phillysoccerpage.net": "United States",
+    "thecup.us": "United States", "uslchampionship.com": "United States",
+    "shekicks.net": "United Kingdom", "fawslfulltime.co.uk": "United Kingdom",
+    "scotwomensfootball.com": "United Kingdom", "mykhel.com": "India",
+    "thehindu.com": "India", "thepapare.com": "Sri Lanka", "goalnepal.com": "Nepal",
+    "bola.com": "Indonesia", "bolalob.com": "Indonesia", "superball.id": "Indonesia",
+    "bongda24h.vn": "Vietnam", "eyefootball.com": "United Kingdom",
+    "lemonde.fr": "France", "maxifoot.fr": "France", "maxifoot.com": "France",
+}
+def publisher_country(host):
+    host=host.removeprefix("www.")
+    for domain,country in DOMAIN_COUNTRIES.items():
+        if host==domain or host.endswith("."+domain): return country
+    return COUNTRIES.get(host.split(".")[-1],"Unknown")
+
 LEAGUES={"Premier League":"Manchester United|Manchester City|Arsenal|Liverpool|Chelsea|Tottenham|Newcastle United|Aston Villa|West Ham|Everton|Leeds United|Brighton|Fulham|Brentford|Crystal Palace|Nottingham Forest|Wolves","Serie A":"AC Milan|Inter Milan|Juventus|Napoli|Roma|Lazio|Fiorentina|Atalanta|Bologna","La Liga":"Real Madrid|Barcelona|Atletico Madrid|Valencia|Sevilla|Real Betis|Villarreal","Ligue 1":"Paris Saint-Germain|Marseille|Lyon|Monaco|Lille","Bundesliga":"Bayern Munich|Borussia Dortmund|Bayer Leverkusen|Eintracht Frankfurt|RB Leipzig|VfB Stuttgart|Werder Bremen|Hamburg|Borussia Monchengladbach|Wolfsburg","Eredivisie":"Ajax|PSV|Feyenoord|AZ Alkmaar|FC Twente","Primeira Liga":"Benfica|Porto|Sporting CP","Super Lig":"Galatasaray|Fenerbahce|Besiktas|Trabzonspor"}
+LEAGUES.update({
+    "League of Ireland": "Shamrock Rovers|Bohemians|St Patrick's Athletic|Derry City|Shelbourne|Dundalk|Galway United|Drogheda United|Sligo Rovers|Cork City|Waterford|Cobh Ramblers",
+    "MLS": "Inter Miami|LA Galaxy|LAFC|Toronto FC|Vancouver Whitecaps|CF Montréal|Seattle Sounders|New York Red Bulls|New York City FC",
+    "Canadian Premier League": "Forge FC|Halifax Wanderers|Atlético Ottawa",
+    "NWSL": "Gotham FC|Portland Thorns|Washington Spirit|San Diego Wave",
+    "Indian Super League": "Kerala Blasters|Mohun Bagan|Mumbai City|Bengaluru FC",
+    "J.League": "Vissel Kobe|Urawa Red Diamonds",
+})
 LEAGUE={c:l for l,cs in LEAGUES.items() for c in cs.split("|")}
-def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower()) if not unicodedata.combining(c))
+WOMENS_SOURCES={"The Guardian Women's Football","She Kicks","WSL Full-Time","Our Game Magazine","Scottish Women's Football"}
+def report_league(row):
+    title=row.get("title","")+" "+row.get("title_en","")
+    if row.get("source") in WOMENS_SOURCES or re.search(r"\b(?:women(?:'s|’s)?|WSL|NWSL|frauen|f[eé]minin|femenino)\b",title,re.I):
+        return LEAGUE[row["club"]] if LEAGUE.get(row["club"])=="NWSL" else "Women's football / unclassified"
+    return LEAGUE.get(row["club"],"Other / unclassified")
+def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower().replace("’","'")) if not unicodedata.combining(c))
+# Capitalized-word runs with optional surname particles; still a heuristic, not entity verification.
+NAME_PARTICLES={"de","da","do","dos","das","del","di","van","von","der","den","al","bin","la","le","du"}
+NAME_BLOCK=set("""transfer transfers mercato news report reports latest exclusive united city football club clubs premier league serie real madrid milan sport sports summer winter january december according former coach manager deal deals star target update manchester arsenal chelsea liverpool england france italy spain germany brazil portugal argentina scotland ireland wales world cup champions europa athletic afc fc cf sc international national daily evening morning today breaking official confirmed signing signs signed sign loan move agreement offers player players goalkeeper defender midfielder striker winger forward new york north south footballer rumours rumor rumour rumors transfermarkt sky man utd says sets set wants wants linked link liverpool joins join contract fee latest good bad new shock interest watch clear message first second third last next canadian american british french spanish german italian brazilian portuguese irish dutch belgian turkish african kenyan indian japanese in on at for from with to the of by as an a is are has have after before through into over plus says said sees makes made wants will can could may might reportedly""".split())
+NAME_TOKEN=re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*",re.UNICODE)
 def names(s):
     out=[]
-    for m in re.finditer(r"(?<!\w)[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:[-'][A-ZÀ-ÖØ-Þ]?[a-zà-öø-ÿ]+)?\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:[-'][A-ZÀ-ÖØ-Þ]?[a-zà-öø-ÿ]+)?(?!\w)",s):
-        n=m.group(); words=norm(n).split()
-        if any(w in {"transfer","news","report","latest","exclusive","united","city","football","club","premier","league","serie","real","madrid","milan","sport","summer","january","according","former","coach","manager","deal","star","target","update","manchester","arsenal","chelsea","liverpool"} for w in words): continue
-        if any(norm(n) in norm(c) or norm(c) in norm(n) for c in CLUBS): continue
+    blocked={norm(c) for c in CLUBS}|{"fabrizio romano","david ornstein","matteo moretto","gianluca di marzio","florian plettenberg"}
+    def add(parts):
+        while parts and norm(parts[-1]) in NAME_PARTICLES: parts.pop()
+        if not 2<=len(parts)<=4: return
+        n=" ".join(parts); key=norm(n)
+        if key in blocked or any((key in c and len(key)>5) or (" "+c+" ") in (" "+key+" ") for c in blocked): return
         out.append(n)
-    return list(dict.fromkeys(out))[:5]
+    run=[]
+    last_end=None
+    for m in NAME_TOKEN.finditer(s):
+        token=m.group(); key=norm(token)
+        if last_end is not None and not s[last_end:m.start()].isspace():
+            add(run); run=[]
+        last_end=m.end()
+        if key in NAME_BLOCK:
+            add(run); run=[]
+        elif token[0].isupper() and len(token)>1 and any(c.islower() for c in token[1:]):
+            run.append(token)
+        elif run and key in NAME_PARTICLES:
+            run.append(token)
+        else:
+            add(run); run=[]
+    add(run)
+    return list(dict.fromkeys(out))[:8]
 def main():
     p=Path("data.json"); d=json.loads(p.read_text()); groups=defaultdict(list)
     state=Path("discovery-state.json")
     discovery=json.loads(state.read_text()) if state.exists() else {}
     for s in d["sources"]:
         h=(urlsplit(s["url"]).hostname or "").removeprefix("www.")
-        s["country"]=COUNTRIES.get(h.split(".")[-1],"Unknown")
+        s["country"]=publisher_country(h)
         if discovery.get(h,{}).get("feed"): s["validated_at"]=discovery[h].get("checked")
     for x in d["items"]:
         h=x.get("publisher_domain") or (urlsplit(x["url"]).hostname or "")
-        x["country"]=COUNTRIES.get(h.split(".")[-1],"Unknown")
-        x["league"]=LEAGUE.get(x["club"],"Other / unclassified")
+        x["country"]=publisher_country(h)
+        x["league"]=report_league(x)
         if x["kind"]!="transfer": continue
-        x["possible_players"]=names(x.get("title_en") or x["title"])
+        # Keep candidates from both original and translated headlines, deduplicated by spelling.
+        candidates=names(x["title"])+names(x.get("title_en") or "")
+        x["possible_players"]=list({norm(n):n for n in candidates}.values())[:8]
+        # Collection merges fields from the previous snapshot, so remove stale grouping results.
+        for field in ("related_reports","related_publishers","earliest_detected_source","english_match_detected","story_key"):
+            x.pop(field,None)
         if x["club"]!="Other clubs" and len(x["possible_players"])==1:
             groups[(x["club"],norm(x["possible_players"][0]))].append(x)
     for (club,player),rows in groups.items():
