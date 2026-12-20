@@ -2572,5 +2572,432 @@
   "extra:football-oranje.com": {
     "checked": 1797778549.6536117,
     "status": "checked"
+  },
+  "digisport.ro": {
+    "checked": 1797778729.517675,
+    "feed": [
+      "digisport.ro",
+      "Romanian",
+      "https://www.digisport.ro/rss"
+    ],
+    "status": "validated"
+  },
+  "voetbalkrant.com": {
+    "checked": 1797778725.234884,
+    "feed": [
+      "voetbalkrant.com",
+      "Dutch",
+      "https://www.voetbalkrant.com/rss"
+    ],
+    "status": "validated"
+  },
+  "sport24.gr": {
+    "checked": 1797778741.187085,
+    "status": "unverified"
+  },
+  "sport24.sk": {
+    "checked": 1797778728.700741,
+    "status": "unverified"
+  },
+  "sport5.by": {
+    "checked": 1797778762.4386215,
+    "status": "unverified"
+  },
+  "sportacentrs.com": {
+    "checked": 1797778759.2226868,
+    "status": "unverified"
+  },
+  "sportal.bg": {
+    "checked": 1797778758.888011,
+    "status": "unverified"
+  },
+  "sportal.hu": {
+    "checked": 1797778723.595723,
+    "status": "unverified"
+  },
+  "sportal.rs": {
+    "checked": 1797778723.5456765,
+    "status": "unverified"
+  },
+  "sportaragon.com": {
+    "checked": 1797778749.6988192,
+    "status": "unverified"
+  },
+  "sportarena.com": {
+    "checked": 1797778723.6063557,
+    "status": "unverified"
+  },
+  "sportas.lt": {
+    "checked": 1797778723.7845032,
+    "status": "unverified"
+  },
+  "sportbuzzer.de": {
+    "checked": 1797778740.047185,
+    "status": "unverified"
+  },
+  "sportdigital.de": {
+    "checked": 1797778731.279403,
+    "status": "unverified"
+  },
+  "sportitalia.com": {
+    "checked": 1797778748.6801822,
+    "status": "unverified"
+  },
+  "sportklub.n1info.hr": {
+    "checked": 1797778724.0971792,
+    "status": "unverified"
+  },
+  "sportklub.n1info.rs": {
+    "checked": 1797778724.7899983,
+    "status": "unverified"
+  },
+  "sportklub.n1info.si": {
+    "checked": 1797778725.469466,
+    "status": "unverified"
+  },
+  "sportky.zoznam.sk": {
+    "checked": 1797778751.6364598,
+    "status": "unverified"
+  },
+  "sportlive.bg": {
+    "checked": 1797778740.5069814,
+    "status": "unverified"
+  },
+  "sportmedia.mk": {
+    "checked": 1797778723.7749743,
+    "status": "unverified"
+  },
+  "sportnet.hr": {
+    "checked": 1797778723.3435676,
+    "feed": [
+      "sportnet.hr",
+      "Croatian",
+      "https://sportnet.hr/rss"
+    ],
+    "status": "validated"
+  },
+  "sportnet.sme.sk": {
+    "checked": 1797778757.5595956,
+    "status": "unverified"
+  },
+  "sportnewsafrica.com": {
+    "checked": 1797778752.9270246,
+    "status": "unverified"
+  },
+  "sportowefakty.wp.pl": {
+    "checked": 1797778748.9912493,
+    "status": "unverified"
+  },
+  "sports.news.naver.com": {
+    "checked": 1797778743.6086156,
+    "status": "unverified"
+  },
+  "sports.qq.com": {
+    "checked": 1797778736.6131563,
+    "status": "unverified"
+  },
+  "sports.sina.com.cn": {
+    "checked": 1797778746.3110113,
+    "status": "unverified"
+  },
+  "sportschosun.com": {
+    "checked": 1797778760.6362472,
+    "status": "unverified"
+  },
+  "sportskeeda.com": {
+    "checked": 1797778749.935072,
+    "status": "unverified"
+  },
+  "sportsport.ba": {
+    "checked": 1797778734.2823277,
+    "status": "unverified"
+  },
+  "sportsseoul.com": {
+    "checked": 1797778760.2853744,
+    "status": "unverified"
+  },
+  "sporundibi.com": {
+    "checked": 1797778726.6514485,
+    "status": "unverified"
+  },
+  "sporx.com": {
+    "checked": 1797778740.275604,
+    "status": "unverified"
+  },
+  "sporza.be": {
+    "checked": 1797778735.320626,
+    "status": "unverified"
+  },
+  "spox.com": {
+    "checked": 1797778741.3857412,
+    "status": "unverified"
+  },
+  "stadiumastro.com": {
+    "checked": 1797778748.401013,
+    "status": "unverified"
+  },
+  "standard-rouche.be": {
+    "checked": 1797778779.6347117,
+    "status": "unverified"
+  },
+  "studiofutbol.com.ec": {
+    "checked": 1797778762.2426662,
+    "status": "unverified"
+  },
+  "stuttgarter-nachrichten.de": {
+    "checked": 1797778761.3175797,
+    "status": "unverified"
+  },
+  "sudinfo.be": {
+    "checked": 1797778748.644872,
+    "status": "unverified"
+  },
+  "superesportes.com.br": {
+    "checked": 1797778777.298011,
+    "status": "unverified"
+  },
+  "superlider.mx": {
+    "checked": 1797778761.3069255,
+    "status": "unverified"
+  },
+  "supersport.com": {
+    "checked": 1797778754.1578426,
+    "status": "unverified"
+  },
+  "svenskafans.com": {
+    "checked": 1797778749.6585326,
+    "status": "unverified"
+  },
+  "tag24.de": {
+    "checked": 1797778754.3331966,
+    "status": "unverified"
+  },
+  "takvim.com.tr": {
+    "checked": 1797778745.6749701,
+    "feed": [
+      "takvim.com.tr",
+      "Turkish",
+      "https://www.takvim.com.tr/rss/anasayfa"
+    ],
+    "status": "validated"
+  },
+  "tanzaniasports.com": {
+    "checked": 1797778782.2868838,
+    "status": "unverified"
+  },
+  "teletica.com": {
+    "checked": 1797778746.7572975,
+    "feed": [
+      "teletica.com",
+      "Spanish",
+      "https://teletica.com/rss/feed"
+    ],
+    "status": "validated"
+  },
+  "tenfield.com.uy": {
+    "checked": 1797778782.9857283,
+    "status": "unverified"
+  },
+  "terra.com.br": {
+    "checked": 1797778758.8131788,
+    "status": "unverified"
+  },
+  "thairath.co.th": {
+    "checked": 1797778774.376468,
+    "status": "unverified"
+  },
+  "thansettakij.com": {
+    "checked": 1797778767.3038764,
+    "status": "unverified"
+  },
+  "the-afc.com": {
+    "checked": 1797778762.856062,
+    "status": "unverified"
+  },
+  "the42.ie": {
+    "checked": 1797778778.6738958,
+    "status": "unverified"
+  },
+  "the4thofficial.net": {
+    "checked": 1797778785.3327072,
+    "status": "unverified"
+  },
+  "thethao247.vn": {
+    "checked": 1797778786.5544095,
+    "status": "unverified"
+  },
+  "theworldgame.sbs.com.au": {
+    "checked": 1797778760.3619375,
+    "status": "unverified"
+  },
+  "tipsbladet.dk": {
+    "checked": 1797778784.200752,
+    "status": "unverified"
+  },
+  "titan24.com": {
+    "checked": 1797778792.4716487,
+    "status": "unverified"
+  },
+  "tntsports.com.br": {
+    "checked": 1797778766.6317487,
+    "status": "unverified"
+  },
+  "to10.gr": {
+    "checked": 1797778792.6430945,
+    "status": "unverified"
+  },
+  "todofichajes.com": {
+    "checked": 1797778777.0294101,
+    "status": "unverified"
+  },
+  "todofutbol.cl": {
+    "checked": 1797778795.3330972,
+    "status": "unverified"
+  },
+  "topsport.bg": {
+    "checked": 1797778787.6790147,
+    "status": "unverified"
+  },
+  "torcedores.com": {
+    "checked": 1797778796.7904382,
+    "status": "unverified"
+  },
+  "torinogranata.it": {
+    "checked": 1797778767.169795,
+    "feed": [
+      "torinogranata.it",
+      "Italian",
+      "https://www.torinogranata.it/rss/?section=16"
+    ],
+    "status": "validated"
+  },
+  "tportal.hr": {
+    "checked": 1797778796.0423777,
+    "status": "unverified"
+  },
+  "transfer.dk": {
+    "checked": 1797778782.5163443,
+    "status": "unverified"
+  },
+  "transfermerkez.com": {
+    "checked": 1797778778.6137908,
+    "status": "unverified"
+  },
+  "tribuna.com": {
+    "checked": 1797778763.1786911,
+    "status": "unverified"
+  },
+  "trifilara.gr": {
+    "checked": 1797778798.9668431,
+    "status": "unverified"
+  },
+  "feed:https://www.football-zone.net/rss": {
+    "checked": 1797778806.4952414,
+    "feed": [
+      "football-zone.net",
+      "Japanese",
+      "https://www.football-zone.net/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:football-zone.net": {
+    "checked": 1797778806.4959855,
+    "status": "checked"
+  },
+  "feed:https://football365.com/feed/": {
+    "checked": 1797778800.375871,
+    "feed": [
+      "football365.com",
+      "English",
+      "https://football365.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:football365.com": {
+    "checked": 1797778806.495993,
+    "status": "checked"
+  },
+  "extra:football365.fr": {
+    "checked": 1797778820.9986482,
+    "status": "checked"
+  },
+  "extra:footballchannel.jp": {
+    "checked": 1797778832.9040465,
+    "status": "checked"
+  },
+  "extra:footballfancast.com": {
+    "checked": 1797778832.9040527,
+    "status": "checked"
+  },
+  "extra:footballghana.com": {
+    "checked": 1797778832.9040568,
+    "status": "checked"
+  },
+  "extra:footballinsider247.com": {
+    "checked": 1797778832.9040604,
+    "status": "checked"
+  },
+  "feed:https://www.footballleagueworld.co.uk/feed/": {
+    "checked": 1797778803.5147967,
+    "feed": [
+      "footballleagueworld.co.uk",
+      "English",
+      "https://www.footballleagueworld.co.uk/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:footballleagueworld.co.uk": {
+    "checked": 1797778832.9040642,
+    "status": "checked"
+  },
+  "extra:footballpakistan.com": {
+    "checked": 1797778836.0213425,
+    "status": "checked"
+  },
+  "extra:footballscotland.co.uk": {
+    "checked": 1797778839.1111124,
+    "status": "checked"
+  },
+  "feed:https://footballtoday.com/rss": {
+    "checked": 1797778812.2555916,
+    "feed": [
+      "footballtoday.com",
+      "English",
+      "https://footballtoday.com/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:footballtoday.com": {
+    "checked": 1797778839.1111205,
+    "status": "checked"
+  },
+  "feed:https://footballtransfertavern.com/feed/": {
+    "checked": 1797778808.79891,
+    "feed": [
+      "footballtransfertavern.com",
+      "English",
+      "https://footballtransfertavern.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:footballtransfertavern.com": {
+    "checked": 1797778839.1111245,
+    "status": "checked"
+  },
+  "extra:footmercato.net": {
+    "checked": 1797778839.1111276,
+    "status": "checked"
+  },
+  "extra:forzaroma.info": {
+    "checked": 1797778839.1111305,
+    "status": "checked"
+  },
+  "extra:fotbolldirekt.se": {
+    "checked": 1797778839.1111343,
+    "status": "checked"
+  },
+  "extra:fotomac.com.tr": {
+    "checked": 1797778839.1111367,
+    "status": "checked"
   }
 }
