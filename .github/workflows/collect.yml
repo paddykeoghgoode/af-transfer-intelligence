@@ -1,8 +1,11 @@
 name: Collect and publish
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['index.html', 'collect.py', '.github/workflows/collect.yml']
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '7,17,27,37,47,57 * * * *'
 permissions:
   contents: write
   pages: write
