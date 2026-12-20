@@ -2999,5 +2999,705 @@
   "extra:fotomac.com.tr": {
     "checked": 1797778839.1111367,
     "status": "checked"
+  },
+  "sportsworldghana.com": {
+    "checked": 1797780537.8875546,
+    "status": "unverified"
+  },
+  "trivela.com.br": {
+    "checked": 1797780525.2891376,
+    "status": "unverified"
+  },
+  "trome.com": {
+    "checked": 1797780503.3601387,
+    "feed": [
+      "trome.com",
+      "Spanish",
+      "https://trome.com/arcio/rss/"
+    ],
+    "status": "validated"
+  },
+  "tudn.com": {
+    "checked": 1797780515.9487708,
+    "status": "unverified"
+  },
+  "tupi.fm": {
+    "checked": 1797780515.3492699,
+    "status": "unverified"
+  },
+  "tuttobolognaweb.it": {
+    "checked": 1797780505.8485296,
+    "feed": [
+      "tuttobolognaweb.it",
+      "Italian",
+      "https://www.tuttobolognaweb.it/feed"
+    ],
+    "status": "validated"
+  },
+  "tuttocalciopuglia.com": {
+    "checked": 1797780537.9833553,
+    "status": "unverified"
+  },
+  "tuttopalermo.net": {
+    "checked": 1797780538.2082212,
+    "status": "unverified"
+  },
+  "tuttosalernitana.com": {
+    "checked": 1797780523.89222,
+    "status": "unverified"
+  },
+  "tuttoudinese.it": {
+    "checked": 1797780537.8299,
+    "status": "unverified"
+  },
+  "tuttoveneziasport.it": {
+    "checked": 1797780537.9769866,
+    "status": "unverified"
+  },
+  "tv2.no": {
+    "checked": 1797780540.1875525,
+    "status": "unverified"
+  },
+  "twentefans.nl": {
+    "checked": 1797780516.12851,
+    "feed": [
+      "twentefans.nl",
+      "Dutch",
+      "https://www.twentefans.nl/feed/news.rss"
+    ],
+    "status": "validated"
+  },
+  "tz.de": {
+    "checked": 1797780540.0322695,
+    "status": "unverified"
+  },
+  "ultimahora.es": {
+    "checked": 1797780506.587229,
+    "feed": [
+      "ultimahora.es",
+      "Spanish",
+      "https://www.ultimahora.es/feed.rss"
+    ],
+    "status": "validated"
+  },
+  "uol.com.br": {
+    "checked": 1797780527.7475824,
+    "status": "unverified"
+  },
+  "vermouth-deportivo.com.ar": {
+    "checked": 1797780529.742058,
+    "status": "unverified"
+  },
+  "versus.com.py": {
+    "checked": 1797780516.764652,
+    "status": "unverified"
+  },
+  "vff.org.vn": {
+    "checked": 1797780544.3720336,
+    "status": "unverified"
+  },
+  "voetbal24.be": {
+    "checked": 1797780514.925566,
+    "status": "unverified"
+  },
+  "voetbalbelgie.be": {
+    "checked": 1797780507.0323675,
+    "feed": [
+      "voetbalbelgie.be",
+      "Dutch",
+      "https://www.voetbalbelgie.be/rss"
+    ],
+    "status": "validated"
+  },
+  "voetbalflitsen.nl": {
+    "checked": 1797780504.2147093,
+    "status": "unverified"
+  },
+  "voetbalinternational.nl": {
+    "checked": 1797780515.195907,
+    "status": "unverified"
+  },
+  "voetbalnieuws.be": {
+    "checked": 1797780526.1129282,
+    "feed": [
+      "voetbalnieuws.be",
+      "Dutch",
+      "https://www.voetbalnieuws.be/feed/rsslong.php"
+    ],
+    "status": "validated"
+  },
+  "voetbalrotterdam.nl": {
+    "checked": 1797780538.5824788,
+    "status": "unverified"
+  },
+  "voetbalverslaafd.nl": {
+    "checked": 1797780510.2254446,
+    "status": "unverified"
+  },
+  "voetbalzone.nl": {
+    "checked": 1797780520.3555756,
+    "status": "unverified"
+  },
+  "volksfreund.de": {
+    "checked": 1797780528.6732545,
+    "status": "unverified"
+  },
+  "volksstimme.de": {
+    "checked": 1797780523.1144147,
+    "status": "unverified"
+  },
+  "walfoot.be": {
+    "checked": 1797780512.9733899,
+    "feed": [
+      "walfoot.be",
+      "French",
+      "https://www.walfoot.be/rss"
+    ],
+    "status": "validated"
+  },
+  "waz.de": {
+    "checked": 1797780531.129865,
+    "status": "unverified"
+  },
+  "web.gekisaka.jp": {
+    "checked": 1797780528.505852,
+    "status": "unverified"
+  },
+  "webthethao.vn": {
+    "checked": 1797780544.4283032,
+    "status": "unverified"
+  },
+  "weser-kurier.de": {
+    "checked": 1797780550.6458263,
+    "status": "unverified"
+  },
+  "winsports.co": {
+    "checked": 1797780521.2900438,
+    "status": "unverified"
+  },
+  "wz.de": {
+    "checked": 1797780540.0761127,
+    "status": "unverified"
+  },
+  "yenisafak.com": {
+    "checked": 1797780517.9737332,
+    "feed": [
+      "yenisafak.com",
+      "Turkish",
+      "https://yenisafak.com/rss?take=60"
+    ],
+    "status": "validated"
+  },
+  "ysscores.com": {
+    "checked": 1797780528.5611312,
+    "status": "unverified"
+  },
+  "zbirna.com": {
+    "checked": 1797780541.4479895,
+    "status": "unverified"
+  },
+  "zhibo8.com": {
+    "checked": 1797780556.6342044,
+    "status": "unverified"
+  },
+  "thedailybriefing.io": {
+    "checked": 1797780523.4343293,
+    "feed": [
+      "thedailybriefing.io",
+      "English",
+      "https://thedailybriefing.io/feed"
+    ],
+    "status": "validated"
+  },
+  "lancs.live": {
+    "checked": 1797780559.1530926,
+    "status": "unverified"
+  },
+  "yorkshirepost.co.uk": {
+    "checked": 1797780538.9119103,
+    "status": "unverified"
+  },
+  "sunderlandecho.com": {
+    "checked": 1797780541.225937,
+    "status": "unverified"
+  },
+  "gazettelive.co.uk": {
+    "checked": 1797780530.952234,
+    "feed": [
+      "gazettelive.co.uk",
+      "English",
+      "https://www.gazettelive.co.uk/sport/?service=rss"
+    ],
+    "status": "validated"
+  },
+  "chroniclelive.co.uk": {
+    "checked": 1797780531.2186906,
+    "feed": [
+      "chroniclelive.co.uk",
+      "English",
+      "https://www.chroniclelive.co.uk/news/?service=rss"
+    ],
+    "status": "validated"
+  },
+  "leeds-live.co.uk": {
+    "checked": 1797780531.9967258,
+    "feed": [
+      "leeds-live.co.uk",
+      "English",
+      "https://www.leeds-live.co.uk/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "leicestermercury.co.uk": {
+    "checked": 1797780563.8212752,
+    "status": "unverified"
+  },
+  "nottinghampost.com": {
+    "checked": 1797780563.8634984,
+    "status": "unverified"
+  },
+  "bristolpost.co.uk": {
+    "checked": 1797780561.3290122,
+    "status": "unverified"
+  },
+  "football.london": {
+    "checked": 1797780536.550857,
+    "feed": [
+      "football.london",
+      "English",
+      "https://www.football.london/?service=rss"
+    ],
+    "status": "validated"
+  },
+  "readingchronicle.co.uk": {
+    "checked": 1797780539.3801863,
+    "feed": [
+      "readingchronicle.co.uk",
+      "English",
+      "https://readingchronicle.co.uk/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "theboltonnews.co.uk": {
+    "checked": 1797780539.9496934,
+    "feed": [
+      "theboltonnews.co.uk",
+      "English",
+      "https://theboltonnews.co.uk/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "oldhamtimes.co.uk": {
+    "checked": 1797780534.3763783,
+    "status": "unverified"
+  },
+  "rochdaleonline.co.uk": {
+    "checked": 1797780535.7214258,
+    "status": "unverified"
+  },
+  "the72.co.uk": {
+    "checked": 1797780540.7676094,
+    "feed": [
+      "the72.co.uk",
+      "English",
+      "https://the72.co.uk/feed/"
+    ],
+    "status": "validated"
+  },
+  "wearethe72.com": {
+    "checked": 1797780543.3371732,
+    "status": "unverified"
+  },
+  "trainingground.guru": {
+    "checked": 1797780574.244737,
+    "status": "unverified"
+  },
+  "academyfootball.info": {
+    "checked": 1797780557.220312,
+    "status": "unverified"
+  },
+  "scottishfootball.news": {
+    "checked": 1797780544.9536605,
+    "status": "unverified"
+  },
+  "glasgowworld.com": {
+    "checked": 1797780538.7363064,
+    "feed": [
+      "glasgowworld.com",
+      "English",
+      "https://www.glasgowworld.com/rss"
+    ],
+    "status": "validated"
+  },
+  "edinburghnews.scotsman.com": {
+    "checked": 1797780553.7731435,
+    "status": "unverified"
+  },
+  "pressandjournal.co.uk": {
+    "checked": 1797780542.5537252,
+    "status": "unverified"
+  },
+  "thecourier.co.uk": {
+    "checked": 1797780543.4275603,
+    "status": "unverified"
+  },
+  "eveningtelegraph.co.uk": {
+    "checked": 1797780549.7317991,
+    "status": "unverified"
+  },
+  "glasgowtimes.co.uk": {
+    "checked": 1797780561.8890965,
+    "status": "unverified"
+  },
+  "heraldscotland.com": {
+    "checked": 1797780548.758941,
+    "feed": [
+      "heraldscotland.com",
+      "English",
+      "https://heraldscotland.com/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "walesonline.co.uk": {
+    "checked": 1797780542.446347,
+    "feed": [
+      "walesonline.co.uk",
+      "English",
+      "https://www.walesonline.co.uk/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "nation.cymru": {
+    "checked": 1797780540.2680328,
+    "feed": [
+      "nation.cymru",
+      "English",
+      "https://nation.cymru/feed.xml"
+    ],
+    "status": "validated"
+  },
+  "independent.ie": {
+    "checked": 1797780541.7537212,
+    "feed": [
+      "independent.ie",
+      "English",
+      "https://independent.ie/rss"
+    ],
+    "status": "validated"
+  },
+  "irishexaminer.com": {
+    "checked": 1797780548.0439556,
+    "status": "unverified"
+  },
+  "donegallive.ie": {
+    "checked": 1797780559.3991902,
+    "status": "unverified"
+  },
+  "galwaybeo.ie": {
+    "checked": 1797780576.5764377,
+    "status": "unverified"
+  },
+  "limerickleader.ie": {
+    "checked": 1797780559.701297,
+    "status": "unverified"
+  },
+  "waterford-news.ie": {
+    "checked": 1797780577.2458448,
+    "status": "unverified"
+  },
+  "lequipe.fr": {
+    "checked": 1797780549.9534316,
+    "status": "unverified"
+  },
+  "ouest-france.fr": {
+    "checked": 1797780555.7534397,
+    "status": "unverified"
+  },
+  "ledauphine.com": {
+    "checked": 1797780582.7870524,
+    "status": "unverified"
+  },
+  "leprogres.fr": {
+    "checked": 1797780580.0708008,
+    "status": "unverified"
+  },
+  "lanouvellerepublique.fr": {
+    "checked": 1797780555.2258158,
+    "status": "unverified"
+  },
+  "estrepublicain.fr": {
+    "checked": 1797780581.0413074,
+    "status": "unverified"
+  },
+  "republicain-lorrain.fr": {
+    "checked": 1797780582.2904394,
+    "status": "unverified"
+  },
+  "lalsace.fr": {
+    "checked": 1797780587.0957668,
+    "status": "unverified"
+  },
+  "nicematin.com": {
+    "checked": 1797780571.5945961,
+    "status": "unverified"
+  },
+  "varmatin.com": {
+    "checked": 1797780566.8077264,
+    "status": "unverified"
+  },
+  "laprovence.com": {
+    "checked": 1797780567.0408454,
+    "status": "unverified"
+  },
+  "midilibre.fr": {
+    "checked": 1797780585.6917264,
+    "status": "unverified"
+  },
+  "ladepeche.fr": {
+    "checked": 1797780589.4040077,
+    "status": "unverified"
+  },
+  "sudouest.fr": {
+    "checked": 1797780590.2965386,
+    "status": "unverified"
+  },
+  "charentelibre.fr": {
+    "checked": 1797780590.5522828,
+    "status": "unverified"
+  },
+  "paris-normandie.fr": {
+    "checked": 1797780575.213328,
+    "status": "unverified"
+  },
+  "actu.fr": {
+    "checked": 1797780575.2024877,
+    "status": "unverified"
+  },
+  "francebleu.fr": {
+    "checked": 1797780575.663052,
+    "status": "unverified"
+  },
+  "ici.fr": {
+    "checked": 1797780587.916388,
+    "status": "unverified"
+  },
+  "letelegramme.fr": {
+    "checked": 1797780569.9561102,
+    "status": "unverified"
+  },
+  "footamateur.letelegramme.fr": {
+    "checked": 1797780564.5691016,
+    "status": "unverified"
+  },
+  "kicker.de": {
+    "checked": 1797780566.4852905,
+    "status": "unverified"
+  },
+  "rbb24.de": {
+    "checked": 1797780599.0035148,
+    "status": "unverified"
+  },
+  "mdr.de": {
+    "checked": 1797780599.1983936,
+    "status": "unverified"
+  },
+  "ndr.de": {
+    "checked": 1797780586.7803295,
+    "status": "unverified"
+  },
+  "br.de": {
+    "checked": 1797780602.6775358,
+    "status": "unverified"
+  },
+  "swr.de": {
+    "checked": 1797780603.433819,
+    "status": "unverified"
+  },
+  "hessenschau.de": {
+    "checked": 1797780582.1043682,
+    "status": "unverified"
+  },
+  "radiobremen.de": {
+    "checked": 1797780589.9705305,
+    "status": "unverified"
+  },
+  "mainpost.de": {
+    "checked": 1797780590.3964763,
+    "status": "unverified"
+  },
+  "infranken.de": {
+    "checked": 1797780609.4071088,
+    "status": "unverified"
+  },
+  "donaukurier.de": {
+    "checked": 1797780599.5034518,
+    "status": "unverified"
+  },
+  "mittelbayerische.de": {
+    "checked": 1797780600.1552856,
+    "status": "unverified"
+  },
+  "braunschweiger-zeitung.de": {
+    "checked": 1797780590.7747543,
+    "status": "unverified"
+  },
+  "haz.de": {
+    "checked": 1797780595.5908473,
+    "status": "unverified"
+  },
+  "neuepresse.de": {
+    "checked": 1797780597.396416,
+    "status": "unverified"
+  },
+  "kn-online.de": {
+    "checked": 1797780600.4161437,
+    "status": "unverified"
+  },
+  "shz.de": {
+    "checked": 1797780606.1807616,
+    "status": "unverified"
+  },
+  "noz.de": {
+    "checked": 1797780606.9952369,
+    "status": "unverified"
+  },
+  "wn.de": {
+    "checked": 1797780617.3776622,
+    "status": "unverified"
+  },
+  "die-glocke.de": {
+    "checked": 1797780620.1850421,
+    "status": "unverified"
+  },
+  "corrieredellosport.it": {
+    "checked": 1797780590.9679344,
+    "feed": [
+      "corrieredellosport.it",
+      "Italian",
+      "https://www.corrieredellosport.it/rss/motori"
+    ],
+    "status": "validated"
+  },
+  "tuttohellasverona.it": {
+    "checked": 1797780594.55306,
+    "feed": [
+      "tuttohellasverona.it",
+      "Italian",
+      "https://www.tuttohellasverona.it/rss/?section=32"
+    ],
+    "status": "validated"
+  },
+  "tuttocalciocatania.com": {
+    "checked": 1797780621.9421628,
+    "status": "unverified"
+  },
+  "tuttoc.com": {
+    "checked": 1797780622.444322,
+    "status": "unverified"
+  },
+  "extra:theguardian.com": {
+    "checked": 1797780623.5269573,
+    "status": "checked"
+  },
+  "extra:thepeoplesperson.com": {
+    "checked": 1797780636.5995204,
+    "status": "checked"
+  },
+  "extra:unitedinfocus.com": {
+    "checked": 1797780636.599529,
+    "status": "checked"
+  },
+  "extra:strettynews.com": {
+    "checked": 1797780641.166052,
+    "status": "checked"
+  },
+  "extra:getfootballnewsfrance.com": {
+    "checked": 1797780641.166059,
+    "status": "checked"
+  },
+  "extra:fichajes.net": {
+    "checked": 1797780657.9130235,
+    "status": "checked"
+  },
+  "extra:sportwitness.co.uk": {
+    "checked": 1797780657.9130309,
+    "status": "checked"
+  },
+  "extra:getfootballnewsgermany.com": {
+    "checked": 1797780657.9130337,
+    "status": "checked"
+  },
+  "extra:getfootballnewsitaly.com": {
+    "checked": 1797780657.9130368,
+    "status": "checked"
+  },
+  "extra:tuttosport.com": {
+    "checked": 1797780657.9130392,
+    "status": "checked"
+  },
+  "feed:https://www.tuttomercatoweb.com/rss/?s=esclusiva": {
+    "checked": 1797780641.1933374,
+    "feed": [
+      "tuttomercatoweb.com",
+      "Italian",
+      "https://www.tuttomercatoweb.com/rss/?s=esclusiva"
+    ],
+    "status": "validated"
+  },
+  "extra:tuttomercatoweb.com": {
+    "checked": 1797780657.9130428,
+    "status": "checked"
+  },
+  "extra:manchestereveningnews.co.uk": {
+    "checked": 1797780657.9130452,
+    "status": "checked"
+  },
+  "extra:liverpoolecho.co.uk": {
+    "checked": 1797780657.9130478,
+    "status": "checked"
+  },
+  "extra:voetbalprimeur.nl": {
+    "checked": 1797780657.9130507,
+    "status": "checked"
+  },
+  "extra:vi.nl": {
+    "checked": 1797780657.913053,
+    "status": "checked"
+  },
+  "extra:ge.globo.com": {
+    "checked": 1797780657.9130557,
+    "status": "checked"
+  },
+  "extra:gazetaesportiva.com": {
+    "checked": 1797780657.9130588,
+    "status": "checked"
+  },
+  "extra:futebolinterior.com.br": {
+    "checked": 1797780657.9130619,
+    "status": "checked"
+  },
+  "extra:futbolargentino.com": {
+    "checked": 1797780657.913065,
+    "status": "checked"
+  },
+  "extra:turkish-football.com": {
+    "checked": 1797780666.5421448,
+    "status": "checked"
+  },
+  "extra:voetbalprimeur.be": {
+    "checked": 1797780666.542153,
+    "status": "checked"
+  },
+  "extra:maisfutebol.iol.pt": {
+    "checked": 1797780666.5421562,
+    "status": "checked"
+  },
+  "extra:parisfans.fr": {
+    "checked": 1797780666.5421596,
+    "status": "checked"
+  },
+  "extra:napolicalciolive.com": {
+    "checked": 1797780688.3920763,
+    "status": "checked"
   }
 }
