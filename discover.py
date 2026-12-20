@@ -32,11 +32,22 @@ def probe(domain, existing=(), language=None, extra=False):
     from collect import TRANSFER,date,NOW,CLUB_SOURCES
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
+    deadline=time.monotonic()+35
     for base in ("https://"+domain,"https://www."+domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
         except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:8]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/"])):
+        # Follow publisher-advertised RSS directories, not arbitrary external links.
+        for directory in list(dict.fromkeys(links.urls))[:3]:
+            if time.monotonic()>deadline: break
+            try:
+                page=urllib.parse.urljoin(base,directory)
+                nested=Links()
+                nested.feed(read(page,domain).decode("utf-8","replace"))
+                links.urls.extend(urllib.parse.urljoin(page,u) for u in nested.urls)
+            except Exception: pass
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:16]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/",base+"/flux-rss",base+"/rss-feed",base+"/rss.php",base+"/rss/index.xml",base+"/atom.xml"])):
+            if time.monotonic()>deadline: break
             if url.rstrip("/") in {u.rstrip("/") for u in existing}: continue
             if extra and not any(k in url.lower() for k in ("transfer","mercato","fichaj","wechsel","football","futbol","calcio")): continue
             try:
@@ -76,13 +87,16 @@ def main():
     failed={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='failed'}-known
     specialists={d for ds in CLUB_SOURCES.values() for d in ds}
     domains=list(dict.fromkeys(sorted(failed)+domains))
-    candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
+    failed_lang={host(f["url"]):f.get("language") for f in previous.get("sources",[]) if f.get("status")=="failed"}
+    candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and (d in failed or not state.get(d,{}).get("feed")) and time.time()-state.get(d,{}).get("checked",0)>(86400 if d in failed else 7*86400)]
     ordered=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))
-    priority=[d for d in ordered if d in failed or d in specialists][:36]
+    priority=([d for d in ordered if d in failed]+[d for d in ordered if d in specialists and d not in failed])[:48]
     limit=int(os.environ.get("AF_DISCOVERY_BATCH","72"))
     batch=(priority+[d for d in ordered if d not in priority])[:limit]
     with ThreadPoolExecutor(max_workers=24) as pool:
-        for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
+        for d,result in zip(batch,pool.map(lambda d:probe(d,language=failed_lang.get(d)),batch)):
+            if result.get("feed") or not state.get(d,{}).get("feed"): state[d]=result
+            else: state[d]["checked"]=result["checked"]
     # Separate records allow additional topical feeds from already reachable publishers.
     byhost={}
     for f in previous.get("sources",[]):
