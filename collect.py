@@ -36,6 +36,9 @@ CLUB_SOURCES={"Manchester United":["thepeoplesperson.com","unitedinfocus.com","s
 CLUBS.update({"Eintracht Frankfurt":r"eintracht|frankfurt","RB Leipzig":r"rb leipzig|rasenballsport","VfB Stuttgart":r"stuttgart","Schalke":r"schalke","Werder Bremen":r"werder|bremen","Hamburg":r"hamburger sv|\bhsv\b","Borussia Monchengladbach":r"gladbach|mönchengladbach","Wolfsburg":r"wolfsburg","Galatasaray":r"galatasaray","Fenerbahce":r"fenerbah[çc]e","Besiktas":r"be[şs]ikta[şs]","Trabzonspor":r"trabzonspor","AZ Alkmaar":r"az alkmaar","FC Twente":r"\btwente\b","Club Brugge":r"club brugge|club bruges","Anderlecht":r"anderlecht","Genk":r"\bgenk\b","Gent":r"\bkaa gent\b","River Plate":r"river plate","Boca Juniors":r"boca juniors","Flamengo":r"flamengo","Palmeiras":r"palmeiras","Corinthians":r"corinthians","Santos":r"santos fc|santos futebol","Botafogo":r"botafogo","Fluminense":r"fluminense"})
 CLUB_SOURCES.update({"Bayern Munich":["bavarianfootballworks.com","fcbinside.de","fcbayern.com"],"Borussia Dortmund":["schwatzgelb.de","bvb.de","bvbwld.de"],"Bayer Leverkusen":["bayer04.de","werkself.de"],"Ajax":["ajaxshowtime.com","ajax1.nl","ajax.nl"],"PSV":["psvfans.nl","psv.nl","psvinside.nl"],"Feyenoord":["fr12.nl","feyenoordpings.nl","1908.nl","feyenoord.nl"],"Galatasaray":["habersarikirmizi.com","galatasaray.org"],"Fenerbahce":["fenerbahce.org","ajans1907.com"],"Besiktas":["haber1903.com","bjk.com.tr"],"River Plate":["lapaginamillonaria.com","riverelmasgrande.com","cariverplate.com.ar"],"Boca Juniors":["planetabj.com","lanumero12.com.ar","bocajuniors.com.ar"],"Flamengo":["colunadofla.com","mundorubronegro.com"],"Palmeiras":["nossopalestra.com.br","verdazzo.com.br"],"Corinthians":["meutimao.com.br","centraldotimao.com.br"]})
 TRANSFER = re.compile(r"transfer|signing|signs|loan|bid|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|target|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
+MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
+def excluded(title,url):
+    return bool(MATCH_NOISE.search(title) or re.search(r"/(?:liveblog|live-blog|live-score|match-report)(?:/|$)|/report/\d+(?:/|$)",urllib.parse.urlsplit(url).path,re.I))
 NOW = dt.datetime.now(dt.timezone.utc)
 def date(s):
     try:
@@ -61,6 +64,7 @@ def fetch(feed):
             link=e.findtext("link") or next((x.get("href","") for x in e.findall("link") if x.get("rel","alternate")=="alternate"),"")
             d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
             if not title or not link.startswith("https://") or not d or not NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): continue
+            if excluded(title,link): continue
             clubs=[c for c,p in CLUBS.items() if re.search(p,title,re.I)]
             feedhost=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
             if TRANSFER.search(title):
@@ -81,6 +85,7 @@ def main():
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
+    FEEDS[:]=list({f[2].rstrip("/"):f for f in FEEDS}.values())
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     for batch,source in results:
@@ -91,6 +96,7 @@ def main():
     old=json.loads(path.read_text()) if path.exists() else {}
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
+        if excluded(x["title"],x["url"]): continue
         d=date(x.get("date",""))
         if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]={**rows.get(x["id"],{}),**x}
     seen=set(); items=[]
