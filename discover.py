@@ -1,0 +1,60 @@
+import json, re, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+import socket, ipaddress
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs): return None
+opener=urllib.request.build_opener(NoRedirect())
+def host(url): return (urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
+def read(url,domain):
+    p=urllib.parse.urlsplit(url)
+    if p.scheme!="https" or p.username or p.password or p.port or host(url)!=domain: raise ValueError("invalid URL")
+    if not all(ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(p.hostname,443)): raise ValueError("nonpublic host")
+    with opener.open(urllib.request.Request(url,headers={"User-Agent":"AFTransfer RSS discovery"}),timeout=4) as r:
+        raw=r.read(1000001)
+    if len(raw)>1000000: raise ValueError("oversized")
+    return raw
+class Links(HTMLParser):
+    def __init__(self): super().__init__();self.urls=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=="link" and a.get("type") in ("application/rss+xml","application/atom+xml") and a.get("href"): self.urls.append(a["href"])
+LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
+def probe(domain):
+    from collect import TRANSFER,date,NOW
+    for base in ("https://"+domain,"https://www."+domain):
+        links=Links()
+        try: links.feed(read(base,domain).decode("utf-8","replace"))
+        except Exception: pass
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml"])):
+            try:
+                raw=read(url,domain)
+                if b"<!DOCTYPE" in raw.upper(): continue
+                root=ET.fromstring(raw)
+                for e in root.iter(): e.tag=e.tag.split("}")[-1]
+                channel=root.find("channel")
+                lang=(root.get("{http://www.w3.org/XML/1998/namespace}lang") or (channel.findtext("language") if channel is not None else "") or "").lower().split("-")[0]
+                if lang not in LANG: continue
+                recent=set()
+                for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
+                    title=e.findtext("title") or ""
+                    d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
+                    if d and 0<=(NOW-d).total_seconds()<14*86400 and TRANSFER.search(title): recent.add(title.lower())
+                if len(recent)>=2: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
+            except Exception: pass
+    return {"checked":time.time(),"status":"unverified"}
+def main():
+    from collect import FEEDS
+    path=Path("discovery-state.json")
+    state=json.loads(path.read_text()) if path.exists() else {}
+    domains=list(dict.fromkeys(Path("discovery-domains.txt").read_text().split()))
+    known={host(f[2]) for f in FEEDS}
+    candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
+    batch=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))[:12]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
+    path.write_text(json.dumps(state,indent=2))
+    print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
+if __name__=="__main__": main()
