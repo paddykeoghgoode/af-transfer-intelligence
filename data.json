@@ -1,54 +1,1036 @@
 {
-  "demo": true,
+  "demo": false,
+  "updated": "2026-12-20T13:19:33.939432+00:00",
   "items": [
     {
-      "id": "demo1",
-      "title": "Example: United monitor a midfield target",
-      "club": "Manchester United",
-      "language": "Portuguese",
-      "source": "Illustrative report — not actual news",
-      "kind": "transfer"
+      "id": "eb258be5c49a937f7117",
+      "title": "Caqueret death threats after Gila injury and apology to Milan defender",
+      "club": "AC Milan",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/caqueret-death-threats-gila-injury-ac-milan/",
+      "date": "2026-12-20T12:54:51+00:00"
     },
     {
-      "id": "demo2",
-      "title": "Example: United assess defensive options",
+      "id": "22ebaa2c05647714dac4",
+      "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "date": "2026-12-20T12:53:48+00:00"
+    },
+    {
+      "id": "eeaee7fc0992587e1151",
+      "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "date": "2026-12-20T12:53:48+00:00"
+    },
+    {
+      "id": "3aae6ce974ec493d0154",
+      "title": "United eyeing red-hot Colombian forward who has scored seven goals in last six apps - report",
       "club": "Manchester United",
       "language": "English",
-      "source": "Illustrative report — not actual news",
-      "kind": "transfer"
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/man-united-eye-camilo-duran-as-leeds-and-aston-villa-monitor-325708/",
+      "date": "2026-12-20T12:30:02+00:00"
     },
     {
-      "id": "demo3",
-      "title": "Example: Madrid consider a summer signing",
+      "id": "f8b3116d2856def3f1b1",
+      "title": "Destiny Udogie: Man United's stance on £30 million Tottenham Hotspur defender made clear",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/man-united-face-destiny-udogie-price-problem-at-tottenham-hotspur-325702/",
+      "date": "2026-12-20T12:00:31+00:00"
+    },
+    {
+      "id": "c9327f316b4f718e50f4",
+      "title": "Destiny Udogie: Man United's stance on £30 million Tottenham Hotspur defender made clear",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/man-united-face-destiny-udogie-price-problem-at-tottenham-hotspur-325702/",
+      "date": "2026-12-20T12:00:31+00:00"
+    },
+    {
+      "id": "c71ec31a3a44829e54db",
+      "title": "Juventus eye move for Atalanta left-back Bernasconi",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/juventus-eye-move-for-atalanta-bernasconi/",
+      "date": "2026-12-20T11:40:00+00:00"
+    },
+    {
+      "id": "88a740f7cd668014b8e7",
+      "title": "Chelsea – Aston Villa : les compos probables avant le choc",
+      "club": "Chelsea",
+      "language": "French",
+      "source": "Africafoot",
+      "kind": "news",
+      "url": "https://africafoot.com/chelsea-aston-villa-les-compos-probables-avant-le-choc/",
+      "date": "2026-12-20T11:32:20+00:00"
+    },
+    {
+      "id": "ad425a4a918a80b712a1",
+      "title": "Man United in discussions to return to country they haven't been to since 2009 for pre-season tour 2027",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/man-united-discuss-south-korea-pre-season-tour-for-2027-325698/",
+      "date": "2026-12-20T11:30:43+00:00"
+    },
+    {
+      "id": "4b3c71fcde786d6639a2",
+      "title": "Aston Villa vs Man United: Under-18s learn date of massive Youth Cup tie between two heavyweights",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/aston-villa-vs-man-united-under-18s-youth-cup-date-325691/",
+      "date": "2026-12-20T11:00:28+00:00"
+    },
+    {
+      "id": "09a1765f4d9ce65a4b5e",
+      "title": "Fàbregas gives verdict on Como performance against Milan",
+      "club": "AC Milan",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/fabregas-gives-verdict-on-como-performance/",
+      "date": "2026-12-20T10:55:00+00:00"
+    },
+    {
+      "id": "2a0514fb0355dd2c4c09",
+      "title": "Steve McClaren handed daunting rescue mission after United legend's son sacked",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/rotherham-united-sack-alex-bruce-and-appoint-steve-mcclaren-325688/",
+      "date": "2026-12-20T10:18:21+00:00"
+    },
+    {
+      "id": "0c02467c4560b7ae020f",
+      "title": "Milan-Como referee Marinelli slammed by Italian media: ‘A disaster’",
+      "club": "AC Milan",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/milan-como-referee-marinelli-slammed-by-press/",
+      "date": "2026-12-20T10:15:00+00:00"
+    },
+    {
+      "id": "b7815c485db0b0177a46",
+      "title": "Chelsea – Aston Villa : heure, chaîne et où regarder le match",
+      "club": "Chelsea",
+      "language": "French",
+      "source": "Africafoot",
+      "kind": "news",
+      "url": "https://africafoot.com/chelsea-aston-villa-heure-chaine-et-ou-regarder-le-match/",
+      "date": "2026-12-20T10:03:03+00:00"
+    },
+    {
+      "id": "89e2c64e99cd3f43be73",
+      "title": "Jack Fletcher’s next step should be away from Man Utd after goal and two assist performance",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/opinion/jack-fletchers-next-step-should-be-away-from-man-utd-after-goal-and-two-assist-performance/",
+      "date": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "id": "4a01e044a4f309c8dfcf",
+      "title": "Dybala rallies Roma teammates after Juventus thrashing",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/dybala-rallies-roma-teammates-after-juventus/",
+      "date": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "id": "036550f038063f3f1876",
+      "title": "100% aerial duels won, 100% tackles: Man United loanee Jacob Devaney breathes life into loan with impressive cameo",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "transfer",
+      "url": "https://thepeoplesperson.com/2026/12/20/jacob-devaney-shines-for-hibernian-in-man-united-loan-cameo-325686/",
+      "date": "2026-12-20T09:45:56+00:00"
+    },
+    {
+      "id": "70d8c1056aaa290ae482",
+      "title": "Milan coach Amorim reveals what has changed since he left Man Utd",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/milan-coach-amorim-reveals-what-has-changed/",
+      "date": "2026-12-20T09:40:00+00:00"
+    },
+    {
+      "id": "8f2c13afd1adcdd90a73",
+      "title": "Milan coach Amorim reveals what has changed since he left Man Utd",
+      "club": "AC Milan",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/milan-coach-amorim-reveals-what-has-changed/",
+      "date": "2026-12-20T09:40:00+00:00"
+    },
+    {
+      "id": "4ff98e9450b01e88b72a",
+      "title": "Pochettino closes Rashford nightclub episode as forward pushes to start at Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "Stretty News",
+      "kind": "news",
+      "url": "https://strettynews.com/2026/12/20/pochettino-closes-rashford-nightclub-episode-as-forward-pushes-to-start-at-arsenal/",
+      "date": "2026-12-20T09:38:42+00:00"
+    },
+    {
+      "id": "74d90273a7b5eac05a8d",
+      "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/todays-papers-spallettis-juventus-silence-roma/",
+      "date": "2026-12-20T09:00:15+00:00"
+    },
+    {
+      "id": "1d07f3e68e6df364afbb",
+      "title": "Chido Obi headlines struggles of three Man Utd loanees as Fitzgerald takes step back",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "transfer",
+      "url": "https://www.unitedinfocus.com/news/chido-obi-headlines-struggles-of-three-man-utd-loanees-as-fitzgerald-takes-step-back/",
+      "date": "2026-12-20T08:30:00+00:00"
+    },
+    {
+      "id": "78ad716d21c217d8da37",
+      "title": "Dónde ver el Deportivo - Real Madrid",
       "club": "Real Madrid",
       "language": "Spanish",
-      "source": "Illustrative report — not actual news",
-      "kind": "transfer"
+      "source": "Fichajes",
+      "kind": "news",
+      "url": "https://www.fichajes.net/noticias/ver-deportivo-real-madrid-20261220.html",
+      "date": "2026-12-20T08:30:00+00:00"
     },
     {
-      "id": "demo4",
-      "title": "Example: Milan explore a loan move",
+      "id": "79f22df5369274cf3ee1",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "club": "Real Madrid",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T07:45:20+00:00"
+    },
+    {
+      "id": "0fed751d74d0e18d7844",
+      "title": "United held discussions with people close to monstrous 6'4\" PL star over January switch - Fabrizio Romano",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/man-united-discuss-jean-philippe-mateta-deal-with-crystal-palace-325681/",
+      "date": "2026-12-20T07:00:48+00:00"
+    },
+    {
+      "id": "b7662c0d38e910ffe9e3",
+      "title": "Sekou Kone is turning into a creative force for Lausanne after latest game",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/news/sekou-kone-is-turning-into-a-creative-force-for-lausanne-after-latest-game/",
+      "date": "2026-12-20T07:00:00+00:00"
+    },
+    {
+      "id": "ab9c9f06041771a5b787",
+      "title": "Football Italia Show: Juventus shock Roma, reaction from the Olimpico",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/football-italia-juventus-shock-roma-reaction/",
+      "date": "2026-12-20T07:00:00+00:00"
+    },
+    {
+      "id": "f2157fe476d0e4b15f12",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "transfer",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T06:37:35+00:00"
+    },
+    {
+      "id": "30b01fbccf940782ff0b",
+      "title": "Under-fire United star meets Pochettino to sort out his future ahead of crucial January window - report",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/20/ayden-heaven-discusses-man-united-future-with-mauricio-pochettino-325679/",
+      "date": "2026-12-20T06:00:21+00:00"
+    },
+    {
+      "id": "88f6739728330565ada5",
+      "title": "Mauricio Pochettino can make three tweaks to give Man Utd a chance vs Arsenal",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/mauricio-pochettino-can-make-three-tweaks-to-give-man-utd-a-chance-vs-arsenal/",
+      "date": "2026-12-20T05:58:31+00:00"
+    },
+    {
+      "id": "d3098aca3cc18529f899",
+      "title": "Mauricio Pochettino can make three tweaks to give Man Utd a chance vs Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/mauricio-pochettino-can-make-three-tweaks-to-give-man-utd-a-chance-vs-arsenal/",
+      "date": "2026-12-20T05:58:31+00:00"
+    },
+    {
+      "id": "ac38a9668e4cfdbb68fe",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T00:01:36+00:00"
+    },
+    {
+      "id": "3e601978637b67a60c31",
+      "title": "Bundesliga attacking gem with 16 G/A last season is in United’s crosshairs as INEOS look to inject creativity - report",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/19/man-united-keen-on-bilal-el-khannouss-of-vfb-stuttgart-325674/",
+      "date": "2026-12-19T23:59:56+00:00"
+    },
+    {
+      "id": "2a98ea59b388f82b735b",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T23:57:30+00:00"
+    },
+    {
+      "id": "9fb8f9534b40cb02fb8f",
+      "title": "Mazraoui could be offered to CL side as part of INEOS’ January plan to capture flying Englishman - report",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "The Peoples Person",
+      "kind": "news",
+      "url": "https://thepeoplesperson.com/2026/12/19/man-united-consider-noussair-mazraoui-swap-for-archie-brown-325672/",
+      "date": "2026-12-19T23:00:29+00:00"
+    },
+    {
+      "id": "d36ff7cf4f0888bfdaed",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T22:58:57+00:00"
+    },
+    {
+      "id": "cade5c7163cc16a7def9",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T22:58:57+00:00"
+    },
+    {
+      "id": "e7167dd7732a66564d2b",
+      "title": "Mario Gila injury will force Milan to rethink January transfer strategy",
       "club": "AC Milan",
-      "language": "Italian",
-      "source": "Illustrative report — not actual news",
-      "kind": "transfer"
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "transfer",
+      "url": "https://football-italia.net/mario-gila-injury-force-milan-january-strategy/",
+      "date": "2026-12-19T22:56:37+00:00"
+    },
+    {
+      "id": "c47ff2034cf975255784",
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "date": "2026-12-19T22:30:48+00:00"
+    },
+    {
+      "id": "52b6a9e4fb8abd776870",
+      "title": "Spalletti: ‘Juventus have peaks, but problem is keeping level consistently’",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/spalletti-juventus-have-peaks-consistently/",
+      "date": "2026-12-19T22:26:16+00:00"
+    },
+    {
+      "id": "9350ca6a80a044c3055f",
+      "title": "Bremer: ‘Juventus fight back to show we are still alive’ with 3-0 victory at Roma",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/bremer-juventus-fight-back-show-still-alive/",
+      "date": "2026-12-19T22:12:47+00:00"
+    },
+    {
+      "id": "f6566e6b876976e77ca8",
+      "title": "Roma players face angry ultras as Juventus fans mock them",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/roma-players-angry-ultras-juventus-fans-mock/",
+      "date": "2026-12-19T22:06:04+00:00"
+    },
+    {
+      "id": "bb3a075ca020a2a484fc",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T21:58:13+00:00"
+    },
+    {
+      "id": "78c372322177108f4af4",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "date": "2026-12-19T21:47:37+00:00"
+    },
+    {
+      "id": "cba870a52d9fec30aae3",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "date": "2026-12-19T21:47:37+00:00"
+    },
+    {
+      "id": "80c9fe8446e0fc663f76",
+      "title": "Serie A | Roma 0-3 Juventus: Spalletti confirms full Giallorossi crisis",
+      "club": "Juventus",
+      "language": "English",
+      "source": "Football Italia",
+      "kind": "news",
+      "url": "https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/",
+      "date": "2026-12-19T21:38:44+00:00"
+    },
+    {
+      "id": "d9d896bb936b94963fbe",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:41:48+00:00"
+    },
+    {
+      "id": "7e1a4bc0a35a2b3600fc",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:41:48+00:00"
+    },
+    {
+      "id": "09b13bf8783be07fd521",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:29:47+00:00"
+    },
+    {
+      "id": "e4284225b3d356075542",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:17:15+00:00"
+    },
+    {
+      "id": "6f9ab7f2c4091e483fcb",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:17:15+00:00"
+    },
+    {
+      "id": "77187462536a2289d16e",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+      "club": "Juventus",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "date": "2026-12-19T20:12:14+00:00"
+    },
+    {
+      "id": "9f86f2d4277e3c8f6854",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "club": "Newcastle United",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:00:34+00:00"
+    },
+    {
+      "id": "26ad534fb074ddd41f6c",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:00:18+00:00"
+    },
+    {
+      "id": "5dfaf436cfad67cf5956",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:00:18+00:00"
+    },
+    {
+      "id": "e52dbdb093b168b359a4",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "date": "2026-12-19T19:46:49+00:00"
+    },
+    {
+      "id": "1b2649d40b16822f3d1a",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "date": "2026-12-19T19:46:49+00:00"
+    },
+    {
+      "id": "92008ed5a4c99357fa89",
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "club": "Chelsea",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T18:37:44+00:00"
+    },
+    {
+      "id": "7dd4c232d1417bacb978",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T18:09:03+00:00"
+    },
+    {
+      "id": "3b0cb6978d00604a55a2",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "club": "Newcastle United",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T17:35:14+00:00"
+    },
+    {
+      "id": "0beb64fdf4c10f10636d",
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+      "date": "2026-12-19T17:07:16+00:00"
+    },
+    {
+      "id": "6bbfc9090f4013509afd",
+      "title": "“He could be an option” – Klinsmann thinks Manchester United man can secure big transfer",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "transfer",
+      "url": "https://sportwitness.co.uk/he-could-be-an-option-klinsmann-thinks-manchester-united-man-can-secure-big-transfer/",
+      "date": "2026-12-19T16:35:52+00:00"
+    },
+    {
+      "id": "0a07beb17c0da1a96ab8",
+      "title": "Brentford-Newcastle : l’arroseur arrosé ! Wissa chambre son ancien public… puis son but est refusé",
+      "club": "Newcastle United",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "news",
+      "url": "https://www.afrik-foot.com/brentford-newcastle-larroseur-arrose-wissa-chambre-son-ancien-public-puis-son-but-est-refuse",
+      "date": "2026-12-19T16:18:32+00:00"
+    },
+    {
+      "id": "7dba12c3536f7e3e7357",
+      "title": "Mauricio Pochettino could be about to unleash Jaydan Kamason for Man Utd",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/opinion/mauricio-pochettino-could-be-about-to-unleash-jaydan-kamason-for-man-utd/",
+      "date": "2026-12-19T16:00:00+00:00"
+    },
+    {
+      "id": "86ca90a6759d4ea07bad",
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "club": "Newcastle United",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+      "date": "2026-12-19T14:37:51+00:00"
+    },
+    {
+      "id": "4c89c289bd3c281a08db",
+      "title": "Five times Man Utd upset the odds against Arsenal",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/throwbacks/five-times-man-utd-upset-the-odds-against-arsenal/",
+      "date": "2026-12-19T14:17:09+00:00"
+    },
+    {
+      "id": "3a9381bc2e1656e8fe02",
+      "title": "Five times Man Utd upset the odds against Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/throwbacks/five-times-man-utd-upset-the-odds-against-arsenal/",
+      "date": "2026-12-19T14:17:09+00:00"
+    },
+    {
+      "id": "646458814fbb5976ecf7",
+      "title": "“It has to worry us” – Manchester United striker says club has lost touch with reality",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "news",
+      "url": "https://sportwitness.co.uk/it-has-to-worry-us-manchester-united-striker-says-club-has-lost-touch-with-reality/",
+      "date": "2026-12-19T11:53:57+00:00"
+    },
+    {
+      "id": "a389b2808370e578a8bc",
+      "title": "Arsenal ‘leading the way’ to sign Porto midfielder – Gunners edging ahead of Premier League rivals",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "news",
+      "url": "https://sportwitness.co.uk/arsenal-leading-the-way-to-sign-porto-midfielder-gunners-edging-ahead-of-premier-league-rivals/",
+      "date": "2026-12-19T11:52:16+00:00"
+    },
+    {
+      "id": "104620479ce62b29f7e8",
+      "title": "€6m for Tottenham player in January – Includes 30% sell-on and 20% for player’s camp",
+      "club": "Tottenham",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "news",
+      "url": "https://sportwitness.co.uk/e6m-for-tottenham-player-in-january-includes-30-sell-on-and-20-for-players-camp/",
+      "date": "2026-12-19T11:23:49+00:00"
+    },
+    {
+      "id": "ef1c66f70c17c8629aa1",
+      "title": "PSG urged to make shock move for Manchester City star after Maresca decisions",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "news",
+      "url": "https://sportwitness.co.uk/psg-urged-to-make-shock-move-for-manchester-city-star-after-maresca-decisions/",
+      "date": "2026-12-19T11:14:41+00:00"
+    },
+    {
+      "id": "4e32a3cd9fac2476d96b",
+      "title": "Officials travel to Merseyside as plan to sign Liverpool player gets serious",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "Sport Witness",
+      "kind": "news",
+      "url": "https://sportwitness.co.uk/officials-travel-to-merseyside-as-plan-to-sign-liverpool-player-gets-serious/",
+      "date": "2026-12-19T11:11:59+00:00"
+    },
+    {
+      "id": "04b19355f36ca8787c2b",
+      "title": "Ayden Heaven has a chance to answer his critics against former club Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/opinion/ayden-heaven-has-a-chance-to-answer-his-critics-against-former-club-arsenal/",
+      "date": "2026-12-19T11:01:10+00:00"
+    },
+    {
+      "id": "f79490ee22522543ab91",
+      "title": "What Pochettino’s latest comments reveal about who controls Man Utd’s January transfers",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "transfer",
+      "url": "https://www.unitedinfocus.com/news/what-pochettinos-latest-comments-reveal-about-who-controls-man-utds-january-transfers/",
+      "date": "2026-12-19T10:04:09+00:00"
+    },
+    {
+      "id": "089dc9fafcd9904e8384",
+      "title": "United add injury-prevention specialist Silvia Tuya Vinas to Pochettino’s staff before Arsenal",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "Stretty News",
+      "kind": "news",
+      "url": "https://strettynews.com/2026/12/19/united-add-injury-prevention-specialist-silvia-tuya-vinas-to-pochettinos-staff-before-arsenal/",
+      "date": "2026-12-19T08:28:43+00:00"
+    },
+    {
+      "id": "a73cc740a5c0a87d0d55",
+      "title": "Mauricio Pochettino’s managerial record against Arsenal ahead of Man Utd clash",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/mauricio-pochettinos-managerial-record-against-arsenal-ahead-of-man-utd-clash/",
+      "date": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "id": "d2f8727cf1eb1d700d63",
+      "title": "Mauricio Pochettino’s managerial record against Arsenal ahead of Man Utd clash",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/mauricio-pochettinos-managerial-record-against-arsenal-ahead-of-man-utd-clash/",
+      "date": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "id": "c60ce612b32472391d99",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T07:39:44+00:00"
+    },
+    {
+      "id": "32641d66ca0f5adaeca2",
+      "title": "Predicted Man Utd XI vs Arsenal: Mazraoui among Pochettino’s changes",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/predicted-man-utd-xi-vs-arsenal-mazraoui-among-pochettinos-changes/",
+      "date": "2026-12-19T07:00:00+00:00"
+    },
+    {
+      "id": "4354208a50fc6202c7f4",
+      "title": "Predicted Man Utd XI vs Arsenal: Mazraoui among Pochettino’s changes",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "United in Focus",
+      "kind": "news",
+      "url": "https://www.unitedinfocus.com/match-coverage/predicted-man-utd-xi-vs-arsenal-mazraoui-among-pochettinos-changes/",
+      "date": "2026-12-19T07:00:00+00:00"
+    },
+    {
+      "id": "ea152685eaaed9e58630",
+      "title": "Ilyas Hidaoui au Barça : une menace plane sur le transfert de la pépite marocaine",
+      "club": "Barcelona",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "transfer",
+      "url": "https://www.afrik-foot.com/ilyas-hidaoui-au-barca-une-menace-plane-sur-le-transfert-de-la-pepite-marocaine",
+      "date": "2026-12-18T22:33:54+00:00"
+    },
+    {
+      "id": "81050b726e906300e7b9",
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "club": "Bayern Munich",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T21:46:09+00:00"
+    },
+    {
+      "id": "0d747c36467066875f49",
+      "title": "Abdellah Ouazane : Liverpool et Dortmund viennent se mêler au Clasico Real-Barça pour le transfert de la pépite du Maroc !",
+      "club": "Liverpool",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "transfer",
+      "url": "https://www.afrik-foot.com/abdellah-ouazane-liverpool-et-dortmund-viennent-se-meler-au-clasico-real-barca-pour-le-transfert-de-la-pepite-du-maroc",
+      "date": "2026-12-18T19:46:57+00:00"
+    },
+    {
+      "id": "47bd23ebbd4ababd308f",
+      "title": "Abdellah Ouazane : Liverpool et Dortmund viennent se mêler au Clasico Real-Barça pour le transfert de la pépite du Maroc !",
+      "club": "Barcelona",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "transfer",
+      "url": "https://www.afrik-foot.com/abdellah-ouazane-liverpool-et-dortmund-viennent-se-meler-au-clasico-real-barca-pour-le-transfert-de-la-pepite-du-maroc",
+      "date": "2026-12-18T19:46:57+00:00"
+    },
+    {
+      "id": "5249c16cb2039d625d0f",
+      "title": "Pronostic Arsenal-Manchester United : quelle cote pour un but de Bryan Mbeumo à l’Emirates ? (20/12/2026)",
+      "club": "Manchester United",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "news",
+      "url": "https://www.afrik-foot.com/pronostic-arsenal-manchester-united-20-12-2026",
+      "date": "2026-12-18T19:32:58+00:00"
+    },
+    {
+      "id": "8cf244b4753b8be68da6",
+      "title": "Pronostic Arsenal-Manchester United : quelle cote pour un but de Bryan Mbeumo à l’Emirates ? (20/12/2026)",
+      "club": "Arsenal",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "news",
+      "url": "https://www.afrik-foot.com/pronostic-arsenal-manchester-united-20-12-2026",
+      "date": "2026-12-18T19:32:58+00:00"
+    },
+    {
+      "id": "5a285ac8ed416fc5bdc7",
+      "title": "Pronostic Deportivo-Real Madrid : Mbappé de nouveau décisif pour maintenir la pression sur le Barça ? (20/12/2026)",
+      "club": "Real Madrid",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "news",
+      "url": "https://www.afrik-foot.com/pronostic-deportivo-real-madrid-20-12-2026",
+      "date": "2026-12-18T18:29:00+00:00"
+    },
+    {
+      "id": "d554a8b5239563520a26",
+      "title": "Pronostic Deportivo-Real Madrid : Mbappé de nouveau décisif pour maintenir la pression sur le Barça ? (20/12/2026)",
+      "club": "Barcelona",
+      "language": "French",
+      "source": "Afrik-Foot",
+      "kind": "news",
+      "url": "https://www.afrik-foot.com/pronostic-deportivo-real-madrid-20-12-2026",
+      "date": "2026-12-18T18:29:00+00:00"
+    },
+    {
+      "id": "a2e7d55e70316358cf04",
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T17:00:07+00:00"
+    },
+    {
+      "id": "9a03222922e10133d18a",
+      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
+      "date": "2026-12-18T13:57:15+00:00"
+    },
+    {
+      "id": "3de80a169264049faf04",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "BBC Sport",
+      "kind": "news",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T12:57:18+00:00"
+    },
+    {
+      "id": "a63fd17b198e772f0106",
+      "title": "Cunha admits self-doubt has hit United before Arsenal trip that could leave them bottom",
+      "club": "Arsenal",
+      "language": "English",
+      "source": "Stretty News",
+      "kind": "news",
+      "url": "https://strettynews.com/2026/12/18/cunha-admits-self-doubt-has-hit-united-before-arsenal-trip-that-could-leave-them-bottom/",
+      "date": "2026-12-18T07:19:45+00:00"
+    },
+    {
+      "id": "2225a6e59607434e1009",
+      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly –  video",
+      "club": "Newcastle United",
+      "language": "English",
+      "source": "The Guardian",
+      "kind": "news",
+      "url": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
+      "date": "2026-12-17T13:50:56+00:00"
     }
   ],
   "sources": [
     {
       "title": "BBC Sport",
       "language": "English",
-      "url": "https://www.bbc.com/sport/football"
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "status": "reachable",
+      "reports": 22
     },
     {
-      "title": "A Bola",
-      "language": "Portuguese",
-      "url": "https://www.abola.pt/"
+      "title": "The Guardian",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/rss",
+      "status": "reachable",
+      "reports": 12
     },
     {
-      "title": "Marca",
+      "title": "The Peoples Person",
+      "language": "English",
+      "url": "https://thepeoplesperson.com/feed/",
+      "status": "reachable",
+      "reports": 11
+    },
+    {
+      "title": "United in Focus",
+      "language": "English",
+      "url": "https://www.unitedinfocus.com/feed/",
+      "status": "reachable",
+      "reports": 14
+    },
+    {
+      "title": "Stretty News",
+      "language": "English",
+      "url": "https://strettynews.com/feed/",
+      "status": "reachable",
+      "reports": 3
+    },
+    {
+      "title": "Football Italia",
+      "language": "English",
+      "url": "https://football-italia.net/feed/",
+      "status": "reachable",
+      "reports": 14
+    },
+    {
+      "title": "Get French Football News",
+      "language": "English",
+      "url": "https://www.getfootballnewsfrance.com/feed/",
+      "status": "failed",
+      "reports": 0
+    },
+    {
+      "title": "Afrik-Foot",
+      "language": "French",
+      "url": "https://www.afrik-foot.com/feed",
+      "status": "reachable",
+      "reports": 8
+    },
+    {
+      "title": "Foot Mercato",
+      "language": "French",
+      "url": "https://www.footmercato.net/feed",
+      "status": "failed",
+      "reports": 0
+    },
+    {
+      "title": "Fussball Transfers",
+      "language": "German",
+      "url": "https://www.fussballtransfers.com/feed",
+      "status": "failed",
+      "reports": 0
+    },
+    {
+      "title": "Fichajes",
       "language": "Spanish",
-      "url": "https://www.marca.com/"
+      "url": "https://www.fichajes.net/rss.xml",
+      "status": "reachable",
+      "reports": 1
+    },
+    {
+      "title": "Calciomercato",
+      "language": "Italian",
+      "url": "https://www.calciomercato.com/rss",
+      "status": "failed",
+      "reports": 0
+    },
+    {
+      "title": "Africafoot",
+      "language": "French",
+      "url": "https://africafoot.com/feed/",
+      "status": "reachable",
+      "reports": 2
+    },
+    {
+      "title": "Sport Witness",
+      "language": "English",
+      "url": "https://sportwitness.co.uk/feed/",
+      "status": "reachable",
+      "reports": 6
     }
   ]
 }
