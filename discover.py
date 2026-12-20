@@ -33,6 +33,7 @@ def probe(domain):
                 raw=read(url,domain)
                 if b"<!DOCTYPE" in raw.upper(): continue
                 root=ET.fromstring(raw)
+                if root.tag.split("}")[-1] not in ("rss","feed","RDF"): continue
                 for e in root.iter(): e.tag=e.tag.split("}")[-1]
                 channel=root.find("channel")
                 lang=(root.get("{http://www.w3.org/XML/1998/namespace}lang") or (channel.findtext("language") if channel is not None else "") or "").lower().split("-")[0]
@@ -41,11 +42,16 @@ def probe(domain):
                     lang={"pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
                 if lang not in LANG: continue
                 recent=set()
+                fresh=False
                 for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
                     title=e.findtext("title") or ""
                     d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
-                    if d and 0<=(NOW-d).total_seconds()<14*86400 and TRANSFER.search(title): recent.add(title.lower())
-                if len(recent)>=2: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
+                    link=e.findtext("link") or next((a.get("href","") for a in e.findall("link") if a.get("rel","alternate")=="alternate"),"")
+                    if not link.startswith("https://") or host(link)!=domain: continue
+                    if d and 0<=(NOW-d).total_seconds()<14*86400 and TRANSFER.search(title):
+                        recent.add(title.lower())
+                        if (NOW-d).total_seconds()<7*86400: fresh=True
+                if len(recent)>=2 and fresh: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
             except Exception: pass
     return {"checked":time.time(),"status":"unverified"}
 def main():
