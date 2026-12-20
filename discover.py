@@ -91,7 +91,7 @@ def main():
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and (d in failed or not state.get(d,{}).get("feed")) and time.time()-state.get(d,{}).get("checked",0)>(86400 if d in failed else 7*86400)]
     ordered=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))
     priority=([d for d in ordered if d in failed]+[d for d in ordered if d in specialists and d not in failed])[:48]
-    limit=int(os.environ.get("AF_DISCOVERY_BATCH","72"))
+    limit=int(os.environ.get("AF_DISCOVERY_BATCH","120"))
     batch=(priority+[d for d in ordered if d not in priority])[:limit]
     with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(lambda d:probe(d,language=failed_lang.get(d)),batch)):
@@ -101,7 +101,7 @@ def main():
     byhost={}
     for f in previous.get("sources",[]):
         if f.get("status")=="reachable": byhost.setdefault(host(f["url"]),[]).append(f)
-    extra_domains=[d for d in sorted(byhost) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>7*86400  ][:int(os.environ.get("AF_EXTRA_BATCH","16"))]
+    extra_domains=[d for d in sorted(byhost,key=lambda d:state.get("extra:"+d,{}).get("checked",0)) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>2*86400  ][:int(os.environ.get("AF_EXTRA_BATCH","24"))]
     def extra_probe(d):
         urls=[f["url"] for f in byhost[d]]+[f[2] for f in FEEDS if host(f[2])==d]+[v["feed"][2] for v in state.values() if v.get("feed") and host(v["feed"][2])==d]
         return probe(d,urls,byhost[d][0].get("language"),True)
