@@ -6321,5 +6321,648 @@
   "extra:utdreport.co.uk": {
     "checked": 1797805165.0566034,
     "status": "checked"
+  },
+  "rss.maxifoot.com": {
+    "checked": 1797805446.9316268,
+    "status": "unverified"
+  },
+  "rr.pt": {
+    "checked": 1797805441.7301,
+    "status": "unverified"
+  },
+  "tsf.pt": {
+    "checked": 1797805442.2988405,
+    "status": "unverified"
+  },
+  "renascenca.pt": {
+    "checked": 1797805441.6849298,
+    "status": "unverified"
+  },
+  "antena1.rtp.pt": {
+    "checked": 1797805468.7517047,
+    "status": "unverified"
+  },
+  "rtp.pt": {
+    "checked": 1797805452.891415,
+    "status": "unverified"
+  },
+  "sicnoticias.pt": {
+    "checked": 1797805453.8412974,
+    "status": "unverified"
+  },
+  "cnnportugal.iol.pt": {
+    "checked": 1797805440.1001189,
+    "feed": [
+      "cnnportugal.iol.pt",
+      "Portuguese",
+      "https://cnnportugal.iol.pt/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "portocanal.sapo.pt": {
+    "checked": 1797805462.1755793,
+    "status": "unverified"
+  },
+  "jornaldenegocios.pt": {
+    "checked": 1797805475.3584354,
+    "status": "unverified"
+  },
+  "correiodamanhapt.com": {
+    "checked": 1797805440.8238297,
+    "status": "unverified"
+  },
+  "sporting.pt": {
+    "checked": 1797805451.9491742,
+    "status": "unverified"
+  },
+  "slbenfica.pt": {
+    "checked": 1797805469.7908454,
+    "status": "unverified"
+  },
+  "fcporto.pt": {
+    "checked": 1797805449.760259,
+    "status": "unverified"
+  },
+  "scbraga.pt": {
+    "checked": 1797805447.40331,
+    "status": "unverified"
+  },
+  "vitoriasc.pt": {
+    "checked": 1797805475.6748204,
+    "status": "unverified"
+  },
+  "boavistafc.pt": {
+    "checked": 1797805478.9709597,
+    "status": "unverified"
+  },
+  "maritimomadeira.com": {
+    "checked": 1797805454.3170505,
+    "status": "unverified"
+  },
+  "nacional.pt": {
+    "checked": 1797805475.1640868,
+    "status": "unverified"
+  },
+  "futebolportugal.com": {
+    "checked": 1797805481.3854623,
+    "status": "unverified"
+  },
+  "benficanews.com": {
+    "checked": 1797805446.2274063,
+    "status": "unverified"
+  },
+  "glorioso1904.pt": {
+    "checked": 1797805474.8849008,
+    "status": "unverified"
+  },
+  "portalbenfica.com": {
+    "checked": 1797805440.9542387,
+    "status": "unverified"
+  },
+  "serbenfiquista.com": {
+    "checked": 1797805464.7176316,
+    "status": "unverified"
+  },
+  "sporting1906.com": {
+    "checked": 1797805453.5071082,
+    "status": "unverified"
+  },
+  "sportingsempre.net": {
+    "checked": 1797805442.1352887,
+    "status": "unverified"
+  },
+  "forumscp.com": {
+    "checked": 1797805453.0839858,
+    "status": "unverified"
+  },
+  "dragaoatentado.com": {
+    "checked": 1797805443.2824025,
+    "status": "unverified"
+  },
+  "portistas.net": {
+    "checked": 1797805476.758909,
+    "status": "unverified"
+  },
+  "fcportonoticias.com": {
+    "checked": 1797805443.634581,
+    "status": "unverified"
+  },
+  "bolanaarea.pt": {
+    "checked": 1797805470.1862874,
+    "status": "unverified"
+  },
+  "futebolcomtalento.com": {
+    "checked": 1797805444.5429616,
+    "status": "unverified"
+  },
+  "futeboljovem.pt": {
+    "checked": 1797805445.966229,
+    "status": "unverified"
+  },
+  "futebolformacao.pt": {
+    "checked": 1797805447.0554707,
+    "status": "unverified"
+  },
+  "espn.com.br": {
+    "checked": 1797805452.916222,
+    "status": "unverified"
+  },
+  "esportes.yahoo.com": {
+    "checked": 1797805448.769054,
+    "status": "unverified"
+  },
+  "band.uol.com.br": {
+    "checked": 1797805458.478755,
+    "status": "unverified"
+  },
+  "esporte.ig.com.br": {
+    "checked": 1797805447.8730788,
+    "feed": [
+      "esporte.ig.com.br",
+      "Portuguese",
+      "https://esporte.ig.com.br/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "esportes.estadao.com.br": {
+    "checked": 1797805483.8295298,
+    "status": "unverified"
+  },
+  "folha.uol.com.br": {
+    "checked": 1797805460.9424176,
+    "status": "unverified"
+  },
+  "oglobo.globo.com": {
+    "checked": 1797805476.3757477,
+    "status": "unverified"
+  },
+  "extra.globo.com": {
+    "checked": 1797805472.4718406,
+    "status": "unverified"
+  },
+  "odia.ig.com.br": {
+    "checked": 1797805452.7513444,
+    "feed": [
+      "odia.ig.com.br",
+      "Portuguese",
+      "https://odia.ig.com.br/_conteudo/ultimas-noticias/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "meiahora.com.br": {
+    "checked": 1797805463.2566872,
+    "status": "unverified"
+  },
+  "hojeemdia.com.br": {
+    "checked": 1797805489.4909174,
+    "status": "unverified"
+  },
+  "em.com.br": {
+    "checked": 1797805475.4646997,
+    "status": "unverified"
+  },
+  "bhaz.com.br": {
+    "checked": 1797805455.409794,
+    "status": "unverified"
+  },
+  "mg.superesportes.com.br": {
+    "checked": 1797805490.532189,
+    "status": "unverified"
+  },
+  "diariodonordeste.verdesmares.com.br": {
+    "checked": 1797805468.999015,
+    "status": "unverified"
+  },
+  "opovo.com.br": {
+    "checked": 1797805475.1619735,
+    "status": "unverified"
+  },
+  "ne45.com.br": {
+    "checked": 1797805485.0007815,
+    "status": "unverified"
+  },
+  "correio24horas.com.br": {
+    "checked": 1797805474.035754,
+    "status": "unverified"
+  },
+  "atarde.com.br": {
+    "checked": 1797805481.8440237,
+    "status": "unverified"
+  },
+  "bahianoticias.com.br": {
+    "checked": 1797805473.7164207,
+    "status": "unverified"
+  },
+  "aratuon.com.br": {
+    "checked": 1797805464.3907328,
+    "feed": [
+      "aratuon.com.br",
+      "Portuguese",
+      "https://aratuon.com.br/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "bahia.ba": {
+    "checked": 1797805486.470987,
+    "status": "unverified"
+  },
+  "arena-rubro-negra.com": {
+    "checked": 1797805466.0176654,
+    "status": "unverified"
+  },
+  "ecvitoria.com.br": {
+    "checked": 1797805477.6124537,
+    "status": "unverified"
+  },
+  "ecbahia.com": {
+    "checked": 1797805506.4656022,
+    "status": "unverified"
+  },
+  "avantebahia.com.br": {
+    "checked": 1797805477.3596609,
+    "status": "unverified"
+  },
+  "soubahia.com.br": {
+    "checked": 1797805480.2397432,
+    "status": "unverified"
+  },
+  "atleticomg.com.br": {
+    "checked": 1797805474.4525046,
+    "status": "unverified"
+  },
+  "camisasetenta.com.br": {
+    "checked": 1797805476.5674055,
+    "status": "unverified"
+  },
+  "cruzeiro.com.br": {
+    "checked": 1797805489.6353877,
+    "status": "unverified"
+  },
+  "diario-celeste.com.br": {
+    "checked": 1797805477.956636,
+    "status": "unverified"
+  },
+  "zeiro.com.br": {
+    "checked": 1797805502.2721953,
+    "status": "unverified"
+  },
+  "deusmedibre.com.br": {
+    "checked": 1797805512.0718377,
+    "status": "unverified"
+  },
+  "portalcruzeirense.com.br": {
+    "checked": 1797805487.3842614,
+    "status": "unverified"
+  },
+  "palmeirasonline.com": {
+    "checked": 1797805495.4348664,
+    "status": "unverified"
+  },
+  "meupalmeiras.com.br": {
+    "checked": 1797805512.0991168,
+    "status": "unverified"
+  },
+  "palmeiras.com.br": {
+    "checked": 1797805513.701267,
+    "status": "unverified"
+  },
+  "pt.palmeiras.com.br": {
+    "checked": 1797805480.4588487,
+    "status": "unverified"
+  },
+  "torcidapalmeiras.com.br": {
+    "checked": 1797805480.0402253,
+    "status": "unverified"
+  },
+  "corinthians.com.br": {
+    "checked": 1797805481.9212987,
+    "status": "unverified"
+  },
+  "corinthiansnoticias.com.br": {
+    "checked": 1797805480.45024,
+    "status": "unverified"
+  },
+  "identidadescorinthianas.com.br": {
+    "checked": 1797805481.5432842,
+    "status": "unverified"
+  },
+  "saopaulofc.net": {
+    "checked": 1797805507.5857453,
+    "status": "unverified"
+  },
+  "spfc.net": {
+    "checked": 1797805478.2987053,
+    "feed": [
+      "spfc.net",
+      "Portuguese",
+      "https://spfc.net/feed"
+    ],
+    "status": "validated"
+  },
+  "saopaulosempre.com.br": {
+    "checked": 1797805498.0074117,
+    "status": "unverified"
+  },
+  "arqtricolor.com.br": {
+    "checked": 1797805487.558521,
+    "status": "unverified"
+  },
+  "saopaulo.blog": {
+    "checked": 1797805515.205798,
+    "status": "unverified"
+  },
+  "santosfc.com.br": {
+    "checked": 1797805485.502362,
+    "status": "unverified"
+  },
+  "diariodopeixe.com.br": {
+    "checked": 1797805516.044961,
+    "status": "unverified"
+  },
+  "santistas.net": {
+    "checked": 1797805510.4944131,
+    "status": "unverified"
+  },
+  "santostv.com.br": {
+    "checked": 1797805484.9936872,
+    "status": "unverified"
+  },
+  "santistas.com.br": {
+    "checked": 1797805505.4304724,
+    "status": "unverified"
+  },
+  "fluminense.com.br": {
+    "checked": 1797805492.5557857,
+    "status": "unverified"
+  },
+  "fluzao.info": {
+    "checked": 1797805488.2129314,
+    "status": "unverified"
+  },
+  "explosaotricolor.com.br": {
+    "checked": 1797805520.607443,
+    "status": "unverified"
+  },
+  "torcida.net": {
+    "checked": 1797805490.6747437,
+    "status": "unverified"
+  },
+  "vasco.com.br": {
+    "checked": 1797805520.3900633,
+    "status": "unverified"
+  },
+  "netvasco.com.br": {
+    "checked": 1797805493.9992483,
+    "status": "unverified"
+  },
+  "supervasco.com": {
+    "checked": 1797805494.7448046,
+    "status": "unverified"
+  },
+  "vasconoticias.com.br": {
+    "checked": 1797805487.7372143,
+    "feed": [
+      "vasconoticias.com.br",
+      "Portuguese",
+      "https://vasconoticias.com.br/feed/"
+    ],
+    "status": "validated"
+  },
+  "vascoaino.net": {
+    "checked": 1797805488.8725498,
+    "status": "unverified"
+  },
+  "vascaino.net": {
+    "checked": 1797805522.739865,
+    "status": "unverified"
+  },
+  "botafogo.com.br": {
+    "checked": 1797805490.3303373,
+    "status": "unverified"
+  },
+  "botafogonoticias.com.br": {
+    "checked": 1797805493.1880987,
+    "status": "unverified"
+  },
+  "flamengo.com.br": {
+    "checked": 1797805528.8960617,
+    "status": "unverified"
+  },
+  "flaweb.com.br": {
+    "checked": 1797805493.6761916,
+    "status": "unverified"
+  },
+  "flamengorj.com.br": {
+    "checked": 1797805492.452485,
+    "status": "unverified"
+  },
+  "mengonews.com.br": {
+    "checked": 1797805500.7812643,
+    "status": "unverified"
+  },
+  "flamengonoticias.com.br": {
+    "checked": 1797805531.2545779,
+    "status": "unverified"
+  },
+  "gremio.net": {
+    "checked": 1797805510.3029037,
+    "status": "unverified"
+  },
+  "portaldogremista.com.br": {
+    "checked": 1797805496.7631092,
+    "feed": [
+      "portaldogremista.com.br",
+      "Portuguese",
+      "https://portaldogremista.com.br/feed/"
+    ],
+    "status": "validated"
+  },
+  "gremionews.com.br": {
+    "checked": 1797805495.804026,
+    "feed": [
+      "gremionews.com.br",
+      "Portuguese",
+      "https://www.gremionews.com.br/rss/geral"
+    ],
+    "status": "validated"
+  },
+  "internacional.com.br": {
+    "checked": 1797805526.9427414,
+    "status": "unverified"
+  },
+  "portalcolorado.com.br": {
+    "checked": 1797805532.497033,
+    "status": "unverified"
+  },
+  "somoscolorados.com.br": {
+    "checked": 1797805499.1925788,
+    "status": "unverified"
+  },
+  "zonamista.com.br": {
+    "checked": 1797805531.1371782,
+    "status": "unverified"
+  },
+  "rdctv.com.br": {
+    "checked": 1797805533.2440336,
+    "status": "unverified"
+  },
+  "bandrs.com.br": {
+    "checked": 1797805498.930337,
+    "status": "unverified"
+  },
+  "futebolgaucho.com.br": {
+    "checked": 1797805528.9860399,
+    "status": "unverified"
+  },
+  "athletico.com.br": {
+    "checked": 1797805520.260172,
+    "status": "unverified"
+  },
+  "umdoisesportes.com.br": {
+    "checked": 1797805522.7412255,
+    "status": "unverified"
+  },
+  "bemparana.com.br": {
+    "checked": 1797805536.512216,
+    "status": "unverified"
+  },
+  "tribunapr.com.br": {
+    "checked": 1797805541.0120332,
+    "status": "unverified"
+  },
+  "coritiba.com.br": {
+    "checked": 1797805514.718795,
+    "status": "unverified"
+  },
+  "coxanautas.com.br": {
+    "checked": 1797805531.2083492,
+    "status": "unverified"
+  },
+  "coxanautas.com": {
+    "checked": 1797805513.0659418,
+    "status": "unverified"
+  },
+  "feed:https://www.eyefootball.com/rss_news_main.xml": {
+    "checked": 1797805563.4022624,
+    "feed": [
+      "eyefootball.com",
+      "English",
+      "https://www.eyefootball.com/rss_news_main.xml"
+    ],
+    "status": "validated"
+  },
+  "extra:eyefootball.com": {
+    "checked": 1797805563.4033234,
+    "status": "checked"
+  },
+  "extra:lemonde.fr": {
+    "checked": 1797805563.4033303,
+    "status": "checked"
+  },
+  "extra:mykhel.com": {
+    "checked": 1797805563.4033337,
+    "status": "checked"
+  },
+  "extra:thehindu.com": {
+    "checked": 1797805563.4033365,
+    "status": "checked"
+  },
+  "extra:shekicks.net": {
+    "checked": 1797805563.4033396,
+    "status": "checked"
+  },
+  "extra:fawslfulltime.co.uk": {
+    "checked": 1797805563.4033422,
+    "status": "checked"
+  },
+  "extra:ourgamemag.com": {
+    "checked": 1797805563.4033449,
+    "status": "checked"
+  },
+  "feed:https://habersarikirmizi.com/rss/football": {
+    "checked": 1797805543.0663445,
+    "feed": [
+      "habersarikirmizi.com",
+      "Turkish",
+      "https://habersarikirmizi.com/rss/football"
+    ],
+    "status": "validated"
+  },
+  "extra:habersarikirmizi.com": {
+    "checked": 1797805563.4033484,
+    "status": "checked"
+  },
+  "extra:pianetamilan.it": {
+    "checked": 1797805563.403351,
+    "status": "checked"
+  },
+  "extra:spaziomilan.it": {
+    "checked": 1797805577.5439277,
+    "status": "checked"
+  },
+  "extra:passioneinter.com": {
+    "checked": 1797805577.5439332,
+    "status": "checked"
+  },
+  "extra:spazioj.it": {
+    "checked": 1797805577.5439363,
+    "status": "checked"
+  },
+  "extra:futbolecuador.com": {
+    "checked": 1797805577.5439394,
+    "status": "checked"
+  },
+  "extra:geissblog.koeln": {
+    "checked": 1797805577.543942,
+    "status": "checked"
+  },
+  "extra:heraldo.es": {
+    "checked": 1797805577.543945,
+    "status": "checked"
+  },
+  "extra:igol.pl": {
+    "checked": 1797805577.5439475,
+    "status": "checked"
+  },
+  "extra:infocielo.com": {
+    "checked": 1797805577.5439508,
+    "status": "checked"
+  },
+  "feed:https://isport.blesk.cz/rss/football": {
+    "checked": 1797805566.8241937,
+    "feed": [
+      "isport.blesk.cz",
+      "Czech",
+      "https://isport.blesk.cz/rss/football"
+    ],
+    "status": "validated"
+  },
+  "extra:isport.blesk.cz": {
+    "checked": 1797805577.5439537,
+    "status": "checked"
+  },
+  "extra:muchodeporte.com": {
+    "checked": 1797805577.543956,
+    "status": "checked"
+  },
+  "extra:orgullobiri.com": {
+    "checked": 1797805587.896192,
+    "status": "checked"
+  },
+  "extra:pianetalecce.it": {
+    "checked": 1797805587.8961985,
+    "status": "checked"
+  },
+  "extra:pianetaserieb.it": {
+    "checked": 1797805587.8962014,
+    "status": "checked"
+  },
+  "extra:record.com.mx": {
+    "checked": 1797805587.8962045,
+    "status": "checked"
+  },
+  "extra:sportnet.hr": {
+    "checked": 1797805587.8962073,
+    "status": "checked"
   }
 }
