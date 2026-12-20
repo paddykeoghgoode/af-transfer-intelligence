@@ -28,7 +28,7 @@ def probe(domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
         except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml"])):
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/"])):
             try:
                 raw=read(url,domain)
                 if b"<!DOCTYPE" in raw.upper(): continue
@@ -36,6 +36,9 @@ def probe(domain):
                 for e in root.iter(): e.tag=e.tag.split("}")[-1]
                 channel=root.find("channel")
                 lang=(root.get("{http://www.w3.org/XML/1998/namespace}lang") or (channel.findtext("language") if channel is not None else "") or "").lower().split("-")[0]
+                if lang not in LANG:
+                    suffix=domain.split(".")[-1]
+                    lang={"pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
                 if lang not in LANG: continue
                 recent=set()
                 for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
@@ -52,8 +55,8 @@ def main():
     domains=list(dict.fromkeys(Path("discovery-domains.txt").read_text().split()))
     known={host(f[2]) for f in FEEDS}
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
-    batch=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))[:12]
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    batch=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))[:24]
+    with ThreadPoolExecutor(max_workers=12) as pool:
         for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
     path.write_text(json.dumps(state,indent=2))
     print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
