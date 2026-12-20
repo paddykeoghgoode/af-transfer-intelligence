@@ -26,7 +26,7 @@ class Links(HTMLParser):
         a=dict(attrs)
         if tag=="link" and a.get("type") in ("application/rss+xml","application/atom+xml") and a.get("href"): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
-def probe(domain):
+def probe(domain, existing=(), language=None, extra=False):
     from collect import TRANSFER,date,NOW,CLUB_SOURCES
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
@@ -34,7 +34,9 @@ def probe(domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
         except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/"])):
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:8]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/"])):
+            if url.rstrip("/") in {u.rstrip("/") for u in existing}: continue
+            if extra and not any(k in url.lower() for k in ("transfer","mercato","fichaj","wechsel","football","futbol","calcio")): continue
             try:
                 raw=read(url,domain)
                 if b"<!DOCTYPE" in raw.upper(): continue
@@ -46,6 +48,7 @@ def probe(domain):
                 if lang not in LANG:
                     suffix=domain.split(".")[-1]
                     lang={"uk":"en","ie":"en","au":"en","nz":"en","ng":"en","gh":"en","za":"en","ca":"en","at":"de","mx":"es","ar":"es","cl":"es","co":"es","uy":"es","pe":"es","pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
+                if lang not in LANG and language: lang=next((k for k,v in LANG.items() if v==language),"")
                 if lang not in LANG: continue
                 recent=set()
                 fresh=False
@@ -77,6 +80,16 @@ def main():
     batch=(priority+[d for d in ordered if d not in priority])[:72]
     with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
+    # Separate records allow additional topical feeds from already reachable publishers.
+    byhost={}
+    for f in previous.get("sources",[]):
+        if f.get("status")=="reachable": byhost.setdefault(host(f["url"]),[]).append(f)
+    extra_domains=[d for d in sorted(byhost) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>7*86400 and not state.get("extra:"+d,{}).get("feed")][:16]
+    def extra_probe(d):
+        urls=[f["url"] for f in byhost[d]]+[f[2] for f in FEEDS if host(f[2])==d]
+        return probe(d,urls,byhost[d][0].get("language"),True)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for d,result in zip(extra_domains,pool.map(extra_probe,extra_domains)): state["extra:"+d]=result
     path.write_text(json.dumps(state,indent=2))
     print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
 if __name__=="__main__": main()
