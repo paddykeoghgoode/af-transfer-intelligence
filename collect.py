@@ -55,6 +55,8 @@ def fetch(feed):
         rows=[]
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
             title=(e.findtext("title") or "").strip()
+            author=(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").strip()[:160]
+            if "@" in author or "<" in author: author=""
             link=e.findtext("link") or next((x.get("href","") for x in e.findall("link") if x.get("rel","alternate")=="alternate"),"")
             d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
             if not title or not link.startswith("https://") or not d or not NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): continue
@@ -69,7 +71,7 @@ def fetch(feed):
             query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(u.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')])
             canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,query,""))
             for club in clubs:
-                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,club=club,language=lang,source=name,kind="transfer" if TRANSFER.search(title) else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
+                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if TRANSFER.search(title) else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
         return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
