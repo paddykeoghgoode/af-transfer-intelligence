@@ -147,5 +147,111 @@
       "https://manutd.one/rss.xml"
     ],
     "status": "validated"
+  },
+  "manutd24.ru": {
+    "checked": 1797775082.218234,
+    "status": "unverified"
+  },
+  "manutd.com.vn": {
+    "checked": 1797775095.130762,
+    "status": "unverified"
+  },
+  "manutd-fr.com": {
+    "checked": 1797775081.3647907,
+    "status": "unverified"
+  },
+  "unitedforum.de": {
+    "checked": 1797775091.9034657,
+    "status": "unverified"
+  },
+  "redcafe.net": {
+    "checked": 1797775081.3798776,
+    "status": "unverified"
+  },
+  "utdforum.com": {
+    "checked": 1797775082.5694566,
+    "status": "unverified"
+  },
+  "unitedviewtv.com": {
+    "checked": 1797775108.289859,
+    "status": "unverified"
+  },
+  "utddistrict.co.uk": {
+    "checked": 1797775082.79669,
+    "status": "unverified"
+  },
+  "utdreport.co.uk": {
+    "checked": 1797775081.9155378,
+    "feed": [
+      "utdreport.co.uk",
+      "English",
+      "https://utdreport.co.uk/feed/"
+    ],
+    "status": "validated"
+  },
+  "theuniteddevils.co.uk": {
+    "checked": 1797775085.0485473,
+    "status": "unverified"
+  },
+  "mufc.net": {
+    "checked": 1797775081.763598,
+    "status": "unverified"
+  },
+  "manutd.is": {
+    "checked": 1797775090.3008485,
+    "status": "unverified"
+  },
+  "manutd.se": {
+    "checked": 1797775178.9400535,
+    "status": "unverified"
+  },
+  "unitedindonesia.org": {
+    "checked": 1797775085.5308592,
+    "status": "unverified"
+  },
+  "manutd.jp": {
+    "checked": 1797775130.4383652,
+    "status": "unverified"
+  },
+  "manutd.vn": {
+    "checked": 1797775095.6778848,
+    "status": "unverified"
+  },
+  "manutd.kr": {
+    "checked": 1797775131.9006426,
+    "status": "unverified"
+  },
+  "manutd-thailand.com": {
+    "checked": 1797775083.0102823,
+    "status": "unverified"
+  },
+  "stretford-end.com": {
+    "checked": 1797775087.0029764,
+    "status": "unverified"
+  },
+  "thefaithfulmufc.com": {
+    "checked": 1797775131.2831478,
+    "status": "unverified"
+  },
+  "unitedwriting.com": {
+    "checked": 1797775085.3346694,
+    "status": "unverified"
+  },
+  "utdarena.com": {
+    "checked": 1797775085.7396514,
+    "status": "unverified"
+  },
+  "1908.nl": {
+    "checked": 1797775087.055242,
+    "feed": [
+      "1908.nl",
+      "Dutch",
+      "https://1908.nl/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "225foot.com": {
+    "checked": 1797775093.6355062,
+    "status": "unverified"
   }
 }
