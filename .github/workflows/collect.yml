@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'collect.py', 'discover.py', 'translate.py', 'discovery-domains.txt', '.github/workflows/collect.yml']
+    paths: ['index.html', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'discovery-domains.txt', '.github/workflows/collect.yml']
   schedule:
     - cron: '7,17,27,37,47,57 * * * *'
 permissions:
@@ -45,6 +45,8 @@ jobs:
           AF_TRANSLATE_URL: ${{ secrets.AF_TRANSLATE_URL }}
           AF_TRANSLATE_KEY: ${{ secrets.AF_TRANSLATE_KEY }}
         run: python3 translate.py
+      - name: Enrich transfer intelligence
+        run: python3 enrich.py
       - name: Save snapshot
         run: |
           git config user.name "AF collection bot"
