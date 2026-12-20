@@ -28,7 +28,7 @@ def probe(domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
         except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/"])):
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/"])):
             try:
                 raw=read(url,domain)
                 if b"<!DOCTYPE" in raw.upper(): continue
@@ -55,14 +55,19 @@ def probe(domain):
             except Exception: pass
     return {"checked":time.time(),"status":"unverified"}
 def main():
-    from collect import FEEDS
+    from collect import FEEDS, CLUB_SOURCES
     path=Path("discovery-state.json")
     state=json.loads(path.read_text()) if path.exists() else {}
     domains=list(dict.fromkeys(Path("discovery-domains.txt").read_text().split()))
-    known={host(f[2]) for f in FEEDS}
+    snapshot=Path('data.json')
+    previous=json.loads(snapshot.read_text()) if snapshot.exists() else {}
+    known={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='reachable'}
+    failed={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='failed'}-known
+    specialists={d for ds in CLUB_SOURCES.values() for d in ds}
+    domains=list(dict.fromkeys(sorted(failed)+domains))
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
-    batch=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))[:24]
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    batch=sorted(candidates,key=lambda d:(d not in failed,d not in specialists,state.get(d,{}).get("checked",0)))[:72]
+    with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
     path.write_text(json.dumps(state,indent=2))
     print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
