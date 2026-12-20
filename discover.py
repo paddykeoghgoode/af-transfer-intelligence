@@ -5,7 +5,11 @@ from html.parser import HTMLParser
 import socket, ipaddress
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self,*args,**kwargs): return None
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        p=urllib.parse.urlsplit(newurl)
+        if p.scheme!='https' or p.username or p.password or p.port or host(newurl)!=host(req.full_url): return None
+        if not all(ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(p.hostname,443)): return None
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 opener=urllib.request.build_opener(NoRedirect())
 def host(url): return (urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
 def read(url,domain):
@@ -28,7 +32,7 @@ def probe(domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
         except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/"])):
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:3]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/"])):
             try:
                 raw=read(url,domain)
                 if b"<!DOCTYPE" in raw.upper(): continue
@@ -39,7 +43,7 @@ def probe(domain):
                 lang=(root.get("{http://www.w3.org/XML/1998/namespace}lang") or (channel.findtext("language") if channel is not None else "") or "").lower().split("-")[0]
                 if lang not in LANG:
                     suffix=domain.split(".")[-1]
-                    lang={"pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
+                    lang={"uk":"en","ie":"en","au":"en","nz":"en","ng":"en","gh":"en","za":"en","ca":"en","at":"de","mx":"es","ar":"es","cl":"es","co":"es","uy":"es","pe":"es","pt":"pt","br":"pt","fr":"fr","it":"it","es":"es","de":"de","nl":"nl","pl":"pl","tr":"tr","gr":"el","cz":"cs","ro":"ro","fi":"fi","se":"sv","no":"no","dk":"da","hr":"hr","rs":"sr","jp":"ja","ru":"ru","id":"id","kr":"ko","vn":"vi","th":"th"}.get(suffix,"")
                 if lang not in LANG: continue
                 recent=set()
                 fresh=False
