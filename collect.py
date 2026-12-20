@@ -59,9 +59,10 @@ def fetch(feed):
             if not clubs and TRANSFER.search(title): clubs=["Other clubs"]
             if not clubs: continue
             u=urllib.parse.urlsplit(link)
-            canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,u.query,""))
+            query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(u.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')])
+            canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,query,""))
             for club in clubs:
-                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,club=club,language=lang,source=name,kind="transfer" if TRANSFER.search(title) else "news",url=canonical,date=d.isoformat()))
+                rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,club=club,language=lang,source=name,kind="transfer" if TRANSFER.search(title) else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
         return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
@@ -72,13 +73,16 @@ def main():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
+    for batch,source in results:
+        source['transfer_reports']=len({x['url'] for x in batch if x['kind']=='transfer'})
+        source['unique_reports']=len({x['url'] for x in batch})
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
     path=Path("data.json")
     old=json.loads(path.read_text()) if path.exists() else {}
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
         d=date(x.get("date",""))
-        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=x
+        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]={**rows.get(x["id"],{}),**x}
     seen=set(); items=[]
     for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
         key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
