@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Validate publisher candidates
         run: python3 discover.py
       - name: Collect RSS reports
@@ -48,6 +51,7 @@ jobs:
       - name: Enrich transfer intelligence
         run: python3 enrich.py
       - name: Save snapshot
+        continue-on-error: true
         run: |
           git config user.name "AF collection bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,7 +59,12 @@ jobs:
           git add data.json discovery-state.json translation-cache.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football reports"
-            git push
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then break; fi
+              git fetch origin main
+              if ! git rebase origin/main; then git rebase --abort; exit 1; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+            done
           fi
       - name: Prepare public site
         run: |
