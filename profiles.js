@@ -1,7 +1,15 @@
 /* Report-derived profiles. No biographical or transfer-status claims are inferred. */
 (function (root) {
   'use strict';
-  const excluded = new Set(('transfer transfers mercato news report reports latest exclusive united city football club clubs premier league serie real madrid milan sport sports summer winter january december according former coach manager deal deals star target update manchester arsenal chelsea liverpool england france italy spain germany brazil portugal argentina scotland ireland wales world cup champions europa athletic afc fc cf sc international national daily evening morning today breaking official confirmed confirmed signing signs signed sign loan move agreement offers player players goalkeeper defender midfielder striker winger forward new york north south footballer mercato calciomercato equipo equipo mercato temporada actualité actualites noticias fichajes contratacion mercato rumours rumor rumour rumours rumors transfermarkt sky sports man utd first second third last next canadian american british french spanish german italian brazilian portuguese irish dutch belgian turkish african kenyan indian japanese in on at for from with to the of by as an a is are has have after before through into over plus says said sees makes made wants will can could may might reportedly calcio calciomercato nuevo nueva nuovo nuova notizie noticias reportaje actualidad mercato'.split(' ')));
+  const excluded = new Set(('transfer transfers mercato news report reports latest exclusive united city football club clubs premier league serie real madrid milan sport sports summer winter january december according former coach manager deal deals star target update manchester arsenal chelsea liverpool england france italy spain germany brazil portugal argentina scotland ireland wales world cup champions europa athletic afc fc cf sc international national daily evening morning today breaking official confirmed confirmed signing signs signed sign loan move agreement offers player players goalkeeper defender midfielder striker winger forward new york north south footballer mercato calciomercato equipo equipo mercato temporada actualité actualites noticias fichajes contratacion mercato rumours rumor rumour rumours rumors transfermarkt sky sports man utd first second third last next canadian american british french spanish german italian brazilian portuguese irish dutch belgian turkish african kenyan indian japanese in on at for from with to the of by as an a is are has have after before through into over plus says said sees makes made wants will can could may might reportedly calcio calciomercato nuevo nueva nuovo nuova notizie noticias reportaje actualidad mercato stade liga profesional ligue legia calcio infortunio l\'infortunio attacker fake targets stronger chemistry transferplan stadio stadion select selection hints hint plans squad'.split(' ')));
+  const nonPlayerNames = [
+    'Fabrizio Romano','David Ornstein','Matteo Moretto','Gianluca Di Marzio','Florian Plettenberg','Ben Jacobs',
+    'Gigi Becali','Giovanni Becali','Okan Buruk','García Plaza','Luis García Plaza','Roberto De Zerbi',
+    'Mauricio Pochettino','Kim Hellberg','Andoni Iraola','Shaun Maloney','Jakob Poulsen',
+    'Stade Rennais','Legia Warszawa','Cruz Azul','Liga Profesional','Манчестер Юнайтед','Il Franchi'
+  ];
+  // A deliberately short set of distinctive, known aliases, not automatic surname matching.
+  const aliases = {'De Bruyne':'Kevin De Bruyne','Van Dijk':'Virgil van Dijk'};
   const normalize = value => String(value || '').normalize('NFD')
     .replace(/\p{M}/gu, '').replace(/[’‘]/g, "'").replace(/[‐‑–]/g, '-')
     .toLowerCase().trim().replace(/\s+/g, ' ');
@@ -37,8 +45,15 @@
   function build(items, curated = []) {
     const known = new Map(curated.map(name => [normalize(name), name]));
     const patterns = curated.map(name => [name, namePattern(name)]);
+    const aliasKeys = new Map();
+    for(const [alias,full] of Object.entries(aliases)) {
+      if(known.has(normalize(full))){
+        patterns.push([known.get(normalize(full)),namePattern(alias)]);
+        aliasKeys.set(normalize(alias),normalize(full));
+      }
+    }
     const blocked = new Set(items.flatMap(r => [r.club, r.source, r.league, r.author]).filter(Boolean).map(normalize));
-    for (const name of ["Fabrizio Romano", "David Ornstein", "Matteo Moretto", "Gianluca Di Marzio", "Florian Plettenberg"]) blocked.add(normalize(name));
+    for (const name of nonPlayerNames) blocked.add(normalize(name));
     const profiles = new Map(), byRow = new Map();
     for (const row of items) {
       if (row.kind !== 'transfer' || !row.title || !Number.isFinite(Date.parse(row.date))) continue;
@@ -48,11 +63,16 @@
       const normalizedTitle = normalize(title);
       const candidates = new Map();
       for (const [name, pattern] of patterns) if (pattern?.test(normalizedTitle)) candidates.set(normalize(name), name);
-      for (const name of Array.isArray(row.possible_players) ? row.possible_players : []) {
-        if (typeof name !== 'string' || !plausible(name, blocked) || !titleHasName(title, name)) continue;
-        const id = normalize(name);
+      for (const candidate of Array.isArray(row.possible_players) ? row.possible_players : []) {
+        if(typeof candidate!=='string') continue;
+        const name=candidate.replace(/[’']s$/i,'');
+        if (!plausible(name, blocked) || !titleHasName(title, name)) continue;
+        const id = aliasKeys.get(normalize(name)) || normalize(name);
         // Prefer a complete curated name over a partial heuristic match.
         if ([...candidates.keys()].some(n => n !== id && (' ' + n + ' ').includes(' ' + id + ' '))) continue;
+        // Do not label explicit staff/source mentions as newly detected players.
+        const titleKey=normalizedTitle,nameKey=normalize(name);
+        if(['coach','manager','agent','journalist','reporter','president','owner','entrenador','allenatore','entraineur'].some(role=>titleKey.includes(role+' '+nameKey))) continue;
         candidates.set(id, known.get(id) || name);
       }
       byRow.set(rowKey(row), [...candidates.keys()]);
@@ -63,11 +83,12 @@
         let report = p.articles.get(article);
         if (!report) {
           report = {url: row.url, title: row.title, title_en: row.title_en, date: row.date,
-            source: row.source || hostFor(row), publisher: hostFor(row), language: row.language || 'Unknown',
+            source: row.source || hostFor(row), publisher: hostFor(row), language: row.language || 'Unknown', first_seen:row.first_seen,
             author: row.author || '', country: row.country || 'Unknown', clubs: new Set(), leagues: new Set(), sources: new Set(), rowIds: new Set()};
           p.articles.set(article, report);
         }
         // Merge multiple club-tagged copies of the same article without inflating counts.
+        if (row.first_seen && (!report.first_seen || Date.parse(row.first_seen)<Date.parse(report.first_seen))) report.first_seen=row.first_seen;
         report.sources.add(row.source || hostFor(row));
         if (row.id) report.rowIds.add(row.id);
         if (row.club && row.club !== 'Other clubs') report.clubs.add(row.club);

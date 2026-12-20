@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-20T22:19:25.136353+00:00",
+  "retention_days": 180,
+  "max_rows": 30000,
+  "rows": 1053,
+  "articles": 852,
+  "first_published": "2026-12-17T13:29:57+00:00",
+  "last_published": "2026-12-20T22:15:00+00:00",
+  "backfilled_snapshots": 18,
+  "months": [
+    {
+      "file": "2026-12.json",
+      "rows": 1053,
+      "articles": 852,
+      "sha256": "13a54b4a71384c38ecd69e32676ee019ff5c1213f422935abf3b7a6990cefcd7",
+      "first_published": "2026-12-17T13:29:57+00:00",
+      "last_published": "2026-12-20T22:15:00+00:00"
+    }
+  ]
+}

@@ -43,3 +43,13 @@ test('matches full names across translations without substring matches', () => {
   const idx=build([row('1',{title:'Oferta por el jugador',title_en:'Bid for João Cancelo',possible_players:[]})],['João Cancelo']);
   assert.equal(idx.profiles.length,1);
 });
+test('historical names exclude reviewed staff/club labels and merge a known alias',()=>{
+  const idx=build([
+    row('1',{title:'Fabrizio Romano: De Bruyne deal update',possible_players:['De Bruyne','Fabrizio Romano']}),
+    row('2',{url:'https://other.example/story',title:'Kevin De Bruyne linked with Arsenal',possible_players:['Kevin De Bruyne']}),
+    row('3',{url:'https://other.example/coach',title:"Gigi Becali's transfer comments on Stade Rennais",possible_players:["Gigi Becali's","Stade Rennais"]}),
+    row('4',{url:'https://other.example/source',title:'Coach Morgan Smith discusses transfer',possible_players:['Morgan Smith']})
+  ],['Kevin De Bruyne']);
+  assert.deepEqual(idx.profiles.map(p=>p.name),['Kevin De Bruyne']);
+  assert.equal(idx.profiles[0].reportCount,2);
+});
