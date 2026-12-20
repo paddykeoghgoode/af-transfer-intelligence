@@ -27,7 +27,9 @@ class Links(HTMLParser):
         if tag=="link" and a.get("type") in ("application/rss+xml","application/atom+xml") and a.get("href"): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
 def probe(domain):
-    from collect import TRANSFER,date,NOW
+    from collect import TRANSFER,date,NOW,CLUB_SOURCES
+    specialist=any(domain in ds for ds in CLUB_SOURCES.values())
+    transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
     for base in ("https://"+domain,"https://www."+domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
@@ -52,7 +54,7 @@ def probe(domain):
                     d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
                     link=e.findtext("link") or next((a.get("href","") for a in e.findall("link") if a.get("rel","alternate")=="alternate"),"")
                     if not link.startswith("https://") or host(link)!=domain: continue
-                    if d and 0<=(NOW-d).total_seconds()<14*86400 and TRANSFER.search(title):
+                    if d and 0<=(NOW-d).total_seconds()<14*86400 and (TRANSFER.search(title) or (specialist and transfer_words.search(title))):
                         recent.add(title.lower())
                         if (NOW-d).total_seconds()<7*86400: fresh=True
                 if len(recent)>=2 and fresh: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
@@ -70,7 +72,9 @@ def main():
     specialists={d for ds in CLUB_SOURCES.values() for d in ds}
     domains=list(dict.fromkeys(sorted(failed)+domains))
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and not state.get(d,{}).get("feed") and time.time()-state.get(d,{}).get("checked",0)>7*86400]
-    batch=sorted(candidates,key=lambda d:(d not in failed,d not in specialists,state.get(d,{}).get("checked",0)))[:72]
+    ordered=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))
+    priority=[d for d in ordered if d in failed or d in specialists][:36]
+    batch=(priority+[d for d in ordered if d not in priority])[:72]
     with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(probe,batch)): state[d]=result
     path.write_text(json.dumps(state,indent=2))
