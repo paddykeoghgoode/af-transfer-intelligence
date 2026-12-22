@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
-    - cron: '7,17,27,37,47,57 * * * *'
+    - cron: '2-57/5 * * * *'
+    - cron: '9,19,29,39,49,59 * * * *'
+    - cron: '43 * * * *'
 permissions:
   contents: write
   pages: write
@@ -23,10 +25,12 @@ jobs:
           ref: main
           fetch-depth: 0
       - name: Test collection and profiles
+        if: github.event_name != 'schedule'
         run: |
           python3 -m unittest discover -s tests
           node --test tests/*.js
       - name: Validate publisher candidates
+        if: github.event_name != 'schedule' || github.event.schedule == '43 * * * *'
         timeout-minutes: 7
         continue-on-error: true
         env:
@@ -34,11 +38,14 @@ jobs:
           AF_EXTRA_BATCH: '24'
         run: python3 discover.py
       - name: Collect RSS reports
+        if: github.event_name != 'schedule' || github.event.schedule == '2-57/5 * * * *'
         run: python3 collect.py
       - uses: actions/setup-python@v5
+        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
         with:
           python-version: '3.11'
       - uses: actions/cache@v4
+        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
         with:
           path: |
             ~/.local/share/argos-translate
@@ -47,10 +54,12 @@ jobs:
           key: argos-v2-${{ runner.os }}-${{ github.run_id }}
           restore-keys: argos-v2-${{ runner.os }}-
       - name: Install offline translator
+        if: (github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *')
         continue-on-error: true
         timeout-minutes: 6
         run: python -m pip install 'torch==2.5.1' --index-url https://download.pytorch.org/whl/cpu && python -m pip install argostranslate==1.9.6
       - name: Translate headlines
+        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
         continue-on-error: true
         timeout-minutes: 6
         env:

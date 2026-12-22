@@ -151,4 +151,4 @@ if(visited.has(x.url))a.style.opacity='.55';a.append(node('span',x.language||x.k
  if(changed){liveRevision++;livePlayerIndex=AFProfiles.build(items,playerNames)}
  draw();el('status').textContent+=' · '+(d.updated?'Live snapshot '+new Date(d.updated).toLocaleString():'Awaiting collection');
  }).catch(()=>{draw();el('status').textContent+=' · Live data unavailable. Retained archive may still be browsed.'});}
-refresh();setInterval(refresh,60000);</script></html>
+refresh();setInterval(refresh,30000);</script></html>
