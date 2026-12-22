@@ -4655,11 +4655,11 @@
     "status": "unverified"
   },
   "vesti.kz": {
-    "checked": 1797789327.5515196,
+    "checked": 1797936453.8193567,
     "feed": [
       "vesti.kz",
       "Russian",
-      "https://www.vesti.kz/news.rss"
+      "https://vesti.kz/news.rss"
     ],
     "status": "validated"
   },
@@ -10035,6 +10035,507 @@
   },
   "extra:vamosciclon.com": {
     "checked": 1797910609.6056092,
+    "status": "checked"
+  },
+  "coquimbounido.cl": {
+    "checked": 1797936491.8019063,
+    "status": "unverified"
+  },
+  "clubdeporteslaserena.cl": {
+    "checked": 1797936475.9233189,
+    "status": "unverified"
+  },
+  "deportesantofagasta.cl": {
+    "checked": 1797936458.1876585,
+    "status": "unverified"
+  },
+  "deportesiquique.cl": {
+    "checked": 1797936451.4307935,
+    "status": "unverified"
+  },
+  "legia.com": {
+    "checked": 1797936476.3503797,
+    "status": "unverified"
+  },
+  "kkslech.com": {
+    "checked": 1797936486.6352158,
+    "status": "unverified"
+  },
+  "lechnews.pl": {
+    "checked": 1797936487.4948316,
+    "status": "unverified"
+  },
+  "wisla.krakow.pl": {
+    "checked": 1797936463.0357323,
+    "status": "unverified"
+  },
+  "wislaportal.pl": {
+    "checked": 1797936472.7527351,
+    "status": "unverified"
+  },
+  "rakow.com": {
+    "checked": 1797936464.2403016,
+    "status": "unverified"
+  },
+  "rakownews.pl": {
+    "checked": 1797936451.435654,
+    "status": "unverified"
+  },
+  "jagiellonia.pl": {
+    "checked": 1797936465.0286222,
+    "status": "unverified"
+  },
+  "jagiellonia.net": {
+    "checked": 1797936463.9364784,
+    "status": "unverified"
+  },
+  "pogonszczecin.pl": {
+    "checked": 1797936464.2173724,
+    "status": "unverified"
+  },
+  "pogonsportnet.pl": {
+    "checked": 1797936453.8933923,
+    "feed": [
+      "pogonsportnet.pl",
+      "Polish",
+      "https://pogonsportnet.pl/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "lechia.pl": {
+    "checked": 1797936484.3950074,
+    "status": "unverified"
+  },
+  "lechia.net": {
+    "checked": 1797936465.771519,
+    "status": "unverified"
+  },
+  "gornikzabrze.pl": {
+    "checked": 1797936465.210267,
+    "status": "unverified"
+  },
+  "roosevelta81.pl": {
+    "checked": 1797936488.0015135,
+    "status": "unverified"
+  },
+  "slaskwroclaw.pl": {
+    "checked": 1797936464.1860945,
+    "status": "unverified"
+  },
+  "slasknet.com": {
+    "checked": 1797936463.8601077,
+    "status": "unverified"
+  },
+  "piast-gliwice.eu": {
+    "checked": 1797936486.7653873,
+    "status": "unverified"
+  },
+  "cracovia.pl": {
+    "checked": 1797936475.7490075,
+    "status": "unverified"
+  },
+  "terazpasy.pl": {
+    "checked": 1797936487.269335,
+    "status": "unverified"
+  },
+  "widzew.com": {
+    "checked": 1797936464.7508779,
+    "status": "unverified"
+  },
+  "widzewtomy.net": {
+    "checked": 1797936483.5605416,
+    "status": "unverified"
+  },
+  "ruchchorzow.com.pl": {
+    "checked": 1797936467.938341,
+    "status": "unverified"
+  },
+  "niebiescy.pl": {
+    "checked": 1797936466.3048053,
+    "status": "unverified"
+  },
+  "korona-kielce.pl": {
+    "checked": 1797936475.8416862,
+    "status": "unverified"
+  },
+  "stal.mielec.pl": {
+    "checked": 1797936504.426234,
+    "status": "unverified"
+  },
+  "zaglebie.com": {
+    "checked": 1797936488.8548183,
+    "status": "unverified"
+  },
+  "zaglebie-lubin.pl": {
+    "checked": 1797936479.167561,
+    "status": "unverified"
+  },
+  "radomiak.pl": {
+    "checked": 1797936504.8258655,
+    "status": "unverified"
+  },
+  "puszcza-niepolomice.pl": {
+    "checked": 1797936490.1274781,
+    "status": "unverified"
+  },
+  "gkskatowice.eu": {
+    "checked": 1797936485.3653805,
+    "status": "unverified"
+  },
+  "arka.gdynia.pl": {
+    "checked": 1797936483.076594,
+    "status": "unverified"
+  },
+  "dinamo.hr": {
+    "checked": 1797936506.4992108,
+    "status": "unverified"
+  },
+  "hajduk.hr": {
+    "checked": 1797936475.927672,
+    "status": "unverified"
+  },
+  "rijekadanas.com": {
+    "checked": 1797936476.8489895,
+    "status": "unverified"
+  },
+  "nk-rijeka.hr": {
+    "checked": 1797936503.9181123,
+    "status": "unverified"
+  },
+  "nk-osijek.hr": {
+    "checked": 1797936508.1810157,
+    "status": "unverified"
+  },
+  "nkistra.com": {
+    "checked": 1797936478.215133,
+    "status": "unverified"
+  },
+  "nklokomotiva.hr": {
+    "checked": 1797936496.9079185,
+    "status": "unverified"
+  },
+  "nkvarazdin.hr": {
+    "checked": 1797936476.0262856,
+    "status": "unverified"
+  },
+  "hnk-gorica.hr": {
+    "checked": 1797936512.1442401,
+    "status": "unverified"
+  },
+  "hnk-sibenik.hr": {
+    "checked": 1797936500.51703,
+    "status": "unverified"
+  },
+  "nk-slaven-belupo.hr": {
+    "checked": 1797936497.4388902,
+    "status": "unverified"
+  },
+  "crvenazvezdafk.com": {
+    "checked": 1797936493.2233262,
+    "status": "unverified"
+  },
+  "redstarbelgrade.rs": {
+    "checked": 1797936510.0199451,
+    "status": "unverified"
+  },
+  "partizan.rs": {
+    "checked": 1797936503.8924189,
+    "status": "unverified"
+  },
+  "partizan.net": {
+    "checked": 1797936500.8451235,
+    "status": "unverified"
+  },
+  "fkvojvodina.rs": {
+    "checked": 1797936501.76267,
+    "status": "unverified"
+  },
+  "fkvojvodina.com": {
+    "checked": 1797936489.8047864,
+    "status": "unverified"
+  },
+  "fkcukaricki.com": {
+    "checked": 1797936501.7174997,
+    "status": "unverified"
+  },
+  "fktsc.com": {
+    "checked": 1797936522.119829,
+    "status": "unverified"
+  },
+  "fkradnickinis.rs": {
+    "checked": 1797936505.5130816,
+    "status": "unverified"
+  },
+  "fkspartak.com": {
+    "checked": 1797936506.1950986,
+    "status": "unverified"
+  },
+  "fknovipazar.rs": {
+    "checked": 1797936515.947744,
+    "status": "unverified"
+  },
+  "fkradnicki.com": {
+    "checked": 1797936524.0978417,
+    "status": "unverified"
+  },
+  "fck.dk": {
+    "checked": 1797936515.9884005,
+    "status": "unverified"
+  },
+  "fckfan.dk": {
+    "checked": 1797936510.9879372,
+    "status": "unverified"
+  },
+  "brondby.com": {
+    "checked": 1797936505.2914426,
+    "status": "unverified"
+  },
+  "brondby-support.dk": {
+    "checked": 1797936491.8631146,
+    "status": "unverified"
+  },
+  "agf.dk": {
+    "checked": 1797936521.3288918,
+    "status": "unverified"
+  },
+  "ksdh.dk": {
+    "checked": 1797936529.0685935,
+    "status": "unverified"
+  },
+  "fcm.dk": {
+    "checked": 1797936532.3354795,
+    "status": "unverified"
+  },
+  "fcmfans.dk": {
+    "checked": 1797936497.8345125,
+    "status": "unverified"
+  },
+  "aabsport.dk": {
+    "checked": 1797936534.0718846,
+    "status": "unverified"
+  },
+  "ob.dk": {
+    "checked": 1797936533.0897574,
+    "status": "unverified"
+  },
+  "obstruktion.dk": {
+    "checked": 1797936536.1599293,
+    "status": "unverified"
+  },
+  "fcn.dk": {
+    "checked": 1797936532.0158417,
+    "status": "unverified"
+  },
+  "randersfc.dk": {
+    "checked": 1797936531.4907413,
+    "status": "unverified"
+  },
+  "viborg-folkeblad.dk": {
+    "checked": 1797936544.4295526,
+    "status": "unverified"
+  },
+  "vff.dk": {
+    "checked": 1797936527.8498456,
+    "status": "unverified"
+  },
+  "silkeborgif.com": {
+    "checked": 1797936540.8300831,
+    "status": "unverified"
+  },
+  "vejle-boldklub.dk": {
+    "checked": 1797936536.1784396,
+    "status": "unverified"
+  },
+  "lyngby-boldklub.dk": {
+    "checked": 1797936545.760624,
+    "status": "unverified"
+  },
+  "sonderjyskefodbold.dk": {
+    "checked": 1797936505.573945,
+    "status": "unverified"
+  },
+  "malmoff.se": {
+    "checked": 1797936512.1631422,
+    "status": "unverified"
+  },
+  "himmelsblatt.se": {
+    "checked": 1797936506.264471,
+    "status": "unverified"
+  },
+  "aikfotboll.se": {
+    "checked": 1797936541.6071265,
+    "status": "unverified"
+  },
+  "aikforum.se": {
+    "checked": 1797936519.2102606,
+    "status": "unverified"
+  },
+  "dif.se": {
+    "checked": 1797936525.2877543,
+    "status": "unverified"
+  },
+  "djurgardsfamiljen.se": {
+    "checked": 1797936523.3843327,
+    "status": "unverified"
+  },
+  "hammarbyfotboll.se": {
+    "checked": 1797936525.9097495,
+    "status": "unverified"
+  },
+  "bajenfans.se": {
+    "checked": 1797936530.6680632,
+    "status": "unverified"
+  },
+  "ifkgoteborg.se": {
+    "checked": 1797936548.984673,
+    "status": "unverified"
+  },
+  "alltidgoteborg.se": {
+    "checked": 1797936516.0047185,
+    "status": "unverified"
+  },
+  "elfsborg.se": {
+    "checked": 1797936536.4851162,
+    "status": "unverified"
+  },
+  "bkhacken.se": {
+    "checked": 1797936549.3159451,
+    "status": "unverified"
+  },
+  "ifknorrkoping.se": {
+    "checked": 1797936556.8272548,
+    "status": "unverified"
+  },
+  "kalmarff.se": {
+    "checked": 1797936558.691867,
+    "status": "unverified"
+  },
+  "mjallbyaif.se": {
+    "checked": 1797936522.1972997,
+    "status": "unverified"
+  },
+  "halmstadsbk.se": {
+    "checked": 1797936532.3533185,
+    "status": "unverified"
+  },
+  "gais.se": {
+    "checked": 1797936534.4243317,
+    "status": "unverified"
+  },
+  "ostersif.se": {
+    "checked": 1797936559.2428067,
+    "status": "unverified"
+  },
+  "orebrosk.se": {
+    "checked": 1797936533.0353012,
+    "status": "unverified"
+  },
+  "helsingborgsif.se": {
+    "checked": 1797936525.9833977,
+    "status": "unverified"
+  },
+  "rbk.no": {
+    "checked": 1797936536.4266663,
+    "status": "unverified"
+  },
+  "rbkweb.no": {
+    "checked": 1797936551.0699694,
+    "status": "unverified"
+  },
+  "brann.no": {
+    "checked": 1797936539.6577306,
+    "status": "unverified"
+  },
+  "bataljonen.no": {
+    "checked": 1797936571.1073112,
+    "status": "unverified"
+  },
+  "vikingfotball.no": {
+    "checked": 1797936543.537879,
+    "status": "unverified"
+  },
+  "vikinghordene.com": {
+    "checked": 1797936546.555977,
+    "status": "unverified"
+  },
+  "molde-fk.no": {
+    "checked": 1797936532.4044867,
+    "status": "unverified"
+  },
+  "mfkweb.org": {
+    "checked": 1797936551.3086932,
+    "status": "unverified"
+  },
+  "glimt.no": {
+    "checked": 1797936545.1894343,
+    "status": "unverified"
+  },
+  "glimtforum.net": {
+    "checked": 1797936544.20402,
+    "status": "unverified"
+  },
+  "vif-fotball.no": {
+    "checked": 1797936546.4461982,
+    "status": "unverified"
+  },
+  "klanen.no": {
+    "checked": 1797936551.6449292,
+    "status": "unverified"
+  },
+  "lsk.no": {
+    "checked": 1797936546.6014345,
+    "status": "unverified"
+  },
+  "kanari-fansen.no": {
+    "checked": 1797936571.401772,
+    "status": "unverified"
+  },
+  "godset.no": {
+    "checked": 1797936549.428386,
+    "status": "unverified"
+  },
+  "stabak.no": {
+    "checked": 1797936550.9434996,
+    "status": "unverified"
+  },
+  "odd.no": {
+    "checked": 1797936549.2900963,
+    "status": "unverified"
+  },
+  "tromsoil.no": {
+    "checked": 1797936580.245328,
+    "status": "unverified"
+  },
+  "til.no": {
+    "checked": 1797936553.3964698,
+    "status": "unverified"
+  },
+  "fkh.no": {
+    "checked": 1797936555.2007377,
+    "status": "unverified"
+  },
+  "sarpsborg08.no": {
+    "checked": 1797936557.1547663,
+    "status": "unverified"
+  },
+  "extra:blog.domesoccer.jp": {
+    "checked": 1797936583.3976576,
+    "status": "checked"
+  },
+  "extra:americamonumental.bolavip.com": {
+    "checked": 1797936583.3976643,
+    "status": "checked"
+  },
+  "extra:chivaspasion.bolavip.com": {
+    "checked": 1797936583.3976676,
+    "status": "checked"
+  },
+  "extra:vamoscruzazul.bolavip.com": {
+    "checked": 1797936583.3976696,
+    "status": "checked"
+  },
+  "extra:vanguardia.com.mx": {
+    "checked": 1797936583.3976715,
     "status": "checked"
   }
 }
