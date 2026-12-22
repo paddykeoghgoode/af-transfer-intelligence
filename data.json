@@ -53889,7 +53889,8 @@
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
-      "country": "United Kingdom"
+      "country": "United Kingdom",
+      "validated_at": 1797982421.1275074
     },
     {
       "title": "Liverpool Echo",
@@ -53899,7 +53900,8 @@
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
-      "country": "United Kingdom"
+      "country": "United Kingdom",
+      "validated_at": 1797982421.0814826
     },
     {
       "title": "Daily Record",
@@ -53909,7 +53911,8 @@
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
-      "country": "United Kingdom"
+      "country": "United Kingdom",
+      "validated_at": 1797982420.2992756
     },
     {
       "title": "Voetbal Primeur",
@@ -56734,7 +56737,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "United Kingdom",
-      "validated_at": 1797780530.952234
+      "validated_at": 1797982421.4053218
     },
     {
       "title": "chroniclelive.co.uk",
@@ -56745,7 +56748,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "United Kingdom",
-      "validated_at": 1797780531.2186906
+      "validated_at": 1797982421.6155646
     },
     {
       "title": "leeds-live.co.uk",
@@ -56756,7 +56759,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "United Kingdom",
-      "validated_at": 1797780531.9967258
+      "validated_at": 1797982421.1961958
     },
     {
       "title": "football.london",
@@ -56767,7 +56770,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Unknown",
-      "validated_at": 1797780536.550857
+      "validated_at": 1797982422.18174
     },
     {
       "title": "readingchronicle.co.uk",
@@ -56833,7 +56836,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "United Kingdom",
-      "validated_at": 1797780542.446347
+      "validated_at": 1797982421.5260026
     },
     {
       "title": "nation.cymru",
@@ -57041,7 +57044,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Unknown",
-      "validated_at": 1797780892.029103
+      "validated_at": 1797982422.0956213
     },
     {
       "title": "dailyecho.co.uk",
@@ -57107,7 +57110,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "United Kingdom",
-      "validated_at": 1797780915.5220351
+      "validated_at": 1797982443.882767
     },
     {
       "title": "thenorthernecho.co.uk",
@@ -57601,7 +57604,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Brazil",
-      "validated_at": 1797813095.8290043
+      "validated_at": 1797982421.4280255
     },
     {
       "title": "oliberal.com",
@@ -57722,7 +57725,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Unknown",
-      "validated_at": 1797780536.550857
+      "validated_at": 1797982422.18174
     },
     {
       "title": "readingchronicle.co.uk",
@@ -58019,7 +58022,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Unknown",
-      "validated_at": 1797893451.456846
+      "validated_at": 1797982419.8837297
     },
     {
       "title": "toro.it",
@@ -58206,7 +58209,7 @@
     }
   ],
   "discovery_summary": {
-    "tested": 2424,
-    "validated": 220
+    "tested": 2434,
+    "validated": 228
   }
 }
