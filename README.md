@@ -47,7 +47,7 @@ flowchart LR
 5. **Archive** — merges eligible transfer reports into durable monthly files, deduplicates overlaps and retains the earliest observed collection timestamp.
 6. **Publish** — saves the live snapshot and history together and deploys a static dashboard to GitHub Pages.
 
-The collector retains reports from the previous three days, up to 3,500 report records per snapshot. GitHub Actions is scheduled every 10 minutes (at minutes 7, 17, 27, 37, 47 and 57 of each hour); actual refresh times depend on Actions availability and job duration. The dashboard checks for an updated snapshot every minute.
+The collector retains reports from the previous three days, up to 3,500 report records per snapshot. GitHub Actions targets RSS collection every five minutes (minutes 2, 7, …, 57), translation every ten minutes (minutes 9, 19, …, 59), and publisher discovery hourly (minute 43). Scheduled collection skips tests, discovery and translation; lightweight enrichment and archive updates remain in the publication path to preserve consistency. All runs share a concurrency group to prevent competing snapshot writes; long maintenance runs may delay or replace pending runs. Actual refresh times depend on Actions availability and job duration. The dashboard checks for an updated snapshot every 30 seconds.
 
 ## Repository structure
 
