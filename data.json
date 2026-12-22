@@ -57206,7 +57206,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Belgium",
-      "validated_at": 1797780526.1129282
+      "validated_at": 1797963446.4710214
     },
     {
       "title": "walfoot.be",
@@ -58150,7 +58150,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Unknown",
-      "validated_at": 1797813119.094017
+      "validated_at": 1797963436.1144624
     },
     {
       "title": "ilmilanista.it",
@@ -58671,7 +58671,7 @@
     }
   ],
   "discovery_summary": {
-    "tested": 2366,
-    "validated": 215
+    "tested": 2424,
+    "validated": 220
   }
 }
