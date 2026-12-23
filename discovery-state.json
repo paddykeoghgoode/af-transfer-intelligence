@@ -4118,7 +4118,7 @@
     "status": "validated"
   },
   "bournemouthecho.co.uk": {
-    "checked": 1797780937.5282528,
+    "checked": 1797997178.856273,
     "status": "unverified"
   },
   "grimsbytelegraph.co.uk": {
@@ -5662,79 +5662,79 @@
     "status": "checked"
   },
   "extra:sempreinter.com": {
-    "checked": 1797801454.8577309,
+    "checked": 1797997188.3314588,
     "status": "checked"
   },
   "extra:rousingthekop.com": {
-    "checked": 1797801454.8577347,
+    "checked": 1797997188.3314676,
     "status": "checked"
   },
   "extra:thechelseachronicle.com": {
-    "checked": 1797801454.8577383,
+    "checked": 1797997188.331472,
     "status": "checked"
   },
   "extra:thewesthamway.com": {
-    "checked": 1797801454.8577416,
+    "checked": 1797997190.4499884,
     "status": "checked"
   },
   "extra:hammers.news": {
-    "checked": 1797801454.8577452,
+    "checked": 1797997190.4499989,
     "status": "checked"
   },
   "extra:goodisonnews.com": {
-    "checked": 1797801454.8577492,
+    "checked": 1797997190.4500022,
     "status": "checked"
   },
   "extra:thecelticstar.com": {
-    "checked": 1797801460.6547394,
+    "checked": 1797997195.916807,
     "status": "checked"
   },
   "extra:planetfootball.com": {
-    "checked": 1797801460.6547468,
+    "checked": 1797997195.9168184,
     "status": "checked"
   },
   "extra:sportsworldghana.com": {
-    "checked": 1797801477.9150665,
+    "checked": 1797997195.9168267,
     "status": "checked"
   },
   "extra:sportsration.com": {
-    "checked": 1797801477.915076,
+    "checked": 1797997195.916829,
     "status": "checked"
   },
   "extra:index.hr": {
-    "checked": 1797801477.9150794,
+    "checked": 1797997195.9168322,
     "status": "checked"
   },
   "extra:telegraf.rs": {
-    "checked": 1797801477.915084,
+    "checked": 1797997195.916835,
     "status": "checked"
   },
   "extra:mundodeportivo.com": {
-    "checked": 1797801477.9150867,
+    "checked": 1797997195.9168386,
     "status": "checked"
   },
   "extra:ole.com.ar": {
-    "checked": 1797801477.91509,
+    "checked": 1797997195.9168417,
     "status": "checked"
   },
   "extra:transfery.info": {
-    "checked": 1797801477.9150927,
+    "checked": 1797997203.1567166,
     "status": "checked"
   },
   "extra:sdna.gr": {
-    "checked": 1797801477.9150956,
+    "checked": 1797997203.1567278,
     "status": "checked"
   },
   "extra:manchesterworld.uk": {
-    "checked": 1797801477.9150987,
+    "checked": 1797997203.1567302,
     "status": "checked"
   },
   "extra:spazionapoli.it": {
-    "checked": 1797801477.9151018,
+    "checked": 1797997210.5827563,
     "status": "checked"
   },
   "extra:tuttonapoli.net": {
-    "checked": 1797801477.9151049,
+    "checked": 1797997210.5827715,
     "status": "checked"
   },
   "northerntribune.ca": {
@@ -6248,7 +6248,7 @@
     "status": "unverified"
   },
   "extra:kingfut.com": {
-    "checked": 1797805093.1128712,
+    "checked": 1797997210.5827756,
     "status": "checked"
   },
   "extra:voetbalkrant.com": {
@@ -11147,6 +11147,31 @@
       "thehardtackle.com",
       "English",
       "https://thehardtackle.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:beesotted.com": {
+    "checked": 1797997182.2040663,
+    "status": "checked"
+  },
+  "extra:beesunited.org.uk": {
+    "checked": 1797997185.5207827,
+    "status": "checked"
+  },
+  "extra:rte.ie": {
+    "checked": 1797997185.5207906,
+    "status": "checked"
+  },
+  "extra:nytimes.com": {
+    "checked": 1797997185.520794,
+    "status": "checked"
+  },
+  "feed:https://www.sportsworldghana.com/category/transfers/feed/": {
+    "checked": 1797997193.3896964,
+    "feed": [
+      "sportsworldghana.com",
+      "English",
+      "https://www.sportsworldghana.com/category/transfers/feed/"
     ],
     "status": "validated"
   }
