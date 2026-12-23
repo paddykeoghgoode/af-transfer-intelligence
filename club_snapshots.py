@@ -150,6 +150,10 @@ def build(data):
                 out[-1]['report_type']=r['article_report_type']
                 out[-1]['direction_evidence']='article_heading'
             out[-1].update(transfer_relationship(r,out[-1]))
+            if r.get('player_identity') and r.get('player_evidence')==['official_roster_article']:
+                identity=r['player_identity']
+                out[-1].update(player_id=identity['player_id'],player_identity=identity)
+                if not out[-1]['current_club']: out[-1]['current_club']=identity.get('current_club')
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
