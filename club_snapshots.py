@@ -392,6 +392,11 @@ def learned_membership(entry, as_of):
 
 def build(data, registry=None):
     registry=registry or {}
+    player_profiles={}
+    for profile in (data.get('player_metadata') or {}).get('players',[]):
+        name=profile.get('name')
+        if profile.get('source')=='official_fpl' and name and profile.get('current_club') and profile.get('position'):
+            player_profiles[norm(name)]=profile
     groups={}
     now=datetime.now(timezone.utc)
     for r in data['items']:
@@ -424,6 +429,9 @@ def build(data, registry=None):
                 out[-1]['identity_evidence']='curated_seed_match'
             if candidates[0]:
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
+                profile=player_profiles.get(norm(candidates[0]))
+                if profile:
+                    out[-1].update(player_current_club=profile['current_club'],player_position=profile['position'],player_crest_url=profile.get('crest_url',''),player_metadata_source='official_fpl')
             out[-1]['direction'],out[-1]['report_type']=classify(r)
             if (out[-1]['direction'],out[-1]['report_type'])==('unclassified','unclassified') and r.get('player_evidence')==['structured_article'] and (r.get('article_direction'),r.get('article_report_type')) in {('arrival','reported_interest'),('departure','reported_exit'),('unclassified','contract'),('unclassified','pundit_suggestion')}:
                 out[-1]['direction']=r['article_direction']
