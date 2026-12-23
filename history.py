@@ -107,6 +107,9 @@ def clean_row(row, observed, now, feeds=None):
     if first_seen:
         result["first_seen"] = iso(first_seen)
     result["possible_players"] = extracted_names(result["title"], result.get("title_en", ""))
+    if row.get("player_evidence") == ["structured_article"] and len(row.get("possible_players", [])) == 1 and isinstance(row["possible_players"][0], str):
+        result["possible_players"] = row["possible_players"][:1]
+        result["player_evidence"] = ["structured_article"]
     pub = result.get("publisher_domain") or urlsplit(result["url"]).hostname
     result["publisher_domain"] = pub.removeprefix("www.")
     country = publisher_country(pub)
@@ -125,7 +128,12 @@ def merge_row(old, new):
         if dates:
             merged[field] = iso(min(dates))
     # Recompute rather than perpetuating old, incorrect heuristic names.
-    merged["possible_players"] = extracted_names(merged["title"], merged.get("title_en", ""))
+    trusted = next((r for r in (new, old) if r.get("player_evidence") == ["structured_article"] and len(r.get("possible_players", [])) == 1), None)
+    if trusted:
+        merged["possible_players"] = trusted["possible_players"][:1]
+        merged["player_evidence"] = ["structured_article"]
+    else:
+        merged["possible_players"] = extracted_names(merged["title"], merged.get("title_en", ""))
     return merged
 
 
