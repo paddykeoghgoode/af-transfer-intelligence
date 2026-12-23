@@ -134,7 +134,20 @@ def description_membership(row, name):
             matches.add(club)
     return next(iter(matches)) if len(matches)==1 else None
 
-def build(data):
+def learned_membership(entry, as_of):
+    """Reuse recent, consistent claims only; never infer membership from linked clubs."""
+    date=parse_date(as_of)
+    if not date: return None
+    claims=[]
+    for host,claim in entry.get('membership_claims',{}).items():
+        observed=parse_date(claim.get('date'))
+        if observed and date-timedelta(days=30)<=observed<=date and claim.get('club') and claim.get('url'):
+            claims.append((host,claim))
+    if len(claims)<2 or len({c['club'] for _,c in claims})!=1: return None
+    return {'club':claims[0][1]['club'],'sources':sorted({c['url'] for _,c in claims}), 'status':'corroborated_publisher_claim'}
+
+def build(data, registry=None):
+    registry=registry or {}
     groups={}
     now=datetime.now(timezone.utc)
     for r in data['items']:
@@ -185,6 +198,15 @@ def build(data):
                 out[-1]['current_club_evidence']='publisher_description'
                 if membership!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=membership
+                    out[-1]['from_club_evidence']='current_club_inferred'
+            name=out[-1].get('player_name')
+            learned=learned_membership(registry.get(norm(name),{}),r.get('date')) if name and not out[-1].get('current_club') else None
+            if learned:
+                out[-1]['current_club']=learned['club']
+                out[-1]['current_club_evidence']=learned['status']
+                out[-1]['current_club_sources']=learned['sources']
+                if learned['club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
+                    out[-1]['from_club']=learned['club']
                     out[-1]['from_club_evidence']='current_club_inferred'
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
@@ -302,8 +324,9 @@ def main():
     data=json.loads(Path('data.json').read_text())
     historical,_=read_archive(Path('history'))
     data['items']=data['items']+historical
-    feeds=build(data)
     update_registry(data['items'])
+    registry=json.loads(Path('player-registry.json').read_text())
+    feeds=build(data,registry)
     publish_history_indexes(data['items'])
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
