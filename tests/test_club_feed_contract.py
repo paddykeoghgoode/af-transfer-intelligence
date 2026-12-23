@@ -1,0 +1,36 @@
+import unittest
+from datetime import datetime, timezone, timedelta
+from club_snapshots import build, classify
+
+def report(title, url='https://example.com/a', **extra):
+    return dict(dict(title=title,url=url,club='Manchester United',
+        source='Example',language='English',kind='transfer',
+        date=datetime.now(timezone.utc).isoformat(),
+        possible_players=['Roberto Fernandez']), **extra)
+
+class ClubFeedContractTests(unittest.TestCase):
+    def test_arrival(self):
+        self.assertEqual(classify(report('Man Utd interested in signing Spanish striker'))[0],'arrival')
+    def test_departure(self):
+        self.assertEqual(classify(report('Bruno Fernandes could leave Manchester United'))[0],'departure')
+    def test_pundit(self):
+        self.assertEqual(classify(report('Pundit calls for Manchester United to sign Harry Kane')),('unclassified','pundit_suggestion'))
+    def test_contract(self):
+        self.assertEqual(classify(report('Manchester United offer Bruno Fernandes new contract')),('unclassified','contract'))
+    def test_timeline_and_duplicate(self):
+        a=report('Manchester United monitoring Roberto Fernandez',player_evidence=['structured_article'])
+        b=report('Manchester United tracking Roberto Fernandez','https://other.example/b',source='Other')
+        rows=build({'items':[a,a.copy(),b]})['manchester-united']['items']
+        self.assertEqual(len(rows),2)
+        self.assertEqual(rows[0]['player_candidate'],'Roberto Fernandez')
+        self.assertEqual(rows[0]['related_publishers'],2)
+        self.assertEqual(rows[0]['related_reports'],2)
+    def test_old_report_excluded(self):
+        a=report('Manchester United monitoring Roberto Fernandez',date=(datetime.now(timezone.utc)-timedelta(days=8)).isoformat())
+        self.assertEqual(build({'items':[a]})['manchester-united']['items'],[])
+    def test_shared_article(self):
+        a=report('Manchester United monitoring Roberto Fernandez')
+        b=dict(a,club='Chelsea')
+        feeds=build({'items':[a,b]})
+        self.assertEqual(feeds['manchester-united']['items'][0]['related_clubs'],['chelsea'])
+        self.assertEqual(feeds['chelsea']['items'][0]['related_clubs'],['manchester-united'])
