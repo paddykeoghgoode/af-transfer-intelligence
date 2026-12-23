@@ -112,3 +112,10 @@ class ClubFeedContractTests(unittest.TestCase):
             entry=json.loads(path.read_text())['roberto fernandez']
             self.assertEqual(entry['learning_status'],'corroborated')
             self.assertEqual(entry['identity_status'],'unverified')
+
+    def test_description_membership(self):
+        from club_snapshots import description_membership
+        row={'snippet':'Gary Neville has praised Leeds United defender Tarik Muharemovic and joked about a move to Manchester United.'}
+        self.assertEqual(description_membership(row,'Tarik Muharemovic'),'Leeds United')
+        self.assertIsNone(description_membership(row,'Gary Neville'))
+        self.assertIsNone(description_membership({'snippet':'Chelsea and Leeds United are monitoring Tarik Muharemovic'},'Tarik Muharemovic'))
