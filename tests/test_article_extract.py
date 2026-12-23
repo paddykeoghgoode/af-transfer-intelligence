@@ -35,3 +35,13 @@ class ArticleExtractionTests(unittest.TestCase):
     def test_pundit_subject_from_intro(self):
         html='<article><h1>Gary Neville teases Man Utd move</h1><p>Gary Neville has raved about Leeds United defender Tarik Muharemovic and joked about a potential move to Manchester United.</p></article>'
         self.assertEqual(extract(html)['player'],'Tarik Muharemovic')
+
+    def test_learned_registry_plain_text(self):
+        learned=[{'display_name':'John Smith'}]
+        html='<article><p>The club are working to sign John Smith this winter.</p></article>'
+        result=extract(html,learned=learned)
+        self.assertEqual(result['player'],'John Smith')
+        self.assertEqual(result['learned_player'],'John Smith')
+        self.assertIsNone(result['identity'])
+        ambiguous='<article><p>The club are working to sign John Smith and James Jones this winter.</p></article>'
+        self.assertIsNone(extract(ambiguous,learned=learned+[{'display_name':'James Jones'}])['player'])

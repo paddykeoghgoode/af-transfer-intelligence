@@ -43,6 +43,9 @@ def main():
             cache['__official_roster__']=dict(players=roster,checked=time.time())
     except (OSError,ValueError,KeyError,TypeError):
         pass
+    registry_path=Path('player-registry.json')
+    registry=json.loads(registry_path.read_text()) if registry_path.exists() else {}
+    learned=[entry for entry in registry.values() if entry.get('learning_status')=='corroborated' and len(entry.get('article_sources',{}))>=2 and len(entry.get('authoritative_identities',{}))<=1]
     now=time.time()
     cache={k:v for k,v in cache.items() if now-v.get('checked',0)<14*86400}
     historical, manifest=read_archive(Path('history'))
@@ -76,12 +79,12 @@ def main():
                     robots[origin]=rp
                 if robots[origin].can_fetch(AGENT,url):
                     time.sleep(1)
-                    result=extract(fetch(url,1000000),roster)
+                    result=extract(fetch(url,1000000),roster,learned)
                     entry['snippet']=result.get('snippet','')
                     entry['extraction_status']='player_found' if result.get('player') else 'no_player'
                     entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
                     if result.get('player'):
-                        entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['article_role'] if result.get('role_player')==result.get('player') else ['structured_article'],identity=result.get('identity'))
+                        entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'] if result.get('role_player')==result.get('player') else ['structured_article'],identity=result.get('identity'))
                         entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
                 else:
                     entry['extraction_status']='robots_disallowed'
