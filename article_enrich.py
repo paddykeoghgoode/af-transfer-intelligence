@@ -132,6 +132,16 @@ def main():
                 aliases.setdefault(key,{})[identity['player_id']]=identity
     # Resolve unique official full-name aliases directly from report text.
     import re
+    wiki_path=Path('wiki-roster.json')
+    if wiki_path.exists():
+        for squad in json.loads(wiki_path.read_text()).values():
+            observed=parse_date(squad.get('observed_at'))
+            if not observed or datetime.now(timezone.utc)-observed>timedelta(days=7): continue
+            for name in squad.get('players',[]):
+                key=normalise(name)
+                if len(key.split())<2 or key in aliases: continue
+                identity=dict(player_id='wiki:'+key,name=name,aliases=[name],current_club=squad['club'],source='wikipedia_squad',source_url=squad['source'],observed_at=squad['observed_at'])
+                aliases.setdefault(key,{})[identity['player_id']]=identity
     patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), identities) for key,identities in aliases.items()]
     for row in rows:
         if row.get('kind')!='transfer': continue
@@ -150,7 +160,7 @@ def main():
             identity=next(iter(matches.values()))
             row['player_identity']=identity
             row['possible_players']=[identity['name']]
-            row['identity_evidence']='official_roster_name_match'
+            row['identity_evidence']='official_roster_name_match' if identity.get('source')=='official_fpl' else 'wikipedia_squad_match'
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
