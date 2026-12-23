@@ -54,5 +54,5 @@ def extract(html):
     candidates={k:v for k,v in candidates.items() if k not in authors}
     snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
     snippet=' '.join(snippet.split()[:25])
-    matched=[v for k,v in candidates.items() if k in normalise(context)]
-    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 and len(candidates)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',normalise(context))]
+    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
