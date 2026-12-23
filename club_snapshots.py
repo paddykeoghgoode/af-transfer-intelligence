@@ -439,6 +439,12 @@ def build(data, registry=None):
                 if not out[-1]['from_club'] and out[-1]['current_club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=out[-1]['current_club']
                     out[-1]['from_club_evidence']='current_club_inferred'
+            if r.get('identity_evidence')=='wikipedia_squad_match' and r.get('player_identity') and not out[-1].get('current_club'):
+                identity=r['player_identity']
+                out[-1].update(current_club=identity.get('current_club'),current_club_evidence='wikipedia_squad',current_club_sources=[identity.get('source_url')])
+                if identity.get('current_club')!=r.get('club') and out[-1]['direction']=='arrival':
+                    out[-1]['from_club']=identity.get('current_club')
+                    out[-1]['from_club_evidence']='wikipedia_squad'
             membership=description_membership(r,out[-1].get('player_name'))
             if membership and not out[-1].get('current_club'):
                 out[-1]['current_club']=membership
@@ -556,6 +562,18 @@ def update_registry(rows, path=Path('player-registry.json')):
             entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key,'current_club':None})
             entry['aliases']=sorted(set(entry.get('aliases',[])+names))[:20]
             entry['curated_seed']=True
+    if path == Path('player-registry.json') and Path('wiki-roster.json').exists():
+        for squad in json.loads(Path('wiki-roster.json').read_text()).values():
+            observed=parse_date(squad.get('observed_at'))
+            if not observed or datetime.now(timezone.utc)-observed>timedelta(days=7): continue
+            for name in squad.get('players',[]):
+                key=norm(name)
+                entry=registry.setdefault(key,{'aliases':[name],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key})
+                claims=entry.setdefault('wiki_memberships',{})
+                claims[squad['club']]=dict(source=squad['source'],observed_at=squad['observed_at'])
+                if not entry.get('authoritative_identities'):
+                    entry['current_club']=squad['club'] if len(claims)==1 else None
+                    entry['membership_source']='wikipedia_squad'
     for entry in registry.values():
         reason=invalid_identity(entry.get('display_name',''))
         if reason:
