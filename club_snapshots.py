@@ -23,7 +23,7 @@ def classify(row):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for)\b',title))
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in)\b',title))
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
@@ -53,7 +53,7 @@ def build(data):
             key=article_key(r['url']) or r['url']
             if key in seen: continue
             seen.add(key)
-            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen') if k in r})
+            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             candidates=r.get('possible_players') or []
             if len(candidates)==1 and isinstance(candidates[0],str):
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
