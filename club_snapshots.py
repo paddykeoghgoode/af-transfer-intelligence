@@ -63,6 +63,16 @@ def incidental_club(row):
     cleaned=re.sub(incidental,'',title,flags=re.I)
     return cleaned!=title and not re.search(pattern,cleaned,re.I)
 
+def invalid_identity(name):
+    key=norm(name)
+    if any(re.fullmatch(pattern,key,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'):
+        return 'club_name'
+    if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino'}:
+        return 'non_player'
+    if re.search(r'^(?:addio|mercato|calciomercato|ultime|whispers|make contact)\b',key):
+        return 'headline_fragment'
+    return None
+
 def player_name(row):
     # Reject verbs, clubs and commentators before forming a story key.
     candidates={}
@@ -73,6 +83,7 @@ def player_name(row):
         key=norm(' '.join(name.split()))
         if not (2<=len(key.split())<=5 or (key in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'} and row.get('player_evidence')==['structured_article'])) or key==norm(row.get('club','')): continue
         if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|gary neville|mauricio pochettino)\b',key): continue
+        if invalid_identity(name): continue
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
     title=norm(row.get('title',''))
@@ -278,6 +289,10 @@ def update_registry(rows, path=Path('player-registry.json')):
                 if row.get('date','')>=previous.get('date',''):
                     claims[host]=dict(club=membership,date=row.get('date',''),url=row.get('url',''),evidence='publisher_description')
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
+    for entry in registry.values():
+        reason=invalid_identity(entry.get('display_name',''))
+        if reason:
+            entry.update(identity_status='quarantined',quarantine_reason=reason,learning_status='quarantined')
     registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True)[:10000])
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
