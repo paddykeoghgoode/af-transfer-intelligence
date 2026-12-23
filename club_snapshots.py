@@ -47,6 +47,24 @@ def classify(row):
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
 
+def player_links(row):
+    """Conservative provisional associations, not verified football identities."""
+    import hashlib
+    if row.get('player_evidence') != ['structured_article']:
+        return []
+    result={}
+    for raw in row.get('possible_players') or []:
+        if not isinstance(raw,str): continue
+        name=re.sub(r"^(?:United|USMNT)[’']s\s+", "", raw.strip(), flags=re.I)
+        name=re.sub(r"[’']s$", "", name)
+        key=norm(name)
+        if key in {'old trafford','paul scholes','julien laurens','mauricio pochettino'} or len(key.split())<2:
+            continue
+        if key:
+            pid=hashlib.sha256(key.encode()).hexdigest()[:24]
+            result[pid]={'id':pid,'name':name,'identity_status':'unverified'}
+    return list(result.values())
+
 def build(data):
     groups={}
     now=datetime.now(timezone.utc)
@@ -73,6 +91,7 @@ def build(data):
             if key in seen: continue
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
+            out[-1]['players']=player_links(r)
             candidates=r.get('possible_players') or []
             if len(candidates)==1 and isinstance(candidates[0],str):
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
@@ -139,12 +158,9 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
         row=dict(row)
         row['direction'],row['report_type']=classify(row)
         groups.setdefault(('clubs',club),[]).append(row)
-        names=row.get('possible_players') or []
-        if row.get('player_evidence')==['structured_article'] and len(names)==1 and isinstance(names[0],str):
-            name=norm(names[0])
-            if name:
-                pid=hashlib.sha256(name.encode()).hexdigest()[:24]
-                groups.setdefault(('players',pid),[]).append(row)
+        row['players']=player_links(row)
+        for player in row['players']:
+            groups.setdefault(('players',player['id']),[]).append(row)
     indexes={'clubs':{},'players':{}}
     for (kind,key),items in groups.items():
         folder=dest/kind/key
@@ -156,7 +172,7 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
             pages.append(filename)
         info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
         if kind=='players':
-            info.update(name=items[0]['possible_players'][0],identity_status='unverified')
+            info.update(name=next(p['name'] for p in items[0]['players'] if p['id']==key),identity_status='unverified')
         atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())
         indexes[kind][key]=info
     dest.mkdir(parents=True,exist_ok=True)
