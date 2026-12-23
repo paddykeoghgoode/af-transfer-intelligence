@@ -11,6 +11,7 @@ def slug(name):
 def build(data):
     groups={}
     for r in data['items']:
+        if str(r.get('language','')).strip().lower() not in ('english','en','en-gb','en-us'): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
         if not club or club=='other-clubs' or u.scheme not in ('http','https') or not u.hostname or not r.get('title') or not r.get('source'): continue
@@ -20,7 +21,7 @@ def build(data):
         except (ValueError,KeyError,TypeError): continue
         if u.hostname.lower().removeprefix('www.')=='attackingfootball.com': continue
         groups.setdefault(club,[]).append((date,r))
-    if not groups: raise ValueError('No valid reports; preserving existing feeds')
+    if not data.get('items'): raise ValueError('No input reports; preserving existing feeds')
     for club in ["southampton","arsenal","liverpool","manchester-united","manchester-city","chelsea","real-madrid","barcelona","england","ireland","tottenham-hotspur","newcastle-united","aston-villa","everton","leeds-united","leicester-city","wrexham","birmingham-city","celtic","rangers","bayern-munich","psg","juventus","ac-milan","inter-milan","bournemouth","brentford","brighton","burnley","crystal-palace","fulham","nottingham-forest","sunderland","west-ham-united","wolves","hull-city","coventry-city","ipswich-town"]: groups.setdefault(club,[])
     result={}
     for club,rows in groups.items():
@@ -30,7 +31,7 @@ def build(data):
             if r['url'] in seen or (key and key in stories): continue
             seen.add(r['url'])
             if key: stories.add(key)
-            out.append({k:r[k] for k in ('id','title','title_en','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source') if k in r})
+            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source') if k in r})
             if len(out)>=30: break
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out}
     result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
