@@ -110,6 +110,9 @@ def clean_row(row, observed, now, feeds=None):
     if row.get("player_evidence") == ["structured_article"] and len(row.get("possible_players", [])) == 1 and isinstance(row["possible_players"][0], str):
         result["possible_players"] = row["possible_players"][:1]
         result["player_evidence"] = ["structured_article"]
+        if (row.get("article_direction"), row.get("article_report_type")) in {("arrival","reported_interest"),("departure","reported_exit"),("unclassified","contract"),("unclassified","pundit_suggestion")}:
+            result["article_direction"] = row["article_direction"]
+            result["article_report_type"] = row["article_report_type"]
     pub = result.get("publisher_domain") or urlsplit(result["url"]).hostname
     result["publisher_domain"] = pub.removeprefix("www.")
     country = publisher_country(pub)
