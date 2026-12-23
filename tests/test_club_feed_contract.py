@@ -95,3 +95,20 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertEqual(item['interested_clubs'],item['to_clubs'])
         self.assertIsNone(item['to_club'])
         self.assertIsNone(item['current_club'])
+
+    def test_learning_registry_distinct_publishers(self):
+        from club_snapshots import update_registry
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        import json
+        a=report('Manchester United monitoring Roberto Fernandez',player_evidence=['structured_article'])
+        b=dict(a,url='https://www.example.com/b')
+        c=dict(a,url='https://other.example/c')
+        with TemporaryDirectory() as folder:
+            path=Path(folder)/'registry.json'
+            update_registry([a,b],path)
+            self.assertEqual(json.loads(path.read_text())['roberto fernandez']['learning_status'],'provisional')
+            update_registry([c],path)
+            entry=json.loads(path.read_text())['roberto fernandez']
+            self.assertEqual(entry['learning_status'],'corroborated')
+            self.assertEqual(entry['identity_status'],'unverified')
