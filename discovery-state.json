@@ -4375,7 +4375,7 @@
     "status": "checked"
   },
   "extra:friendsoffootballnz.com": {
-    "checked": 1797781021.7998765,
+    "checked": 1797995771.2574425,
     "status": "checked"
   },
   "extra:sportksa.net": {
@@ -4387,39 +4387,39 @@
     "status": "checked"
   },
   "extra:teamtalk.com": {
-    "checked": 1797781021.799891,
+    "checked": 1797995776.1485808,
     "status": "checked"
   },
   "extra:skysports.com": {
-    "checked": 1797781021.7998939,
+    "checked": 1797995778.2957006,
     "status": "checked"
   },
   "extra:scotsman.com": {
-    "checked": 1797781021.7998972,
+    "checked": 1797995778.2957091,
     "status": "checked"
   },
   "extra:worldsoccertalk.com": {
-    "checked": 1797781021.7998998,
+    "checked": 1797995778.2957153,
     "status": "checked"
   },
   "extra:soccernews.com": {
-    "checked": 1797781021.7999027,
+    "checked": 1797995778.52481,
     "status": "checked"
   },
   "extra:netflu.com.br": {
-    "checked": 1797781035.1325967,
+    "checked": 1797995805.487578,
     "status": "checked"
   },
   "extra:racingdealma.com.ar": {
-    "checked": 1797781035.1326103,
+    "checked": 1797995805.4875846,
     "status": "checked"
   },
   "extra:soydelrojo.com": {
-    "checked": 1797781035.1326141,
+    "checked": 1797995805.4875884,
     "status": "checked"
   },
   "extra:kick442.com": {
-    "checked": 1797781057.6282814,
+    "checked": 1797995805.4875917,
     "status": "checked"
   },
   "feed:https://les-transferts.com/feed": {
@@ -4445,7 +4445,7 @@
     "status": "validated"
   },
   "extra:wiwsport.com": {
-    "checked": 1797781057.628306,
+    "checked": 1797995805.4875965,
     "status": "checked"
   },
   "an.no": {
@@ -4944,39 +4944,39 @@
     "status": "unverified"
   },
   "extra:sportschau.de": {
-    "checked": 1797789414.095437,
+    "checked": 1797995805.4875994,
     "status": "checked"
   },
   "extra:sporten.com": {
-    "checked": 1797789416.4639795,
+    "checked": 1797995805.596837,
     "status": "checked"
   },
   "extra:sportsbibelen.no": {
-    "checked": 1797789424.8629236,
+    "checked": 1797995805.5968442,
     "status": "checked"
   },
   "extra:plbold.dk": {
-    "checked": 1797789424.862931,
+    "checked": 1797995805.5968485,
     "status": "checked"
   },
   "extra:psvinside.nl": {
-    "checked": 1797789424.8629344,
+    "checked": 1797995805.5968513,
     "status": "checked"
   },
   "extra:sportime.gr": {
-    "checked": 1797789424.8629365,
+    "checked": 1797995805.5968554,
     "status": "checked"
   },
   "extra:zambianfootball.co.zm": {
-    "checked": 1797789424.8629391,
+    "checked": 1797995805.5968587,
     "status": "checked"
   },
   "extra:readastonvilla.com": {
-    "checked": 1797789424.8629417,
+    "checked": 1797995805.5968616,
     "status": "checked"
   },
   "extra:goonertalk.com": {
-    "checked": 1797789424.862944,
+    "checked": 1797995805.5968642,
     "status": "checked"
   },
   "feed:https://talkchelsea.net/category/transfers/feed/": {
@@ -4989,19 +4989,19 @@
     "status": "validated"
   },
   "extra:talkchelsea.net": {
-    "checked": 1797789424.8629477,
+    "checked": 1797995816.2764578,
     "status": "checked"
   },
   "extra:ibroxnoise.com": {
-    "checked": 1797789424.862965,
+    "checked": 1797995816.2764654,
     "status": "checked"
   },
   "extra:tuttojuve.com": {
-    "checked": 1797789424.8629682,
+    "checked": 1797995816.276469,
     "status": "checked"
   },
   "extra:milannews.it": {
-    "checked": 1797789426.8450916,
+    "checked": 1797995816.2764723,
     "status": "checked"
   },
   "extra:lalaziosiamonoi.it": {
@@ -11021,6 +11021,24 @@
       "ghanasoccernet.com",
       "English",
       "https://www.ghanasoccernet.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://friendsoffootballnz.com/feed/": {
+    "checked": 1797995771.2553422,
+    "feed": [
+      "friendsoffootballnz.com",
+      "English",
+      "https://friendsoffootballnz.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://wiwsport.com/football/rss": {
+    "checked": 1797995777.9976525,
+    "feed": [
+      "wiwsport.com",
+      "French",
+      "https://wiwsport.com/football/rss"
     ],
     "status": "validated"
   }
