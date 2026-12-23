@@ -40,7 +40,7 @@ def main():
         if row.get('kind')!='transfer': continue
         url=row.get('url','')
         entry=cache.get(url)
-        if not entry or ((not entry.get('player') or 'headings' not in entry) and now-entry['checked']>86400):
+        if not entry or ((not entry.get('player') or 'headings' not in entry or 'snippet' not in entry) and now-entry['checked']>86400):
             if attempted>=12: continue
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
@@ -56,6 +56,7 @@ def main():
                 if robots[origin].can_fetch(AGENT,url):
                     time.sleep(1)
                     result=extract(fetch(url,1000000))
+                    entry['snippet']=result.get('snippet','')
                     if result.get('player'):
                         entry.update(player=result['player'],evidence=['structured_article'])
                         entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
@@ -70,6 +71,9 @@ def main():
     # Apply cached evidence to all copies, including those skipped by the request budget.
     for row in rows:
         entry=cache.get(row.get('url',''),{})
+        if entry.get('snippet'):
+            row['snippet']=entry['snippet']
+            row['snippet_type']='publisher_description'
         if entry.get('player'):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
