@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
+    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'article_extract.py', 'article_enrich.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
     - cron: '2-57/5 * * * *'
     - cron: '9,19,29,39,49,59 * * * *'
@@ -68,6 +68,10 @@ jobs:
         run: python3 translate.py
       - name: Enrich transfer intelligence
         run: python3 enrich.py
+      - name: Enrich article player metadata
+        timeout-minutes: 4
+        continue-on-error: true
+        run: python3 article_enrich.py
       - name: Update transfer history archive
         run: python3 history.py
       - name: Generate club snapshots
@@ -77,7 +81,8 @@ jobs:
           git config user.name "AF collection bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           test -f translation-cache.json || echo '{}' > translation-cache.json
-          git add -A -- data.json discovery-state.json translation-cache.json history
+          test -f article-cache.json || echo '{}' > article-cache.json
+          git add -A -- article-cache.json data.json discovery-state.json translation-cache.json history
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football reports"
             for attempt in 1 2 3; do
