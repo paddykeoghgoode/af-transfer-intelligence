@@ -45,3 +45,10 @@ class ArticleExtractionTests(unittest.TestCase):
         self.assertIsNone(result['identity'])
         ambiguous='<article><p>The club are working to sign John Smith and James Jones this winter.</p></article>'
         self.assertIsNone(extract(ambiguous,learned=learned+[{'display_name':'James Jones'}])['player'])
+
+    def test_learned_alias_collision(self):
+        learned=[{'display_name':'João Pedro Silva','aliases':['João Pedro'],'candidate_key':'a'}]
+        html='<article><p>The club are working to sign Joao Pedro this winter.</p></article>'
+        self.assertEqual(extract(html,learned=learned)['player'],'João Pedro Silva')
+        learned.append({'display_name':'João Pedro Santos','aliases':['João Pedro'],'candidate_key':'b'})
+        self.assertIsNone(extract(html,learned=learned)['player'])
