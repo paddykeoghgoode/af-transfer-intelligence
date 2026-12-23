@@ -71,7 +71,7 @@ def player_name(row):
         name=re.sub(r"^(?:USMNT|United|City|Chelsea|Arsenal|Liverpool)['’]s\s+",'',raw.strip(),flags=re.I)
         name=re.sub(r"['’]s$",'',name)
         key=norm(' '.join(name.split()))
-        if not 2<=len(key.split())<=5 or key==norm(row.get('club','')): continue
+        if not (2<=len(key.split())<=5 or (key in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'} and row.get('player_evidence')==['structured_article'])) or key==norm(row.get('club','')): continue
         if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|paul scholes|mauricio pochettino)\b',key): continue
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))

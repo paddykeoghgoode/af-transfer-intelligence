@@ -35,6 +35,7 @@ def main():
     # Alternate live and historical work so neither queue starves.
     from itertools import zip_longest
     rows=[r for pair in zip_longest(live,recent) for r in pair if r is not None]
+    rows.sort(key=lambda r: (bool(cache.get(r.get('url',''),{}).get('player')), bool(r.get('possible_players'))))
     robots={}; attempted=0; hosts=set()
     for row in rows:
         if row.get('kind')!='transfer': continue
