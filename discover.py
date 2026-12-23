@@ -28,7 +28,7 @@ class Links(HTMLParser):
         if tag=="link" and a.get("type") in ("application/rss+xml","application/atom+xml") and a.get("href"): self.urls.append(a["href"])
         if tag=="a" and a.get("href") and re.search(r"(?:rss|atom|/feed)(?:[/?._-]|$)",a["href"],re.I): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
-def probe(domain, existing=(), language=None, extra=False):
+def probe(domain, existing=(), language=None, extra=False, supplied=()):
     from collect import is_transfer,date,NOW,CLUB_SOURCES
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
@@ -46,7 +46,7 @@ def probe(domain, existing=(), language=None, extra=False):
                 nested.feed(read(page,domain).decode("utf-8","replace"))
                 links.urls.extend(urllib.parse.urljoin(page,u) for u in nested.urls)
             except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:16]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/",base+"/flux-rss",base+"/rss-feed",base+"/rss.php",base+"/rss/index.xml",base+"/atom.xml"])):
+        for url in list(dict.fromkeys(list(supplied)+[urllib.parse.urljoin(base,u) for u in links.urls[:16]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/",base+"/flux-rss",base+"/rss-feed",base+"/rss.php",base+"/rss/index.xml",base+"/atom.xml"])):
             if time.monotonic()>deadline: break
             if url.rstrip("/") in {u.rstrip("/") for u in existing}: continue
             if extra and not any(k in url.lower() for k in ("transfer","mercato","fichaj","wechsel","football","futbol","calcio")): continue
@@ -97,6 +97,14 @@ def main():
         for d,result in zip(batch,pool.map(lambda d:probe(d,language=failed_lang.get(d)),batch)):
             if result.get("feed") or not state.get(d,{}).get("feed"): state[d]=result
             else: state[d]["checked"]=result["checked"]
+    # Explicit publisher URLs supplied by the editor; same validation as discovery.
+    supplied=["https://feeds.bbci.co.uk/sport/football/rss.xml","https://www.theguardian.com/football/transfer-window/rss","https://talksport.com/football/transfers/feed/","https://www.caughtoffside.com/tags/transfer-news/feed/","https://www.football365.com/transfer-gossip/feed","https://www.teamtalk.com/feed","https://www.90min.com/posts.rss","https://www.skysports.com/rss/12040","https://www.eyefootball.com/rss","https://www.sportsmole.co.uk/football/transfer-talk/rss.xml","https://www.justarsenal.com/category/arsenal-transfer-rumours/feed","https://www.thisisanfield.com/liverpool-fc-transfer-rumours/feed/","https://thepeoplesperson.com/feed/","https://strettynews.com/feed/","https://cityxtra.co.uk/feed/","https://www.chelsea-news.co/feed/","https://www.spurs-web.com/feed/","https://www.themag.co.uk/feed/","https://www.football-espana.net/feed","https://football-italia.net/feed/","https://www.getfootballnewsfrance.com/feed/","https://www.getfootballnewsitaly.com/feed/","https://www.getfootballnewsgermany.com/feed/"]
+    pending=[u for u in supplied if time.time()-state.get("supplied:"+u,{}).get("checked",0)>7*86400]
+    def supplied_probe(u):
+        return probe(host(u),language="English",supplied=[u])
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        for u,result in zip(pending,pool.map(supplied_probe,pending)):
+            state["supplied:"+u]=result
     # Separate records allow additional topical feeds from already reachable publishers.
     byhost={}
     for f in previous.get("sources",[]):
