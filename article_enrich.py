@@ -5,6 +5,8 @@ from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
 from article_extract import extract
+from history import read_archive, write_archive, parse_date, article_key
+from datetime import datetime, timezone, timedelta
 
 AGENT='AFTransferIntelligence'
 CACHE=Path('article-cache.json')
@@ -25,8 +27,15 @@ def main():
     cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
     now=time.time()
     cache={k:v for k,v in cache.items() if now-v.get('checked',0)<14*86400}
+    historical, manifest=read_archive(Path('history'))
+    cutoff=datetime.now(timezone.utc)-timedelta(days=7)
+    recent=[r for r in historical if parse_date(r.get('date')) and parse_date(r['date'])>=cutoff]
+    live=data.get('items',[])
+    # Alternate live and historical work so neither queue starves.
+    from itertools import zip_longest
+    rows=[r for pair in zip_longest(live,recent) for r in pair if r is not None]
     robots={}; attempted=0; hosts=set()
-    for row in data.get('items',[]):
+    for row in rows:
         if row.get('kind')!='transfer': continue
         url=row.get('url','')
         entry=cache.get(url)
@@ -56,5 +65,15 @@ def main():
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
-    p.write_text(json.dumps(data,ensure_ascii=False,indent=2))
+    # Apply cached evidence to all copies, including those skipped by the request budget.
+    for row in rows:
+        entry=cache.get(row.get('url',''),{})
+        if entry.get('player'):
+            row['possible_players']=[entry['player']]
+            row['player_evidence']=entry['evidence']
+    if manifest and recent:
+        write_archive(Path('history'),historical,parse_date(manifest['updated']),manifest)
+    tmp=p.with_suffix('.tmp')
+    tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2))
+    tmp.replace(p)
 if __name__=='__main__': main()
