@@ -40,12 +40,12 @@ def main():
         if row.get('kind')!='transfer': continue
         url=row.get('url','')
         entry=cache.get(url)
-        if not entry or (not entry.get('player') and now-entry['checked']>86400):
+        if not entry or ((not entry.get('player') or 'headings' not in entry) and now-entry['checked']>86400):
             if attempted>=12: continue
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
             hosts.add(host); attempted+=1
-            entry={'checked':now}
+            entry=dict(entry or {},checked=now)
             try:
                 if not safe(url): continue
                 origin='https://'+host
