@@ -10,6 +10,25 @@ def slug(name):
     s=re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower()).strip('-')
     return {'tottenham':'tottenham-hotspur','west-ham':'west-ham-united','brighton-and-hove-albion':'brighton','wolverhampton-wanderers':'wolves','newcastle':'newcastle-united','paris-saint-germain':'psg','republic-of-ireland':'ireland','category-premier-league-crystal-palace':'crystal-palace'}.get(s,s)
 
+
+def classify(row):
+    """Classify explicit headline relationships relative to the associated club."""
+    title=norm(row.get('title',''))
+    club=norm(row.get('club',''))
+    aliases={'manchester united':['man utd','man united','manchester utd'],'manchester city':['man city'],'tottenham':['spurs','tottenham hotspur'],'newcastle united':['newcastle'],'west ham':['west ham united']}
+    names=[club]+aliases.get(club,[])
+    if not club: return 'unclassified','unclassified'
+    c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
+    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign)\b',title):
+        return 'unclassified','pundit_suggestion'
+    if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
+        return 'unclassified','contract'
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for)\b',title))
+    departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
+    if arrival and not departure: return 'arrival','reported_interest'
+    if departure and not arrival: return 'departure','reported_exit'
+    return 'unclassified','unclassified'
+
 def build(data):
     groups={}
     now=datetime.now(timezone.utc)
@@ -38,8 +57,10 @@ def build(data):
             candidates=r.get('possible_players') or []
             if len(candidates)==1 and isinstance(candidates[0],str):
                 out[-1].update(player=candidates[0],player_name=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
-            out[-1]['direction']='unclassified'
-            if re.search(r'\b(?:pundit|urges|should sign|calls for)\b',r['title'],re.I): out[-1]['report_type']='pundit_suggestion'
+            out[-1]['direction'],out[-1]['report_type']=classify(r)
+            if r.get('player_evidence'):
+                out[-1]['player_evidence']=r['player_evidence']
+                if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
             if len(out)>=100: break
         timelines={}
         for item in out:
