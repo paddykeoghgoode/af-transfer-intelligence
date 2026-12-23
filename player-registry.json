@@ -1,7 +1,70 @@
 {
+  "harry kane": {
+    "aliases": [
+      "Harry Kane",
+      "Luka Vušković",
+      "Vuskovic"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Galatasaray",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "harry kane",
+    "display_name": "Harry Kane",
+    "current_club": "Brighton",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T14:15:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:504": {
+        "aliases": [
+          "Vuskovic",
+          "Luka Vušković"
+        ],
+        "current_club": "Brighton",
+        "name": "Luka Vušković",
+        "observed_at": "2026-12-23T14:17:29.275286+00:00",
+        "player_id": "fpl:2026-27:504",
+        "source": "official_fpl"
+      },
+      "fpl:2026-27:440": {
+        "aliases": [
+          "Joshua Zirkzee",
+          "Zirkzee"
+        ],
+        "current_club": "Man Utd",
+        "name": "Joshua Zirkzee",
+        "observed_at": "2026-12-23T14:17:29.276490+00:00",
+        "player_id": "fpl:2026-27:440",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275286+00:00"
+  },
+  "andrew fasanya": {
+    "aliases": [
+      "Andrew Fasanya"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "andrew fasanya",
+    "display_name": "Andrew Fasanya",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T14:07:12+00:00"
+  },
   "eder militao": {
     "aliases": [
-      "Eder Militao"
+      "Eder Militao",
+      "Éder Militão"
     ],
     "clubs_linked": [
       "Manchester United",
@@ -9,12 +72,30 @@
     ],
     "identity_status": "unverified",
     "candidate_key": "eder militao",
-    "display_name": "Eder Militao",
+    "display_name": "Éder Militão",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T14:05:44+00:00"
+  },
+  "alex freeman": {
+    "aliases": [
+      "Alex Freeman"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "alex freeman",
+    "display_name": "Alex Freeman",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T14:05:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
   },
   "gigi becali": {
     "aliases": [
@@ -122,7 +203,8 @@
   },
   "conor gallagher": {
     "aliases": [
-      "Conor Gallagher"
+      "Conor Gallagher",
+      "Gallagher"
     ],
     "clubs_linked": [
       "Everton",
@@ -131,7 +213,7 @@
     "identity_status": "unverified",
     "candidate_key": "conor gallagher",
     "display_name": "Conor Gallagher",
-    "current_club": null,
+    "current_club": "Spurs",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -145,10 +227,12 @@
         ],
         "current_club": "Spurs",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407613+00:00"
+        "observed_at": "2026-12-23T14:17:29.276768+00:00"
       }
     },
-    "last_report": "2026-12-23T13:52:20+00:00"
+    "last_report": "2026-12-23T13:52:20+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276768+00:00"
   },
   "ponte preta": {
     "aliases": [
@@ -183,6 +267,39 @@
     "last_report": "2026-12-23T13:50:37+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "piero hincapie": {
+    "aliases": [
+      "Hincapie",
+      "Piero Hincapié"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "piero hincapie",
+    "display_name": "Piero Hincapié",
+    "current_club": "Arsenal",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:47:45+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:9": {
+        "aliases": [
+          "Piero Hincapié",
+          "Hincapie"
+        ],
+        "current_club": "Arsenal",
+        "name": "Piero Hincapié",
+        "observed_at": "2026-12-23T14:17:29.274777+00:00",
+        "player_id": "fpl:2026-27:9",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274777+00:00"
   },
   "julian alvarez": {
     "aliases": [
@@ -254,6 +371,7 @@
   },
   "harry amass": {
     "aliases": [
+      "Amass",
       "Harry Amass"
     ],
     "clubs_linked": [
@@ -266,24 +384,26 @@
     "identity_status": "unverified",
     "candidate_key": "harry amass",
     "display_name": "Harry Amass",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:33:36+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:424": {
-        "player_id": "fpl:2026-27:424",
-        "name": "Harry Amass",
         "aliases": [
-          "Amass",
-          "Harry Amass"
+          "Harry Amass",
+          "Amass"
         ],
         "current_club": "Man Utd",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407358+00:00"
+        "name": "Harry Amass",
+        "observed_at": "2026-12-23T14:17:29.276445+00:00",
+        "player_id": "fpl:2026-27:424",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276445+00:00"
   },
   "bruno fernandes": {
     "aliases": [
@@ -338,6 +458,7 @@
   },
   "phil foden": {
     "aliases": [
+      "Foden",
       "Phil Foden"
     ],
     "clubs_linked": [
@@ -345,29 +466,32 @@
       "Bayern Munich",
       "Chelsea",
       "Manchester City",
-      "Other clubs"
+      "Other clubs",
+      "Tottenham"
     ],
     "identity_status": "unverified",
     "candidate_key": "phil foden",
     "display_name": "Phil Foden",
-    "current_club": null,
+    "current_club": "Man City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:24:48+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:398": {
-        "player_id": "fpl:2026-27:398",
-        "name": "Phil Foden",
         "aliases": [
           "Foden",
           "Phil Foden"
         ],
         "current_club": "Man City",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407285+00:00"
+        "name": "Phil Foden",
+        "observed_at": "2026-12-23T14:17:29.276350+00:00",
+        "player_id": "fpl:2026-27:398",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276350+00:00"
   },
   "lo sparta praga": {
     "aliases": [
@@ -406,7 +530,9 @@
       "Folarin Balogun"
     ],
     "clubs_linked": [
+      "AC Milan",
       "Everton",
+      "Juventus",
       "Manchester United",
       "Monaco"
     ],
@@ -418,36 +544,6 @@
     "last_report": "2026-12-23T13:17:47+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "piero hincapie": {
-    "aliases": [
-      "Piero Hincapié"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "piero hincapie",
-    "display_name": "Piero Hincapié",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-23T13:16:29+00:00",
-    "authoritative_identities": {
-      "fpl:2026-27:9": {
-        "player_id": "fpl:2026-27:9",
-        "name": "Piero Hincapié",
-        "aliases": [
-          "Piero Hincapié",
-          "Hincapie"
-        ],
-        "current_club": "Arsenal",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.406070+00:00"
-      }
-    }
   },
   "christmas eve": {
     "aliases": [
@@ -483,7 +579,8 @@
   },
   "robinio vaz": {
     "aliases": [
-      "Robinio Vaz"
+      "Robinio Vaz",
+      "Vaz"
     ],
     "clubs_linked": [
       "Other clubs",
@@ -492,11 +589,26 @@
     "identity_status": "unverified",
     "candidate_key": "robinio vaz",
     "display_name": "Robinio Vaz",
-    "current_club": null,
+    "current_club": "Hull City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:09:33+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:637": {
+        "aliases": [
+          "Robinio Vaz",
+          "Vaz"
+        ],
+        "current_club": "Hull City",
+        "name": "Robinio Vaz",
+        "observed_at": "2026-12-23T14:17:29.275991+00:00",
+        "player_id": "fpl:2026-27:637",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275991+00:00"
   },
   "maxi araujo": {
     "aliases": [
@@ -567,8 +679,41 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "kevin schade": {
+    "aliases": [
+      "Kevin Schade",
+      "Schade"
+    ],
+    "clubs_linked": [
+      "Arsenal"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "kevin schade",
+    "display_name": "Kevin Schade",
+    "current_club": "Brentford",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:94": {
+        "player_id": "fpl:2026-27:94",
+        "name": "Kevin Schade",
+        "aliases": [
+          "Kevin Schade",
+          "Schade"
+        ],
+        "current_club": "Brentford",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.275134+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275134+00:00",
+    "last_report": "2026-12-23T13:02:00+00:00"
+  },
   "ronald araujo": {
     "aliases": [
+      "Araujo",
       "Ronald Araujo"
     ],
     "clubs_linked": [
@@ -578,24 +723,77 @@
     "identity_status": "unverified",
     "candidate_key": "ronald araujo",
     "display_name": "Ronald Araujo",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:00:54+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:579": {
-        "player_id": "fpl:2026-27:579",
-        "name": "Ronald Araujo",
         "aliases": [
           "Ronald Araujo",
           "Araujo"
         ],
         "current_club": "Liverpool",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407242+00:00"
+        "name": "Ronald Araujo",
+        "observed_at": "2026-12-23T14:17:29.276299+00:00",
+        "player_id": "fpl:2026-27:579",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276299+00:00"
+  },
+  "christos mandas": {
+    "aliases": [
+      "Christos Mandas"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Real Madrid",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "christos mandas",
+    "display_name": "Christos Mandas",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:00:51+00:00"
+  },
+  "dean henderson": {
+    "aliases": [
+      "Dean Henderson",
+      "Henderson"
+    ],
+    "clubs_linked": [
+      "Crystal Palace",
+      "Nottingham Forest"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "dean henderson",
+    "display_name": "Dean Henderson",
+    "current_club": "Crystal Palace",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:198": {
+        "player_id": "fpl:2026-27:198",
+        "name": "Dean Henderson",
+        "aliases": [
+          "Dean Henderson",
+          "Henderson"
+        ],
+        "current_club": "Crystal Palace",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.275566+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275566+00:00",
+    "last_report": "2026-12-23T13:00:50+00:00"
   },
   "effetto allegri": {
     "aliases": [
@@ -650,6 +848,7 @@
   },
   "michael keane": {
     "aliases": [
+      "Keane",
       "Michael Keane"
     ],
     "clubs_linked": [
@@ -659,11 +858,26 @@
     "identity_status": "unverified",
     "candidate_key": "michael keane",
     "display_name": "Michael Keane",
-    "current_club": null,
+    "current_club": "Everton",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:231": {
+        "aliases": [
+          "Keane",
+          "Michael Keane"
+        ],
+        "current_club": "Everton",
+        "name": "Michael Keane",
+        "observed_at": "2026-12-23T14:17:29.275708+00:00",
+        "player_id": "fpl:2026-27:231",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275708+00:00"
   },
   "hugh keevins": {
     "aliases": [
@@ -683,6 +897,8 @@
   },
   "rory jennings": {
     "aliases": [
+      "Ampadu",
+      "Ethan Ampadu",
       "Rory Jennings"
     ],
     "clubs_linked": [
@@ -691,29 +907,128 @@
     "identity_status": "unverified",
     "candidate_key": "rory jennings",
     "display_name": "Rory Jennings",
-    "current_club": null,
+    "current_club": "Leeds",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
+    "last_report": "2026-12-23T13:00:00+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:338": {
+        "aliases": [
+          "Ampadu",
+          "Ethan Ampadu"
+        ],
+        "current_club": "Leeds",
+        "name": "Ethan Ampadu",
+        "observed_at": "2026-12-23T14:17:29.276154+00:00",
+        "player_id": "fpl:2026-27:338",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276154+00:00"
+  },
+  "ethan ampadu": {
+    "aliases": [
+      "Ampadu",
+      "Ethan Ampadu"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ethan ampadu",
+    "display_name": "Ethan Ampadu",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:338": {
+        "player_id": "fpl:2026-27:338",
+        "name": "Ethan Ampadu",
+        "aliases": [
+          "Ampadu",
+          "Ethan Ampadu"
+        ],
+        "current_club": "Leeds",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.276154+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276154+00:00",
     "last_report": "2026-12-23T13:00:00+00:00"
   },
   "joshua zirkzee": {
     "aliases": [
-      "Joshua Zirkzee"
+      "Joshua Zirkzee",
+      "Zirkzee"
     ],
     "clubs_linked": [
       "Bayern Munich",
       "Everton",
-      "Manchester United"
+      "Juventus",
+      "Manchester United",
+      "Napoli",
+      "Other clubs"
     ],
     "identity_status": "unverified",
     "candidate_key": "joshua zirkzee",
     "display_name": "Joshua Zirkzee",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:54:46+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:440": {
+        "aliases": [
+          "Joshua Zirkzee",
+          "Zirkzee"
+        ],
+        "current_club": "Man Utd",
+        "name": "Joshua Zirkzee",
+        "observed_at": "2026-12-23T14:17:29.276490+00:00",
+        "player_id": "fpl:2026-27:440",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276490+00:00"
+  },
+  "bukayo saka": {
+    "aliases": [
+      "Bukayo Saka",
+      "Saka"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Crystal Palace"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bukayo saka",
+    "display_name": "Bukayo Saka",
+    "current_club": "Arsenal",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:12": {
+        "player_id": "fpl:2026-27:12",
+        "name": "Bukayo Saka",
+        "aliases": [
+          "Bukayo Saka",
+          "Saka"
+        ],
+        "current_club": "Arsenal",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.274789+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274789+00:00",
+    "last_report": "2026-12-23T12:51:22+00:00"
   },
   "holder provstgaard": {
     "aliases": [
@@ -766,7 +1081,8 @@
   "lisandro martinez": {
     "aliases": [
       "Lisandro Martinez",
-      "Lisandro Martínez"
+      "Lisandro Martínez",
+      "Martinez"
     ],
     "clubs_linked": [
       "Chelsea",
@@ -776,24 +1092,26 @@
     "identity_status": "unverified",
     "candidate_key": "lisandro martinez",
     "display_name": "Lisandro Martínez",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:45:52+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:419": {
-        "player_id": "fpl:2026-27:419",
-        "name": "Lisandro Martínez",
         "aliases": [
           "Lisandro Martínez",
           "Martinez"
         ],
         "current_club": "Man Utd",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407348+00:00"
+        "name": "Lisandro Martínez",
+        "observed_at": "2026-12-23T14:17:29.276432+00:00",
+        "player_id": "fpl:2026-27:419",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276432+00:00"
   },
   "ibrahim maza": {
     "aliases": [
@@ -869,37 +1187,43 @@
   },
   "johan manzambi": {
     "aliases": [
-      "Johan Manzambi"
+      "Johan Manzambi",
+      "Manzambi"
     ],
     "clubs_linked": [
+      "Aston Villa",
       "Barcelona",
+      "Bayern Munich",
       "Paris Saint-Germain"
     ],
     "identity_status": "unverified",
     "candidate_key": "johan manzambi",
     "display_name": "Johan Manzambi",
-    "current_club": null,
+    "current_club": "Aston Villa",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:40:00+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:53": {
-        "player_id": "fpl:2026-27:53",
-        "name": "Johan Manzambi",
         "aliases": [
           "Manzambi",
           "Johan Manzambi"
         ],
         "current_club": "Aston Villa",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.406190+00:00"
+        "name": "Johan Manzambi",
+        "observed_at": "2026-12-23T14:17:29.274936+00:00",
+        "player_id": "fpl:2026-27:53",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274936+00:00"
   },
   "kosta nedeljkovic": {
     "aliases": [
-      "Kosta Nedeljkovic"
+      "Kosta Nedeljkovic",
+      "Nedeljkovic"
     ],
     "clubs_linked": [
       "Rangers"
@@ -907,7 +1231,7 @@
     "identity_status": "unverified",
     "candidate_key": "kosta nedeljkovic",
     "display_name": "Kosta Nedeljkovic",
-    "current_club": null,
+    "current_club": "Aston Villa",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -921,10 +1245,12 @@
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.406152+00:00"
+        "observed_at": "2026-12-23T14:17:29.274896+00:00"
       }
     },
-    "last_report": "2026-12-23T12:31:23+00:00"
+    "last_report": "2026-12-23T12:31:23+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274896+00:00"
   },
   "lamine camara": {
     "aliases": [
@@ -972,6 +1298,7 @@
   },
   "noussair mazraoui": {
     "aliases": [
+      "Mazraoui",
       "Noussair Mazraoui"
     ],
     "clubs_linked": [
@@ -980,7 +1307,7 @@
     "identity_status": "unverified",
     "candidate_key": "noussair mazraoui",
     "display_name": "Noussair Mazraoui",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -994,10 +1321,12 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407354+00:00"
+        "observed_at": "2026-12-23T14:17:29.276440+00:00"
       }
     },
-    "last_report": "2026-12-23T12:30:00+00:00"
+    "last_report": "2026-12-23T12:30:00+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276440+00:00"
   },
   "gregory lorenzi": {
     "aliases": [
@@ -1084,7 +1413,8 @@
   },
   "braiden graham": {
     "aliases": [
-      "Braiden Graham"
+      "Braiden Graham",
+      "Graham"
     ],
     "clubs_linked": [
       "Everton"
@@ -1092,14 +1422,30 @@
     "identity_status": "unverified",
     "candidate_key": "braiden graham",
     "display_name": "Braiden Graham",
-    "current_club": null,
+    "current_club": "Everton",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
-    "last_report": "2026-12-23T12:20:00+00:00"
+    "last_report": "2026-12-23T12:20:00+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:654": {
+        "aliases": [
+          "Braiden Graham",
+          "Graham"
+        ],
+        "current_club": "Everton",
+        "name": "Braiden Graham",
+        "observed_at": "2026-12-23T14:17:29.275758+00:00",
+        "player_id": "fpl:2026-27:654",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275758+00:00"
   },
   "alex murphy": {
     "aliases": [
+      "A.Murphy",
       "Alex Murphy"
     ],
     "clubs_linked": [
@@ -1108,7 +1454,7 @@
     "identity_status": "unverified",
     "candidate_key": "alex murphy",
     "display_name": "Alex Murphy",
-    "current_club": null,
+    "current_club": "Newcastle",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -1122,10 +1468,12 @@
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407425+00:00"
+        "observed_at": "2026-12-23T14:17:29.276527+00:00"
       }
     },
-    "last_report": "2026-12-23T12:19:44+00:00"
+    "last_report": "2026-12-23T12:19:44+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276527+00:00"
   },
   "douglas luiz": {
     "aliases": [
@@ -1145,6 +1493,7 @@
   },
   "lewis hall": {
     "aliases": [
+      "Hall",
       "Lewis Hall"
     ],
     "clubs_linked": [
@@ -1153,24 +1502,26 @@
     "identity_status": "unverified",
     "candidate_key": "lewis hall",
     "display_name": "Lewis Hall",
-    "current_club": null,
+    "current_club": "Newcastle",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:16:14+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:449": {
-        "player_id": "fpl:2026-27:449",
-        "name": "Lewis Hall",
         "aliases": [
           "Hall",
           "Lewis Hall"
         ],
         "current_club": "Newcastle",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407421+00:00"
+        "name": "Lewis Hall",
+        "observed_at": "2026-12-23T14:17:29.276520+00:00",
+        "player_id": "fpl:2026-27:449",
+        "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276520+00:00"
   },
   "addio de bruyne": {
     "aliases": [
@@ -1262,17 +1613,19 @@
   },
   "alex scott": {
     "aliases": [
-      "Alex Scott"
+      "Alex Scott",
+      "Scott"
     ],
     "clubs_linked": [
       "Arsenal",
       "Chelsea",
+      "Liverpool",
       "Manchester United"
     ],
     "identity_status": "unverified",
     "candidate_key": "alex scott",
     "display_name": "Alex Scott",
-    "current_club": null,
+    "current_club": "Bournemouth",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:11:57+00:00",
     "article_sources": {},
@@ -1284,7 +1637,22 @@
         "url": "https://www.eyefootball.com/news/64453/Arsenal-determined-Alex-Scott.html",
         "evidence": "publisher_description"
       }
-    }
+    },
+    "authoritative_identities": {
+      "fpl:2026-27:69": {
+        "aliases": [
+          "Scott",
+          "Alex Scott"
+        ],
+        "current_club": "Bournemouth",
+        "name": "Alex Scott",
+        "observed_at": "2026-12-23T14:17:29.275039+00:00",
+        "player_id": "fpl:2026-27:69",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275039+00:00"
   },
   "vfl osnabruck": {
     "aliases": [
@@ -1361,16 +1729,18 @@
   },
   "rio ngumoha": {
     "aliases": [
+      "Ngumoha",
       "Rio Ngumoha"
     ],
     "clubs_linked": [
+      "Arsenal",
       "Bayern Munich",
       "Liverpool"
     ],
     "identity_status": "unverified",
     "candidate_key": "rio ngumoha",
     "display_name": "Rio Ngumoha",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:00:00+00:00",
     "article_sources": {},
@@ -1378,16 +1748,18 @@
     "authoritative_identities": {
       "fpl:2026-27:369": {
         "aliases": [
-          "Ngumoha",
-          "Rio Ngumoha"
+          "Rio Ngumoha",
+          "Ngumoha"
         ],
         "current_club": "Liverpool",
         "name": "Rio Ngumoha",
-        "observed_at": "2026-12-23T14:08:00.407188+00:00",
+        "observed_at": "2026-12-23T14:17:29.276257+00:00",
         "player_id": "fpl:2026-27:369",
         "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276257+00:00"
   },
   "promising swindon": {
     "aliases": [
@@ -1470,6 +1842,39 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "patrick dorgu": {
+    "aliases": [
+      "Dorgu",
+      "Patrick Dorgu"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "patrick dorgu",
+    "display_name": "Patrick Dorgu",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T11:45:34+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:415": {
+        "aliases": [
+          "Patrick Dorgu",
+          "Dorgu"
+        ],
+        "current_club": "Man Utd",
+        "name": "Patrick Dorgu",
+        "observed_at": "2026-12-23T14:17:29.276419+00:00",
+        "player_id": "fpl:2026-27:415",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276419+00:00"
+  },
   "yunus emre sel": {
     "aliases": [
       "Yunus Emre Sel"
@@ -1485,6 +1890,44 @@
     "last_report": "2026-12-23T11:43:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "richarlison": {
+    "aliases": [
+      "Chiesa",
+      "Federico Chiesa",
+      "Richarlison"
+    ],
+    "clubs_linked": [
+      "Everton",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham",
+      "Trabzonspor"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "richarlison",
+    "display_name": "Richarlison",
+    "current_club": "Liverpool",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T11:43:00+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:370": {
+        "aliases": [
+          "Federico Chiesa",
+          "Chiesa"
+        ],
+        "current_club": "Liverpool",
+        "name": "Federico Chiesa",
+        "observed_at": "2026-12-23T14:17:29.276259+00:00",
+        "player_id": "fpl:2026-27:370",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276259+00:00"
   },
   "szymon zurkowski": {
     "aliases": [
@@ -1536,7 +1979,8 @@
   },
   "nico o'reilly": {
     "aliases": [
-      "Nico O'Reilly"
+      "Nico O'Reilly",
+      "O'Reilly"
     ],
     "clubs_linked": [
       "Manchester City"
@@ -1544,7 +1988,7 @@
     "identity_status": "unverified",
     "candidate_key": "nico o'reilly",
     "display_name": "Nico O'Reilly",
-    "current_club": null,
+    "current_club": "Man City",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -1558,10 +2002,12 @@
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407257+00:00"
+        "observed_at": "2026-12-23T14:17:29.276319+00:00"
       }
     },
-    "last_report": "2026-12-23T11:38:15+00:00"
+    "last_report": "2026-12-23T11:38:15+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276319+00:00"
   },
   "kenan yıldız": {
     "aliases": [
@@ -1576,6 +2022,23 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T11:37:51+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "thom van bergen": {
+    "aliases": [
+      "Thom van Bergen"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "thom van bergen",
+    "display_name": "Thom van Bergen",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T11:30:52+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -1677,6 +2140,38 @@
     "learning_status": "provisional",
     "last_report": "2026-12-23T11:20:04+00:00"
   },
+  "arnaud kalimuendo": {
+    "aliases": [
+      "Arnaud Kalimuendo",
+      "Kalimuendo"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "arnaud kalimuendo",
+    "display_name": "Arnaud Kalimuendo",
+    "current_club": "Nott'm Forest",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:493": {
+        "player_id": "fpl:2026-27:493",
+        "name": "Arnaud Kalimuendo",
+        "aliases": [
+          "Kalimuendo",
+          "Arnaud Kalimuendo"
+        ],
+        "current_club": "Nott'm Forest",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.276678+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276678+00:00",
+    "last_report": "2026-12-23T11:20:00+00:00"
+  },
   "rafał wolski": {
     "aliases": [
       "Rafał Wolski"
@@ -1692,6 +2187,22 @@
     "last_report": "2026-12-23T11:19:33+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "robbie ure": {
+    "aliases": [
+      "Robbie Ure"
+    ],
+    "clubs_linked": [
+      "Rangers"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "robbie ure",
+    "display_name": "Robbie Ure",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T11:18:00+00:00"
   },
   "leo gugiel": {
     "aliases": [
@@ -1743,21 +2254,76 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "jarrad branthwaite": {
+  "alejandro balde": {
     "aliases": [
-      "Jarrad Branthwaite"
+      "Alejandro Balde"
+    ],
+    "clubs_linked": [
+      "Barcelona",
+      "Liverpool",
+      "Manchester United",
+      "Napoli",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "alejandro balde",
+    "display_name": "Alejandro Balde",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T11:12:04+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "darwin nunez": {
+    "aliases": [
+      "Darwin Nunez",
+      "Darwin Núñez"
     ],
     "clubs_linked": [
       "Manchester United"
     ],
     "identity_status": "unverified",
+    "candidate_key": "darwin nunez",
+    "display_name": "Darwin Núñez",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T11:10:12+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "jarrad branthwaite": {
+    "aliases": [
+      "Branthwaite",
+      "Jarrad Branthwaite"
+    ],
+    "clubs_linked": [
+      "Everton",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
     "candidate_key": "jarrad branthwaite",
     "display_name": "Jarrad Branthwaite",
-    "current_club": null,
+    "current_club": "Everton",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T11:06:55+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:230": {
+        "aliases": [
+          "Branthwaite",
+          "Jarrad Branthwaite"
+        ],
+        "current_club": "Everton",
+        "name": "Jarrad Branthwaite",
+        "observed_at": "2026-12-23T14:17:29.275706+00:00",
+        "player_id": "fpl:2026-27:230",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275706+00:00"
   },
   "daniele ghilardi": {
     "aliases": [
@@ -1980,6 +2546,40 @@
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
+    "last_report": "2026-12-23T11:00:00+00:00"
+  },
+  "thierno barry": {
+    "aliases": [
+      "Barry",
+      "Thierno Barry"
+    ],
+    "clubs_linked": [
+      "Everton",
+      "Nottingham Forest",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "thierno barry",
+    "display_name": "Thierno Barry",
+    "current_club": "Everton",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:249": {
+        "aliases": [
+          "Thierno Barry",
+          "Barry"
+        ],
+        "current_club": "Everton",
+        "name": "Thierno Barry",
+        "observed_at": "2026-12-23T14:17:29.275752+00:00",
+        "player_id": "fpl:2026-27:249",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275752+00:00",
     "last_report": "2026-12-23T11:00:00+00:00"
   },
   "tobias moi": {
@@ -2423,7 +3023,9 @@
   },
   "shaun maloney": {
     "aliases": [
-      "Shaun Maloney"
+      "Sepp van den Berg",
+      "Shaun Maloney",
+      "Van den Berg"
     ],
     "clubs_linked": [
       "Celtic"
@@ -2431,11 +3033,58 @@
     "identity_status": "unverified",
     "candidate_key": "shaun maloney",
     "display_name": "Shaun Maloney",
-    "current_club": null,
+    "current_club": "Brentford",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T09:55:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:85": {
+        "aliases": [
+          "Van den Berg",
+          "Sepp van den Berg"
+        ],
+        "current_club": "Brentford",
+        "name": "Sepp van den Berg",
+        "observed_at": "2026-12-23T14:17:29.275108+00:00",
+        "player_id": "fpl:2026-27:85",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275108+00:00"
+  },
+  "sepp van den berg": {
+    "aliases": [
+      "Sepp van den Berg",
+      "Van den Berg"
+    ],
+    "clubs_linked": [
+      "Celtic"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "sepp van den berg",
+    "display_name": "Sepp van den Berg",
+    "current_club": "Brentford",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:85": {
+        "player_id": "fpl:2026-27:85",
+        "name": "Sepp van den Berg",
+        "aliases": [
+          "Van den Berg",
+          "Sepp van den Berg"
+        ],
+        "current_club": "Brentford",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.275108+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275108+00:00",
+    "last_report": "2026-12-23T09:55:00+00:00"
   },
   "super eagles": {
     "aliases": [
@@ -2519,6 +3168,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "sam szmodics": {
+    "aliases": [
+      "Sam Szmodics",
+      "Szmodics"
+    ],
+    "clubs_linked": [
+      "Ipswich Town"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "sam szmodics",
+    "display_name": "Sam Szmodics",
+    "current_club": "Ipswich Town",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:319": {
+        "player_id": "fpl:2026-27:319",
+        "name": "Sam Szmodics",
+        "aliases": [
+          "Szmodics",
+          "Sam Szmodics"
+        ],
+        "current_club": "Ipswich Town",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.276062+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276062+00:00",
+    "last_report": "2026-12-23T09:30:00+00:00"
+  },
   "hansi flick": {
     "aliases": [
       "Hansi Flick"
@@ -2588,7 +3269,8 @@
   },
   "giovanni leoni": {
     "aliases": [
-      "Giovanni Leoni"
+      "Giovanni Leoni",
+      "Leoni"
     ],
     "clubs_linked": [
       "Liverpool"
@@ -2596,11 +3278,26 @@
     "identity_status": "unverified",
     "candidate_key": "giovanni leoni",
     "display_name": "Giovanni Leoni",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T09:00:46+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:363": {
+        "aliases": [
+          "Giovanni Leoni",
+          "Leoni"
+        ],
+        "current_club": "Liverpool",
+        "name": "Giovanni Leoni",
+        "observed_at": "2026-12-23T14:17:29.276243+00:00",
+        "player_id": "fpl:2026-27:363",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276243+00:00"
   },
   "jamie gittens": {
     "aliases": [
@@ -2656,7 +3353,8 @@
   },
   "harrison reed": {
     "aliases": [
-      "Harrison Reed"
+      "Harrison Reed",
+      "Reed"
     ],
     "clubs_linked": [
       "Fulham",
@@ -2665,24 +3363,61 @@
     "identity_status": "unverified",
     "candidate_key": "harrison reed",
     "display_name": "Harrison Reed",
-    "current_club": null,
+    "current_club": "Fulham",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:270": {
-        "player_id": "fpl:2026-27:270",
-        "name": "Harrison Reed",
         "aliases": [
-          "Harrison Reed",
-          "Reed"
+          "Reed",
+          "Harrison Reed"
         ],
         "current_club": "Fulham",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.406854+00:00"
+        "name": "Harrison Reed",
+        "observed_at": "2026-12-23T14:17:29.275816+00:00",
+        "player_id": "fpl:2026-27:270",
+        "source": "official_fpl"
       }
     },
-    "last_report": "2026-12-23T09:00:00+00:00"
+    "last_report": "2026-12-23T09:00:00+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275816+00:00"
+  },
+  "victor froholdt": {
+    "aliases": [
+      "Barco",
+      "Valentín Barco",
+      "Victor Froholdt"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Liverpool",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "victor froholdt",
+    "display_name": "Victor Froholdt",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T08:51:24+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:568": {
+        "aliases": [
+          "Valentín Barco",
+          "Barco"
+        ],
+        "current_club": "Chelsea",
+        "name": "Valentín Barco",
+        "observed_at": "2026-12-23T14:17:29.275427+00:00",
+        "player_id": "fpl:2026-27:568",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275427+00:00"
   },
   "scatta tiago gabriel": {
     "aliases": [
@@ -2753,6 +3488,7 @@
   },
   "federico chiesa": {
     "aliases": [
+      "Chiesa",
       "Federico Chiesa"
     ],
     "clubs_linked": [
@@ -2764,22 +3500,22 @@
     "identity_status": "unverified",
     "candidate_key": "federico chiesa",
     "display_name": "Federico Chiesa",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T08:33:12+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {
       "fpl:2026-27:370": {
-        "player_id": "fpl:2026-27:370",
-        "name": "Federico Chiesa",
         "aliases": [
-          "Chiesa",
-          "Federico Chiesa"
+          "Federico Chiesa",
+          "Chiesa"
         ],
         "current_club": "Liverpool",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.407190+00:00"
+        "name": "Federico Chiesa",
+        "observed_at": "2026-12-23T14:17:29.276259+00:00",
+        "player_id": "fpl:2026-27:370",
+        "source": "official_fpl"
       }
     },
     "membership_claims": {
@@ -2789,7 +3525,9 @@
         "url": "https://thefootballfaithful.com/besiktas-interested-in-out-of-favour-liverpool-forward-chiesa/",
         "evidence": "publisher_description"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276259+00:00"
   },
   "cosi amorim": {
     "aliases": [
@@ -2825,7 +3563,8 @@
   },
   "jack rudoni": {
     "aliases": [
-      "Jack Rudoni"
+      "Jack Rudoni",
+      "Rudoni"
     ],
     "clubs_linked": [
       "Coventry City"
@@ -2833,11 +3572,26 @@
     "identity_status": "unverified",
     "candidate_key": "jack rudoni",
     "display_name": "Jack Rudoni",
-    "current_club": null,
+    "current_club": "Coventry City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T08:22:42+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:183": {
+        "aliases": [
+          "Rudoni",
+          "Jack Rudoni"
+        ],
+        "current_club": "Coventry City",
+        "name": "Jack Rudoni",
+        "observed_at": "2026-12-23T14:17:29.275493+00:00",
+        "player_id": "fpl:2026-27:183",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275493+00:00"
   },
   "ruben vargas": {
     "aliases": [
@@ -2859,6 +3613,7 @@
   },
   "amad diallo": {
     "aliases": [
+      "Amad",
       "Amad Diallo"
     ],
     "clubs_linked": [
@@ -2871,11 +3626,26 @@
     "identity_status": "unverified",
     "candidate_key": "amad diallo",
     "display_name": "Amad Diallo",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T08:20:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:431": {
+        "aliases": [
+          "Amad Diallo",
+          "Amad"
+        ],
+        "current_club": "Man Utd",
+        "name": "Amad Diallo",
+        "observed_at": "2026-12-23T14:17:29.276463+00:00",
+        "player_id": "fpl:2026-27:431",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276463+00:00"
   },
   "da udogie": {
     "aliases": [
@@ -2960,7 +3730,8 @@
   },
   "alexander isak": {
     "aliases": [
-      "Alexander Isak"
+      "Alexander Isak",
+      "Isak"
     ],
     "clubs_linked": [
       "Newcastle United"
@@ -2968,11 +3739,26 @@
     "identity_status": "unverified",
     "candidate_key": "alexander isak",
     "display_name": "Alexander Isak",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T08:10:12+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:379": {
+        "aliases": [
+          "Isak",
+          "Alexander Isak"
+        ],
+        "current_club": "Liverpool",
+        "name": "Alexander Isak",
+        "observed_at": "2026-12-23T14:17:29.276287+00:00",
+        "player_id": "fpl:2026-27:379",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276287+00:00"
   },
   "tesoretto nkunku": {
     "aliases": [
@@ -3040,6 +3826,43 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "ollie watkins": {
+    "aliases": [
+      "Ollie Watkins",
+      "Watkins"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Everton",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ollie watkins",
+    "display_name": "Ollie Watkins",
+    "current_club": "Aston Villa",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T08:02:08+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:55": {
+        "aliases": [
+          "Ollie Watkins",
+          "Watkins"
+        ],
+        "current_club": "Aston Villa",
+        "name": "Ollie Watkins",
+        "observed_at": "2026-12-23T14:17:29.274943+00:00",
+        "player_id": "fpl:2026-27:55",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274943+00:00"
+  },
   "dan james": {
     "aliases": [
       "Dan James"
@@ -3105,9 +3928,43 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "tammy abraham": {
+    "aliases": [
+      "Abraham",
+      "Tammy Abraham"
+    ],
+    "clubs_linked": [
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tammy abraham",
+    "display_name": "Tammy Abraham",
+    "current_club": "Aston Villa",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T08:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:56": {
+        "aliases": [
+          "Abraham",
+          "Tammy Abraham"
+        ],
+        "current_club": "Aston Villa",
+        "name": "Tammy Abraham",
+        "observed_at": "2026-12-23T14:17:29.274947+00:00",
+        "player_id": "fpl:2026-27:56",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274947+00:00"
+  },
   "ian wright": {
     "aliases": [
-      "Ian Wright"
+      "Ian Wright",
+      "Lewis-Skelly",
+      "Myles Lewis-Skelly"
     ],
     "clubs_linked": [
       "Arsenal",
@@ -3116,7 +3973,7 @@
     "identity_status": "unverified",
     "candidate_key": "ian wright",
     "display_name": "Ian Wright",
-    "current_club": null,
+    "current_club": "Arsenal",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T07:51:39+00:00",
     "article_sources": {},
@@ -3129,11 +3986,13 @@
         ],
         "current_club": "Arsenal",
         "name": "Myles Lewis-Skelly",
-        "observed_at": "2026-12-23T14:08:00.406051+00:00",
+        "observed_at": "2026-12-23T14:17:29.274755+00:00",
         "player_id": "fpl:2026-27:7",
         "source": "official_fpl"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274755+00:00"
   },
   "thomas kessler": {
     "aliases": [
@@ -3148,24 +4007,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T07:51:15+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "harry kane": {
-    "aliases": [
-      "Harry Kane"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Galatasaray",
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "harry kane",
-    "display_name": "Harry Kane",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T07:45:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -3289,24 +4130,41 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "ollie watkins": {
+  "igor thiago": {
     "aliases": [
-      "Ollie Watkins"
+      "Igor Thiago",
+      "Ollie Watkins",
+      "Watkins"
     ],
     "clubs_linked": [
-      "Arsenal",
+      "Club Brugge",
       "Manchester United",
       "Other clubs",
       "Tottenham"
     ],
     "identity_status": "unverified",
-    "candidate_key": "ollie watkins",
-    "display_name": "Ollie Watkins",
-    "current_club": null,
+    "candidate_key": "igor thiago",
+    "display_name": "Igor Thiago",
+    "current_club": "Aston Villa",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T07:15:13+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:55": {
+        "aliases": [
+          "Watkins",
+          "Ollie Watkins"
+        ],
+        "current_club": "Aston Villa",
+        "name": "Ollie Watkins",
+        "observed_at": "2026-12-23T14:08:00.406195+00:00",
+        "player_id": "fpl:2026-27:55",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:08:00.406195+00:00"
   },
   "west brom": {
     "aliases": [
@@ -3428,7 +4286,8 @@
   },
   "nick woltemade": {
     "aliases": [
-      "Nick Woltemade"
+      "Nick Woltemade",
+      "Woltemade"
     ],
     "clubs_linked": [
       "Juventus",
@@ -3437,11 +4296,26 @@
     "identity_status": "unverified",
     "candidate_key": "nick woltemade",
     "display_name": "Nick Woltemade",
-    "current_club": null,
+    "current_club": "Newcastle",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T07:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:463": {
+        "aliases": [
+          "Nick Woltemade",
+          "Woltemade"
+        ],
+        "current_club": "Newcastle",
+        "name": "Nick Woltemade",
+        "observed_at": "2026-12-23T14:17:29.276553+00:00",
+        "player_id": "fpl:2026-27:463",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276553+00:00"
   },
   "ten voorde": {
     "aliases": [
@@ -3459,24 +4333,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "alejandro balde": {
+  "kai havertz": {
     "aliases": [
-      "Alejandro Balde"
+      "Havertz",
+      "Kai Havertz"
     ],
     "clubs_linked": [
-      "Barcelona",
-      "Liverpool",
-      "Manchester United",
-      "Napoli"
+      "Arsenal",
+      "Bayern Munich"
     ],
     "identity_status": "unverified",
-    "candidate_key": "alejandro balde",
-    "display_name": "Alejandro Balde",
-    "current_club": null,
+    "candidate_key": "kai havertz",
+    "display_name": "Kai Havertz",
+    "current_club": "Arsenal",
     "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T06:59:21+00:00",
+    "last_report": "2026-12-23T07:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:26": {
+        "aliases": [
+          "Havertz",
+          "Kai Havertz"
+        ],
+        "current_club": "Arsenal",
+        "name": "Kai Havertz",
+        "observed_at": "2026-12-23T14:17:29.274844+00:00",
+        "player_id": "fpl:2026-27:26",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274844+00:00"
   },
   "nathan ngoy": {
     "aliases": [
@@ -3526,24 +4414,9 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "darwin nunez": {
-    "aliases": [
-      "Darwin Nunez"
-    ],
-    "clubs_linked": [
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "darwin nunez",
-    "display_name": "Darwin Nunez",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T06:45:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "mateo kovacic": {
     "aliases": [
+      "Kovačić",
       "Mateo Kovacic",
       "Mateo Kovačić"
     ],
@@ -3554,7 +4427,7 @@
     "identity_status": "unverified",
     "candidate_key": "mateo kovacic",
     "display_name": "Mateo Kovacic",
-    "current_club": null,
+    "current_club": "Man City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T06:36:28+00:00",
     "article_sources": {},
@@ -3566,7 +4439,22 @@
         "url": "https://www.soccernews.com/napoli-mateo-kovacic-manchester-city-ac-milan-january-transfer/410528/",
         "evidence": "publisher_description"
       }
-    }
+    },
+    "authoritative_identities": {
+      "fpl:2026-27:406": {
+        "aliases": [
+          "Kovačić",
+          "Mateo Kovačić"
+        ],
+        "current_club": "Man City",
+        "name": "Mateo Kovačić",
+        "observed_at": "2026-12-23T14:17:29.276365+00:00",
+        "player_id": "fpl:2026-27:406",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276365+00:00"
   },
   "kyoto sanga": {
     "aliases": [
@@ -3616,6 +4504,63 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "vangelis pavlidis": {
+    "aliases": [
+      "Vangelis Pavlidis"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Benfica",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "vangelis pavlidis",
+    "display_name": "Vangelis Pavlidis",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T06:30:44+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "david raum": {
+    "aliases": [
+      "Acheampong",
+      "David Raum",
+      "Josh Acheampong"
+    ],
+    "clubs_linked": [
+      "Chelsea",
+      "Juventus",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "david raum",
+    "display_name": "David Raum",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T06:30:13+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:151": {
+        "aliases": [
+          "Josh Acheampong",
+          "Acheampong"
+        ],
+        "current_club": "Chelsea",
+        "name": "Josh Acheampong",
+        "observed_at": "2026-12-23T14:17:29.275365+00:00",
+        "player_id": "fpl:2026-27:151",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275365+00:00"
+  },
   "tokyo verdi": {
     "aliases": [
       "Tokyo Verdi"
@@ -3647,6 +4592,38 @@
     "last_report": "2026-12-23T06:20:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "antonee robinson": {
+    "aliases": [
+      "Antonee Robinson",
+      "Robinson"
+    ],
+    "clubs_linked": [
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "antonee robinson",
+    "display_name": "Antonee Robinson",
+    "current_club": "Fulham",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T06:10:12+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:254": {
+        "aliases": [
+          "Antonee Robinson",
+          "Robinson"
+        ],
+        "current_club": "Fulham",
+        "name": "Antonee Robinson",
+        "observed_at": "2026-12-23T14:17:29.275777+00:00",
+        "player_id": "fpl:2026-27:254",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275777+00:00"
   },
   "djylian n'guessan": {
     "aliases": [
@@ -3698,6 +4675,7 @@
   },
   "trey nyoni": {
     "aliases": [
+      "Nyoni",
       "Trey Nyoni"
     ],
     "clubs_linked": [
@@ -3706,28 +4684,60 @@
     "identity_status": "unverified",
     "candidate_key": "trey nyoni",
     "display_name": "Trey Nyoni",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T06:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:375": {
+        "aliases": [
+          "Trey Nyoni",
+          "Nyoni"
+        ],
+        "current_club": "Liverpool",
+        "name": "Trey Nyoni",
+        "observed_at": "2026-12-23T14:17:29.276275+00:00",
+        "player_id": "fpl:2026-27:375",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276275+00:00"
   },
   "daniel james": {
     "aliases": [
-      "Daniel James"
+      "Daniel James",
+      "James"
     ],
     "clubs_linked": [
       "Leeds United",
+      "Other clubs",
       "VfB Stuttgart"
     ],
     "identity_status": "unverified",
     "candidate_key": "daniel james",
     "display_name": "Daniel James",
-    "current_club": null,
+    "current_club": "Leeds",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T05:52:47+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:343": {
+        "aliases": [
+          "Daniel James",
+          "James"
+        ],
+        "current_club": "Leeds",
+        "name": "Daniel James",
+        "observed_at": "2026-12-23T14:17:29.276167+00:00",
+        "player_id": "fpl:2026-27:343",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276167+00:00"
   },
   "iste trabzonspor'un": {
     "aliases": [
@@ -3774,24 +4784,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T05:16:46+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "igor thiago": {
-    "aliases": [
-      "Igor Thiago"
-    ],
-    "clubs_linked": [
-      "Club Brugge",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "igor thiago",
-    "display_name": "Igor Thiago",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T05:09:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -3960,22 +4952,6 @@
     },
     "learning_status": "provisional"
   },
-  "antonee robinson": {
-    "aliases": [
-      "Antonee Robinson"
-    ],
-    "clubs_linked": [
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "antonee robinson",
-    "display_name": "Antonee Robinson",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T00:45:23+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "lauren davidson": {
     "aliases": [
       "Lauren Davidson"
@@ -4026,7 +5002,9 @@
   },
   "lorenzo palmisani": {
     "aliases": [
-      "Lorenzo Palmisani"
+      "Guglielmo Vicario",
+      "Lorenzo Palmisani",
+      "Vicario"
     ],
     "clubs_linked": [
       "Juventus"
@@ -4034,11 +5012,58 @@
     "identity_status": "unverified",
     "candidate_key": "lorenzo palmisani",
     "display_name": "Lorenzo Palmisani",
-    "current_club": null,
+    "current_club": "Spurs",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T23:11:37+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:494": {
+        "aliases": [
+          "Vicario",
+          "Guglielmo Vicario"
+        ],
+        "current_club": "Spurs",
+        "name": "Guglielmo Vicario",
+        "observed_at": "2026-12-23T14:17:29.276704+00:00",
+        "player_id": "fpl:2026-27:494",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276704+00:00"
+  },
+  "guglielmo vicario": {
+    "aliases": [
+      "Guglielmo Vicario",
+      "Vicario"
+    ],
+    "clubs_linked": [
+      "Juventus"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "guglielmo vicario",
+    "display_name": "Guglielmo Vicario",
+    "current_club": "Spurs",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:494": {
+        "player_id": "fpl:2026-27:494",
+        "name": "Guglielmo Vicario",
+        "aliases": [
+          "Vicario",
+          "Guglielmo Vicario"
+        ],
+        "current_club": "Spurs",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:17:29.276704+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276704+00:00",
+    "last_report": "2026-12-22T23:11:37+00:00"
   },
   "radio-dj wijnand": {
     "aliases": [
@@ -4058,6 +5083,7 @@
   },
   "myles lewis-skelly": {
     "aliases": [
+      "Lewis-Skelly",
       "Myles Lewis-Skelly"
     ],
     "clubs_linked": [
@@ -4066,7 +5092,7 @@
     "identity_status": "unverified",
     "candidate_key": "myles lewis-skelly",
     "display_name": "Myles Lewis-Skelly",
-    "current_club": null,
+    "current_club": "Arsenal",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
@@ -4080,10 +5106,12 @@
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:08:00.406051+00:00"
+        "observed_at": "2026-12-23T14:17:29.274755+00:00"
       }
     },
-    "last_report": "2026-12-22T22:49:57+00:00"
+    "last_report": "2026-12-22T22:49:57+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274755+00:00"
   },
   "situazione endrick": {
     "aliases": [
@@ -4359,6 +5387,25 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "victor osimhen": {
+    "aliases": [
+      "Victor Osimhen"
+    ],
+    "clubs_linked": [
+      "Chelsea",
+      "Galatasaray",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "victor osimhen",
+    "display_name": "Victor Osimhen",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T21:02:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "ronald de boer": {
     "aliases": [
       "Ronald de Boer"
@@ -4395,7 +5442,8 @@
   },
   "james maddison": {
     "aliases": [
-      "James Maddison"
+      "James Maddison",
+      "Maddison"
     ],
     "clubs_linked": [
       "Tottenham"
@@ -4403,11 +5451,26 @@
     "identity_status": "unverified",
     "candidate_key": "james maddison",
     "display_name": "James Maddison",
-    "current_club": null,
+    "current_club": "Spurs",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T20:40:12+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:515": {
+        "aliases": [
+          "Maddison",
+          "James Maddison"
+        ],
+        "current_club": "Spurs",
+        "name": "James Maddison",
+        "observed_at": "2026-12-23T14:17:29.276756+00:00",
+        "player_id": "fpl:2026-27:515",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276756+00:00"
   },
   "de boer": {
     "aliases": [
@@ -4473,19 +5536,24 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "patrick dorgu": {
+  "john stones": {
     "aliases": [
-      "Patrick Dorgu"
+      "John Stones"
     ],
     "clubs_linked": [
-      "Manchester United"
+      "Chelsea",
+      "Crystal Palace",
+      "Everton",
+      "Inter Milan",
+      "Manchester United",
+      "Newcastle United"
     ],
     "identity_status": "unverified",
-    "candidate_key": "patrick dorgu",
-    "display_name": "Patrick Dorgu",
+    "candidate_key": "john stones",
+    "display_name": "John Stones",
     "current_club": null,
     "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T20:12:10+00:00",
+    "last_report": "2026-12-22T20:15:33+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -4537,6 +5605,43 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "mohamed simakan": {
+    "aliases": [
+      "Chido Obi",
+      "Mohamed Simakan",
+      "Obi"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Inter Milan",
+      "Liverpool",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "mohamed simakan",
+    "display_name": "Mohamed Simakan",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T19:45:03+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:441": {
+        "aliases": [
+          "Obi",
+          "Chido Obi"
+        ],
+        "current_club": "Man Utd",
+        "name": "Chido Obi",
+        "observed_at": "2026-12-23T14:17:29.276492+00:00",
+        "player_id": "fpl:2026-27:441",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276492+00:00"
+  },
   "angel torres": {
     "aliases": [
       "Angel Torres",
@@ -4569,6 +5674,39 @@
     "last_report": "2026-12-22T19:43:25+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "chido obi": {
+    "aliases": [
+      "Chido Obi",
+      "Obi"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "chido obi",
+    "display_name": "Chido Obi",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T19:41:04+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:441": {
+        "aliases": [
+          "Obi",
+          "Chido Obi"
+        ],
+        "current_club": "Man Utd",
+        "name": "Chido Obi",
+        "observed_at": "2026-12-23T14:17:29.276492+00:00",
+        "player_id": "fpl:2026-27:441",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276492+00:00"
   },
   "ashley young": {
     "aliases": [
@@ -4668,21 +5806,38 @@
   },
   "valentin barco": {
     "aliases": [
+      "Barco",
       "Valentin Barco",
       "Valentín Barco"
     ],
     "clubs_linked": [
       "Chelsea",
+      "Napoli",
       "Other clubs"
     ],
     "identity_status": "unverified",
     "candidate_key": "valentin barco",
     "display_name": "Valentín Barco",
-    "current_club": null,
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T19:10:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:568": {
+        "aliases": [
+          "Valentín Barco",
+          "Barco"
+        ],
+        "current_club": "Chelsea",
+        "name": "Valentín Barco",
+        "observed_at": "2026-12-23T14:17:29.275427+00:00",
+        "player_id": "fpl:2026-27:568",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275427+00:00"
   },
   "μαρκους πεντερσεν": {
     "aliases": [
@@ -4746,22 +5901,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T18:59:39+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "thom van bergen": {
-    "aliases": [
-      "Thom van Bergen"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "thom van bergen",
-    "display_name": "Thom van Bergen",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T18:56:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -4862,6 +6001,24 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "kevin de bruyne": {
+    "aliases": [
+      "Kevin De Bruyne"
+    ],
+    "clubs_linked": [
+      "Napoli",
+      "Other clubs",
+      "PSV"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "kevin de bruyne",
+    "display_name": "Kevin De Bruyne",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T18:36:07+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "ilker avcıbay": {
     "aliases": [
       "İlker Avcıbay"
@@ -4880,7 +6037,9 @@
   },
   "adam pope": {
     "aliases": [
-      "Adam Pope"
+      "Adam Pope",
+      "Muharemović",
+      "Tarik Muharemović"
     ],
     "clubs_linked": [
       "Tottenham"
@@ -4888,11 +6047,62 @@
     "identity_status": "unverified",
     "candidate_key": "adam pope",
     "display_name": "Adam Pope",
-    "current_club": null,
+    "current_club": "Leeds",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T18:30:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:334": {
+        "aliases": [
+          "Muharemović",
+          "Tarik Muharemović"
+        ],
+        "current_club": "Leeds",
+        "name": "Tarik Muharemović",
+        "observed_at": "2026-12-23T14:17:29.276138+00:00",
+        "player_id": "fpl:2026-27:334",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276138+00:00"
+  },
+  "tarik muharemovic": {
+    "aliases": [
+      "Muharemović",
+      "Tarik Muharemovic",
+      "Tarik Muharemović"
+    ],
+    "clubs_linked": [
+      "Leeds United",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tarik muharemovic",
+    "display_name": "Tarik Muharemović",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-22T18:30:00+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:334": {
+        "aliases": [
+          "Muharemović",
+          "Tarik Muharemović"
+        ],
+        "current_club": "Leeds",
+        "name": "Tarik Muharemović",
+        "observed_at": "2026-12-23T14:17:29.276138+00:00",
+        "player_id": "fpl:2026-27:334",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276138+00:00"
   },
   "cercle brugge": {
     "aliases": [
@@ -4956,6 +6166,40 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T18:15:14+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "cristiano ronaldo": {
+    "aliases": [
+      "Cristiano Ronaldo"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "cristiano ronaldo",
+    "display_name": "Cristiano Ronaldo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-22T18:15:14+00:00"
+  },
+  "robert lewandowski": {
+    "aliases": [
+      "Robert Lewandowski"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "robert lewandowski",
+    "display_name": "Robert Lewandowski",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T18:02:05+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -5523,6 +6767,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "ilia gruev": {
+    "aliases": [
+      "Gruev",
+      "Ilia Gruev"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ilia gruev",
+    "display_name": "Ilia Gruev",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:344": {
+        "aliases": [
+          "Gruev",
+          "Ilia Gruev"
+        ],
+        "current_club": "Leeds",
+        "name": "Ilia Gruev",
+        "observed_at": "2026-12-23T14:17:29.276169+00:00",
+        "player_id": "fpl:2026-27:344",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276169+00:00",
+    "last_report": "2026-12-22T16:00:00+00:00"
+  },
   "levi smans": {
     "aliases": [
       "Levi Smans"
@@ -5638,19 +6914,36 @@
   },
   "erling haaland": {
     "aliases": [
-      "Erling Haaland"
+      "Erling Haaland",
+      "Haaland"
     ],
     "clubs_linked": [
+      "Barcelona",
       "Other clubs"
     ],
     "identity_status": "unverified",
     "candidate_key": "erling haaland",
     "display_name": "Erling Haaland",
-    "current_club": null,
+    "current_club": "Man City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T15:49:10+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:411": {
+        "aliases": [
+          "Erling Haaland",
+          "Haaland"
+        ],
+        "current_club": "Man City",
+        "name": "Erling Haaland",
+        "observed_at": "2026-12-23T14:17:29.276379+00:00",
+        "player_id": "fpl:2026-27:411",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276379+00:00"
   },
   "dieser profi": {
     "aliases": [
@@ -5878,6 +7171,40 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "cristhian mosquera": {
+    "aliases": [
+      "Cristhian Mosquera",
+      "Mosquera"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Inter Milan",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "cristhian mosquera",
+    "display_name": "Cristhian Mosquera",
+    "current_club": "Arsenal",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T15:03:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:11": {
+        "aliases": [
+          "Mosquera",
+          "Cristhian Mosquera"
+        ],
+        "current_club": "Arsenal",
+        "name": "Cristhian Mosquera",
+        "observed_at": "2026-12-23T14:17:29.274785+00:00",
+        "player_id": "fpl:2026-27:11",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274785+00:00"
+  },
   "bill foley": {
     "aliases": [
       "Bill Foley"
@@ -5944,19 +7271,36 @@
   },
   "geovany quenda": {
     "aliases": [
-      "Geovany Quenda"
+      "Geovany Quenda",
+      "Quenda"
     ],
     "clubs_linked": [
+      "Chelsea",
       "Other clubs"
     ],
     "identity_status": "unverified",
     "candidate_key": "geovany quenda",
     "display_name": "Geovany Quenda",
-    "current_club": null,
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T14:50:43+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:164": {
+        "aliases": [
+          "Geovany Quenda",
+          "Quenda"
+        ],
+        "current_club": "Chelsea",
+        "name": "Geovany Quenda",
+        "observed_at": "2026-12-23T14:17:29.275393+00:00",
+        "player_id": "fpl:2026-27:164",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275393+00:00"
   },
   "goodbye lucca": {
     "aliases": [
@@ -6040,6 +7384,39 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "junior kroupi": {
+    "aliases": [
+      "Junior Kroupi",
+      "Kroupi.Jr"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "junior kroupi",
+    "display_name": "Junior Kroupi",
+    "current_club": "Bournemouth",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:78": {
+        "aliases": [
+          "Junior Kroupi",
+          "Kroupi.Jr"
+        ],
+        "current_club": "Bournemouth",
+        "name": "Junior Kroupi",
+        "observed_at": "2026-12-23T14:17:29.275069+00:00",
+        "player_id": "fpl:2026-27:78",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275069+00:00",
+    "last_report": "2026-12-22T14:16:01+00:00"
+  },
   "ilyes hamache": {
     "aliases": [
       "Ilyes Hamache"
@@ -6059,6 +7436,7 @@
   },
   "wesley fofana": {
     "aliases": [
+      "Fofana",
       "Wesley Fofana"
     ],
     "clubs_linked": [
@@ -6067,11 +7445,26 @@
     "identity_status": "unverified",
     "candidate_key": "wesley fofana",
     "display_name": "Wesley Fofana",
-    "current_club": null,
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T14:05:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:145": {
+        "aliases": [
+          "Fofana",
+          "Wesley Fofana"
+        ],
+        "current_club": "Chelsea",
+        "name": "Wesley Fofana",
+        "observed_at": "2026-12-23T14:17:29.275348+00:00",
+        "player_id": "fpl:2026-27:145",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275348+00:00"
   },
   "rafa mar": {
     "aliases": [
@@ -6202,6 +7595,39 @@
     "last_report": "2026-12-22T13:33:36+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "gustavo hamer": {
+    "aliases": [
+      "Gustavo Hamer",
+      "Hamer"
+    ],
+    "clubs_linked": [
+      "Coventry City",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "gustavo hamer",
+    "display_name": "Gustavo Hamer",
+    "current_club": "Coventry City",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:584": {
+        "aliases": [
+          "Hamer",
+          "Gustavo Hamer"
+        ],
+        "current_club": "Coventry City",
+        "name": "Gustavo Hamer",
+        "observed_at": "2026-12-23T14:17:29.275546+00:00",
+        "player_id": "fpl:2026-27:584",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275546+00:00",
+    "last_report": "2026-12-22T13:33:36+00:00"
   },
   "samu omorodion": {
     "aliases": [
@@ -6416,6 +7842,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "lukas nmecha": {
+    "aliases": [
+      "Lukas Nmecha",
+      "Nmecha"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "lukas nmecha",
+    "display_name": "Lukas Nmecha",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:347": {
+        "aliases": [
+          "Nmecha",
+          "Lukas Nmecha"
+        ],
+        "current_club": "Leeds",
+        "name": "Lukas Nmecha",
+        "observed_at": "2026-12-23T14:17:29.276177+00:00",
+        "player_id": "fpl:2026-27:347",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276177+00:00",
+    "last_report": "2026-12-22T12:30:00+00:00"
+  },
   "fares ghedjemis": {
     "aliases": [
       "Fares Ghedjemis",
@@ -6468,6 +7926,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "mykhailo mudryk": {
+    "aliases": [
+      "Mudryk",
+      "Mykhailo Mudryk"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "mykhailo mudryk",
+    "display_name": "Mykhailo Mudryk",
+    "current_club": "Spurs",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:578": {
+        "aliases": [
+          "Mykhailo Mudryk",
+          "Mudryk"
+        ],
+        "current_club": "Spurs",
+        "name": "Mykhailo Mudryk",
+        "observed_at": "2026-12-23T14:17:29.276793+00:00",
+        "player_id": "fpl:2026-27:578",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276793+00:00",
+    "last_report": "2026-12-22T12:07:00+00:00"
+  },
   "dominguez al sassuolo": {
     "aliases": [
       "Dominguez al Sassuolo"
@@ -6516,26 +8006,10 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "tarik muharemovic": {
-    "aliases": [
-      "Tarik Muharemovic",
-      "Tarik Muharemović"
-    ],
-    "clubs_linked": [
-      "Leeds United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "tarik muharemovic",
-    "display_name": "Tarik Muharemović",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-22T12:00:00+00:00"
-  },
   "danny welbeck": {
     "aliases": [
-      "Danny Welbeck"
+      "Danny Welbeck",
+      "Welbeck"
     ],
     "clubs_linked": [
       "Chelsea",
@@ -6545,11 +8019,26 @@
     "identity_status": "unverified",
     "candidate_key": "danny welbeck",
     "display_name": "Danny Welbeck",
-    "current_club": null,
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T11:45:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:136": {
+        "aliases": [
+          "Danny Welbeck",
+          "Welbeck"
+        ],
+        "current_club": "Chelsea",
+        "name": "Danny Welbeck",
+        "observed_at": "2026-12-23T14:17:29.275327+00:00",
+        "player_id": "fpl:2026-27:136",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275327+00:00"
   },
   "abdulkerim durmaz": {
     "aliases": [
@@ -6880,23 +8369,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "victor osimhen": {
-    "aliases": [
-      "Victor Osimhen"
-    ],
-    "clubs_linked": [
-      "Galatasaray",
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "victor osimhen",
-    "display_name": "Victor Osimhen",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T10:28:27+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "seba esposito": {
     "aliases": [
       "Seba Esposito"
@@ -6912,6 +8384,39 @@
     "last_report": "2026-12-22T10:20:30+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "virgil van dijk": {
+    "aliases": [
+      "Virgil",
+      "Virgil van Dijk"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Liverpool"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "virgil van dijk",
+    "display_name": "Virgil van Dijk",
+    "current_club": "Liverpool",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-22T10:20:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:356": {
+        "aliases": [
+          "Virgil",
+          "Virgil van Dijk"
+        ],
+        "current_club": "Liverpool",
+        "name": "Virgil van Dijk",
+        "observed_at": "2026-12-23T14:17:29.276224+00:00",
+        "player_id": "fpl:2026-27:356",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276224+00:00"
   },
   "bara sapoko ndiaye": {
     "aliases": [
@@ -7013,6 +8518,39 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "pedro porro sauceda": {
+    "aliases": [
+      "Pedro Porro",
+      "Pedro Porro Sauceda"
+    ],
+    "clubs_linked": [
+      "Barcelona",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "pedro porro sauceda",
+    "display_name": "Pedro Porro Sauceda",
+    "current_club": "Spurs",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:499": {
+        "aliases": [
+          "Pedro Porro Sauceda",
+          "Pedro Porro"
+        ],
+        "current_club": "Spurs",
+        "name": "Pedro Porro Sauceda",
+        "observed_at": "2026-12-23T14:17:29.276718+00:00",
+        "player_id": "fpl:2026-27:499",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276718+00:00",
+    "last_report": "2026-12-22T10:03:56+00:00"
+  },
   "la samp": {
     "aliases": [
       "La Samp"
@@ -7029,24 +8567,9 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "alex freeman": {
-    "aliases": [
-      "Alex Freeman"
-    ],
-    "clubs_linked": [
-      "Arsenal"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "alex freeman",
-    "display_name": "Alex Freeman",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T10:00:34+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "rayan ait-nouri": {
     "aliases": [
+      "Aït-Nouri",
       "Rayan Ait-Nouri",
       "Rayan Aït-Nouri"
     ],
@@ -7058,11 +8581,26 @@
     "identity_status": "unverified",
     "candidate_key": "rayan ait-nouri",
     "display_name": "Rayan Aït-Nouri",
-    "current_club": null,
+    "current_club": "Man City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T10:00:18+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:392": {
+        "aliases": [
+          "Rayan Aït-Nouri",
+          "Aït-Nouri"
+        ],
+        "current_club": "Man City",
+        "name": "Rayan Aït-Nouri",
+        "observed_at": "2026-12-23T14:17:29.276336+00:00",
+        "player_id": "fpl:2026-27:392",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276336+00:00"
   },
   "marcelo sant'ana": {
     "aliases": [
@@ -7160,23 +8698,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "chido obi": {
-    "aliases": [
-      "Chido Obi"
-    ],
-    "clubs_linked": [
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "chido obi",
-    "display_name": "Chido Obi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T09:33:09+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "arijon ibrahimovic": {
     "aliases": [
       "Arijon Ibrahimović"
@@ -7259,21 +8780,38 @@
   },
   "ellis simms": {
     "aliases": [
-      "Ellis Simms"
+      "Ellis Simms",
+      "Simms"
     ],
     "clubs_linked": [
       "Other clubs",
+      "Southampton",
       "West Ham",
       "Wolves"
     ],
     "identity_status": "unverified",
     "candidate_key": "ellis simms",
     "display_name": "Ellis Simms",
-    "current_club": null,
+    "current_club": "Coventry City",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T09:00:12+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:195": {
+        "aliases": [
+          "Simms",
+          "Ellis Simms"
+        ],
+        "current_club": "Coventry City",
+        "name": "Ellis Simms",
+        "observed_at": "2026-12-23T14:17:29.275529+00:00",
+        "player_id": "fpl:2026-27:195",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275529+00:00"
   },
   "west ham-sparta": {
     "aliases": [
@@ -7501,22 +9039,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "tammy abraham": {
-    "aliases": [
-      "Tammy Abraham"
-    ],
-    "clubs_linked": [
-      "Everton"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "tammy abraham",
-    "display_name": "Tammy Abraham",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T08:15:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "per la juve": {
     "aliases": [
       "Per la Juve"
@@ -7684,6 +9206,7 @@
       "Miguel Marulanda"
     ],
     "clubs_linked": [
+      "Everton",
       "Leeds United",
       "Liverpool",
       "Manchester United"
@@ -7849,6 +9372,7 @@
   },
   "sven botman": {
     "aliases": [
+      "Botman",
       "Sven Botman"
     ],
     "clubs_linked": [
@@ -7857,11 +9381,58 @@
     "identity_status": "unverified",
     "candidate_key": "sven botman",
     "display_name": "Sven Botman",
-    "current_club": null,
+    "current_club": "Newcastle",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T07:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:447": {
+        "aliases": [
+          "Botman",
+          "Sven Botman"
+        ],
+        "current_club": "Newcastle",
+        "name": "Sven Botman",
+        "observed_at": "2026-12-23T14:17:29.276515+00:00",
+        "player_id": "fpl:2026-27:447",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276515+00:00"
+  },
+  "joao pedro junqueira de jesus": {
+    "aliases": [
+      "João Pedro",
+      "João Pedro Junqueira de Jesus"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "joao pedro junqueira de jesus",
+    "display_name": "João Pedro Junqueira de Jesus",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:165": {
+        "aliases": [
+          "João Pedro Junqueira de Jesus",
+          "João Pedro"
+        ],
+        "current_club": "Chelsea",
+        "name": "João Pedro Junqueira de Jesus",
+        "observed_at": "2026-12-23T14:17:29.275396+00:00",
+        "player_id": "fpl:2026-27:165",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275396+00:00",
+    "last_report": "2026-12-22T07:00:00+00:00"
   },
   "kaio cesar": {
     "aliases": [
@@ -8193,24 +9764,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "david raum": {
-    "aliases": [
-      "David Raum"
-    ],
-    "clubs_linked": [
-      "Juventus",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "david raum",
-    "display_name": "David Raum",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T23:45:44+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "wagner leonardo": {
     "aliases": [
       "Wagner Leonardo"
@@ -8226,6 +9779,40 @@
     "last_report": "2026-12-21T23:41:26+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "bazoumana toure": {
+    "aliases": [
+      "Bazoumana Touré",
+      "Touré"
+    ],
+    "clubs_linked": [
+      "Lazio",
+      "Napoli",
+      "Newcastle United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bazoumana toure",
+    "display_name": "Bazoumana Touré",
+    "current_club": "Newcastle",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:461": {
+        "aliases": [
+          "Bazoumana Touré",
+          "Touré"
+        ],
+        "current_club": "Newcastle",
+        "name": "Bazoumana Touré",
+        "observed_at": "2026-12-23T14:17:29.276548+00:00",
+        "player_id": "fpl:2026-27:461",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276548+00:00",
+    "last_report": "2026-12-21T23:26:00+00:00"
   },
   "decisione di allegri": {
     "aliases": [
@@ -8486,19 +10073,37 @@
   },
   "jean-philippe mateta": {
     "aliases": [
-      "Jean-Philippe Mateta"
+      "Jean-Philippe Mateta",
+      "Mateta"
     ],
     "clubs_linked": [
-      "Manchester United"
+      "Crystal Palace",
+      "Manchester United",
+      "Tottenham"
     ],
     "identity_status": "unverified",
     "candidate_key": "jean-philippe mateta",
     "display_name": "Jean-Philippe Mateta",
-    "current_club": null,
+    "current_club": "Crystal Palace",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T21:08:37+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:223": {
+        "aliases": [
+          "Jean-Philippe Mateta",
+          "Mateta"
+        ],
+        "current_club": "Crystal Palace",
+        "name": "Jean-Philippe Mateta",
+        "observed_at": "2026-12-23T14:17:29.275632+00:00",
+        "player_id": "fpl:2026-27:223",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275632+00:00"
   },
   "who's chukwuemeka": {
     "aliases": [
@@ -8650,7 +10255,8 @@
   },
   "harry maguire": {
     "aliases": [
-      "Harry Maguire"
+      "Harry Maguire",
+      "Maguire"
     ],
     "clubs_linked": [
       "Manchester United"
@@ -8658,11 +10264,26 @@
     "identity_status": "unverified",
     "candidate_key": "harry maguire",
     "display_name": "Harry Maguire",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T20:30:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:418": {
+        "aliases": [
+          "Maguire",
+          "Harry Maguire"
+        ],
+        "current_club": "Man Utd",
+        "name": "Harry Maguire",
+        "observed_at": "2026-12-23T14:17:29.276426+00:00",
+        "player_id": "fpl:2026-27:418",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276426+00:00"
   },
   "welsh secretary": {
     "aliases": [
@@ -8826,7 +10447,8 @@
   },
   "alexis mac allister": {
     "aliases": [
-      "Alexis Mac Allister"
+      "Alexis Mac Allister",
+      "Mac Allister"
     ],
     "clubs_linked": [
       "Liverpool",
@@ -8835,11 +10457,26 @@
     "identity_status": "unverified",
     "candidate_key": "alexis mac allister",
     "display_name": "Alexis Mac Allister",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T20:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:372": {
+        "aliases": [
+          "Alexis Mac Allister",
+          "Mac Allister"
+        ],
+        "current_club": "Liverpool",
+        "name": "Alexis Mac Allister",
+        "observed_at": "2026-12-23T14:17:29.276264+00:00",
+        "player_id": "fpl:2026-27:372",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276264+00:00"
   },
   "berkan kutlu": {
     "aliases": [
@@ -8889,23 +10526,39 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "john stones": {
+  "romeo lavia": {
     "aliases": [
-      "John Stones"
+      "Lavia",
+      "Romeo Lavia",
+      "Roméo Lavia"
     ],
     "clubs_linked": [
       "Chelsea",
-      "Everton",
-      "Newcastle United"
+      "Liverpool"
     ],
     "identity_status": "unverified",
-    "candidate_key": "john stones",
-    "display_name": "John Stones",
-    "current_club": null,
+    "candidate_key": "romeo lavia",
+    "display_name": "Roméo Lavia",
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T19:32:00+00:00",
+    "last_report": "2026-12-21T19:35:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:161": {
+        "aliases": [
+          "Lavia",
+          "Roméo Lavia"
+        ],
+        "current_club": "Chelsea",
+        "name": "Roméo Lavia",
+        "observed_at": "2026-12-23T14:17:29.275387+00:00",
+        "player_id": "fpl:2026-27:161",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275387+00:00"
   },
   "arriva camarda": {
     "aliases": [
@@ -9020,23 +10673,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "vangelis pavlidis": {
-    "aliases": [
-      "Vangelis Pavlidis"
-    ],
-    "clubs_linked": [
-      "Manchester United",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "vangelis pavlidis",
-    "display_name": "Vangelis Pavlidis",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T19:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "biteri square": {
     "aliases": [
       "Biteri Square"
@@ -9099,22 +10735,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T18:35:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "virgil van dijk": {
-    "aliases": [
-      "Virgil van Dijk"
-    ],
-    "clubs_linked": [
-      "Liverpool"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "virgil van dijk",
-    "display_name": "Virgil van Dijk",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T18:30:30+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -9281,6 +10901,7 @@
   },
   "harrison armstrong": {
     "aliases": [
+      "Armstrong",
       "Harrison Armstrong"
     ],
     "clubs_linked": [
@@ -9290,14 +10911,30 @@
     "identity_status": "unverified",
     "candidate_key": "harrison armstrong",
     "display_name": "Harrison Armstrong",
-    "current_club": null,
+    "current_club": "Everton",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T17:18:42+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:244": {
+        "aliases": [
+          "Harrison Armstrong",
+          "Armstrong"
+        ],
+        "current_club": "Everton",
+        "name": "Harrison Armstrong",
+        "observed_at": "2026-12-23T14:17:29.275736+00:00",
+        "player_id": "fpl:2026-27:244",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275736+00:00"
   },
   "omari hutchinson": {
     "aliases": [
+      "Hutchinson",
       "Omari Hutchinson"
     ],
     "clubs_linked": [
@@ -9306,11 +10943,26 @@
     "identity_status": "unverified",
     "candidate_key": "omari hutchinson",
     "display_name": "Omari Hutchinson",
-    "current_club": null,
+    "current_club": "Nott'm Forest",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T17:15:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:484": {
+        "aliases": [
+          "Hutchinson",
+          "Omari Hutchinson"
+        ],
+        "current_club": "Nott'm Forest",
+        "name": "Omari Hutchinson",
+        "observed_at": "2026-12-23T14:17:29.276656+00:00",
+        "player_id": "fpl:2026-27:484",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276656+00:00"
   },
   "sochaux's bakary diawara": {
     "aliases": [
@@ -9360,6 +11012,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "lucas digne": {
+    "aliases": [
+      "Digne",
+      "Lucas Digne"
+    ],
+    "clubs_linked": [
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "lucas digne",
+    "display_name": "Lucas Digne",
+    "current_club": "Aston Villa",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-21T17:03:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:30": {
+        "aliases": [
+          "Lucas Digne",
+          "Digne"
+        ],
+        "current_club": "Aston Villa",
+        "name": "Lucas Digne",
+        "observed_at": "2026-12-23T14:17:29.274867+00:00",
+        "player_id": "fpl:2026-27:30",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.274867+00:00"
+  },
   "goncalo ramos": {
     "aliases": [
       "Gonçalo Ramos"
@@ -9393,22 +11077,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "cristhian mosquera": {
+  "rodrigo bentancur": {
     "aliases": [
-      "Cristhian Mosquera"
+      "Bentancur",
+      "Rodrigo Bentancur"
     ],
     "clubs_linked": [
-      "Arsenal",
-      "Inter Milan"
+      "Boca Juniors",
+      "Tottenham"
     ],
     "identity_status": "unverified",
-    "candidate_key": "cristhian mosquera",
-    "display_name": "Cristhian Mosquera",
-    "current_club": null,
+    "candidate_key": "rodrigo bentancur",
+    "display_name": "Rodrigo Bentancur",
+    "current_club": "Spurs",
     "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T16:53:50+00:00",
+    "last_report": "2026-12-21T17:00:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:516": {
+        "aliases": [
+          "Bentancur",
+          "Rodrigo Bentancur"
+        ],
+        "current_club": "Spurs",
+        "name": "Rodrigo Bentancur",
+        "observed_at": "2026-12-23T14:17:29.276759+00:00",
+        "player_id": "fpl:2026-27:516",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276759+00:00"
   },
   "neue wendung": {
     "aliases": [
@@ -9540,6 +11240,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "yankuba minteh": {
+    "aliases": [
+      "Minteh",
+      "Yankuba Minteh"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "yankuba minteh",
+    "display_name": "Yankuba Minteh",
+    "current_club": "Brighton",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:122": {
+        "aliases": [
+          "Minteh",
+          "Yankuba Minteh"
+        ],
+        "current_club": "Brighton",
+        "name": "Yankuba Minteh",
+        "observed_at": "2026-12-23T14:17:29.275232+00:00",
+        "player_id": "fpl:2026-27:122",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275232+00:00",
+    "last_report": "2026-12-21T16:04:00+00:00"
+  },
   "tim sherwood": {
     "aliases": [
       "Tim Sherwood"
@@ -9555,6 +11287,105 @@
     "last_report": "2026-12-21T16:00:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "destiny udogie": {
+    "aliases": [
+      "Destiny Udogie",
+      "Udogie"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Manchester City",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "destiny udogie",
+    "display_name": "Destiny Udogie",
+    "current_club": "Spurs",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-21T16:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:506": {
+        "aliases": [
+          "Udogie",
+          "Destiny Udogie"
+        ],
+        "current_club": "Spurs",
+        "name": "Destiny Udogie",
+        "observed_at": "2026-12-23T14:17:29.276735+00:00",
+        "player_id": "fpl:2026-27:506",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276735+00:00"
+  },
+  "james trafford": {
+    "aliases": [
+      "James Trafford",
+      "Trafford"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "james trafford",
+    "display_name": "James Trafford",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:385": {
+        "aliases": [
+          "Trafford",
+          "James Trafford"
+        ],
+        "current_club": "Leeds",
+        "name": "James Trafford",
+        "observed_at": "2026-12-23T14:17:29.276185+00:00",
+        "player_id": "fpl:2026-27:385",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276185+00:00",
+    "last_report": "2026-12-21T16:00:00+00:00"
+  },
+  "tino livramento": {
+    "aliases": [
+      "Livramento",
+      "Tino Livramento"
+    ],
+    "clubs_linked": [
+      "Newcastle United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tino livramento",
+    "display_name": "Tino Livramento",
+    "current_club": "Newcastle",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:450": {
+        "aliases": [
+          "Livramento",
+          "Tino Livramento"
+        ],
+        "current_club": "Newcastle",
+        "name": "Tino Livramento",
+        "observed_at": "2026-12-23T14:17:29.276524+00:00",
+        "player_id": "fpl:2026-27:450",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276524+00:00",
+    "last_report": "2026-12-21T16:00:00+00:00"
   },
   "le neftci bakou": {
     "aliases": [
@@ -9665,24 +11496,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T15:28:19+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "romeo lavia": {
-    "aliases": [
-      "Romeo Lavia",
-      "Roméo Lavia"
-    ],
-    "clubs_linked": [
-      "Chelsea",
-      "Liverpool"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "romeo lavia",
-    "display_name": "Roméo Lavia",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T15:25:06+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -9809,23 +11622,6 @@
     "identity_status": "unverified",
     "candidate_key": "keine chance",
     "display_name": "Keine Chance",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T14:30:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "kai havertz": {
-    "aliases": [
-      "Kai Havertz"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "kai havertz",
-    "display_name": "Kai Havertz",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T14:30:00+00:00",
@@ -10079,7 +11875,8 @@
   },
   "kobbie mainoo": {
     "aliases": [
-      "Kobbie Mainoo"
+      "Kobbie Mainoo",
+      "Mainoo"
     ],
     "clubs_linked": [
       "Chelsea",
@@ -10088,11 +11885,26 @@
     "identity_status": "unverified",
     "candidate_key": "kobbie mainoo",
     "display_name": "Kobbie Mainoo",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T12:56:55+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:432": {
+        "aliases": [
+          "Mainoo",
+          "Kobbie Mainoo"
+        ],
+        "current_club": "Man Utd",
+        "name": "Kobbie Mainoo",
+        "observed_at": "2026-12-23T14:17:29.276466+00:00",
+        "player_id": "fpl:2026-27:432",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276466+00:00"
   },
   "el malaga": {
     "aliases": [
@@ -10146,7 +11958,8 @@
   },
   "dayann methalie": {
     "aliases": [
-      "Dayann Méthalie"
+      "Dayann Méthalie",
+      "Methalie"
     ],
     "clubs_linked": [
       "Other clubs"
@@ -10154,11 +11967,26 @@
     "identity_status": "unverified",
     "candidate_key": "dayann methalie",
     "display_name": "Dayann Méthalie",
-    "current_club": null,
+    "current_club": "Sunderland",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T12:40:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:612": {
+        "aliases": [
+          "Methalie",
+          "Dayann Méthalie"
+        ],
+        "current_club": "Sunderland",
+        "name": "Dayann Méthalie",
+        "observed_at": "2026-12-23T14:17:29.277800+00:00",
+        "player_id": "fpl:2026-27:612",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.277800+00:00"
   },
   "santiago castro": {
     "aliases": [
@@ -10192,6 +12020,38 @@
     "last_report": "2026-12-21T12:35:13+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "shumaira mheuka": {
+    "aliases": [
+      "Mheuka",
+      "Shumaira Mheuka"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "shumaira mheuka",
+    "display_name": "Shumaira Mheuka",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:169": {
+        "aliases": [
+          "Shumaira Mheuka",
+          "Mheuka"
+        ],
+        "current_club": "Chelsea",
+        "name": "Shumaira Mheuka",
+        "observed_at": "2026-12-23T14:17:29.275405+00:00",
+        "player_id": "fpl:2026-27:169",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275405+00:00",
+    "last_report": "2026-12-21T12:34:00+00:00"
   },
   "cedric kante": {
     "aliases": [
@@ -10276,6 +12136,7 @@
   },
   "jules ahoka": {
     "aliases": [
+      "Ahoka",
       "Jules Ahoka"
     ],
     "clubs_linked": [
@@ -10284,14 +12145,30 @@
     "identity_status": "unverified",
     "candidate_key": "jules ahoka",
     "display_name": "Jules Ahoka",
-    "current_club": null,
+    "current_club": "Sunderland",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T12:17:48+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:613": {
+        "aliases": [
+          "Jules Ahoka",
+          "Ahoka"
+        ],
+        "current_club": "Sunderland",
+        "name": "Jules Ahoka",
+        "observed_at": "2026-12-23T14:17:29.277805+00:00",
+        "player_id": "fpl:2026-27:613",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.277805+00:00"
   },
   "harvey elliott": {
     "aliases": [
+      "Elliott",
       "Harvey Elliott"
     ],
     "clubs_linked": [
@@ -10300,11 +12177,26 @@
     "identity_status": "unverified",
     "candidate_key": "harvey elliott",
     "display_name": "Harvey Elliott",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T12:15:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:383": {
+        "aliases": [
+          "Elliott",
+          "Harvey Elliott"
+        ],
+        "current_club": "Liverpool",
+        "name": "Harvey Elliott",
+        "observed_at": "2026-12-23T14:17:29.276297+00:00",
+        "player_id": "fpl:2026-27:383",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276297+00:00"
   },
   "hedefte liverpoollu": {
     "aliases": [
@@ -10421,7 +12313,8 @@
   },
   "filip jorgensen": {
     "aliases": [
-      "Filip Jörgensen"
+      "Filip Jörgensen",
+      "Jörgensen"
     ],
     "clubs_linked": [
       "Other clubs"
@@ -10429,11 +12322,26 @@
     "identity_status": "unverified",
     "candidate_key": "filip jorgensen",
     "display_name": "Filip Jörgensen",
-    "current_club": null,
+    "current_club": "Chelsea",
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
-    "last_report": "2026-12-21T11:45:17+00:00"
+    "last_report": "2026-12-21T11:45:17+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:141": {
+        "aliases": [
+          "Filip Jörgensen",
+          "Jörgensen"
+        ],
+        "current_club": "Chelsea",
+        "name": "Filip Jörgensen",
+        "observed_at": "2026-12-23T14:17:29.275333+00:00",
+        "player_id": "fpl:2026-27:141",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275333+00:00"
   },
   "super lig": {
     "aliases": [
@@ -10498,6 +12406,38 @@
     "last_report": "2026-12-21T11:30:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "omar marmoush": {
+    "aliases": [
+      "Marmoush",
+      "Omar Marmoush"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "omar marmoush",
+    "display_name": "Omar Marmoush",
+    "current_club": "Spurs",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:401": {
+        "aliases": [
+          "Marmoush",
+          "Omar Marmoush"
+        ],
+        "current_club": "Spurs",
+        "name": "Omar Marmoush",
+        "observed_at": "2026-12-23T14:17:29.276697+00:00",
+        "player_id": "fpl:2026-27:401",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276697+00:00",
+    "last_report": "2026-12-21T11:29:28+00:00"
   },
   "malik tillman": {
     "aliases": [
@@ -10580,6 +12520,23 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "evanilson": {
+    "aliases": [
+      "Evanilson"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "evanilson",
+    "display_name": "Evanilson",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-21T11:02:53+00:00"
+  },
   "de bruyne-move": {
     "aliases": [
       "De Bruyne-move"
@@ -10625,24 +12582,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T10:56:35+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "kevin de bruyne": {
-    "aliases": [
-      "Kevin De Bruyne"
-    ],
-    "clubs_linked": [
-      "Napoli",
-      "Other clubs",
-      "PSV"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "kevin de bruyne",
-    "display_name": "Kevin De Bruyne",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T10:47:39+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -10710,6 +12649,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "josh acheampong": {
+    "aliases": [
+      "Acheampong",
+      "Josh Acheampong"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "josh acheampong",
+    "display_name": "Josh Acheampong",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:151": {
+        "aliases": [
+          "Josh Acheampong",
+          "Acheampong"
+        ],
+        "current_club": "Chelsea",
+        "name": "Josh Acheampong",
+        "observed_at": "2026-12-23T14:17:29.275365+00:00",
+        "player_id": "fpl:2026-27:151",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275365+00:00",
+    "last_report": "2026-12-21T09:51:00+00:00"
+  },
   "oberste kiste": {
     "aliases": [
       "Oberste Kiste"
@@ -10723,22 +12694,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T09:50:23+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "mohamed simakan": {
-    "aliases": [
-      "Mohamed Simakan"
-    ],
-    "clubs_linked": [
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "mohamed simakan",
-    "display_name": "Mohamed Simakan",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T09:44:18+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -10793,6 +12748,7 @@
   },
   "milos kerkez": {
     "aliases": [
+      "Kerkez",
       "Milos Kerkez"
     ],
     "clubs_linked": [
@@ -10801,11 +12757,58 @@
     "identity_status": "unverified",
     "candidate_key": "milos kerkez",
     "display_name": "Milos Kerkez",
-    "current_club": null,
+    "current_club": "Liverpool",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T08:00:38+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:358": {
+        "aliases": [
+          "Kerkez",
+          "Milos Kerkez"
+        ],
+        "current_club": "Liverpool",
+        "name": "Milos Kerkez",
+        "observed_at": "2026-12-23T14:17:29.276229+00:00",
+        "player_id": "fpl:2026-27:358",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276229+00:00"
+  },
+  "wilfried gnonto": {
+    "aliases": [
+      "Gnonto",
+      "Wilfried Gnonto"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "wilfried gnonto",
+    "display_name": "Wilfried Gnonto",
+    "current_club": "Leeds",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:341": {
+        "aliases": [
+          "Wilfried Gnonto",
+          "Gnonto"
+        ],
+        "current_club": "Leeds",
+        "name": "Wilfried Gnonto",
+        "observed_at": "2026-12-23T14:17:29.276161+00:00",
+        "player_id": "fpl:2026-27:341",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276161+00:00",
+    "last_report": "2026-12-21T08:00:00+00:00"
   },
   "emily gielnik": {
     "aliases": [
@@ -10920,6 +12923,38 @@
     "last_report": "2026-12-21T06:45:56+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "calvin bassey": {
+    "aliases": [
+      "Bassey",
+      "Calvin Bassey"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "calvin bassey",
+    "display_name": "Calvin Bassey",
+    "current_club": "Fulham",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:257": {
+        "aliases": [
+          "Calvin Bassey",
+          "Bassey"
+        ],
+        "current_club": "Fulham",
+        "name": "Calvin Bassey",
+        "observed_at": "2026-12-23T14:17:29.275786+00:00",
+        "player_id": "fpl:2026-27:257",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275786+00:00",
+    "last_report": "2026-12-21T06:30:00+00:00"
   },
   "thomas muller": {
     "aliases": [
@@ -11247,7 +13282,8 @@
   },
   "adam wharton": {
     "aliases": [
-      "Adam Wharton"
+      "Adam Wharton",
+      "Wharton"
     ],
     "clubs_linked": [
       "Chelsea",
@@ -11257,11 +13293,26 @@
     "identity_status": "unverified",
     "candidate_key": "adam wharton",
     "display_name": "Adam Wharton",
-    "current_club": null,
+    "current_club": "Crystal Palace",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T21:30:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:210": {
+        "aliases": [
+          "Adam Wharton",
+          "Wharton"
+        ],
+        "current_club": "Crystal Palace",
+        "name": "Adam Wharton",
+        "observed_at": "2026-12-23T14:17:29.275592+00:00",
+        "player_id": "fpl:2026-27:210",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275592+00:00"
   },
   "matias soule": {
     "aliases": [
@@ -11290,22 +13341,6 @@
     "identity_status": "unverified",
     "candidate_key": "joao cancelo",
     "display_name": "Joao Cancelo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T21:15:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "robert lewandowski": {
-    "aliases": [
-      "Robert Lewandowski"
-    ],
-    "clubs_linked": [
-      "Bayern Munich"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "robert lewandowski",
-    "display_name": "Robert Lewandowski",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T21:15:00+00:00",
@@ -11392,9 +13427,26 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "jacobo ramon": {
+    "aliases": [
+      "Jacobo Ramón"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "jacobo ramon",
+    "display_name": "Jacobo Ramón",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-20T20:30:22+00:00"
+  },
   "mikey moore": {
     "aliases": [
-      "Mikey Moore"
+      "Mikey Moore",
+      "Moore"
     ],
     "clubs_linked": [
       "Tottenham"
@@ -11402,11 +13454,26 @@
     "identity_status": "unverified",
     "candidate_key": "mikey moore",
     "display_name": "Mikey Moore",
-    "current_club": null,
+    "current_club": "Spurs",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T20:30:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:523": {
+        "aliases": [
+          "Moore",
+          "Mikey Moore"
+        ],
+        "current_club": "Spurs",
+        "name": "Mikey Moore",
+        "observed_at": "2026-12-23T14:17:29.276779+00:00",
+        "player_id": "fpl:2026-27:523",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276779+00:00"
   },
   "sell paixao": {
     "aliases": [
@@ -11877,6 +13944,38 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "marco palestra": {
+    "aliases": [
+      "Marco Palestra",
+      "Palestra"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "marco palestra",
+    "display_name": "Marco Palestra",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:152": {
+        "aliases": [
+          "Palestra",
+          "Marco Palestra"
+        ],
+        "current_club": "Chelsea",
+        "name": "Marco Palestra",
+        "observed_at": "2026-12-23T14:17:29.275368+00:00",
+        "player_id": "fpl:2026-27:152",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275368+00:00",
+    "last_report": "2026-12-20T15:30:00+00:00"
+  },
   "jerayno schaken": {
     "aliases": [
       "Jerayno Schaken"
@@ -11991,22 +14090,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "lucas digne": {
-    "aliases": [
-      "Lucas Digne"
-    ],
-    "clubs_linked": [
-      "Paris Saint-Germain"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "lucas digne",
-    "display_name": "Lucas Digne",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T15:08:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "ferran torres": {
     "aliases": [
       "Ferran Torres"
@@ -12022,6 +14105,73 @@
     "last_report": "2026-12-20T15:00:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "cody gakpo": {
+    "aliases": [
+      "Cody Gakpo",
+      "Gakpo"
+    ],
+    "clubs_linked": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "cody gakpo",
+    "display_name": "Cody Gakpo",
+    "current_club": "Liverpool",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-20T15:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:367": {
+        "aliases": [
+          "Cody Gakpo",
+          "Gakpo"
+        ],
+        "current_club": "Liverpool",
+        "name": "Cody Gakpo",
+        "observed_at": "2026-12-23T14:17:29.276252+00:00",
+        "player_id": "fpl:2026-27:367",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276252+00:00"
+  },
+  "dominik szoboszlai": {
+    "aliases": [
+      "Dominik Szoboszlai",
+      "Szoboszlai"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Liverpool",
+      "Real Madrid"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "dominik szoboszlai",
+    "display_name": "Dominik Szoboszlai",
+    "current_club": "Liverpool",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:368": {
+        "aliases": [
+          "Szoboszlai",
+          "Dominik Szoboszlai"
+        ],
+        "current_club": "Liverpool",
+        "name": "Dominik Szoboszlai",
+        "observed_at": "2026-12-23T14:17:29.276254+00:00",
+        "player_id": "fpl:2026-27:368",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276254+00:00",
+    "last_report": "2026-12-20T15:00:00+00:00"
   },
   "il franchi": {
     "aliases": [
@@ -12085,22 +14235,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T14:30:47+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "destiny udogie": {
-    "aliases": [
-      "Destiny Udogie"
-    ],
-    "clubs_linked": [
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "destiny udogie",
-    "display_name": "Destiny Udogie",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T14:27:53+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -12312,6 +14446,38 @@
     "learning_status": "provisional",
     "last_report": "2026-12-20T12:00:00+00:00"
   },
+  "jeremy jacquet": {
+    "aliases": [
+      "Jacquet",
+      "Jeremy Jacquet"
+    ],
+    "clubs_linked": [
+      "Liverpool"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "jeremy jacquet",
+    "display_name": "Jeremy Jacquet",
+    "current_club": "Liverpool",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:362": {
+        "aliases": [
+          "Jacquet",
+          "Jeremy Jacquet"
+        ],
+        "current_club": "Liverpool",
+        "name": "Jeremy Jacquet",
+        "observed_at": "2026-12-23T14:17:29.276240+00:00",
+        "player_id": "fpl:2026-27:362",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.276240+00:00",
+    "last_report": "2026-12-20T12:00:00+00:00"
+  },
   "olwethu makhanya": {
     "aliases": [
       "Olwethu Makhanya"
@@ -12415,23 +14581,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "cody gakpo": {
-    "aliases": [
-      "Cody Gakpo"
-    ],
-    "clubs_linked": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "cody gakpo",
-    "display_name": "Cody Gakpo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T11:27:10+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "ragnar ache": {
     "aliases": [
       "Ragnar Ache"
@@ -12510,23 +14659,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T10:58:20+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "rodrigo bentancur": {
-    "aliases": [
-      "Rodrigo Bentancur"
-    ],
-    "clubs_linked": [
-      "Boca Juniors",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "rodrigo bentancur",
-    "display_name": "Rodrigo Bentancur",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T10:46:53+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -12885,22 +15017,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "victor froholdt": {
-    "aliases": [
-      "Victor Froholdt"
-    ],
-    "clubs_linked": [
-      "Arsenal"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "victor froholdt",
-    "display_name": "Victor Froholdt",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T07:35:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "il capezzano": {
     "aliases": [
       "Il Capezzano"
@@ -13067,6 +15183,7 @@
   },
   "olivier boscagli": {
     "aliases": [
+      "Boscagli",
       "Olivier Boscagli"
     ],
     "clubs_linked": [
@@ -13076,11 +15193,26 @@
     "identity_status": "unverified",
     "candidate_key": "olivier boscagli",
     "display_name": "Olivier Boscagli",
-    "current_club": null,
+    "current_club": "Brighton",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T06:05:00+00:00",
     "article_sources": {},
-    "learning_status": "provisional"
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:114": {
+        "aliases": [
+          "Olivier Boscagli",
+          "Boscagli"
+        ],
+        "current_club": "Brighton",
+        "name": "Olivier Boscagli",
+        "observed_at": "2026-12-23T14:17:29.275203+00:00",
+        "player_id": "fpl:2026-27:114",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275203+00:00"
   },
   "vinicius junior": {
     "aliases": [
@@ -13389,6 +15521,39 @@
     "last_report": "2026-12-19T20:00:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "james tarkowski": {
+    "aliases": [
+      "James Tarkowski",
+      "Tarkowski"
+    ],
+    "clubs_linked": [
+      "Everton",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "james tarkowski",
+    "display_name": "James Tarkowski",
+    "current_club": "Everton",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:229": {
+        "aliases": [
+          "Tarkowski",
+          "James Tarkowski"
+        ],
+        "current_club": "Everton",
+        "name": "James Tarkowski",
+        "observed_at": "2026-12-23T14:17:29.275703+00:00",
+        "player_id": "fpl:2026-27:229",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275703+00:00",
+    "last_report": "2026-12-19T20:00:00+00:00"
   },
   "evren turhan": {
     "aliases": [
@@ -13719,6 +15884,23 @@
     "last_report": "2026-12-19T10:04:09+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "jj gabriel": {
+    "aliases": [
+      "JJ Gabriel"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Real Madrid"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "jj gabriel",
+    "display_name": "JJ Gabriel",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-19T09:17:45+00:00"
   },
   "bayern munchen": {
     "aliases": [
@@ -14188,6 +16370,38 @@
     "last_report": "2026-12-17T22:45:17+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "adrien truffert": {
+    "aliases": [
+      "Adrien Truffert",
+      "Truffert"
+    ],
+    "clubs_linked": [
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "adrien truffert",
+    "display_name": "Adrien Truffert",
+    "current_club": "Bournemouth",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:61": {
+        "aliases": [
+          "Adrien Truffert",
+          "Truffert"
+        ],
+        "current_club": "Bournemouth",
+        "name": "Adrien Truffert",
+        "observed_at": "2026-12-23T14:17:29.275009+00:00",
+        "player_id": "fpl:2026-27:61",
+        "source": "official_fpl"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T14:17:29.275009+00:00",
+    "last_report": "2026-12-17T22:02:44+00:00"
   },
   "grolsch veste": {
     "aliases": [
