@@ -1,0 +1,13 @@
+import unittest
+from article_extract import extract
+
+class ArticleExtractionTests(unittest.TestCase):
+    def test_eyefootball(self):
+        html='<h2>United want <a href="/profile/Roberto_Fernandez/"><span itemscope itemtype="http://schema.org/Person"><span itemprop="name">Roberto Fernandez</span></span></a></h2>'
+        self.assertEqual(extract(html)['player'],'Roberto Fernandez')
+    def test_ambiguous(self):
+        html='<h2><a href="/profile/A/">John Smith</a> and <a href="/profile/B/">James Jones</a></h2>'
+        self.assertIsNone(extract(html)['player'])
+    def test_author_only(self):
+        html='<h1>United transfer news</h1><span itemtype="https://schema.org/Person"><span itemprop="name">John Smith</span></span>'
+        self.assertIsNone(extract(html)['player'])
