@@ -73,7 +73,240 @@ def invalid_identity(name):
         return 'headline_fragment'
     return None
 
+# Curated identity seeds; membership is not assumed from a name.
+SEED_PLAYERS = [
+  [
+    "Robert Lewandowski",
+    "Lewandowski"
+  ],
+  [
+    "Bruno Fernandes"
+  ],
+  [
+    "Éder Militão",
+    "Militao"
+  ],
+  [
+    "Thom van Bergen",
+    "Van Bergen"
+  ],
+  [
+    "Darwin Núñez",
+    "Darwin Nunez",
+    "Nunez"
+  ],
+  [
+    "Jarrad Branthwaite",
+    "Branthwaite"
+  ],
+  [
+    "Roberto Fernandez",
+    "Roberto Fernández"
+  ],
+  [
+    "Ivan Toney",
+    "Toney"
+  ],
+  [
+    "Folarin Balogun",
+    "Balogun"
+  ],
+  [
+    "Alejandro Balde",
+    "Balde"
+  ],
+  [
+    "Amad Diallo",
+    "Amad"
+  ],
+  [
+    "Harry Kane",
+    "Kane"
+  ],
+  [
+    "Igor Thiago"
+  ],
+  [
+    "Ollie Watkins",
+    "Watkins"
+  ],
+  [
+    "Nathan Ngoy",
+    "Ngoy"
+  ],
+  [
+    "Joshua Zirkzee",
+    "Zirkzee"
+  ],
+  [
+    "Antonee Robinson"
+  ],
+  [
+    "Patrick Dorgu",
+    "Dorgu"
+  ],
+  [
+    "Lisandro Martínez"
+  ],
+  [
+    "Harry Amass",
+    "Amass"
+  ],
+  [
+    "Lassine Sinayoko",
+    "Sinayoko"
+  ],
+  [
+    "Alex Freeman",
+    "Freeman"
+  ],
+  [
+    "Facundo Herrera"
+  ],
+  [
+    "Chido Obi",
+    "Chido Obi-Martin"
+  ],
+  [
+    "Jean-Philippe Mateta",
+    "Mateta"
+  ],
+  [
+    "Victor Osimhen",
+    "Osimhen"
+  ],
+  [
+    "Mohamed Simakan",
+    "Simakan"
+  ],
+  [
+    "David Raum"
+  ],
+  [
+    "Malik Tillman"
+  ],
+  [
+    "Jarell Quansah"
+  ],
+  [
+    "Kobbie Mainoo",
+    "Mainoo"
+  ],
+  [
+    "Matheus Cunha"
+  ],
+  [
+    "Lewis Hall"
+  ],
+  [
+    "Destiny Udogie"
+  ],
+  [
+    "Vangelis Pavlidis"
+  ],
+  [
+    "Danny Welbeck"
+  ],
+  [
+    "Michael Olise"
+  ],
+  [
+    "Evanilson"
+  ],
+  [
+    "Lamine Camara"
+  ],
+  [
+    "Alex Scott"
+  ],
+  [
+    "Cristhian Mosquera"
+  ],
+  [
+    "Donyell Malen"
+  ],
+  [
+    "Dominic Solanke"
+  ],
+  [
+    "Harry Maguire"
+  ],
+  [
+    "André Onana"
+  ],
+  [
+    "Romelu Lukaku"
+  ],
+  [
+    "Cristiano Ronaldo"
+  ],
+  [
+    "John Stones"
+  ],
+  [
+    "Kevin De Bruyne"
+  ],
+  [
+    "Jacob Devaney"
+  ],
+  [
+    "Miguel Marulanda"
+  ],
+  [
+    "Richarlison"
+  ],
+  [
+    "Jacobo Ramón"
+  ],
+  [
+    "Diogo Dalot"
+  ],
+  [
+    "Victor Froholdt"
+  ],
+  [
+    "Fikayo Tomori"
+  ],
+  [
+    "Calvin Bassey"
+  ],
+  [
+    "JJ Gabriel"
+  ],
+  [
+    "Bruno Guimarães"
+  ]
+]
+
+def seed_player(row):
+    """Prefer unique full names; URL and short aliases are supporting evidence."""
+    title=norm(row.get('title',''))
+    snippet=norm(row.get('snippet',''))
+    path=norm(urlsplit(row.get('url','')).path.replace('-', ' '))
+    if re.search(r'\b(?:sporting director|transfer guru|transfer round.up|latest transfer news today)\b',title+' '+snippet):
+        return ''
+    # An alternative after "instead of" is not the primary target.
+    primary=re.split(r'\binstead of\b',title,maxsplit=1)[0]
+    def hits(text, short=False):
+        found=set()
+        for names in SEED_PLAYERS:
+            for alias in names:
+                key=norm(alias)
+                if (len(key.split())>=2 or short) and re.search(r'(?<!\w)'+re.escape(key)+r'(?!\w)',text):
+                    found.add(names[0])
+        return found
+    for context in (primary,snippet):
+        matches=hits(context)
+        if matches: return next(iter(matches)) if len(matches)==1 else ''
+    matches=hits(primary,True)
+    if len(matches)==1: return next(iter(matches))
+    if matches: return ''
+    matches=hits(path)
+    return next(iter(matches)) if len(matches)==1 else ''
+
 def player_name(row):
+    seeded=seed_player(row)
+    if seeded and not row.get('player_evidence'): return seeded
     # Reject verbs, clubs and commentators before forming a story key.
     candidates={}
     for raw in row.get('possible_players') or []:
@@ -186,6 +419,9 @@ def build(data, registry=None):
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             candidates=[player_name(r)]
+            if candidates[0] and seed_player(r)==candidates[0] and not r.get('player_evidence'):
+                out[-1]['possible_players']=[candidates[0]]
+                out[-1]['identity_evidence']='curated_seed_match'
             if candidates[0]:
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
             out[-1]['direction'],out[-1]['report_type']=classify(r)
@@ -277,9 +513,14 @@ def update_registry(rows, path=Path('player-registry.json')):
                 evidence[host]=row.get('url','')
         entry['learning_status']='corroborated' if len(evidence)>=2 else 'provisional'
         identity=row.get('player_identity')
-        if identity and row.get('player_evidence')==['official_roster_article'] and identity.get('source')=='official_fpl':
+        if identity and (row.get('player_evidence')==['official_roster_article'] or row.get('identity_evidence')=='official_roster_name_match') and identity.get('source')=='official_fpl':
             identities=entry.setdefault('authoritative_identities',{})
             identities[identity['player_id']]=identity
+            if len(identities)==1:
+                entry['current_club']=identity.get('current_club')
+                entry['membership_source']='official_fpl'
+                entry['membership_observed_at']=identity.get('observed_at')
+                entry['aliases']=sorted(set(entry['aliases']+identity.get('aliases',[])))[:20]
         membership=description_membership(row,name)
         if membership:
             claims=entry.setdefault('membership_claims',{})
