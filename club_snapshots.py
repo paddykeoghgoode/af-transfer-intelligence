@@ -72,7 +72,7 @@ def player_name(row):
         name=re.sub(r"['’]s$",'',name)
         key=norm(' '.join(name.split()))
         if not (2<=len(key.split())<=5 or (key in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'} and row.get('player_evidence')==['structured_article'])) or key==norm(row.get('club','')): continue
-        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|paul scholes|mauricio pochettino)\b',key): continue
+        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|mauricio pochettino)\b',key): continue
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
     title=norm(row.get('title',''))
@@ -142,6 +142,9 @@ def build(data):
             key=article_key(item['url']) or item['url']
             item['related_clubs']=sorted(shared[key]-{club})
     result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
+    for feed in result.values():
+        items=feed['items']
+        feed['coverage']={'reports':len(items),'named_reports':sum(bool(x.get('player_name')) for x in items),'article_evidence_reports':sum(bool(x.get('player_evidence')) for x in items),'unique_candidate_names':len({norm(x['player_name']) for x in items if x.get('player_name')})}
     return result
 
 def update_registry(rows, path=Path('player-registry.json')):
@@ -149,11 +152,16 @@ def update_registry(rows, path=Path('player-registry.json')):
     registry=json.loads(path.read_text()) if path.exists() else {}
     for row in rows:
         names=row.get('possible_players') or []
-        if row.get('player_evidence') != ['structured_article'] or len(names)!=1 or not isinstance(names[0],str): continue
-        name=names[0].strip()
+        if row.get('kind')!='transfer': continue
+        name=player_name(row)
+        if not name: continue
         if not name: continue
         key=norm(name)
         entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified'})
+        entry['candidate_key']=key
+        entry['display_name']=name
+        entry.setdefault('current_club',None)
+        entry['evidence_status']='article_inferred' if row.get('player_evidence')==['structured_article'] or entry.get('evidence_status')=='article_inferred' else 'headline_candidate'
         entry['aliases']=sorted(set(entry['aliases']+[name]))[:20]
         entry['clubs_linked']=sorted(set(entry['clubs_linked']+[row.get('club','')])-{''})[:100]
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
