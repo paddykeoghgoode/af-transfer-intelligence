@@ -1,7 +1,27 @@
 {
   "demo": false,
-  "updated": "2026-12-23T04:13:30.227594+00:00",
+  "updated": "2026-12-23T04:16:34.783566+00:00",
   "items": [
+    {
+      "id": "443ba3013d304d831997",
+      "title": "Boxe : La Côte d’Ivoire s’impose en tête du karaté ouest-africain au Bénin",
+      "author": "Edinam Franck Defly",
+      "club": "Other clubs",
+      "language": "French",
+      "source": "africatopsports.com",
+      "kind": "transfer",
+      "publisher_domain": "africatopsports.com",
+      "url": "https://africatopsports.com/autres-sports/boxe-la-cote-divoire-simpose-en-tete-du-karate-ouest-africain-au-benin/",
+      "date": "2026-12-23T04:16:07+00:00",
+      "title_en": "Boxe : Côte d'Ivoire is leading West African karate in Benin",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "La Côte"
+      ],
+      "snippet": "​La Côte d’Ivoire a brillamment remporté la 25ᵉ édition du Championnat d’Afrique de karaté de la région Ouest II, qui s'est tenue du 14 au",
+      "snippet_type": "publisher_description"
+    },
     {
       "id": "1a31f3bc0930a27c4d22",
       "title": "J1昇格クラブ→加入1年で移籍「ほんまに来た」　18位→10位へ「強化部さん有能過ぎます」",
@@ -385,13 +405,13 @@
       "possible_players": [
         "Hadj Moussa"
       ],
+      "snippet": "Beşiktaş'ın transfer gündemindeki Anis Hadj Moussa, Feyenoord taraftarıyla yaşadığı gerginlikle gündeme geldi. Kardeşinin sosyal medya paylaşımı ayrılık iddiaları güçlendi. İşte detaylar...",
+      "snippet_type": "publisher_description",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "aspor.com.tr",
       "english_match_detected": false,
-      "story_key": "Besiktas|hadj moussa",
-      "snippet": "Beşiktaş'ın transfer gündemindeki Anis Hadj Moussa, Feyenoord taraftarıyla yaşadığı gerginlikle gündeme geldi. Kardeşinin sosyal medya paylaşımı ayrılık iddiaları güçlendi. İşte detaylar...",
-      "snippet_type": "publisher_description"
+      "story_key": "Besiktas|hadj moussa"
     },
     {
       "id": "28a1ff0136f181e8bd19",
@@ -777,7 +797,9 @@
       "league": "Other / unclassified",
       "possible_players": [
         "São Paulo"
-      ]
+      ],
+      "snippet": "O São Paulo iniciou a busca por um profissional para ocupar o cargo de CEO e integrar a estrutura administrativa do clube.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "81313cba266b7624ca8a",
@@ -1016,13 +1038,13 @@
       "possible_players": [
         "Manuel Neuer"
       ],
+      "snippet": "The club is still fully expecting Neuer to retire…",
+      "snippet_type": "publisher_description",
       "related_reports": 2,
       "related_publishers": 1,
       "earliest_detected_source": "bavarianfootballworks.com",
       "english_match_detected": true,
-      "story_key": "Bayern Munich|manuel neuer",
-      "snippet": "The club is still fully expecting Neuer to retire…",
-      "snippet_type": "publisher_description"
+      "story_key": "Bayern Munich|manuel neuer"
     },
     {
       "id": "76c0fe06c98b32012d74",
@@ -1660,13 +1682,13 @@
       "possible_players": [
         "Lauren Davidson"
       ],
+      "snippet": "Meet Lauren Davidson, the Tottenham signing whose dramatic 92nd-minute winner clinched the Scottish title.",
+      "snippet_type": "publisher_description",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "tothelaneandback.com",
       "english_match_detected": true,
-      "story_key": "Tottenham|lauren davidson",
-      "snippet": "Meet Lauren Davidson, the Tottenham signing whose dramatic 92nd-minute winner clinched the Scottish title.",
-      "snippet_type": "publisher_description"
+      "story_key": "Tottenham|lauren davidson"
     },
     {
       "id": "140c9b945a9c60759684",
@@ -1762,7 +1784,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "All fools for Kvaratskhelia's brother, Juventus also follows him"
+      "title_en": "All fools for Kvaratskhelia's brother, Juventus also follows him",
+      "snippet": "Juventus sulle tracce di Tornike Kvaratskhelia, fratello di Khvicha e talento della Dinamo Tbilisi. Forte concorrenza di Barcellona e Bayern Monaco.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "8f892fbab38050ce8429",
@@ -1910,7 +1934,9 @@
       "related_publishers": 1,
       "earliest_detected_source": "eyefootball.com",
       "english_match_detected": true,
-      "story_key": "Arsenal|alex scott"
+      "story_key": "Arsenal|alex scott",
+      "snippet": "Arsenal are prepared to reshuffle their midfield to beat Chelsea and Liverpool to the signing of Bournemouth midfielder Alex Scott.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "0e3d02a881ac13f0ec2c",
@@ -2217,7 +2243,9 @@
       "possible_players": [
         "Lucas Calodat",
         "Le Mans"
-      ]
+      ],
+      "snippet": "Lyon could move for Le Mans wingback Lucas Calodat in January, with Marseille, Rennes and Stuttgart also tracking the 24-year-old valued at up to €5",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "f644e6cf5c1681a89d1d",
@@ -2235,7 +2263,9 @@
       "possible_players": [
         "Lucas Calodat",
         "Le Mans"
-      ]
+      ],
+      "snippet": "Lyon could move for Le Mans wingback Lucas Calodat in January, with Marseille, Rennes and Stuttgart also tracking the 24-year-old valued at up to €5",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "f7305fbfeefe0a26fdfc",
@@ -2253,7 +2283,9 @@
       "possible_players": [
         "Lucas Calodat",
         "Le Mans"
-      ]
+      ],
+      "snippet": "Lyon could move for Le Mans wingback Lucas Calodat in January, with Marseille, Rennes and Stuttgart also tracking the 24-year-old valued at up to €5",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "95e65cdf854c9dcc96ef",
@@ -2581,7 +2613,9 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "Naples, Rao pu&ograve; return from the loan to Pisa but no list B in Champions: the reason"
+      "title_en": "Naples, Rao pu&ograve; return from the loan to Pisa but no list B in Champions: the reason",
+      "snippet": "Calciomercato Napoli, Rao può tornare dal prestito al Pisa ma non farebbe parte della lista B in Champions League: non è cresciuto nel vivaio",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "36fb8729c0efad36fadd",
@@ -2897,7 +2931,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "Barcelona, free way to the sale of Balde and opening at discount on the price: the details"
+      "title_en": "Barcelona, free way to the sale of Balde and opening at discount on the price: the details",
+      "snippet": "Alejandro Balde può lasciare il Barcellona a gennaio: Manchester United e Liverpool interessati, i blaugrana chiedono 30 milioni di euro.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "cdccca645519627dff23",
@@ -3556,7 +3592,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch"
+      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch",
+      "snippet": "Il futuro di Noa Lang è sempre più incerto dopo le parole di De Laurentiis: oltre alla Roma, torna alla carica l'Ajax.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "9ae415e66af9d97b60d1",
@@ -3572,7 +3610,9 @@
       "country": "Unknown",
       "league": "Eredivisie",
       "possible_players": [],
-      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch"
+      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch",
+      "snippet": "Il futuro di Noa Lang è sempre più incerto dopo le parole di De Laurentiis: oltre alla Roma, torna alla carica l'Ajax.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "3e69ec4f163f829cadf8",
@@ -3588,7 +3628,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch"
+      "title_en": "Lang, not only Rome: the interest of Ajax for Dutch",
+      "snippet": "Il futuro di Noa Lang è sempre più incerto dopo le parole di De Laurentiis: oltre alla Roma, torna alla carica l'Ajax.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "280f890aec63068d70d7",
@@ -3935,7 +3977,9 @@
       "related_publishers": 1,
       "earliest_detected_source": "voetbalprimeur.nl",
       "english_match_detected": false,
-      "story_key": "PSV|radio-dj wijnand"
+      "story_key": "PSV|radio-dj wijnand",
+      "snippet": "Wijnand Speelman deelt voor de camera van VoetbalPrimeur zijn voorspellingen voor de tweede helft van het seizoen. De 3FM-dj zit in het Glazen Huis om",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "c338253c78b71b0c2d66",
@@ -54959,21 +55003,6 @@
       "country": "Germany",
       "league": "Bundesliga",
       "title_en": "The number 22 and the dream start in the HSV shirt"
-    },
-    {
-      "id": "d6aca09669567f245699",
-      "title": "Spor yazarlarından maç sonu flaş Trabzonspor sözleri!",
-      "author": "",
-      "club": "Trabzonspor",
-      "language": "Turkish",
-      "source": "aspor.com.tr",
-      "kind": "news",
-      "publisher_domain": "aspor.com.tr",
-      "url": "https://www.aspor.com.tr/trabzonspor/2026/12/22/spor-yazarlarindan-mac-sonu-flas-trabzonspor-sozleri",
-      "date": "2026-12-22T05:58:11+00:00",
-      "country": "Turkey",
-      "league": "Super Lig",
-      "title_en": "The end of the match from sports writers to Trabzonspor words!"
     }
   ],
   "sources": [
@@ -55216,7 +55245,7 @@
       "title": "ge Futebol",
       "language": "Portuguese",
       "url": "https://ge.globo.com/rss/ge/futebol/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55557,10 +55586,10 @@
       "title": "Canadian Soccer Daily",
       "language": "English",
       "url": "https://canadiansoccerdaily.com/feed/",
-      "status": "reachable",
-      "reports": 6,
-      "transfer_reports": 2,
-      "unique_reports": 6,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Unknown"
     },
     {
@@ -57392,9 +57421,9 @@
       "language": "English",
       "url": "https://rokerreport.sbnation.com/rss/index.xml",
       "status": "reachable",
-      "reports": 9,
+      "reports": 6,
       "transfer_reports": 0,
-      "unique_reports": 9,
+      "unique_reports": 6,
       "country": "Unknown"
     },
     {
@@ -57768,10 +57797,10 @@
       "title": "fr12.nl",
       "language": "Dutch",
       "url": "https://www.fr12.nl/sitemap/news.xml",
-      "status": "reachable",
-      "reports": 32,
-      "transfer_reports": 1,
-      "unique_reports": 25,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Netherlands",
       "validated_at": 1797868123.9387448
     },
@@ -57879,8 +57908,8 @@
       "language": "English",
       "url": "https://www.bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 10,
-      "transfer_reports": 4,
+      "reports": 11,
+      "transfer_reports": 6,
       "unique_reports": 9,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
@@ -58186,9 +58215,9 @@
       "language": "English",
       "url": "https://bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 10,
+      "reports": 9,
       "transfer_reports": 4,
-      "unique_reports": 9,
+      "unique_reports": 8,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
     },
@@ -59272,7 +59301,7 @@
       "title": "lutontown.co.uk",
       "language": "English",
       "url": "https://lutontown.co.uk/rss.xml",
-      "status": "reachable",
+      "status": "failed",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
