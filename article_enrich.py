@@ -3,6 +3,8 @@ import json, time, socket, ipaddress
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError
+from collections import Counter
 from urllib.robotparser import RobotFileParser
 from article_extract import extract, normalise
 from club_snapshots import player_name
@@ -50,7 +52,7 @@ def main():
     # Alternate live and historical work so neither queue starves.
     from itertools import zip_longest
     rows=[r for pair in zip_longest(live,recent) for r in pair if r is not None]
-    rows.sort(key=lambda r: (bool(cache.get(r.get('url',''),{}).get('player')), bool(r.get('possible_players'))))
+    rows.sort(key=lambda r: (bool(cache.get(r.get('url',''),{}).get('player')), cache.get(r.get('url',''),{}).get('checked',0), bool(r.get('possible_players'))))
     robots={}; attempted=0; hosts=set()
     for row in rows:
         if row.get('kind')!='transfer': continue
@@ -61,9 +63,12 @@ def main():
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
             hosts.add(host); attempted+=1
-            entry=dict(entry or {},checked=now)
+            entry=dict(entry or {},checked=now,extraction_status='attempted')
             try:
-                if not safe(url): continue
+                if not safe(url):
+                    entry['extraction_status']='unsafe_url'
+                    cache[url]=entry
+                    continue
                 origin='https://'+host
                 if origin not in robots:
                     rp=RobotFileParser()
@@ -73,15 +78,23 @@ def main():
                     time.sleep(1)
                     result=extract(fetch(url,1000000),roster)
                     entry['snippet']=result.get('snippet','')
+                    entry['extraction_status']='player_found' if result.get('player') else 'no_player'
+                    entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
                     if result.get('player'):
                         entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['article_role'] if result.get('role_player')==result.get('player') else ['structured_article'],identity=result.get('identity'))
                         entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
-            except (OSError,ValueError): pass
+                else:
+                    entry['extraction_status']='robots_disallowed'
+            except HTTPError as exc:
+                entry['extraction_status']='http_'+str(exc.code)
+            except (OSError,ValueError) as exc:
+                entry['extraction_status']='error_'+type(exc).__name__
             cache[url]=entry
         if entry.get('player'):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
             if entry.get('identity'): row['player_identity']=entry['identity']
+    data['article_extraction_summary']={'attempted_this_run':attempted,'cache_outcomes':dict(Counter(v.get('extraction_status','legacy_unknown') for k,v in cache.items() if k.startswith('https://')))}
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
