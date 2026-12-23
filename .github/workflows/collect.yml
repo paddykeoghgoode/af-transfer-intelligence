@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
+    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
     - cron: '2-57/5 * * * *'
     - cron: '9,19,29,39,49,59 * * * *'
@@ -70,6 +70,8 @@ jobs:
         run: python3 enrich.py
       - name: Update transfer history archive
         run: python3 history.py
+      - name: Generate club snapshots
+        run: python3 club_snapshots.py
       - name: Save snapshot and history
         run: |
           git config user.name "AF collection bot"
@@ -90,6 +92,7 @@ jobs:
           mkdir -p public
           cp index.html profiles.js history.js data.json public/
           cp -r history public/history
+          cp -r clubs public/clubs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
