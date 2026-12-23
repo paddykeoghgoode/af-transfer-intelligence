@@ -34,3 +34,11 @@ class ClubFeedContractTests(unittest.TestCase):
         feeds=build({'items':[a,b]})
         self.assertEqual(feeds['manchester-united']['items'][0]['related_clubs'],['chelsea'])
         self.assertEqual(feeds['chelsea']['items'][0]['related_clubs'],['manchester-united'])
+
+    def test_complete_week_and_names(self):
+        rows=[report('United monitoring João Pedro',f'https://example.com/news/{i}',possible_players=['João Pedro' if i%2 else 'Joao Pedro']) for i in range(145)]
+        rows.append(report('Scholes Urges Man Utd to sign Harry Kane',possible_players=['Scholes Urges','Harry Kane']))
+        feed=build({'items':rows})['manchester-united']
+        self.assertEqual(len(feed['items']),146)
+        self.assertEqual({r['player_candidate'] for r in feed['items'] if r['related_reports']==145}.__len__(),1)
+        self.assertEqual(next(r for r in feed['items'] if r['player_candidate']=='Harry Kane')['evidence_type'],'opinion')
