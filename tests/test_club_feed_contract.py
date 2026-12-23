@@ -49,3 +49,12 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertEqual(classify(report('Man Utd tipped to sign Jarrad Branthwaite in January')), ('unclassified','pundit_suggestion'))
     def test_unrelated_move(self):
         self.assertEqual(classify(report('Nottingham Forest move for striker after Man United medical failure'))[0], 'unclassified')
+
+    def test_incidental_historical_club(self):
+        a=report('Nottingham Forest move for striker after Man United medical failure')
+        feeds=build({'items':[a,dict(a,club='Nottingham Forest')]})
+        self.assertEqual(feeds['manchester-united']['items'],[])
+        self.assertEqual(len(feeds['nottingham-forest']['items']),1)
+    def test_active_club_link_retained(self):
+        a=report('Man United monitoring Roberto Fernandez after Man United failed move')
+        self.assertEqual(len(build({'items':[a]})['manchester-united']['items']),1)

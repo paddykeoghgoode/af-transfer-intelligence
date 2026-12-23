@@ -4,6 +4,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key
 from enrich import norm
+from collect import CLUBS
 from urllib.parse import urlsplit
 
 def slug(name):
@@ -48,6 +49,20 @@ def classify(row):
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
 
+def incidental_club(row):
+    """Exclude explicit historical comparisons, not ambiguous active links."""
+    title=norm(row.get('title',''))
+    club=row.get('club','')
+    pattern=CLUBS.get(club)
+    if not pattern or classify(row)!=('unclassified','unclassified'):
+        return False
+    if row.get('article_direction') in ('arrival','departure'):
+        return False
+    # A club appearing only in a failed historical move is not a current suitor.
+    incidental=r'\b(?:after|following)\s+(?:(?:a|his|her|their|the|failed)\s+){0,4}(?:'+pattern+r')(?:[\'’]s)?\s+(?:medical failure|failed medical|failed move|collapsed move|collapsed deal|rejection)\b'
+    cleaned=re.sub(incidental,'',title,flags=re.I)
+    return cleaned!=title and not re.search(pattern,cleaned,re.I)
+
 def player_name(row):
     # Reject verbs, clubs and commentators before forming a story key.
     candidates={}
@@ -70,6 +85,7 @@ def build(data):
     for r in data['items']:
         r=normalize_publisher(r)
         if r.get('kind') != 'transfer': continue
+        if incidental_club(r): continue
         if str(r.get('language','')).strip().lower() not in ('english','en','en-gb','en-us'): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
