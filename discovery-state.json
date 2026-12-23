@@ -2243,8 +2243,13 @@
     "status": "unverified"
   },
   "giallorossi.net": {
-    "checked": 1797778461.295847,
-    "status": "unverified"
+    "checked": 1797998431.6080844,
+    "feed": [
+      "giallorossi.net",
+      "Italian",
+      "https://www.giallorossi.net/feed/"
+    ],
+    "status": "validated"
   },
   "kick442.com": {
     "checked": 1797995470.8946393,
@@ -5464,7 +5469,7 @@
     "status": "unverified"
   },
   "beesotted.com": {
-    "checked": 1797801413.204106,
+    "checked": 1797998463.7558074,
     "status": "unverified"
   },
   "brentfordfc.com": {
@@ -5794,7 +5799,7 @@
     "status": "unverified"
   },
   "ourgamemag.com": {
-    "checked": 1797804993.0346508,
+    "checked": 1797998467.0016737,
     "status": "unverified"
   },
   "scotwomensfootball.com": {
@@ -7535,35 +7540,35 @@
     "status": "checked"
   },
   "extra:teletica.com": {
-    "checked": 1797813201.4222963,
+    "checked": 1797998468.8584318,
     "status": "checked"
   },
   "extra:torinogranata.it": {
-    "checked": 1797813202.469024,
+    "checked": 1797998477.358223,
     "status": "checked"
   },
   "extra:trome.com": {
-    "checked": 1797813202.4690301,
+    "checked": 1797998477.3582304,
     "status": "checked"
   },
   "extra:tuttobolognaweb.it": {
-    "checked": 1797813202.469034,
+    "checked": 1797998477.3582351,
     "status": "checked"
   },
   "extra:twentefans.nl": {
-    "checked": 1797813202.4690368,
+    "checked": 1797998477.3582394,
     "status": "checked"
   },
   "extra:ultimahora.es": {
-    "checked": 1797813202.5236785,
+    "checked": 1797998477.3582435,
     "status": "checked"
   },
   "extra:voetbalbelgie.be": {
-    "checked": 1797813208.758873,
+    "checked": 1797998483.0768182,
     "status": "checked"
   },
   "extra:voetbalnieuws.be": {
-    "checked": 1797813208.7588792,
+    "checked": 1797998483.0768244,
     "status": "checked"
   },
   "extra:walfoot.be": {
@@ -7571,23 +7576,23 @@
     "status": "checked"
   },
   "extra:yenisafak.com": {
-    "checked": 1797813208.7588856,
+    "checked": 1797998483.0768273,
     "status": "checked"
   },
   "extra:thedailybriefing.io": {
-    "checked": 1797813208.7588887,
+    "checked": 1797998483.07683,
     "status": "checked"
   },
   "extra:gazettelive.co.uk": {
-    "checked": 1797813214.3960311,
+    "checked": 1797998483.0768328,
     "status": "checked"
   },
   "extra:chroniclelive.co.uk": {
-    "checked": 1797813214.396039,
+    "checked": 1797998485.1161714,
     "status": "checked"
   },
   "extra:leeds-live.co.uk": {
-    "checked": 1797813215.1809578,
+    "checked": 1797998486.697832,
     "status": "checked"
   },
   "feed:https://www.football.london/arsenal-fc/?service=rss": {
@@ -7600,7 +7605,7 @@
     "status": "validated"
   },
   "extra:football.london": {
-    "checked": 1797813215.1809657,
+    "checked": 1797998486.6978393,
     "status": "checked"
   },
   "feed:https://www.readingchronicle.co.uk/sport/football/rss": {
@@ -7613,7 +7618,7 @@
     "status": "validated"
   },
   "extra:readingchronicle.co.uk": {
-    "checked": 1797813215.1809719,
+    "checked": 1797998486.6978433,
     "status": "checked"
   },
   "feed:https://www.theboltonnews.co.uk/sport/football/rss": {
@@ -7626,7 +7631,7 @@
     "status": "validated"
   },
   "extra:theboltonnews.co.uk": {
-    "checked": 1797813215.180976,
+    "checked": 1797998486.6978471,
     "status": "checked"
   },
   "feed:https://the72.co.uk/category/transfers/feed/": {
@@ -7639,7 +7644,7 @@
     "status": "validated"
   },
   "extra:the72.co.uk": {
-    "checked": 1797813215.18098,
+    "checked": 1797998494.8873043,
     "status": "checked"
   },
   "feed:https://glasgowworld.com/sport/football/rss": {
@@ -7652,7 +7657,7 @@
     "status": "validated"
   },
   "extra:glasgowworld.com": {
-    "checked": 1797813215.1809838,
+    "checked": 1797998494.8873107,
     "status": "checked"
   },
   "feed:https://www.heraldscotland.com/sport/football/rss": {
@@ -7665,19 +7670,19 @@
     "status": "validated"
   },
   "extra:heraldscotland.com": {
-    "checked": 1797813215.1809874,
+    "checked": 1797998494.887315,
     "status": "checked"
   },
   "extra:walesonline.co.uk": {
-    "checked": 1797813247.529903,
+    "checked": 1797998494.8873184,
     "status": "checked"
   },
   "extra:nation.cymru": {
-    "checked": 1797813247.5299118,
+    "checked": 1797998494.887322,
     "status": "checked"
   },
   "extra:independent.ie": {
-    "checked": 1797813247.5299165,
+    "checked": 1797998494.887324,
     "status": "checked"
   },
   "footballchannel.jp": {
@@ -7986,7 +7991,7 @@
     "status": "unverified"
   },
   "paristeam.fr": {
-    "checked": 1797833789.0677774,
+    "checked": 1797998447.1814563,
     "status": "unverified"
   },
   "allezparis.fr": {
@@ -9595,7 +9600,7 @@
     "status": "unverified"
   },
   "blog.domesoccer.jp": {
-    "checked": 1797910492.2332747,
+    "checked": 1797998433.5894783,
     "feed": [
       "blog.domesoccer.jp",
       "Japanese",
@@ -11208,6 +11213,33 @@
       "isport.blesk.cz",
       "Czech",
       "https://www.isport.blesk.cz/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.football.london/chelsea-fc/?service=rss": {
+    "checked": 1797998478.6598003,
+    "feed": [
+      "football.london",
+      "English",
+      "https://www.football.london/chelsea-fc/?service=rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.the72.co.uk/category/transfers/feed/": {
+    "checked": 1797998494.8872092,
+    "feed": [
+      "the72.co.uk",
+      "English",
+      "https://www.the72.co.uk/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.glasgowworld.com/sport/football/rss": {
+    "checked": 1797998486.5792987,
+    "feed": [
+      "glasgowworld.com",
+      "English",
+      "https://www.glasgowworld.com/sport/football/rss"
     ],
     "status": "validated"
   }
