@@ -82,7 +82,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           test -f translation-cache.json || echo '{}' > translation-cache.json
           test -f article-cache.json || echo '{}' > article-cache.json
-          git add -A -- article-cache.json data.json discovery-state.json translation-cache.json history
+          git add -A -- player-registry.json article-cache.json data.json discovery-state.json translation-cache.json history
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football reports"
             for attempt in 1 2 3; do
