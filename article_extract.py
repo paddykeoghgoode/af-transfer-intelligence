@@ -61,6 +61,14 @@ def extract(html, roster=()):
     if not matched:
         intro=normalise(' '.join(parser.paragraphs[:3]))
         matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',intro)]
+    # Explicit positional descriptions in the introduction identify the footballer,
+    # not the pundit or coach quoted in the headline.
+    intro=' '.join(parser.paragraphs[:3]+parser.descriptions[:1])
+    role_names=re.findall(r"\b(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|full-back)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
+    role_names=list({normalise(n):n for n in role_names if normalise(n) not in authors}.values())
+    role_player=role_names[0] if len(role_names)==1 else None
+    if role_player and not matched:
+        matched=[{'name':role_player}]
     identity=None
     if not matched:
         intro=normalise(' '.join(parser.metadata+parser.paragraphs[:3]))
@@ -74,4 +82,4 @@ def extract(html, roster=()):
         if len(hits)==1:
             identity=next(iter(hits.values()))
             matched=[{'name':identity['name']}]
-    return {'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    return {'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}

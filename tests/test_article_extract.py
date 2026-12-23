@@ -31,3 +31,7 @@ class ArticleExtractionTests(unittest.TestCase):
         roster=[dict(player_id='test:1',name='John Smith',aliases=['John Smith'])]
         html='<article><h1>Club looking at midfielder</h1><p>The club are working to sign John Smith this winter.</p></article>'
         self.assertEqual(extract(html,roster)['identity']['player_id'],'test:1')
+
+    def test_pundit_subject_from_intro(self):
+        html='<article><h1>Gary Neville teases Man Utd move</h1><p>Gary Neville has raved about Leeds United defender Tarik Muharemovic and joked about a potential move to Manchester United.</p></article>'
+        self.assertEqual(extract(html)['player'],'Tarik Muharemovic')

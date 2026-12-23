@@ -38,7 +38,7 @@ def classify(row):
     names=[club]+aliases.get(club,[])
     if not club: return 'unclassified','unclassified'
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
-    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
+    if re.search(r'\b(?:pundit|gary neville teases|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
@@ -72,7 +72,7 @@ def player_name(row):
         name=re.sub(r"['’]s$",'',name)
         key=norm(' '.join(name.split()))
         if not (2<=len(key.split())<=5 or (key in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'} and row.get('player_evidence')==['structured_article'])) or key==norm(row.get('club','')): continue
-        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|mauricio pochettino)\b',key): continue
+        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|gary neville|mauricio pochettino)\b',key): continue
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
     title=norm(row.get('title',''))
