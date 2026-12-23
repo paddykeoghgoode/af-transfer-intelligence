@@ -22,3 +22,7 @@ class ArticleExtractionTests(unittest.TestCase):
     def test_player_missing_from_headline(self):
         html='<article><h1>Forest work on transfer</h1><p>Nottingham Forest are working to sign <a href="/profile/Ederson/">Ederson Silva</a> from his current club this winter.</p></article>'
         self.assertEqual(extract(html)['player'],'Ederson Silva')
+
+    def test_mononym(self):
+        html='<article><h1>Forest work on transfer</h1><p>Nottingham Forest are working to sign <a href="/profile/Ederson/">Éderson</a> from his current club this winter.</p></article>'
+        self.assertEqual(extract(html)['player'],'Éderson')
