@@ -56,7 +56,7 @@ def build(data):
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen') if k in r})
             candidates=r.get('possible_players') or []
             if len(candidates)==1 and isinstance(candidates[0],str):
-                out[-1].update(player=candidates[0],player_name=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
+                out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
             out[-1]['direction'],out[-1]['report_type']=classify(r)
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
@@ -69,6 +69,16 @@ def build(data):
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'max_reports':100}
+    # Link only identical articles across club feeds, not merely matching names.
+    shared={}
+    for club,feed in result.items():
+        for item in feed['items']:
+            key=article_key(item['url']) or item['url']
+            shared.setdefault(key,set()).add(club)
+    for club,feed in result.items():
+        for item in feed['items']:
+            key=article_key(item['url']) or item['url']
+            item['related_clubs']=sorted(shared[key]-{club})
     result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
     return result
 
