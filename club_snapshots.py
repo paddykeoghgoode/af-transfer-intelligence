@@ -204,6 +204,17 @@ def update_registry(rows, path=Path('player-registry.json')):
         entry['evidence_status']='article_inferred' if row.get('player_evidence')==['structured_article'] or entry.get('evidence_status')=='article_inferred' else 'headline_candidate'
         entry['aliases']=sorted(set(entry['aliases']+[name]))[:20]
         entry['clubs_linked']=sorted(set(entry['clubs_linked']+[row.get('club','')])-{''})[:100]
+        # Learn from distinct publisher domains, not duplicate syndicated URLs.
+        evidence=entry.setdefault('article_sources',{})
+        if row.get('player_evidence')==['structured_article']:
+            host=(urlsplit(row.get('url','')).hostname or '').removeprefix('www.')
+            if host and (host in evidence or len(evidence)<50):
+                evidence[host]=row.get('url','')
+        entry['learning_status']='corroborated' if len(evidence)>=2 else 'provisional'
+        identity=row.get('player_identity')
+        if identity and row.get('player_evidence')==['official_roster_article'] and identity.get('source')=='official_fpl':
+            identities=entry.setdefault('authoritative_identities',{})
+            identities[identity['player_id']]=identity
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
     registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True)[:10000])
     tmp=path.with_suffix('.tmp')
