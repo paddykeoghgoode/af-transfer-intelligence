@@ -23,7 +23,7 @@ MAX_ROWS = 30_000
 MAX_BACKFILL_SNAPSHOTS = 350
 MONTH_FILE = re.compile(r"\d{4}-(?:0[1-9]|1[0-2])\.json")
 TEXT_FIELDS = ("id", "url", "date", "title", "title_en", "club", "league", "source",
-               "publisher_domain", "language", "author", "country", "first_seen")
+               "publisher_domain", "language", "author", "country", "first_seen", "snippet", "snippet_type")
 
 
 def parse_date(value):
