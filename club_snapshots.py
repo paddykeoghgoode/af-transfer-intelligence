@@ -118,7 +118,7 @@ def update_registry(rows, path=Path('player-registry.json')):
         entry['aliases']=sorted(set(entry['aliases']+[name]))[:20]
         entry['clubs_linked']=sorted(set(entry['clubs_linked']+[row.get('club','')])-{''})[:100]
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
-    registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True)[:10000])
+    registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True))
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
     tmp.replace(path)
@@ -136,6 +136,8 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
         club=slug(row.get('club',''))
         if not key or not club or (club,key) in seen: continue
         seen.add((club,key))
+        row=dict(row)
+        row['direction'],row['report_type']=classify(row)
         groups.setdefault(('clubs',club),[]).append(row)
         names=row.get('possible_players') or []
         if row.get('player_evidence')==['structured_article'] and len(names)==1 and isinstance(names[0],str):
@@ -163,7 +165,7 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
 def main():
     data=json.loads(Path('data.json').read_text())
     historical,_=read_archive(Path('history'))
-    data['items']=data['items']+historical
+    data['items']=historical+data['items']
     feeds=build(data)
     update_registry(data['items'])
     publish_history_indexes(data['items'])
