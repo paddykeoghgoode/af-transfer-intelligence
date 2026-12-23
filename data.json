@@ -960,13 +960,13 @@
         "Scatta Tiago Gabriel"
       ],
       "title_en": "Journal: \"Scatta Tiago Gabriel. It is the favorite of Milan\"",
+      "snippet": "Calciomercato Milan, la Gazzetta: scatta Tiago Gabriel del Lecce per il dopo Gila. La regia di Mendes e le alternative Marcandalli e Ganiou",
+      "snippet_type": "publisher_description",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "milannews.it",
       "english_match_detected": false,
-      "story_key": "AC Milan|scatta tiago gabriel",
-      "snippet": "Calciomercato Milan, la Gazzetta: scatta Tiago Gabriel del Lecce per il dopo Gila. La regia di Mendes e le alternative Marcandalli e Ganiou",
-      "snippet_type": "publisher_description"
+      "story_key": "AC Milan|scatta tiago gabriel"
     },
     {
       "id": "58fa1911d8897f9b6e38",
@@ -1028,13 +1028,13 @@
         "Warren Zaire-Emery"
       ],
       "title_en": "PSG wants to avoid a new Barcola case with Warren Zaire-Emery!",
+      "snippet": "Plusieurs clubs anglais seraient prêts à investir massivement sur Warren Zaïre-Emery cet été. Le PSG travaille sur sa prolongation de contrat.",
+      "snippet_type": "publisher_description",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "allezparis.fr",
       "english_match_detected": false,
-      "story_key": "Paris Saint-Germain|warren zaire-emery",
-      "snippet": "Plusieurs clubs anglais seraient prêts à investir massivement sur Warren Zaïre-Emery cet été. Le PSG travaille sur sa prolongation de contrat.",
-      "snippet_type": "publisher_description"
+      "story_key": "Paris Saint-Germain|warren zaire-emery"
     },
     {
       "id": "df8e90e00c9c8f64e9f2",
@@ -1317,13 +1317,13 @@
       "possible_players": [
         "Marcus Thuram"
       ],
+      "snippet": "Inter Milan have received enquires from Premier League clubs about the availability of Marcus Thuram in the January transfer window.",
+      "snippet_type": "publisher_description",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "thefootballfaithful.com",
       "english_match_detected": true,
-      "story_key": "Inter Milan|marcus thuram",
-      "snippet": "Inter Milan have received enquires from Premier League clubs about the availability of Marcus Thuram in the January transfer window.",
-      "snippet_type": "publisher_description"
+      "story_key": "Inter Milan|marcus thuram"
     },
     {
       "id": "048ba236c100b6379ff6",
@@ -1369,7 +1369,9 @@
       "country": "France",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "FC Nantes Mercato: a giant of Bundesliga approaching?"
+      "title_en": "FC Nantes Mercato: a giant of Bundesliga approaching?",
+      "snippet": "En quête d’un nouveau défenseur central au mercato hivernal, le FC Nantes explore une poste séduisante en Allemagne.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "dbaf8842ef0517c43cec",
@@ -1444,7 +1446,9 @@
       "date": "2026-12-23T08:37:00+00:00",
       "country": "Croatia",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Fabrizio Romano objavio je da je Red Bull Salzburg dogovorio transfer 15-godišnjeg slovenskog napadača Arona Vučića iz Kopra za više od dva milijuna eura.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "ebbaa7e4688220fad0d9",
@@ -1519,7 +1523,9 @@
       "date": "2026-12-23T08:35:52+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Manchester United have work to do in the transfer market, with signing a striker next month already looking difficult for Old Trafford chiefs",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "adb9583d5da9bf31a92f",
@@ -1565,7 +1571,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "Senegal: 1.5 billion to accompany clubs"
+      "title_en": "Senegal: 1.5 billion to accompany clubs",
+      "snippet": "La fédération sénégalaise de football a annoncé, mardi, une enveloppe de 1,5 milliards pour accompagner les clubs de football. Cette enveloppe sera",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "598b996eceec20b67230",
@@ -1581,7 +1589,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "Juve, you again: even on the market is a continuous duel. And from Turin comes the move to Raum"
+      "title_en": "Juve, you again: even on the market is a continuous duel. And from Turin comes the move to Raum",
+      "snippet": "La Roma deve battagliare con i bianconeri per la fascia mancina, ruolo che anche Spalletti ha bisogno di coprire: tanti obiettivi in comune e Carnevali",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "67f12337ad565762a950",
@@ -1711,7 +1721,9 @@
       "date": "2026-12-23T08:33:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Besiktas are interested in a January deal to sign forgotten Liverpool forward Federico Chiesa.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "966e89a0ec7143946790",
@@ -1726,7 +1738,9 @@
       "date": "2026-12-23T08:33:12+00:00",
       "country": "Unknown",
       "league": "Super Lig",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Besiktas are interested in a January deal to sign forgotten Liverpool forward Federico Chiesa.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "62668b49d3f0aeefcd89",
@@ -1770,7 +1784,9 @@
       "date": "2026-12-23T08:30:59+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Tottenham Hotspur are in a fierce battle over a deal to sign Brazilian international centre-forward Evanilson, according to Football Insider. Evanilson first came to prominence",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "6293bd69ba423cba88e9",
@@ -1831,7 +1847,9 @@
       "possible_players": [
         "Calciomercato Sampdoria"
       ],
-      "title_en": "Football marketed Sampdoria, Makoumbou, Abildgaard and Henderson are untouchable. The strategy of Fredberg and Branco"
+      "title_en": "Football marketed Sampdoria, Makoumbou, Abildgaard and Henderson are untouchable. The strategy of Fredberg and Branco",
+      "snippet": "Da Antoine Makoumbou ad Oliver Abildgaard, passando per Liam Henderson: la Sampdoria non vuole perdere i suoi uomini in mezzo al campo",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "d6d4e78405c6cbfe4d12",
@@ -1847,7 +1865,9 @@
       "country": "Italy",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "Carlino - Ioannidis and Zonneveld the first on the list. But watch Raimondo"
+      "title_en": "Carlino - Ioannidis and Zonneveld the first on the list. But watch Raimondo",
+      "snippet": "Il greco e l'olandese in cima, ma attenzione a Raimondo",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "ed8d509c464f696eaa54",
@@ -1999,7 +2019,9 @@
         "Così Amorim",
         "So Amorim"
       ],
-      "title_en": "The QS on Milan: \"So Amorim conquered Cardinal, team and fans\""
+      "title_en": "The QS on Milan: \"So Amorim conquered Cardinal, team and fans\"",
+      "snippet": "Milan, il QS celebra il lavoro di Ruben Amorim: dai dubbi iniziali al gioco dominante, così ha conquistato Cardinale, la squadra e i tifosi",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "c6c6933ce37cd53736ab",
@@ -55558,7 +55580,8 @@
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
-      "country": "Unknown"
+      "country": "Unknown",
+      "validated_at": 1798023328.8456483
     },
     {
       "title": "Foot Sur 7",
@@ -57194,7 +57217,8 @@
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
-      "country": "Italy"
+      "country": "Italy",
+      "validated_at": 1798023332.7318678
     },
     {
       "title": "Transfermarkt de",
@@ -60786,7 +60810,7 @@
     }
   ],
   "discovery_summary": {
-    "tested": 2513,
-    "validated": 272
+    "tested": 2530,
+    "validated": 282
   }
 }

@@ -340,7 +340,7 @@
     "status": "unverified"
   },
   "fussballtransfers.com": {
-    "checked": 1797775896.894395,
+    "checked": 1798023356.8932354,
     "status": "unverified"
   },
   "futbolred.com": {
@@ -8190,27 +8190,27 @@
     "status": "validated"
   },
   "extra:corrieredellosport.it": {
-    "checked": 1797833851.4637785,
+    "checked": 1798023371.828688,
     "status": "checked"
   },
   "extra:tuttohellasverona.it": {
-    "checked": 1797833862.863647,
+    "checked": 1798023371.8286922,
     "status": "checked"
   },
   "extra:tuttoreggiana.com": {
-    "checked": 1797833862.8636553,
+    "checked": 1798023371.8286955,
     "status": "checked"
   },
   "extra:lanazione.it": {
-    "checked": 1797833862.8636596,
+    "checked": 1798023371.8286982,
     "status": "checked"
   },
   "extra:inews.co.uk": {
-    "checked": 1797833862.863664,
+    "checked": 1798023371.8287027,
     "status": "checked"
   },
   "extra:givemesport.com": {
-    "checked": 1797833862.8636675,
+    "checked": 1798023371.8287055,
     "status": "checked"
   },
   "feed:https://www.thefootballfaithful.com/category/transfers/feed/": {
@@ -8223,7 +8223,7 @@
     "status": "validated"
   },
   "extra:thefootballfaithful.com": {
-    "checked": 1797833862.863672,
+    "checked": 1798023371.828709,
     "status": "checked"
   },
   "feed:https://www.footballtransfers.com/feed/": {
@@ -8236,19 +8236,19 @@
     "status": "validated"
   },
   "extra:footballtransfers.com": {
-    "checked": 1797833862.8636763,
+    "checked": 1798023371.8287122,
     "status": "checked"
   },
   "extra:ibroxnews.com": {
-    "checked": 1797833862.8636804,
+    "checked": 1798023371.8287153,
     "status": "checked"
   },
   "extra:rangersnews.uk": {
-    "checked": 1797833862.8636868,
+    "checked": 1798023371.828719,
     "status": "checked"
   },
   "extra:lep.co.uk": {
-    "checked": 1797833862.863692,
+    "checked": 1798023371.8287215,
     "status": "checked"
   },
   "feed:https://www.lancashiretelegraph.co.uk/sport/football/rss": {
@@ -8261,23 +8261,23 @@
     "status": "validated"
   },
   "extra:lancashiretelegraph.co.uk": {
-    "checked": 1797833862.8636985,
+    "checked": 1798023371.8287253,
     "status": "checked"
   },
   "extra:stockportcounty.com": {
-    "checked": 1797833862.8637018,
+    "checked": 1798023371.8287284,
     "status": "checked"
   },
   "extra:shropshirestar.com": {
-    "checked": 1797833863.8200183,
+    "checked": 1798023371.8287313,
     "status": "checked"
   },
   "extra:expressandstar.com": {
-    "checked": 1797833864.0579026,
+    "checked": 1798023372.119677,
     "status": "checked"
   },
   "extra:coventrytelegraph.net": {
-    "checked": 1797833873.6961694,
+    "checked": 1798023383.0006979,
     "status": "checked"
   },
   "feed:https://www.dailyecho.co.uk/sport/football/rss": {
@@ -8290,7 +8290,7 @@
     "status": "validated"
   },
   "extra:dailyecho.co.uk": {
-    "checked": 1797833873.6961792,
+    "checked": 1798023383.0007062,
     "status": "checked"
   },
   "feed:https://www.theargus.co.uk/sport/football/rss": {
@@ -11410,5 +11410,123 @@
   "bleacherreport.com": {
     "checked": 1798001241.150376,
     "status": "unverified"
+  },
+  "footmercato.net": {
+    "checked": 1798023328.8456483,
+    "feed": [
+      "footmercato.net",
+      "French",
+      "https://www.footmercato.net/flux-rss"
+    ],
+    "status": "validated"
+  },
+  "teleradiostereo.it": {
+    "checked": 1798023332.7318678,
+    "feed": [
+      "teleradiostereo.it",
+      "Italian",
+      "https://www.teleradiostereo.it/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:justarsenal.com": {
+    "checked": 1798023370.0873265,
+    "status": "checked"
+  },
+  "extra:mancitynews.com": {
+    "checked": 1798023371.8286579,
+    "status": "checked"
+  },
+  "feed:https://footballshoot.com/feed/": {
+    "checked": 1798023362.254729,
+    "feed": [
+      "footballshoot.com",
+      "English",
+      "https://footballshoot.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:footballshoot.com": {
+    "checked": 1798023371.8286684,
+    "status": "checked"
+  },
+  "feed:https://thesun.co.uk/football/rss": {
+    "checked": 1798023360.9250524,
+    "feed": [
+      "thesun.co.uk",
+      "English",
+      "https://thesun.co.uk/football/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:thesun.co.uk": {
+    "checked": 1798023371.8286731,
+    "status": "checked"
+  },
+  "extra:sportbible.com": {
+    "checked": 1798023371.8286767,
+    "status": "checked"
+  },
+  "extra:marca.com": {
+    "checked": 1798023371.8286803,
+    "status": "checked"
+  },
+  "feed:https://footballwhispers.com/feed/": {
+    "checked": 1798023358.1932747,
+    "feed": [
+      "footballwhispers.com",
+      "English",
+      "https://footballwhispers.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:footballwhispers.com": {
+    "checked": 1798023371.828684,
+    "status": "checked"
+  },
+  "feed:https://www.corrieredellosport.it/rss/calcio/serie-a": {
+    "checked": 1798023359.4226155,
+    "feed": [
+      "corrieredellosport.it",
+      "Italian",
+      "https://www.corrieredellosport.it/rss/calcio/serie-a"
+    ],
+    "status": "validated"
+  },
+  "feed:https://inews.co.uk/football/rss": {
+    "checked": 1798023362.309856,
+    "feed": [
+      "inews.co.uk",
+      "English",
+      "https://inews.co.uk/football/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://thefootballfaithful.com/feed/": {
+    "checked": 1798023362.7567153,
+    "feed": [
+      "thefootballfaithful.com",
+      "English",
+      "https://thefootballfaithful.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://shropshirestar.com/sport/football/rss": {
+    "checked": 1798023370.7494564,
+    "feed": [
+      "shropshirestar.com",
+      "English",
+      "https://shropshirestar.com/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://expressandstar.com/sport/football/rss": {
+    "checked": 1798023372.1196048,
+    "feed": [
+      "expressandstar.com",
+      "English",
+      "https://expressandstar.com/sport/football/rss"
+    ],
+    "status": "validated"
   }
 }
