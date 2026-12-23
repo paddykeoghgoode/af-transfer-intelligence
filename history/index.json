@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T03:06:24.292872+00:00",
+  "updated": "2026-12-23T03:12:11.532300+00:00",
   "retention_days": 180,
   "max_rows": 30000,
   "rows": 3304,
@@ -13,7 +13,7 @@
       "file": "2026-12.json",
       "rows": 3304,
       "articles": 2781,
-      "sha256": "5064e5b465e39b0628dd9db381cef40f97507b5ed24d659b63224e3ec0b9b87c",
+      "sha256": "816da7bd2c2a26bc850b43dd93fd4e241ce36fbc81ab56db1ab927cb407d4456",
       "first_published": "2026-12-17T13:29:57+00:00",
       "last_published": "2026-12-23T03:00:00+00:00"
     }

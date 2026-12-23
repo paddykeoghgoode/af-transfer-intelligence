@@ -1,7 +1,22 @@
 {
   "demo": false,
-  "updated": "2026-12-23T03:06:24.292872+00:00",
+  "updated": "2026-12-23T03:12:11.532300+00:00",
   "items": [
+    {
+      "id": "fb2017cb6ee62bc7a3bd",
+      "title": "Vini Jr. revela sonho de voltar ao Flamengo",
+      "author": "Pedro Lino",
+      "club": "Flamengo",
+      "language": "Portuguese",
+      "source": "Futebol Interior",
+      "kind": "news",
+      "publisher_domain": "futebolinterior.com.br",
+      "url": "https://www.futebolinterior.com.br/vini-jr-revela-desejo-voltar-flamengo/",
+      "date": "2026-12-23T03:07:09+00:00",
+      "title_en": "Vini Jr. reveals dream of returning to Flamengo",
+      "country": "Brazil",
+      "league": "Other / unclassified"
+    },
     {
       "id": "2496ddc6bf57fb44d2ac",
       "title": "Bucchioni: “Allegri è già l'ex allenatore del Napoli, conferma di facciata! Io tornerei su Italiano”",
@@ -54,6 +69,21 @@
       "country": "Unknown",
       "league": "Bundesliga",
       "possible_players": []
+    },
+    {
+      "id": "4de301f934bd76085edb",
+      "title": "Leonardo Jardim assiste jogo de ex-Botafogo em meio a rumores",
+      "author": "José Coutinho",
+      "club": "Botafogo",
+      "language": "Portuguese",
+      "source": "esporte.ig.com.br",
+      "kind": "news",
+      "publisher_domain": "esporte.ig.com.br",
+      "url": "https://esporte.ig.com.br/futebol/2026-12-23/leonardo-jardim-assiste-jogo-de-ex-botafogo-em-meio-a-rumores.html",
+      "date": "2026-12-23T03:00:00+00:00",
+      "title_en": "Leonardo Garden watches game of ex-Botafogo amid rumors",
+      "country": "Brazil",
+      "league": "Other / unclassified"
     },
     {
       "id": "cd4a80b1ca39fc040702",
@@ -3031,6 +3061,20 @@
       "title_en": "Altamura at CN24: &ldquo;I see so much confusion in Naples in view of January\""
     },
     {
+      "id": "492a1a60ac9676abd053",
+      "title": "(Photo) Tottenham deliver Christmas gifts to children in Haringey ahead of Boxing Day clash with Bournemouth",
+      "author": "Chynelle Dirksz",
+      "club": "Bournemouth",
+      "language": "English",
+      "source": "tothelaneandback.com",
+      "kind": "news",
+      "publisher_domain": "tothelaneandback.com",
+      "url": "https://tothelaneandback.com/2026/12/22/tottenham-deliver-christmas-gifts-children-haringey-boxing-day-clash-bournemouth/",
+      "date": "2026-12-22T23:00:00+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "971c65e369be05d3cd8b",
       "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
       "author": "Sam Wilson",
@@ -3581,7 +3625,7 @@
       "author": "",
       "club": "Napoli",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173233/napoli-werkt-aan-vertrek-lang-maar-wil-miljoenen-opstrijken-met-nederlander.html",
@@ -3596,7 +3640,7 @@
       "author": "",
       "club": "Club Brugge",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173233/napoli-werkt-aan-vertrek-lang-maar-wil-miljoenen-opstrijken-met-nederlander.html",
@@ -4161,7 +4205,7 @@
       "author": "",
       "club": "Barcelona",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173232/barcelona-en-bayern-tonen-interesse-in-broertje-van-kvaratskhelia.html",
@@ -4176,7 +4220,7 @@
       "author": "",
       "club": "Bayern Munich",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173232/barcelona-en-bayern-tonen-interesse-in-broertje-van-kvaratskhelia.html",
@@ -4191,7 +4235,7 @@
       "author": "",
       "club": "Paris Saint-Germain",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173232/barcelona-en-bayern-tonen-interesse-in-broertje-van-kvaratskhelia.html",
@@ -7107,7 +7151,7 @@
       "author": "",
       "club": "Genk",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173229/bologna-toont-interesse-in-benjamin-tahirovic-van-krc-genk.html",
@@ -10406,6 +10450,20 @@
       "title_en": "Romano: City closes agreement with profile - bad news for Chelsea"
     },
     {
+      "id": "620a3fe147be68e60c06",
+      "title": "Roberto De Zerbi says ‘this’ teenage sensation is available for Bournemouth clash",
+      "author": "Rohan Sengupta",
+      "club": "Bournemouth",
+      "language": "English",
+      "source": "tothelaneandback.com",
+      "kind": "news",
+      "publisher_domain": "tothelaneandback.com",
+      "url": "https://tothelaneandback.com/2026/12/22/roberto-de-zerbi-positive-fitness-update-luca-williams-barnett-bournemouth-clash/",
+      "date": "2026-12-22T20:07:35+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "21d823c9abc1d117b81e",
       "title": "Real Madrid : « je traverse une période difficile », les révélations poignantes de Vinicius Junior",
       "author": "Maxime Barbaud",
@@ -11056,7 +11114,7 @@
       "author": "",
       "club": "Other clubs",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "transfer",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173177/goots-tempert-verwachtingen-na-stunttransfer-zinchenko.html",
@@ -11685,7 +11743,7 @@
       "author": "",
       "club": "Anderlecht",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173212/rsc-anderlecht-bereikt-akkoord-met-senegalese-verdediger-cheikh-dieng.html",
@@ -13834,7 +13892,7 @@
       "author": "",
       "club": "Genk",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2172138/nkuba-lijkt-genk-te-verlaten-maar-loon-vormt-struikelblok.html",
@@ -14365,7 +14423,7 @@
       "author": "",
       "club": "Club Brugge",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2172890/jan-mulder-hekelt-datagedreven-aanpak-bij-club-brugge.html",
@@ -14856,7 +14914,7 @@
       "author": "",
       "club": "Brentford",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2171353/kaa-gent-gelinkt-aan-brentford-verdediger-fredrick.html",
@@ -14871,7 +14929,7 @@
       "author": "",
       "club": "Gent",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2171353/kaa-gent-gelinkt-aan-brentford-verdediger-fredrick.html",
@@ -15486,7 +15544,7 @@
       "author": "",
       "club": "Barcelona",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173148/frenkie-de-jong-nadert-rentree-bij-fc-barcelona-na-blessure.html",
@@ -16144,7 +16202,7 @@
       "author": "friendsoffootballnz_irqgpj",
       "club": "Other clubs",
       "language": "English",
-      "source": "Friends of Football",
+      "source": "friendsoffootballnz.com",
       "kind": "transfer",
       "publisher_domain": "friendsoffootballnz.com",
       "url": "https://www.friendsoffootballnz.com/2026/12/23/manurewa-turn-to-argentinian-coach-to-lead-bid-for-northern-league-return/",
@@ -21343,7 +21401,7 @@
       "author": "",
       "club": "Gent",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173174/michiel-jonckheere-nieuwe-assistent-coach-van-kaa-gent.html",
@@ -27255,7 +27313,7 @@
       "author": "",
       "club": "Anderlecht",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "transfer",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173122/koutsoupias-heeft-geen-spijt-van-transfer-naar-anderlecht.html",
@@ -27366,7 +27424,7 @@
       "author": "friendsoffootballnz_irqgpj",
       "club": "Other clubs",
       "language": "English",
-      "source": "Friends of Football",
+      "source": "friendsoffootballnz.com",
       "kind": "transfer",
       "publisher_domain": "friendsoffootballnz.com",
       "url": "https://www.friendsoffootballnz.com/2026/12/23/rising-costs-prompt-auckland-fc-owner-bill-foley-to-abandon-nba-bid/",
@@ -29516,7 +29574,7 @@
       "author": "",
       "club": "Manchester United",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173110/ollie-watkins-bevestigt-interesse-manchester-united-en-tottenham.html",
@@ -30056,7 +30114,7 @@
       "author": "",
       "club": "Club Brugge",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "transfer",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2172872/club-brugge-mist-aanvallende-opties.html",
@@ -30588,7 +30646,7 @@
       "author": "",
       "club": "Chelsea",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173084/bayern-munchen-toont-interesse-in-phil-foden.html",
@@ -30603,7 +30661,7 @@
       "author": "",
       "club": "Tottenham",
       "language": "Dutch",
-      "source": "Voetbalprimeur Belgium",
+      "source": "voetbalprimeur.be",
       "kind": "news",
       "publisher_domain": "voetbalprimeur.be",
       "url": "https://www.voetbalprimeur.be/nieuws/2173084/bayern-munchen-toont-interesse-in-phil-foden.html",
@@ -44742,7 +44800,8 @@
       "url": "https://www.gsp.ro/international/campionate/lazio-davide-frattesi-inter-1011592.html",
       "date": "2026-12-22T09:10:28+00:00",
       "country": "Romania",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Waiting for the Super Cup, Lazio plans to buy from Inter: 6 goals this season"
     },
     {
       "id": "cc071efa95873aeab204",
@@ -44756,7 +44815,8 @@
       "url": "https://www.gsp.ro/international/campionate/lazio-davide-frattesi-inter-1011592.html",
       "date": "2026-12-22T09:10:28+00:00",
       "country": "Romania",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Waiting for the Super Cup, Lazio plans to buy from Inter: 6 goals this season"
     },
     {
       "id": "39c0446739f7b6518e17",
@@ -44818,6 +44878,7 @@
       "possible_players": [
         "Tiago Gabriel"
       ],
+      "title_en": "Gazzetta sul Milan: \"Defender Hunt, from Tiago Gabriel to Ganiou\"",
       "related_reports": 4,
       "related_publishers": 3,
       "earliest_detected_source": "milannews.it",
@@ -44856,13 +44917,10 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Calciomercato Inter"
+        "Calciomercato Inter",
+        "Calciummarket Inter"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "calcioline.com",
-      "english_match_detected": false,
-      "story_key": "Inter Milan|calciomercato inter"
+      "title_en": "Calciummarket Inter: Calhanoglu question mark"
     },
     {
       "id": "795cf04c17bf09925386",
@@ -44876,7 +44934,8 @@
       "url": "https://www.pianetaserieb.it/news/72472235526/benevento-cambiano-le-condizioni-per-il-riscatto-di-cherubini-la-roma-insiste",
       "date": "2026-12-22T09:09:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": " il Benevento, CHANGE the conditions for the RESCATTO of Cherubini: Roma INSISTE"
     },
     {
       "id": "8085f9a3881dfb6f93f1",
@@ -44904,7 +44963,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2026/12/22-153474468/il_manchester_city_presenta_ricorso_contro_le_accuse_di_illeciti_entro_trenta_giorni_la_sentenza/",
       "date": "2026-12-22T09:08:34+00:00",
       "country": "Italy",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Manchester City appeals against the charges of unlawful persons: within thirty days of the judgment"
     },
     {
       "id": "3edf6608cfbeb685987d",
@@ -44932,7 +44992,8 @@
       "url": "https://www.linterista.it/news/rrahmani-accostato-inter-romano-al-inserimento-nerazzurri-milan-206852",
       "date": "2026-12-22T09:08:05+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Rrahmani also approached Inter, Romano: \"At the moment no insertion of Nerazzurri or Milan\""
     },
     {
       "id": "9bfb6f728a21c9e4df44",
@@ -44946,7 +45007,8 @@
       "url": "https://www.linterista.it/news/rrahmani-accostato-inter-romano-al-inserimento-nerazzurri-milan-206852",
       "date": "2026-12-22T09:08:05+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Rrahmani also approached Inter, Romano: \"At the moment no insertion of Nerazzurri or Milan\""
     },
     {
       "id": "9d9ac70285abfe1aa173",
@@ -44996,7 +45058,8 @@
       "url": "https://www.mundodeportivo.com/futbol/premier-league/20261222/1004265896/audiencia-concluida-espera-manchester-city-veredicto.html",
       "date": "2026-12-22T09:06:45+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Appeal completed and for when Manchester City awaits its verdict"
     },
     {
       "id": "701ddb70e567f5a5ae72",
@@ -45010,7 +45073,8 @@
       "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/steven-gerrard-geopperd-als-nieuwe-trainer-van-feyenoord-gelijk-doen",
       "date": "2026-12-22T09:06:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Steven Gerrard named as successor Van Bronckhorst at Feyenoord"
     },
     {
       "id": "b4b7f4e183f3cd00f28d",
@@ -45024,7 +45088,8 @@
       "url": "https://www.milannews24.com/milan-certezze-difesa-pavlovic-de-winter-tomori/",
       "date": "2026-12-22T09:05:53+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Milan, from certainties to surprises: Amorim departed from a growing defense"
     },
     {
       "id": "ae5174b066d8217cc825",
@@ -45039,7 +45104,8 @@
       "date": "2026-12-22T09:05:22+00:00",
       "country": "Unknown",
       "league": "Super Lig",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Besiktas finished its first transfer, the club announced the decision of separation! 2.5 years agreement..."
     },
     {
       "id": "d61b52dd68455d8c1157",
@@ -45070,7 +45136,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Karim Benzema"
-      ]
+      ],
+      "title_en": "Karim Benzema gets shot"
     },
     {
       "id": "46111176f3ddb18ee1ba",
@@ -45085,7 +45152,8 @@
       "date": "2026-12-22T09:04:54+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "PSG faces wall in recruitment, time bomb threatens Manchester United"
     },
     {
       "id": "2933df0ba8acb41cfa0f",
@@ -45100,7 +45168,8 @@
       "date": "2026-12-22T09:04:54+00:00",
       "country": "Unknown",
       "league": "Ligue 1",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "PSG faces wall in recruitment, time bomb threatens Manchester United"
     },
     {
       "id": "462f3dcb13a3d4aadcd1",
@@ -45150,7 +45219,8 @@
       "url": "https://www.fr12.nl/feyenoord-academy/feyenoord-sluit-driejarige-overeenkomst-met-rotterdamse-amateurclub",
       "date": "2026-12-22T09:04:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Feyenoord concludes three-year agreement with Rotterdam amateur club"
     },
     {
       "id": "bcb1a40d9a883fdff965",
@@ -45178,7 +45248,8 @@
       "url": "https://ajansspor.com/haber/manchester-cityde-korkulan-karar-tarih-belli-oldu-741597",
       "date": "2026-12-22T09:03:08+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Decided to fear in Manchester City! Date was clear"
     },
     {
       "id": "969abaa0d84c7d4bdd85",
@@ -45220,7 +45291,8 @@
       "url": "https://www.kicker.de/wolfsburg-holt-oermann-auf-leihbasis-aus-leverkusen-1281621/artikel",
       "date": "2026-12-22T09:02:51+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Wolfsburg brings Oermann on loan from Leverkusen"
     },
     {
       "id": "c0563c80405a6a71eb05",
@@ -45234,7 +45306,8 @@
       "url": "https://www.kicker.de/wolfsburg-holt-oermann-auf-leihbasis-aus-leverkusen-1281621/artikel",
       "date": "2026-12-22T09:02:51+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Wolfsburg brings Oermann on loan from Leverkusen"
     },
     {
       "id": "86eddf80b3ec52b133a3",
@@ -45264,7 +45337,8 @@
       "url": "https://www.fichajes.net/noticias/precio-haaland-no-gustar-barcelona-20261222.html",
       "date": "2026-12-22T09:02:00+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The price of Haaland will not like Barcelona"
     },
     {
       "id": "b1685398361c054d69eb",
@@ -45278,7 +45352,8 @@
       "url": "https://www.romanews.eu/il-pagellone-le-difficolta-della-roma-e-leccessivo-disfattismo/",
       "date": "2026-12-22T09:01:56+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Pagellone | The difficulties of Rome and excessive disfaction"
     },
     {
       "id": "c38499709b74d1628b20",
@@ -45293,7 +45368,8 @@
       "date": "2026-12-22T09:01:54+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Rrahmani out of Naples: Inter and Milan think about it, but no insertion yet"
     },
     {
       "id": "dece7d1e03771b081f49",
@@ -45308,7 +45384,8 @@
       "date": "2026-12-22T09:01:54+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Rrahmani out of Naples: Inter and Milan think about it, but no insertion yet"
     },
     {
       "id": "065995bfd986824cf9e9",
@@ -45323,7 +45400,8 @@
       "date": "2026-12-22T09:01:54+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Rrahmani out of Naples: Inter and Milan think about it, but no insertion yet"
     },
     {
       "id": "8328de85f1a115754c98",
@@ -45393,7 +45471,8 @@
       "url": "https://www.internews24.com/ranocchia-intervista-tuttosport-inter-lazio/",
       "date": "2026-12-22T09:01:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Ranocchia to Inter Lazio: \"It's totally au pair, to win needs mentality. Basic poles»"
     },
     {
       "id": "cdbce28b647cc40d52f0",
@@ -45407,7 +45486,8 @@
       "url": "https://www.internews24.com/ranocchia-intervista-tuttosport-inter-lazio/",
       "date": "2026-12-22T09:01:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Ranocchia to Inter Lazio: \"It's totally au pair, to win needs mentality. Basic poles»"
     },
     {
       "id": "5c6057e6ac81f7a3b070",
@@ -45422,7 +45502,8 @@
       "date": "2026-12-22T09:01:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Lotito breaks the silence: “Gattuso has reported a serenity that last year was not there”. Then the market and the answer to Chivu on the shield"
     },
     {
       "id": "a232e794a37ef18a06ae",
@@ -45437,7 +45518,8 @@
       "date": "2026-12-22T09:01:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Mina still at the pits and future in the balance: possible farewell to January, but serves a replacement at height"
     },
     {
       "id": "ebbc1c619c88de3eec77",
@@ -45452,7 +45534,8 @@
       "date": "2026-12-22T09:00:48+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Folorunsho immediately leaves Monza: will return to Naples, the details"
     },
     {
       "id": "f24333174226b95d0e58",
@@ -45494,7 +45577,8 @@
       "url": "https://www.lalaziosiamonoi.it/in-evidenza/lazio-doekhi-out-supercoppa-inter-condizioni-257795",
       "date": "2026-12-22T09:00:21+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Lazio, Doekhi out in Supercoppa with Inter: its conditions"
     },
     {
       "id": "50a703e5c00277645e14",
@@ -45508,7 +45592,8 @@
       "url": "https://www.lalaziosiamonoi.it/in-evidenza/lazio-doekhi-out-supercoppa-inter-condizioni-257795",
       "date": "2026-12-22T09:00:21+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Lazio, Doekhi out in Supercoppa with Inter: its conditions"
     },
     {
       "id": "b0c5d4301cbb04ebd47b",
@@ -45522,7 +45607,8 @@
       "url": "https://www.bernabeudigital.com/portada/rival-real-madrid-bayern-munich-suma-carrera-nico-paz-349931",
       "date": "2026-12-22T09:00:20+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Another rival for Real Madrid: the Bayern of Munich joins the race for Nico Paz"
     },
     {
       "id": "90cd5d70f5320ce26186",
@@ -45536,7 +45622,8 @@
       "url": "https://www.bernabeudigital.com/portada/rival-real-madrid-bayern-munich-suma-carrera-nico-paz-349931",
       "date": "2026-12-22T09:00:20+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Another rival for Real Madrid: the Bayern of Munich joins the race for Nico Paz"
     },
     {
       "id": "a24440b1904e13a7c028",
@@ -45602,7 +45689,8 @@
       "url": "https://www.vi.nl/nieuws/psv-domineert-vi-s-elftal-van-1ste-seizoenshelft-met-zes-verschillende-clubs",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "VI's Elftal of first half season: six different clubs, PSV dominates"
     },
     {
       "id": "f6ab8643c3b03e5aceaf",
@@ -45616,7 +45704,8 @@
       "url": "https://fcbinside.de/2026/12/22/kane-alternative-aus-dem-campus-bayern-trainer-bremst-erwartungen/",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Kane alternative from campus? Bayern coach slows down expectations"
     },
     {
       "id": "1482bb8f45e569530735",
@@ -45630,7 +45719,8 @@
       "url": "https://www.tuttojuve.com/altre-notizie/napoli-cerca-centrali-gatti-preferito-allegri-805283",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Naples in search of power stations: Cats the favorite of Allegri"
     },
     {
       "id": "4aba1eef3a7a11bcdef5",
@@ -45645,7 +45735,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Can Ghilardi be after Gila? Rome offers it to Milan and Inter"
     },
     {
       "id": "a3a95d581cf58a189fd7",
@@ -45660,7 +45751,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Can Ghilardi be after Gila? Rome offers it to Milan and Inter"
     },
     {
       "id": "8021f16d0049de045590",
@@ -45675,7 +45767,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Can Ghilardi be after Gila? Rome offers it to Milan and Inter"
     },
     {
       "id": "34725df33bd79b398c28",
@@ -45689,7 +45782,8 @@
       "url": "https://www.lalaziosiamonoi.it/news/lazio-fan-shop-acquista-prodotti-mizuno-omaggio-sciarpa-177332",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Women's football / unclassified",
+      "title_en": "WOMEN'S WORKING REGLESS TO THE FAN SHOP"
     },
     {
       "id": "87c57f95b5bae999e794",
@@ -45703,7 +45797,8 @@
       "url": "https://www.lazionews24.com/inter-lazio-streaming-live-diretta-tv-dove-vederla-supercoppa-italiana-2026-27/",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter Lazio streaming LIVE and live tv: where to see it"
     },
     {
       "id": "31d45ef0691e04258e64",
@@ -45717,7 +45812,8 @@
       "url": "https://www.lazionews24.com/inter-lazio-streaming-live-diretta-tv-dove-vederla-supercoppa-italiana-2026-27/",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter Lazio streaming LIVE and live tv: where to see it"
     },
     {
       "id": "7a1f5ca5ed1284748d9d",
@@ -45768,7 +45864,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "FC Nantes Mercato: the future destination of Ganago already known?"
     },
     {
       "id": "d39be10604f4312dcbcf",
@@ -45782,7 +45879,8 @@
       "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261222/1004265693/nunca-habido-posibilidad-real-barca.html",
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "\"There's never been a real chance of going to the Barça.\""
     },
     {
       "id": "2bf06a5a14db87ca79ae",
@@ -45800,6 +45898,7 @@
       "possible_players": [
         "De Laurentiis"
       ],
+      "title_en": "&quot; Allegri resta&quot;. De Laurentiis joins Manna on the technician: now he bets on the market and playoffs Champions",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "calcionapoli24.it",
@@ -45819,7 +45918,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan, if you skip Endrick ready Plan B from 30-40 million: here is the bomber that intrigues Amorim"
     },
     {
       "id": "537ea17e2fbea04076f5",
@@ -45834,7 +45934,8 @@
       "date": "2026-12-22T09:00:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Mercato OM: two big salaries no longer fit into management plans!"
     },
     {
       "id": "74a4f37ba07492a6f380",
@@ -45848,7 +45949,8 @@
       "url": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n/",
       "date": "2026-12-22T08:59:53+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Roberto, Milan's alternative to Endrick and the Premier's firm bet"
     },
     {
       "id": "785dd2609cbe92f6f1aa",
@@ -45862,7 +45964,8 @@
       "url": "https://www.footmercato.net/a4767397763902211924-lac-milan-va-calmer-le-jeu-pour-endrick",
       "date": "2026-12-22T08:59:51+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "IAC Milan will calm the game for Endrick"
     },
     {
       "id": "f67c4e5784fc43a20d41",
@@ -45876,7 +45979,8 @@
       "url": "https://www.football365.fr/antonio-nusa-le-choix-fort-du-psg-10334960.html",
       "date": "2026-12-22T08:59:09+00:00",
       "country": "France",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "Antonio Nusa, PSG's strong choice"
     },
     {
       "id": "c9fe3e055bb8db3b19e9",
@@ -45893,7 +45997,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Roberto Martinez"
-      ]
+      ],
+      "title_en": "Roberto Martinez: the 4 reasons that pushed him away from Algeria"
     },
     {
       "id": "83e14be819cff791b3b8",
@@ -45907,7 +46012,8 @@
       "url": "https://twenteinsite.nl/fc-twente-nieuws/jans-terug-als-trainer-in-de-eredivisie-oud-trainer-fc-twente-reageert-op-verrassende-suggestie",
       "date": "2026-12-22T08:59:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Jans back as a trainer in the Eredivisie? Old trainer FC Twente responds to surprising suggestion"
     },
     {
       "id": "6f458eb3ebbc26b5f7e7",
@@ -45921,7 +46027,8 @@
       "url": "https://www.webaslan.com/futbol/manchester-city-yi-bekleyen-karar-ocak-ayinda-SXHBQ182125SXQ",
       "date": "2026-12-22T08:59:00+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "The decision waiting for Manchester City in January!"
     },
     {
       "id": "9184b5c1105bebf2f052",
@@ -45935,7 +46042,8 @@
       "url": "https://www.labaroviola.com/polverosi-riavvolge-il-nastro-dalla-scomparsa-di-barone-si-avverte-un-vuoto-di-potere-nella-fiorentina/",
       "date": "2026-12-22T08:57:22+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Powder rewinds the tape: \"From the disappearance of Baron is a void of power in Fiorentina\""
     },
     {
       "id": "20bee00d4deea9e3c43b",
@@ -45994,7 +46102,8 @@
       "date": "2026-12-22T08:56:20+00:00",
       "country": "Germany",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Football transfer rumors today: Ex-Barça-Flop to solve BVB-problem – FCA-Star on Arsenal-Zettel?"
     },
     {
       "id": "857f831a914752a52679",
@@ -46009,7 +46118,8 @@
       "date": "2026-12-22T08:56:20+00:00",
       "country": "Germany",
       "league": "La Liga",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Football transfer rumors today: Ex-Barça-Flop to solve BVB-problem – FCA-Star on Arsenal-Zettel?"
     },
     {
       "id": "d32f0d217bbd085683d0",
@@ -46024,7 +46134,8 @@
       "date": "2026-12-22T08:56:20+00:00",
       "country": "Germany",
       "league": "Bundesliga",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Football transfer rumors today: Ex-Barça-Flop to solve BVB-problem – FCA-Star on Arsenal-Zettel?"
     },
     {
       "id": "e4436821d43aed8091e6",
@@ -46052,7 +46163,8 @@
       "url": "https://www.plbold.dk/nyhed/ny-mand-paa-vej-manchester-united-i-hemmelige-forhandlinger/",
       "date": "2026-12-22T08:55:10+00:00",
       "country": "Denmark",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "New man on the way: Manchester United in secret negotiations"
     },
     {
       "id": "e2e3d8832dcb48d2790d",
@@ -46066,7 +46178,8 @@
       "url": "https://maisfutebol.iol.pt/made-in/joao-neves/joao-neves-e-a-caminhada-ate-ao-psg-a-educacao-mais-rigida-do-meu-pai",
       "date": "2026-12-22T08:55:00+00:00",
       "country": "Portugal",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "João Neves and the walk to PSG: \"My father's stricter education...\""
     },
     {
       "id": "b8b0dd9e56b1806b0366",
@@ -46083,7 +46196,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Ismaëlo Ganiou"
-      ]
+      ],
+      "title_en": "Lens: Racing attacked on all sides for Ismaëlo Ganiou this winter?"
     },
     {
       "id": "a11d54ef27bceaa20469",
@@ -46097,7 +46211,8 @@
       "url": "https://www.fiorentinanews.com/news/411247480326/calamai-altri-trenta-milioni-per-salvare-la-fiorentina-e-la-propriet-comincia-a-valutare-loperato-di-paratici",
       "date": "2026-12-22T08:54:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Calamai: \"Other 30 million to save Fiorentina. And the property begins to evaluate the work of Paratici\""
     },
     {
       "id": "acd70a02daa5adccd354",
@@ -46126,7 +46241,8 @@
       "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265887/curiosa-peticion-gordon-barca-no-le-concedido-todavia.html",
       "date": "2026-12-22T08:53:46+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Gordon's curious request that the Barça does not grant him and that he is mocked"
     },
     {
       "id": "27c7d1d8fe3ad3529399",
@@ -46158,7 +46274,8 @@
       "url": "https://www.linterista.it/primo-piano/inter-lazio-zielinski-favorito-calhanoglu-conferma-provedel-206837",
       "date": "2026-12-22T08:53:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, Zielinski favorite on Calhanoglu. Provedel towards confirmation"
     },
     {
       "id": "8ec2488f1d283fd436a3",
@@ -46172,7 +46289,8 @@
       "url": "https://www.linterista.it/primo-piano/inter-lazio-zielinski-favorito-calhanoglu-conferma-provedel-206837",
       "date": "2026-12-22T08:53:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, Zielinski favorite on Calhanoglu. Provedel towards confirmation"
     },
     {
       "id": "86bc27f48581e8106fab",
@@ -46186,7 +46304,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172949/frenkie-de-jong-nadert-rentree-bij-fc-barcelona-na-blessure.html",
       "date": "2026-12-22T08:53:00+00:00",
       "country": "Netherlands",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "\"Rentree Frenkie de Jong beckons at FC Barcelona, Flick doesn't want to take a risk.\""
     },
     {
       "id": "67a47d57354d84be79c6",
@@ -46200,7 +46319,8 @@
       "url": "https://as.com/futbol/primera/el-betis-se-llena-de-dudas-f202612-n/",
       "date": "2026-12-22T08:52:42+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The Betis is full of doubts"
     },
     {
       "id": "615b7da3974b5f67e338",
@@ -46214,7 +46334,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172965/vanhaezebrouck-gelooft-niet-dat-anderlecht-zich-nog-moeit-in-titeldebat.html",
       "date": "2026-12-22T08:52:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Vanhaezebrouck does not believe that Anderlecht will still be involved in title debates"
     },
     {
       "id": "150f89ff59bf23c385c2",
@@ -46228,7 +46349,8 @@
       "url": "https://www.heraldo.es/noticias/nacional/2026/12/22/investigan-sevilla-una-conductora-novel-tras-septuplicar-tasa-alcohol-sufrir-un-accidente-2079186.html",
       "date": "2026-12-22T08:51:39+00:00",
       "country": "Spain",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "In Seville they investigate a new driver after septuplying the alcohol rate and suffering an accident"
     },
     {
       "id": "5ec11232cb808e08ff7f",
@@ -46260,7 +46382,8 @@
       "possible_players": [
         "Manu Fajardo",
         "Reyes Magos"
-      ]
+      ],
+      "title_en": "Manu Fajardo reads his letter to the Magi: Pellegrini, registration market, quarry, the growth of the Betis..."
     },
     {
       "id": "f1895b46f222d2d62e7d",
@@ -46289,7 +46412,8 @@
       "url": "https://africatopsports.com/football/mamelodi-sundowns-2-operations-en-quelques-pour-arthur-sales/",
       "date": "2026-12-22T08:50:10+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Mamlodi Sundowns: 2 operations in a few for Arthur Sales"
     },
     {
       "id": "df645b14c1700fdd5833",
@@ -46332,7 +46456,8 @@
       "date": "2026-12-22T08:50:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "The QS: \"Milan priority change: first defense, then Endrick\""
     },
     {
       "id": "24de56a840fc2308dbb2",
@@ -46374,7 +46499,8 @@
       "url": "https://www.gsp.ro/international/campionate/incident-socant-casa-capitanului-bayern-munchen-1011543.html",
       "date": "2026-12-22T08:49:10+00:00",
       "country": "Romania",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "He threatened to burn himself, ran away from the hospital and went to Bayern's football player's house!"
     },
     {
       "id": "b4c6f94b939bcd5cde53",
@@ -46390,13 +46516,10 @@
       "country": "Netherlands",
       "league": "Serie A",
       "possible_players": [
-        "Donyell Malen"
+        "Donyell Malen",
+        "Donyell Male"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "FC Update",
-      "english_match_detected": false,
-      "story_key": "Roma|donyell malen"
+      "title_en": "'Donyell Male can make megatransfer, Roma asks 70 million euros'"
     },
     {
       "id": "4c9f4886932fc812293f",
@@ -46438,7 +46561,8 @@
       "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/fernando-mendes-sai-do-sporting-para-o-benfica-e-estive-15-dias-em-lagos-escondidinho",
       "date": "2026-12-22T08:48:18+00:00",
       "country": "Portugal",
-      "league": "Primeira Liga"
+      "league": "Primeira Liga",
+      "title_en": "<![CDATA[ Fernando Mendes: \"I left Sporting for Benfica and I was in Lagos for 15 days, hiding\"]]>"
     },
     {
       "id": "b92c91688a5d63f90faf",
@@ -46452,7 +46576,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172964/bayern-munchen-wil-nicolo-tresoldi-van-club-brugge.html",
       "date": "2026-12-22T08:48:00+00:00",
       "country": "Netherlands",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "'Bayern wants to go through for Kane successor: Club Bruges targets record amount'"
     },
     {
       "id": "49b1dd60439cc69a2ee7",
@@ -46466,7 +46591,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172964/bayern-munchen-wil-nicolo-tresoldi-van-club-brugge.html",
       "date": "2026-12-22T08:48:00+00:00",
       "country": "Netherlands",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "'Bayern wants to go through for Kane successor: Club Bruges targets record amount'"
     },
     {
       "id": "d89b85d916f6319e7872",
@@ -46552,7 +46678,8 @@
       "url": "https://www.parisfans.fr/videos-psg/psg-decouvrez-le-parcours-de-joao-neves-en-video-950827.html",
       "date": "2026-12-22T08:45:38+00:00",
       "country": "France",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "PSG – Check out João Neves' video tour"
     },
     {
       "id": "e9287021d57a53ad63da",
@@ -46566,7 +46693,8 @@
       "url": "https://www.forzaroma.info/news-as-roma/dybala-perde-la-pazienza-boca-parlate-solo-di-gossip-ho-un-contratto-in-italia-e-rispetto-la-roma/",
       "date": "2026-12-22T08:45:23+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Dybala loses patience: \"Boca? Just talk about gossip. I have a contract in Italy and I respect Rome\""
     },
     {
       "id": "9a60f5220bc1793ecc06",
@@ -46580,7 +46708,8 @@
       "url": "https://www.calcionapoli24.it/rassegna_stampa/napoli-de-bruyne-aveva-gi-organizzato-il-trasloco-non-ha-salutato-nemmeno-n707695.html",
       "date": "2026-12-22T08:45:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Naples, De Bruyne had gi&agrave; organized the move: didn't even say goodbye to fans and comrades"
     },
     {
       "id": "14b958c3e0acbeffc83c",
@@ -46626,7 +46755,8 @@
       "url": "https://www.tuttojuve.com/tastiera-velenosa/supercoppa-inter-gioca-milano-juventus-campione-italia-doveva-giocare-roma-805224",
       "date": "2026-12-22T08:43:49+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Supercoppa, why does Inter play in Milan? Juve didn't happen!"
     },
     {
       "id": "03944152314b2f79506f",
@@ -46640,7 +46770,8 @@
       "url": "https://www.webaslan.com/futbol/galatasaray-dan-lautaro-rivero-hamlesi-SXHBQ182124SXQ",
       "date": "2026-12-22T08:43:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Lautaro Rivero moves from Galatasaray!"
     },
     {
       "id": "60ab42f4d8f2410f4800",
@@ -46657,7 +46788,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Gigi Becali"
-      ]
+      ],
+      "title_en": "The discreet transfer Gigi Becali prepared. However, the owner of the FCSB disagreed with the salary requested by the player"
     },
     {
       "id": "5266b77c62ab487d1311",
@@ -46671,7 +46803,8 @@
       "url": "https://1908.nl/artikelen/feyenoord-mikt-op-vernieuwd-stadion-in-2040-dit-schreef-de-club-aan-de-gemeente-rotterdam",
       "date": "2026-12-22T08:41:59+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Renewed stadium in 2040: wrote this letter Feyenoord to the municipality Rotterdam"
     },
     {
       "id": "5ac3591c2ca34a30ae5a",
@@ -46689,7 +46822,8 @@
       "possible_players": [
         "Ianis Hagi",
         "Valentin Mihăilă"
-      ]
+      ],
+      "title_en": "The Turks made the announcement, \"to go\": Ianis Hagi and Valentin Mihăilă!"
     },
     {
       "id": "9a1bb94d84c5d3ff525a",
@@ -46732,7 +46866,8 @@
       "date": "2026-12-22T08:40:41+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "André al Napoli, paycheck: business by definition"
     },
     {
       "id": "8eec53d82fa3ec028bcd",
@@ -46747,7 +46882,8 @@
       "date": "2026-12-22T08:40:00+00:00",
       "country": "Germany",
       "league": "Bundesliga",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Form depth and frustration action: BVB-Star brings Dortmund to the Transfer-Bredouille"
     },
     {
       "id": "d431e6f51292b6b60341",
@@ -46761,7 +46897,8 @@
       "url": "https://www.twentefans.nl/gouka-nuanceert-vuurwerkgeluiden-feyenoord-gebeurt-over-en-weer",
       "date": "2026-12-22T08:40:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Gouka nuances fireworks sounds Feyenoord: \"Does happen over and over again\""
     },
     {
       "id": "7da6acf1eef75a366d89",
@@ -46775,7 +46912,8 @@
       "url": "https://www.walfoot.be/news/2026-12-22/genk-insiste-pour-attirer-un-nouveau-talent-offensif",
       "date": "2026-12-22T08:40:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Genk insists on attracting new offensive talent"
     },
     {
       "id": "faaf55efe40bb64bf124",
@@ -46793,6 +46931,7 @@
       "possible_players": [
         "Nico Paz"
       ],
+      "title_en": "What a kick! After refusing Real Madrid, Nico Paz can transfer to another European colossus",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "digisport.ro",
@@ -46825,7 +46964,8 @@
       "url": "https://www.fiorentinanews.com/news/205089050118/faccia-a-faccia-tra-vanoli-e-la-squadra-la-dirigenza-della-fiorentina-al-completo-al-viola-park",
       "date": "2026-12-22T08:37:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Face to face between Vanoli and the team. Fiorentina's full management at Viola Park"
     },
     {
       "id": "61778ea71e1783384c8d",
@@ -46839,7 +46979,8 @@
       "url": "https://www.internews24.com/marotta-gala-dinner-supercoppa-italiana/",
       "date": "2026-12-22T08:36:52+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Marotta heats Inter Lazio: \"We're not here to appear, but to try to win\""
     },
     {
       "id": "043f787572bddea97f7e",
@@ -46853,7 +46994,8 @@
       "url": "https://www.internews24.com/marotta-gala-dinner-supercoppa-italiana/",
       "date": "2026-12-22T08:36:52+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Marotta heats Inter Lazio: \"We're not here to appear, but to try to win\""
     },
     {
       "id": "cb0225af34409e08b1b6",
@@ -46867,7 +47009,8 @@
       "url": "https://www.labaroviola.com/dopo-un-anno-siamo-punto-e-a-capo-la-fiorentina-vive-un-nuovo-incubo-e-lotta-per-non-retrocedere/",
       "date": "2026-12-22T08:36:38+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "After a year we stand and head, Fiorentina lives a new nightmare and struggle not to reverse"
     },
     {
       "id": "99dccc7c03808bbad238",
@@ -46881,7 +47024,8 @@
       "url": "https://www.footmercato.net/a4536728944416425393-ollie-watkins-recale-manchester-united",
       "date": "2026-12-22T08:35:55+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Ollie Watkins returns Manchester United!"
     },
     {
       "id": "ac71ce8da10f3b852eae",
@@ -46925,7 +47069,8 @@
       "url": "https://www.90min.de/hsv-setzt-bemerkenswertes-zeichen-bleibt-dieser-star-langfristig-in-hamburg",
       "date": "2026-12-22T08:35:21+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "HSV sets a remarkable example: Will this star stay in Hamburg in the long term?"
     },
     {
       "id": "d1b0bfacf574c25e7570",
@@ -46939,7 +47084,8 @@
       "url": "https://www.fcinternews.it/focus/i-ts-i-inter-occhio-mandas-rrahmani-un-occasione-1026073",
       "date": "2026-12-22T08:35:19+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "TS - Inter, watch Mandas. Rrahmani can become an occasion"
     },
     {
       "id": "7cf9a538d1a6272f810a",
@@ -46953,7 +47099,8 @@
       "url": "https://www.giallorossi.net/roma-la-lista-dei-nove-tentazione-dorgu/",
       "date": "2026-12-22T08:35:13+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Rome, the list of nine: Temptation Dorgu"
     },
     {
       "id": "e3e09068b9593c3b7081",
@@ -46968,7 +47115,8 @@
       "date": "2026-12-22T08:34:00+00:00",
       "country": "Netherlands",
       "league": "La Liga",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "'FC Barcelona looks with interest at transfer developments around PSV'er'"
     },
     {
       "id": "34bb000c78395e171da8",
@@ -46983,7 +47131,8 @@
       "date": "2026-12-22T08:34:00+00:00",
       "country": "Netherlands",
       "league": "Eredivisie",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "'FC Barcelona looks with interest at transfer developments around PSV'er'"
     },
     {
       "id": "f50c835b8a85c2458490",
@@ -47030,6 +47179,7 @@
       "possible_players": [
         "Luis Henrique"
       ],
+      "title_en": "Luis Henrique, no flame return. And the exchange with Ghilardi is not an option",
       "related_reports": 2,
       "related_publishers": 2,
       "earliest_detected_source": "Forza Roma",
@@ -47077,7 +47227,8 @@
       "date": "2026-12-22T08:33:44+00:00",
       "country": "Turkey",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "midfielder to storm! Transfer contacts started"
     },
     {
       "id": "58bef6e4887233c8b801",
@@ -47105,7 +47256,8 @@
       "url": "https://www.voetbalbelgie.be/artikel/anderlecht-is-de-best-of-the-rest",
       "date": "2026-12-22T08:33:24+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Anderlecht is the best of the rest"
     },
     {
       "id": "a84c70e14789d18af47c",
@@ -47176,7 +47328,8 @@
       "date": "2026-12-22T08:32:59+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Fiorentina spent 130 million on the market and in January she was forced to turn her wallet back"
     },
     {
       "id": "3de30502da3b73a9ec89",
@@ -47190,7 +47343,8 @@
       "url": "https://www.90min.de/lame-duck-oder-doch-noch-retter-die-bundesliga-tabelle-seit-blessin-gladbach-trainer-ist",
       "date": "2026-12-22T08:31:52+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Lame Duck or Savior? The Bundesliga table since Blessin Gladbach coach"
     },
     {
       "id": "3c777a9086f7a2aeb243",
@@ -47205,7 +47359,10 @@
       "date": "2026-12-22T08:31:44+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [
+        "Paris FC's"
+      ],
+      "title_en": "Mercato: Paris FC's major dilemmas"
     },
     {
       "id": "c42cafb82fcaa7a6a4ab",
@@ -47219,7 +47376,8 @@
       "url": "https://www.mundodeportivo.com/futbol/sevilla/20261222/1004265886/bayern-munich-quiere-pescar-sevilla.html",
       "date": "2026-12-22T08:31:40+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Bayern de Munich wants to fish in Seville"
     },
     {
       "id": "4070de6b61c8043ba515",
@@ -47233,7 +47391,8 @@
       "url": "https://www.mundodeportivo.com/futbol/sevilla/20261222/1004265886/bayern-munich-quiere-pescar-sevilla.html",
       "date": "2026-12-22T08:31:40+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Bayern de Munich wants to fish in Seville"
     },
     {
       "id": "e6add490edb24bf55a73",
@@ -47247,7 +47406,8 @@
       "url": "https://www.netflu.com.br/brooklyn-nets-x-san-antonio-spurs-palpites-nba-23-dez-2026/",
       "date": "2026-12-22T08:31:24+00:00",
       "country": "Brazil",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Brooklyn Nets x San Antonio Spurs: Palpites NBA – 23 Dec"
     },
     {
       "id": "a91e8c29d89a9e5aaac4",
@@ -47262,7 +47422,8 @@
       "date": "2026-12-22T08:30:47+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan, Solet perfect to replace Gila: but from Udinese comes a cold shower"
     },
     {
       "id": "55988fe0b240465f09c1",
@@ -47290,7 +47451,8 @@
       "url": "https://www.tuttobolognaweb.it/news/gazzetta-palladino-implacabile-bologna-da-europa/",
       "date": "2026-12-22T08:30:33+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Gazzetta - Palladino implacable: Bologna from Europe"
     },
     {
       "id": "752302a95439c9874344",
@@ -47304,7 +47466,8 @@
       "url": "https://www.muchodeporte.com/deporte-andaluz/sevilla-vuelve-a-ser-el-epicentro-del-tenis-en-silla-con-el-campeonato-de-espana-en-el-real-club-pineda/",
       "date": "2026-12-22T08:30:32+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Sevilla is again the epicenter of chair tennis with the Spanish Championship at the Real Club Pineda"
     },
     {
       "id": "2d4d1e886e029ef51d55",
@@ -47322,7 +47485,8 @@
       "possible_players": [
         "Calciomercato Sampdoria",
         "Ricardo Rodriguez"
-      ]
+      ],
+      "title_en": "Football marketed Sampdoria, Ricardo Rodriguez leaves Turin: opportunity for Fredberg and Branco? Conditions"
     },
     {
       "id": "8b0a0a70c6d753be6103",
@@ -47350,7 +47514,8 @@
       "url": "https://www.lalaziosiamonoi.it/rassegna-stampa/lazio-lulic-che-lavoro-gattuso-grandi-cose-lotito-tifosi-257788",
       "date": "2026-12-22T08:30:04+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Lazio, Lulic: \"What a job of Gattuso! He can do great things. Between Lotito and the fans...\""
     },
     {
       "id": "50a809f00fb24fc82513",
@@ -47383,6 +47548,7 @@
       "possible_players": [
         "Riscatto Nkunku"
       ],
+      "title_en": "Nkunku ransom: Milan can set aside a sum to reinvest",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "milannews.it",
@@ -47445,7 +47611,8 @@
       "url": "https://www.calcionapoli24.it/le_interviste/cassano-senza-freni-buffonata-adl-napoli-ti-schif-hai-distrutto-marin-e-n707708.html",
       "date": "2026-12-22T08:30:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Cashier without brakes: &quot;Buffonata ADL, Napoli ti schif*! You destroyed Marin and Lang, you're the cause of disaster&quot;"
     },
     {
       "id": "4fb0f8812fef88c0bdf7",
@@ -47459,7 +47626,8 @@
       "url": "https://www.linterista.it/news/inter-chivu-conferma-provedel-gazzetta-forse-giocato-difficolta-martinez-206841",
       "date": "2026-12-22T08:30:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter, Chivu confirms Provedel. Journal: \"Maybe he would have played without the difficulties of Martinez\""
     },
     {
       "id": "e37563d611b2857f6ce9",
@@ -47475,13 +47643,10 @@
       "country": "Unknown",
       "league": "Ligue 1",
       "possible_players": [
-        "Cercle Brugge"
+        "Cercle Brugge",
+        "Cercle Bruges"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "voetbalkrant.com",
-      "english_match_detected": false,
-      "story_key": "Paris Saint-Germain|cercle brugge"
+      "title_en": "Nice transfer coming up for Cercle Bruges? Pocognoli made him debut against PSG"
     },
     {
       "id": "9f9cb33bb0e49344767f",
@@ -47496,7 +47661,8 @@
       "date": "2026-12-22T08:28:20+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "CORSPORT | Mercato Roma, for the attack there is also the young Ndjantou of the PSG"
     },
     {
       "id": "727e860c99cdb8ad6146",
@@ -47511,7 +47677,8 @@
       "date": "2026-12-22T08:28:20+00:00",
       "country": "Unknown",
       "league": "Ligue 1",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "CORSPORT | Mercato Roma, for the attack there is also the young Ndjantou of the PSG"
     },
     {
       "id": "3d30edd0b76aae1c390f",
@@ -47525,7 +47692,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172945/feyenoord-verdediger-read-gelinkt-aan-arsenal-en-manchester-city.html",
       "date": "2026-12-22T08:26:00+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "English rumor: Feyenoord stronghold is shortlisted by Arsenal and Man City"
     },
     {
       "id": "972b54473501bbec027a",
@@ -47539,7 +47707,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172945/feyenoord-verdediger-read-gelinkt-aan-arsenal-en-manchester-city.html",
       "date": "2026-12-22T08:26:00+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "English rumor: Feyenoord stronghold is shortlisted by Arsenal and Man City"
     },
     {
       "id": "3a7db6dc919d5d802ad4",
@@ -47553,7 +47722,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172945/feyenoord-verdediger-read-gelinkt-aan-arsenal-en-manchester-city.html",
       "date": "2026-12-22T08:26:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "English rumor: Feyenoord stronghold is shortlisted by Arsenal and Man City"
     },
     {
       "id": "4bddc5fdc61cd629fa2b",
@@ -47581,7 +47751,8 @@
       "url": "https://www.fussballtransfers.com/a6262829887003088111-grosses-interesse-an-bayern-juwel-ndiaye",
       "date": "2026-12-22T08:24:29+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Great interest in Bayern jewel Ndiaye"
     },
     {
       "id": "c12d09a94eba43ec4090",
@@ -47595,7 +47766,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/22-153473784/fiorentina_al_bar_dello_sport/",
       "date": "2026-12-22T08:23:39+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Fiorentina, at the sports bar"
     },
     {
       "id": "bccb6698a8be8dae4dae",
@@ -47609,7 +47781,8 @@
       "url": "https://www.linterista.it/primo-piano/inter-lazio-supercoppa-raggi-x-dimarco-frattesi-possono-decisivi-206834",
       "date": "2026-12-22T08:23:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, the X-ray supercoppa: Dimarco and Frattesi can be decisive"
     },
     {
       "id": "d7f051aa722e501c3b4a",
@@ -47623,7 +47796,8 @@
       "url": "https://www.linterista.it/primo-piano/inter-lazio-supercoppa-raggi-x-dimarco-frattesi-possono-decisivi-206834",
       "date": "2026-12-22T08:23:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, the X-ray supercoppa: Dimarco and Frattesi can be decisive"
     },
     {
       "id": "ebbe2a2d9feb2f69c091",
@@ -47637,7 +47811,8 @@
       "url": "https://www.vi.nl/video/man-utd-als-hekkensluiter-kerst-in-slechts-vier-engelse-clubs-degradeerden-niet",
       "date": "2026-12-22T08:23:00+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Man Utd as fence shutter Christmas in: only four English clubs did not demote"
     },
     {
       "id": "53b0f9c6d50c76af34b6",
@@ -47680,7 +47855,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/2026/12/22-153473970/biglietti_venezia-roma_riscatto_dopo_il_derby_la_roma_difende_la_zona_champions/",
       "date": "2026-12-22T08:20:46+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Tickets Venice-Rome, ransom after the derby: Roma defends the Champions area"
     },
     {
       "id": "9dd7a46853df863d8869",
@@ -47694,7 +47870,8 @@
       "url": "https://www.fcinternews.it/rassegna/i-cds-i-supercoppa-inter-intrusa-chivu-sottolinea-percorso-2026-1026071",
       "date": "2026-12-22T08:20:34+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "CdS - Supercoppa, Inter is no longer an intruder: Chivu underlines the path of 2026"
     },
     {
       "id": "9165c69e28d72068664b",
@@ -47751,7 +47928,8 @@
       "date": "2026-12-22T08:20:33+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Juventus, seven players for two places: Zhegrova with suitcase in hand"
     },
     {
       "id": "7b3117c0b81da5f767c6",
@@ -47765,7 +47943,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/22-153473782/la_fiorentina_con_la_stessa_classifica_dopo_130_milioni_spesi_non_squadra/",
       "date": "2026-12-22T08:20:11+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Fiorentina with the same ranking after 130 million spent: non &egrave; team"
     },
     {
       "id": "875f1488c7c6c9f86955",
@@ -47808,7 +47987,8 @@
       "date": "2026-12-22T08:20:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Como, heats the Zirkzee track for January: new contacts in the last hours. The situation"
     },
     {
       "id": "757f3666bf8c0ed5d42b",
@@ -47826,7 +48006,8 @@
       "possible_players": [
         "Douglas Luiz",
         "Perché al Marsiglia"
-      ]
+      ],
+      "title_en": "New puzzles about Douglas Luiz: Juve on Hojbjerg! Why Marseille should sell it in January"
     },
     {
       "id": "9fd92c2e620fe2f0f774",
@@ -47840,7 +48021,8 @@
       "url": "https://www.61saat.com/trabzonsporda-218-gun-sonra-bir-ilk-yasandi",
       "date": "2026-12-22T08:20:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "After 218 days in Trabzonspor, it was a first life!"
     },
     {
       "id": "fdf6a7fdb9c09232f4a6",
@@ -47897,7 +48079,8 @@
       "url": "https://www.webaslan.com/futbol/galatasaray-dan-ikinci-boteli-operasyonu-SXHBQ182123SXQ",
       "date": "2026-12-22T08:18:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Second Boteli operation from Galatasaray"
     },
     {
       "id": "b525417de9938804f460",
@@ -48019,6 +48202,7 @@
       "possible_players": [
         "Galatasaray'a Tangocu"
       ],
+      "title_en": "Tangocu stoper to Galatasaray! The club’s bonnet demand was certain!",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "aspor.com.tr",
@@ -48060,7 +48244,8 @@
       "date": "2026-12-22T08:15:09+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Lazio, Noslin from the request for sale to the final: now dreams of the cup"
     },
     {
       "id": "36f73f422efaac8b12fc",
@@ -48074,7 +48259,8 @@
       "url": "https://www.kicker.de/chelsea-zu-naiv-xabi-alonso-die-mannschaft-versucht-es-1283523/video",
       "date": "2026-12-22T08:15:02+00:00",
       "country": "Germany",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Chelsea too naive? Xabi Alonso: \"The team is trying\""
     },
     {
       "id": "bf3415dc5cc6447f3596",
@@ -48088,7 +48274,8 @@
       "url": "https://www.voetbalprimeur.nl/videos/2172781/van-hanegem-en-brunings-zien-in-bijlow-geschikte-aankoop-voor-feyenoord.html",
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Surprising winter purchase at Feyenoord called: 'Be a strong supporter'"
     },
     {
       "id": "1186e327df9f2ba5c9f9",
@@ -48125,7 +48312,8 @@
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Varela-Napoli, CorSport: Monza has the market blocked in January. Pi&ugrave; easy to close in summer"
     },
     {
       "id": "43d20522c62e7bc4b4c6",
@@ -48139,7 +48327,8 @@
       "url": "https://www.voetbalnieuws.be/news/942062/verrassend-duo-brengt-anderlecht-er-weer-bovenop/",
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Surprising duo brings Anderlecht back on top"
     },
     {
       "id": "5fbddb4b41f0b5f2ff76",
@@ -48153,7 +48342,8 @@
       "url": "https://www.linterista.it/news/supercoppa-pesa-doppio-indirizzare-stagione-inter-lazio-possibili-ripercussioni-scudetto-206835",
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "The Supercoppa weighs twice: it can direct the season. Inter and Lazio, the repercussions on the Scudetto"
     },
     {
       "id": "c442bb35f384419b6d1e",
@@ -48167,7 +48357,8 @@
       "url": "https://www.linterista.it/news/supercoppa-pesa-doppio-indirizzare-stagione-inter-lazio-possibili-ripercussioni-scudetto-206835",
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "The Supercoppa weighs twice: it can direct the season. Inter and Lazio, the repercussions on the Scudetto"
     },
     {
       "id": "939505044b38e7cf41ec",
@@ -48181,7 +48372,8 @@
       "url": "https://twenteinsite.nl/fc-twente-nieuws/bijna-duizend-dagen-zonder-uitzondering-fc-twente-supporters-blijven-imponeren",
       "date": "2026-12-22T08:15:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "FC Twente supporters impress again in supporter ranking"
     },
     {
       "id": "0303eeaa32e456827094",
@@ -48198,7 +48390,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Beveren-spits Lennart Mertens"
-      ]
+      ],
+      "title_en": "Top transfer coming for 34-year-old Beveren-spits Lennart Mertens?"
     },
     {
       "id": "e6627c2cdbf37218196b",
@@ -48257,7 +48450,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Per la Juve"
-      ]
+      ],
+      "title_en": "&nbsp;For Juve l&#39; A&iuml occasion;t-Nouri from the market: pu&ograve; borrowing"
     },
     {
       "id": "bafd69618f62b5e6cdea",
@@ -48275,7 +48469,8 @@
       "possible_players": [
         "Da Ghilardi",
         "Tiago Gabriel"
-      ]
+      ],
+      "title_en": "From Ghilardi to Tiago Gabriel and Ganiou: Milan hunting Gila's replacement"
     },
     {
       "id": "ac6f901ad5a49194f616",
@@ -48293,6 +48488,7 @@
       "possible_players": [
         "Volkan Demirel"
       ],
+      "title_en": "Surprise interview: Volkan Demirel does his first transfer from Fenerbahçe",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "yenisafak.com",
@@ -48312,7 +48508,8 @@
       "date": "2026-12-22T08:12:54+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Milan, strategy to lighthouses off for Endrick: and in the meantime the 40 million alternative from Liga"
     },
     {
       "id": "5fb65f62ab8b03b4c7d0",
@@ -48326,7 +48523,8 @@
       "url": "https://www.footmercato.net/a6663290382030264069-chelsea-la-statistique-terrible-qui-enfonce-xabi-alonso",
       "date": "2026-12-22T08:12:24+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Chelsea: the terrible statistic that drives Xabi Alonso"
     },
     {
       "id": "2d8de5d4eaed11d213bf",
@@ -48344,6 +48542,7 @@
       "possible_players": [
         "Trabzonspor'dan Richarlison'un"
       ],
+      "title_en": "After Richarlison from Trabzonspor, a transfer is more! Gurbetçi started contacts for footballer",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "ajansspor.com",
@@ -48390,7 +48589,8 @@
       "url": "https://www.tuttonapoli.net/radio-tutto-napoli/minervini-il-napoli-perdere-giocatori-sottovalutati-scudetti-665422",
       "date": "2026-12-22T08:10:11+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Minervini: \"Naples are about to lose one of the most underrated players of the shields\""
     },
     {
       "id": "cff885ddc0eacac5ec7c",
@@ -48405,7 +48605,8 @@
       "date": "2026-12-22T08:10:02+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Furious fight for blocking the market"
     },
     {
       "id": "b983bb96cb72e37bcfe8",
@@ -48423,6 +48624,7 @@
       "possible_players": [
         "Tiago Gabriel"
       ],
+      "title_en": "Tuttosport: \"Tiago Gabriel in pole, but casting is hot\"",
       "related_reports": 4,
       "related_publishers": 3,
       "earliest_detected_source": "milannews.it",
@@ -48470,7 +48672,15 @@
       "date": "2026-12-22T08:10:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [
+        "Sebastiano Esposito"
+      ],
+      "title_en": "Sebastiano Esposito at Naples in January: the disaster with Lucca and Allegri",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "spazionapoli.it",
+      "english_match_detected": false,
+      "story_key": "Napoli|sebastiano esposito"
     },
     {
       "id": "8182fe74f7cc708ee4f0",
@@ -48484,7 +48694,8 @@
       "url": "https://www.walfoot.be/news/2026-12-22/-lukaku-marque-avec-fenerbahce-mais-cest-un-ancien-de-westerlo-qui-lui-vole-la-vedette",
       "date": "2026-12-22T08:10:00+00:00",
       "country": "Belgium",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "的 Lukaku scores with Fenerbahçe, but he's a Westerlo elder who steals the star"
     },
     {
       "id": "41a41fc523f00f743656",
@@ -48499,7 +48710,8 @@
       "date": "2026-12-22T08:09:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan: Rabiot and a renewal that does not arrive"
     },
     {
       "id": "0dc20808abc97518a219",
@@ -48542,7 +48754,8 @@
       "url": "https://www.tuttojuve.com/tastiera-velenosa/juventus-occasione-parametro-zero-david-raum-decide-entro-anno-possibile-colpo-gennaio-805238",
       "date": "2026-12-22T08:05:44+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Juventus, great zero parameter opportunity: David Raum"
     },
     {
       "id": "9e09d050ce4e4ad1eb51",
@@ -48556,7 +48769,8 @@
       "url": "https://www.tuttojuve.com/approfondimenti/juventus-celik-vendetta-servita-fredda-olimpico-spalletti-gode-805140",
       "date": "2026-12-22T08:05:37+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Juventus, Celik what revenge! Served cold at the Olympic, now Spalletti enjoys"
     },
     {
       "id": "7ee25db0bc8b1d2313b6",
@@ -48570,7 +48784,8 @@
       "url": "https://www.lalaziosiamonoi.it/news/inter-lazio-dirige-guida-precedenti-arbitro-torre-annunziata-257729",
       "date": "2026-12-22T08:05:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, still directs Guide: the precedents with the referee of Torre Annunziata"
     },
     {
       "id": "d44d9a12108c649c9e7f",
@@ -48584,7 +48799,8 @@
       "url": "https://www.lalaziosiamonoi.it/news/inter-lazio-dirige-guida-precedenti-arbitro-torre-annunziata-257729",
       "date": "2026-12-22T08:05:01+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, still directs Guide: the precedents with the referee of Torre Annunziata"
     },
     {
       "id": "ba521f62c29af132d718",
@@ -48630,8 +48846,10 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Ilie Dumitrescu",
-        "Gigi Becali"
-      ]
+        "Gigi Becali",
+        "Elijah Dumitrescu"
+      ],
+      "title_en": "MERCATO Elijah Dumitrescu has already made the dream attack of the FCSB after the transfer announced by Gigi Becali: \"100%\""
     },
     {
       "id": "7cb586b4d4fdd18d420a",
@@ -48649,6 +48867,7 @@
       "possible_players": [
         "Da Gittens"
       ],
+      "title_en": "From Gittens to Oosterwolde: doctors also study the market. In January arrives Ahlbaumer",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "Forza Roma",
@@ -48682,7 +48901,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/22-153471813/rifondazione_tecnica_per_il_napoli_de_laurentiis_ora_dovr_investire/",
       "date": "2026-12-22T08:02:02+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Technical foundation for Naples: De Laurentiis must now invest"
     },
     {
       "id": "129e57ffbf83366abae5",
@@ -48696,7 +48916,8 @@
       "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265873/pellizco-dest-calienta-barca-ingresar-5-millones.html",
       "date": "2026-12-22T08:01:33+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The 'pinch' by Dest is heated and the Barça can enter about 5 million"
     },
     {
       "id": "4a630625e7d51c011801",
@@ -48711,7 +48932,8 @@
       "date": "2026-12-22T08:01:30+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Manna moves for the Naples market: three hits and McTominay's renewal"
     },
     {
       "id": "c107ff2b01dc73167ea5",
@@ -48725,7 +48947,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/22-153473261/bremer_guida_la_rinascita_juve_contro_la_roma_ha_fermato_malen/",
       "date": "2026-12-22T08:01:19+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Bremer guides the rebirth Juve: against Rome stopped Malen"
     },
     {
       "id": "d95b3cd0070199cd3285",
@@ -48740,7 +48963,8 @@
       "date": "2026-12-22T08:01:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Caccia al centrivanti: Vitinha returns to Accardi’s sights, the difficulties of the attack push the market"
     },
     {
       "id": "4429f1d25f64b99b7081",
@@ -48755,7 +48979,8 @@
       "date": "2026-12-22T08:00:57+00:00",
       "country": "Italy",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Cor Sport - A play for Palladino: Delorge and Tahirovic"
     },
     {
       "id": "8489fcb5085092352f10",
@@ -48826,7 +49051,8 @@
       "url": "https://www.calciomercato.it/2026/12/22/milan-scelto-il-sostituto-di-gila-colpo-rossonero-in-serie-a/",
       "date": "2026-12-22T08:00:38+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Milan, chosen the replacement of Gila: shot in Serie A"
     },
     {
       "id": "ff1b6b13537c55e9e38a",
@@ -48840,7 +49066,8 @@
       "url": "https://www.lalaziosiamonoi.it/rassegna-stampa/lazio-notte-ventimila-popolo-biancoceleste-ritrova-magia-san-siro-257794",
       "date": "2026-12-22T08:00:29+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Lazio, one night from twenty thousand: the white people find the magic of San Siro"
     },
     {
       "id": "eff5b6b8c14f5a1cf7a1",
@@ -48855,7 +49082,8 @@
       "date": "2026-12-22T08:00:11+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Endrick at Milan, there is a regulatory obstacle: Here's what the extra-Community rule says"
     },
     {
       "id": "7a599521e531b24a5365",
@@ -48869,7 +49097,8 @@
       "url": "https://fcbinside.de/2026/12/22/kritik-an-bayern-trainer-kompany-klopp-legt-nach/",
       "date": "2026-12-22T08:00:09+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Criticism of Bayern coach Kompany? Klopp continues"
     },
     {
       "id": "6ecc737cd7a040b50934",
@@ -48901,6 +49130,7 @@
       "possible_players": [
         "Il CorSport"
       ],
+      "title_en": "Il CorSport sul Milan: \"Priority to defense. Gila substitute hunt\"",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "milannews.it",
@@ -48920,7 +49150,8 @@
       "date": "2026-12-22T08:00:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "RC Lens: Mercato reserves huge news in Oughourlian!"
     },
     {
       "id": "42ed817eb7220803326b",
@@ -48934,7 +49165,8 @@
       "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265814/barca-blindara-tres-joyas-mundial-sub-17.html",
       "date": "2026-12-22T08:00:00+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The Barça has already moved to armored three other of its World Cup jewels Sub- 17"
     },
     {
       "id": "9f773151527ae63e4ed8",
@@ -48949,7 +49181,8 @@
       "date": "2026-12-22T08:00:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Andr&eacute;-Napoli, Schira: &quot; How much guadagner&agrave; in blue &quot;. Then the announcement on Rao in January"
     },
     {
       "id": "63de7f9173c0e7b7f2d1",
@@ -48963,7 +49196,8 @@
       "url": "https://www.walfoot.be/news/2026-12-22/anderlecht-risque-une-sanction-apres-le-clasico-a-sclessin",
       "date": "2026-12-22T08:00:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Anderlecht faces a penalty after Clasico in Sclessin"
     },
     {
       "id": "3de58a7d3c3c307460d5",
@@ -49056,6 +49290,7 @@
       "possible_players": [
         "Lucas Chevalier"
       ],
+      "title_en": "PSG : Lucas Chevalier can no longer afford to wait",
       "related_reports": 2,
       "related_publishers": 2,
       "earliest_detected_source": "allezparis.fr",
@@ -49075,7 +49310,8 @@
       "date": "2026-12-22T08:00:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Mercato OM: negotiations started for a priority, two minots involved!"
     },
     {
       "id": "0786594cf6448e010f37",
@@ -49089,7 +49325,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/romelu-lukaku-laat-van-zich-horen-maar-ex-speler-van-westerlo-steelt-de-show-bij-fenerbahce",
       "date": "2026-12-22T08:00:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Romelu Lukaku shows up, but ex-player of Westerlo steals the show at Fenerbahçe"
     },
     {
       "id": "0226397dc40418566b07",
@@ -49145,7 +49382,8 @@
       "url": "https://www.psvinside.nl/nieuws/driessen-trekt-heldere-conclusie-na-wintertitel-psv",
       "date": "2026-12-22T07:59:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Driessen draws a clear conclusion after winter title PSV"
     },
     {
       "id": "e33b5803a6321130f342",
@@ -49162,7 +49400,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Dani Alves"
-      ]
+      ],
+      "title_en": "Monchi's tips for the winter registration market: \"In January I signed Dani Alves, Rakitic, En-Nesyri, Reyes...\""
     },
     {
       "id": "73d9d19d796f80abbfa0",
@@ -49238,7 +49477,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Манчестер Юнайтед"
-      ]
+      ],
+      "title_en": "Atletico began negotiations on the transfer of the winger Manchester United"
     },
     {
       "id": "4130c29353b34e57e91f",
@@ -49253,7 +49493,8 @@
       "date": "2026-12-22T07:57:00+00:00",
       "country": "Netherlands",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "'Mals linked to top transfer to Premier League, AS Roma asks 70 million'"
     },
     {
       "id": "0fdccae929f43fe97ca0",
@@ -49267,7 +49508,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172934/psv-speler-lutsharel-geertruida-ondergaat-haartransplantatie-in-winterstop.html",
       "date": "2026-12-22T07:56:38+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Surprising: star player PSV undergoes hair transplantation and shares images"
     },
     {
       "id": "f09d1092b3b3bb84731f",
@@ -49281,7 +49523,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153472881/dove_vedere_inter-lazio_in_tv_mediaset_o_rai_orario/",
       "date": "2026-12-22T07:56:29+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Where to see Inter-Lazio on TV? Mediaset or Rai, schedule"
     },
     {
       "id": "a4e731714df3601919d9",
@@ -49295,7 +49538,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153472881/dove_vedere_inter-lazio_in_tv_mediaset_o_rai_orario/",
       "date": "2026-12-22T07:56:29+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Where to see Inter-Lazio on TV? Mediaset or Rai, schedule"
     },
     {
       "id": "c00e575e6e4adb93cd6e",
@@ -49353,7 +49597,8 @@
       "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/verhaar-ziet-groot-verschil-bij-feyenoord-speler-dat-is-wel-zorgelijk",
       "date": "2026-12-22T07:55:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Last season, the pillar of Feyenoord, now in huge dip: This is very worrying."
     },
     {
       "id": "8df7d821ee569159b80a",
@@ -49412,7 +49657,8 @@
       "url": "https://www.fiorentinanews.com/news/67650096646/la-fiorentina-rimette-mano-al-portafoglio-per-colmare-le-lacune-e-ricucire-lo-strappo-con-la-tifoseria",
       "date": "2026-12-22T07:53:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Fiorentina puts her hand on the wallet to fill the gaps and to sew the tear with the tifoseria"
     },
     {
       "id": "c929e90cb4ec04281233",
@@ -49441,7 +49687,8 @@
       "date": "2026-12-22T07:52:14+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Rome, the veto on the big: Malen is estimated 70 million. And there's no offer for Koné"
     },
     {
       "id": "4d477daf909a5a9d6758",
@@ -49459,6 +49706,7 @@
       "possible_players": [
         "Wegweisende Transfer-Entscheidung"
       ],
+      "title_en": "Crisis summit in Gladbach: Groundbreaking transfer decision made",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "90min.de",
@@ -49478,7 +49726,8 @@
       "date": "2026-12-22T07:50:38+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Eyes on Mandas: Lotito wants over 40 million, competition at Inter"
     },
     {
       "id": "0eb755fb318f42383dcc",
@@ -49493,7 +49742,8 @@
       "date": "2026-12-22T07:50:38+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Eyes on Mandas: Lotito wants over 40 million, competition at Inter"
     },
     {
       "id": "eb359ea175120b7487a9",
@@ -49558,7 +49808,8 @@
       "date": "2026-12-22T07:50:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Milan for Endrick to lighthouses off: the alternative always comes from Spain"
     },
     {
       "id": "a360ecbc9baf364e5f4f",
@@ -49600,7 +49851,8 @@
       "url": "https://www.football365.fr/lucas-chevalier-au-psg-le-verdict-cinglant-catastrophique-10334957.html",
       "date": "2026-12-22T07:49:49+00:00",
       "country": "France",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "Lucas Chevalier at the PSG, the crazy verdict: \"Dastrophic\""
     },
     {
       "id": "a5274fb3467e2a7c8efb",
@@ -49614,7 +49866,8 @@
       "url": "https://www.twentefans.nl/fc-twente-speler-kritisch-na-zege-ik-was-ontzettend-slecht",
       "date": "2026-12-22T07:49:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "FC Twente player critical after victory: \"I was incredibly bad\""
     },
     {
       "id": "bb2526977b27cdd43d37",
@@ -49628,7 +49881,8 @@
       "url": "https://www.footmercato.net/a6904229825120016376-le-bayern-munich-pousse-a-fond-pour-recruter-rio-ngumoha",
       "date": "2026-12-22T07:48:04+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Bayern Munich pushes hard to recruit Rio Ngumoha"
     },
     {
       "id": "22319b208754ea390aee",
@@ -49642,7 +49896,8 @@
       "url": "https://www.gsp.ro/international/campionate/audiere-apel-manchester-city-incheiata-decizie-asteptata-ianuarie-1011577.html",
       "date": "2026-12-22T07:47:33+00:00",
       "country": "Romania",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "The Manchester City appeal hearing is over! When the decision comes"
     },
     {
       "id": "6228094cb74934015441",
@@ -49656,7 +49911,8 @@
       "url": "https://www.takvim.com.tr/guncel/2026/12/22/besiktasta-ust-gecidin-merdivenleri-coktu",
       "date": "2026-12-22T07:47:19+00:00",
       "country": "Turkey",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Horror incident in Beşiktaş! The stairs of the upper gate at the entrance of YTU crashed"
     },
     {
       "id": "4d1e1d1b8e6e508a216f",
@@ -49713,7 +49969,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172892/albert-twijfelt-aan-titelkansen-club-brugge-na-union-topper.html",
       "date": "2026-12-22T07:44:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Albert sees Anderlecht approaching and doubts Club Bruges: \"No champion\""
     },
     {
       "id": "08b83123087be3325c0b",
@@ -49727,7 +49984,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172892/albert-twijfelt-aan-titelkansen-club-brugge-na-union-topper.html",
       "date": "2026-12-22T07:44:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Albert sees Anderlecht approaching and doubts Club Bruges: \"No champion\""
     },
     {
       "id": "d3eab4461b35c285c0c3",
@@ -49741,7 +49999,8 @@
       "url": "https://www.footmercato.net/a2016099662052523838-real-madrid-les-nouvelles-revelations-explosives-sur-lembrouille-entre-mbappe-et-casado",
       "date": "2026-12-22T07:43:19+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Real Madrid: new explosive revelations on the mess between Mbappé and Casadó"
     },
     {
       "id": "f3d64db3386c21724234",
@@ -49784,7 +50043,8 @@
       "date": "2026-12-22T07:41:01+00:00",
       "country": "Italy",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Spezia, Angelozzi dictates the line of the market: \"We do not take other attackers\""
     },
     {
       "id": "f05cafcdb59c464c8f45",
@@ -49798,7 +50058,8 @@
       "url": "https://www.plbold.dk/nyhed/brutal-dom-tre-manchester-united-stjerner-skal-smides-ud/",
       "date": "2026-12-22T07:41:00+00:00",
       "country": "Denmark",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Brutal judgment: Three Manchester Unitedstars to be thrown out"
     },
     {
       "id": "85046ec0434ffbd0e6ba",
@@ -49812,7 +50073,8 @@
       "url": "https://www.tuttojuve.com/altre-notizie/juventus-spalletti-vinto-scommessa-koopmeiners-poteva-partire-estate-imprescindibile-805278",
       "date": "2026-12-22T07:40:29+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Juventus, Spalletti won his bet: Koopmeiners!"
     },
     {
       "id": "fbc1419c603029ea3271",
@@ -49856,7 +50118,8 @@
       "url": "https://www.fcinternews.it/copertina/mamma-frattesi-grazie-inter-brividi-penso-gol-barcellona-sofferto-lui-1026065",
       "date": "2026-12-22T07:40:02+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "The mother of Frattesi: \"Thank you Inter, who will thrill if I think of the goal in Barcelona. Last year I suffered with him\""
     },
     {
       "id": "d6754bdce47cd4438565",
@@ -49870,7 +50133,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/foutje-dat-intussen-is-rechtgezet-anderlecht-schept-duidelijkheid",
       "date": "2026-12-22T07:40:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "In the meantime, error has been corrected: Other bad creates clarity"
     },
     {
       "id": "e23e0d30113738998ee5",
@@ -49884,7 +50148,8 @@
       "url": "https://www.milannews.it/news/sabatini-analizza-cisse-gioca-veterano-milan-mancata-cattiveria-zona-gol-640331",
       "date": "2026-12-22T07:40:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Sabatini analyzes: “Cisse plays like a veteran, at Milan it’s not bad in the gol area”"
     },
     {
       "id": "e8d5fc8563911e4b0d71",
@@ -49901,7 +50166,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Volkan Demirel"
-      ]
+      ],
+      "title_en": "Volkan Demirel played the door of the old friend! Transfer..."
     },
     {
       "id": "fa895e7996a55b7e248a",
@@ -49915,7 +50181,8 @@
       "url": "https://www.lanazione.it/umbria/sport/dopo-il-bruciante-ko-contro-d15d9d0a",
       "date": "2026-12-22T07:37:30+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "After the BRUCIANTE KO CONTRO L’ATALANTA UNDER 23. Grifo-Diana, first the comparison. Accidents and shape in the sight"
     },
     {
       "id": "321e4e514d38b58c5824",
@@ -49929,7 +50196,8 @@
       "url": "https://www.fr12.nl/oud-feyenoorders/el-ahmadi-blikt-terug-op-moeilijke-feyenoord-tijd-ik-voelde-me-geregeld-eenzaam",
       "date": "2026-12-22T07:37:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "El Ahmadi looks back on difficult Feyenoord-time: 'I was often lonely'"
     },
     {
       "id": "57ab3a740c7914b8e102",
@@ -49944,7 +50212,8 @@
       "date": "2026-12-22T07:34:00+00:00",
       "country": "Belgium",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Club mercato sent: double top gain in January"
     },
     {
       "id": "3f488275b58b295e60ac",
@@ -49989,7 +50258,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Gigi Becali"
-      ]
+      ],
+      "title_en": "Gigi Becali, proud of the transfer he made: \"Judokan, race runner, long jumper\""
     },
     {
       "id": "214f0d4d56aa23bf7adf",
@@ -50003,7 +50273,8 @@
       "url": "https://www.calciomercato.it/2026/12/22/inter-lazio-le-ultime-chivu-esclude-un-big-in-attacco/",
       "date": "2026-12-22T07:33:37+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, the last: Chivu excludes a big in attack"
     },
     {
       "id": "6719689ad7250bd9c8b1",
@@ -50017,7 +50288,8 @@
       "url": "https://www.calciomercato.it/2026/12/22/inter-lazio-le-ultime-chivu-esclude-un-big-in-attacco/",
       "date": "2026-12-22T07:33:37+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, the last: Chivu excludes a big in attack"
     },
     {
       "id": "42bc8e2708b65be82b9a",
@@ -50031,7 +50303,8 @@
       "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/manchester-city-ja-terminou-audiencia-de-recurso-e-agora-espera-30-dias-por-uma-decisao",
       "date": "2026-12-22T07:33:08+00:00",
       "country": "Portugal",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "<![CDATA[ Manchester City has already finished appeal hearing and now waits 30 days for a decision]]>"
     },
     {
       "id": "fc3878689bb2ea9cdcbb",
@@ -50045,7 +50318,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172925/boulahrouz-heeft-duidelijke-mening-over-psv-spitsen-pepi-en-lammers.html",
       "date": "2026-12-22T07:33:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Boulahrouz and Kieft disagree about PSV'er: 'That boy does have something special'"
     },
     {
       "id": "6ead56c7f1ac708c1f9a",
@@ -50059,7 +50333,8 @@
       "url": "https://twenteinsite.nl/fc-twente-nieuws/nieuwe-kans-voor-fc-twente-op-arnautovic-moet-ten-hag-toeslaan",
       "date": "2026-12-22T07:33:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "New chance for FC Twente on Arnautovic: Must Ten Hag strike?"
     },
     {
       "id": "28ba8e38852d79f62f6a",
@@ -50132,7 +50407,8 @@
       "date": "2026-12-22T07:30:55+00:00",
       "country": "Germany",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Schalke waves millions: Baumann expects defender sales"
     },
     {
       "id": "c492615222fc48b87c54",
@@ -50146,7 +50422,8 @@
       "url": "https://www.bernabeudigital.com/primer-plano/liverpool-chelsea-conocen-precio-carreras-real-madrid-pone-venta-349929",
       "date": "2026-12-22T07:30:34+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Liverpool and Chelsea already know the price of Carreras: Real Madrid puts it for sale"
     },
     {
       "id": "67900b4b6ad4e9ef6991",
@@ -50160,7 +50437,8 @@
       "url": "https://www.bernabeudigital.com/primer-plano/liverpool-chelsea-conocen-precio-carreras-real-madrid-pone-venta-349929",
       "date": "2026-12-22T07:30:34+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Liverpool and Chelsea already know the price of Carreras: Real Madrid puts it for sale"
     },
     {
       "id": "de0cc4c0f1f1fa5bc1eb",
@@ -50174,7 +50452,8 @@
       "url": "https://www.bernabeudigital.com/primer-plano/liverpool-chelsea-conocen-precio-carreras-real-madrid-pone-venta-349929",
       "date": "2026-12-22T07:30:34+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Liverpool and Chelsea already know the price of Carreras: Real Madrid puts it for sale"
     },
     {
       "id": "43740fa7851f69f6c847",
@@ -50188,7 +50467,8 @@
       "url": "https://www.pianetamilan.it/i-nostri-video/video-news-milan/ex-milan-il-concorde-serginho-sui-compagni-di-squadra-piu-veloci-video/",
       "date": "2026-12-22T07:30:32+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Who was the fastest in his Milan? Serginho draws the ranks of former teammates"
     },
     {
       "id": "31c7ad802fc428dbd512",
@@ -50202,7 +50482,8 @@
       "url": "https://www.fichajes.net/noticias/bayern-asegura-heredero-luis-diaz-20261222.html",
       "date": "2026-12-22T07:30:00+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Bayern assures the heir of Luis Díaz"
     },
     {
       "id": "15575c0fdf1344104b4e",
@@ -50216,7 +50497,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172915/ajax-talent-mokio-vergeleken-met-real-madrid-middenvelder-camavinga.html",
       "date": "2026-12-22T07:30:00+00:00",
       "country": "Belgium",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Mokio impresses Ajax: Like Camavinga at Real Madrid"
     },
     {
       "id": "4a9d141b552a2fe4b06c",
@@ -50230,7 +50512,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172915/ajax-talent-mokio-vergeleken-met-real-madrid-middenvelder-camavinga.html",
       "date": "2026-12-22T07:30:00+00:00",
       "country": "Belgium",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Mokio impresses Ajax: Like Camavinga at Real Madrid"
     },
     {
       "id": "66acc9a6384d74823de6",
@@ -50366,7 +50649,8 @@
       "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahce-erzincanspor-maci-saat-kacta-hangi-kanalda",
       "date": "2026-12-22T07:28:09+00:00",
       "country": "Turkey",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Fenerbahçe - How many hours of Erzincanspor match, which channel?"
     },
     {
       "id": "c2cda9f9607e818ba057",
@@ -50380,7 +50664,8 @@
       "url": "https://www.vi.nl/nieuws/finale-supercoppa-italiana-op-tv-nederlanders-staan-met-lazio-tegenover-inter",
       "date": "2026-12-22T07:25:56+00:00",
       "country": "Netherlands",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Final Supercoppa Italiana on TV: The Dutch are facing Inter with Lazio"
     },
     {
       "id": "5c5c8ef629fe4aa5104f",
@@ -50394,7 +50679,8 @@
       "url": "https://www.vi.nl/nieuws/finale-supercoppa-italiana-op-tv-nederlanders-staan-met-lazio-tegenover-inter",
       "date": "2026-12-22T07:25:56+00:00",
       "country": "Netherlands",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Final Supercoppa Italiana on TV: The Dutch are facing Inter with Lazio"
     },
     {
       "id": "c0efffe124be231e47fb",
@@ -50408,7 +50694,8 @@
       "url": "https://www.fcinternews.it/focus/i-gds-i-frattesi-legge-alimentare-dubbi-opportunita-divorzio-inter-1026063",
       "date": "2026-12-22T07:25:29+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "GdS - Frattesi, the law of the ex to fuel doubts on the opportunity of divorce from Inter"
     },
     {
       "id": "42333db6b754da8b2d9d",
@@ -50422,7 +50709,8 @@
       "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/bart-verbruggen-brighton-tiende-clean-sheet-premier-league",
       "date": "2026-12-22T07:25:00+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "The unique season of Bart Verbruggen and Brighton in statistics"
     },
     {
       "id": "13e4d35982eeddb90aaa",
@@ -50437,7 +50725,8 @@
       "date": "2026-12-22T07:24:25+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "La Roma blinda Malen: renewal with pi&ugrave engagement; high to wall at the Premier"
     },
     {
       "id": "187f93b914e4ac0c2a88",
@@ -50481,7 +50770,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153471806/lazio_a_san_siro_con_20mila_tifosi_biancocelesti_e_tra_loro_ci_sono_romagnoli_e_lulic/",
       "date": "2026-12-22T07:21:03+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Lazio in San Siro with 20 thousand Biancocelesti fans. And among them are Romagnoli and Lulic"
     },
     {
       "id": "81b692908120b03ea3a6",
@@ -50510,7 +50800,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/als-club-brugge-kampioen-wordt-is-dat-erg-voor-ons-voetbal",
       "date": "2026-12-22T07:20:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "\"When Club Bruges becomes champion, it's bad for our football.\""
     },
     {
       "id": "a90ebcaa978c4a93db2e",
@@ -50525,7 +50816,8 @@
       "date": "2026-12-22T07:20:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Lucca ready to leave Naples: steps ahead of Genoa for the hit in January. Last"
     },
     {
       "id": "48bb82577886c32a2bb2",
@@ -50543,6 +50835,7 @@
       "possible_players": [
         "Emerson Palmieri"
       ],
+      "title_en": "Emerson Palmieri at Juventus: takes shape the idea for the left band, sponsor Spalletti. There was the meeting",
       "related_reports": 3,
       "related_publishers": 2,
       "earliest_detected_source": "juventusnews24.com",
@@ -50561,7 +50854,8 @@
       "url": "https://www.tuttonapoli.net/notizie/napoli-richiama-emanuele-rao-cos-e-cambiato-all-estate-percorso-b-665415",
       "date": "2026-12-22T07:20:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Why Naples recalls Emanuele Rao: what has changed compared to summer and its path in B"
     },
     {
       "id": "5e00a07c8c7cf431efec",
@@ -50575,7 +50869,8 @@
       "url": "https://www.walfoot.be/news/2026-12-22/vincent-kompany-critique-le-bayern-sort-le-grand-jeu",
       "date": "2026-12-22T07:20:00+00:00",
       "country": "Belgium",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Vincent Kompany criticized: Bayern takes out the big game to defend him"
     },
     {
       "id": "924c7c5125440ce6b40a",
@@ -50618,7 +50913,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172922/ollie-watkins-bevestigt-interesse-manchester-united-en-tottenham.html",
       "date": "2026-12-22T07:18:13+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "60 million-dollar spits let Manchester United sit: 'I'm happy here'"
     },
     {
       "id": "0f7994d684b10719c566",
@@ -50742,7 +51038,8 @@
       "url": "https://www.fiorentinanews.com/news/239448788486/vacanze-natalizie-no-grazie-la-fiorentina-concede-il-minimo-in-a-ai-propri-giocatori",
       "date": "2026-12-22T07:17:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Christmas holidays? No, thank you. Fiorentina grants the minimum in A to its players"
     },
     {
       "id": "19857c8e7750f8f2919f",
@@ -50756,7 +51053,8 @@
       "url": "https://www.aspor.com.tr/galatasaray/2026/12/22/galatasaray-turkiye-kupasinda-mussporu-agirlayacak",
       "date": "2026-12-22T07:16:32+00:00",
       "country": "Turkey",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Galatasaray will accommodate Muşspor in Turkey Cup"
     },
     {
       "id": "88f840c49e583b920ce6",
@@ -50792,7 +51090,8 @@
       "url": "https://www.spazioj.it/2026/12/20/juventus-gatti-scivola-nelle-gerarchie-di-spalletti-il-bivio-di-gennaio/",
       "date": "2026-12-22T07:16:04+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Comments on Juventus, Gatti slips into the Spalletti hierarchy: the bivio of January of Juventus, exchange Gatti-Olivera with Naples in January"
     },
     {
       "id": "4f387c72ae06c95bec63",
@@ -50806,7 +51105,8 @@
       "url": "https://www.spazioj.it/2026/12/20/juventus-gatti-scivola-nelle-gerarchie-di-spalletti-il-bivio-di-gennaio/",
       "date": "2026-12-22T07:16:04+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Comments on Juventus, Gatti slips into the Spalletti hierarchy: the bivio of January of Juventus, exchange Gatti-Olivera with Naples in January"
     },
     {
       "id": "119e40c582477c145633",
@@ -50820,7 +51120,8 @@
       "url": "https://www.sportschau.de/fussball/premier-league/villa-stoppt-chelseas-aufschwung,aston-villa-chelsea-104.html",
       "date": "2026-12-22T07:15:39+00:00",
       "country": "Germany",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Thanks to Manzambi: Villa wins against Chelsea"
     },
     {
       "id": "01aceb8b889f1d098e87",
@@ -50876,7 +51177,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172894/club-brugge-volgt-zeventienjarige-bakary-diawara-van-sochaux.html",
       "date": "2026-12-22T07:15:00+00:00",
       "country": "Belgium",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "'Club Bruges mixes with Juventus in battle for French top talent Diawara (17)'"
     },
     {
       "id": "9f209480a018f25be1f5",
@@ -50890,7 +51192,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172894/club-brugge-volgt-zeventienjarige-bakary-diawara-van-sochaux.html",
       "date": "2026-12-22T07:15:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "'Club Bruges mixes with Juventus in battle for French top talent Diawara (17)'"
     },
     {
       "id": "2870c38da048cc2731f3",
@@ -50918,7 +51221,8 @@
       "url": "https://www.fcinternews.it/in-primo-piano/ipreviewi-inter-lazio-riecco-icalhai-e-la-ithu-lai-tra-i-pali-c-provedel-1026033",
       "date": "2026-12-22T07:15:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Preview Inter-Lazio - Riecco Calha e la Thu-La. Among the poles is Provedel"
     },
     {
       "id": "d67c4b313eeb05a9a079",
@@ -50932,7 +51236,8 @@
       "url": "https://www.fcinternews.it/in-primo-piano/ipreviewi-inter-lazio-riecco-icalhai-e-la-ithu-lai-tra-i-pali-c-provedel-1026033",
       "date": "2026-12-22T07:15:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Preview Inter-Lazio - Riecco Calha e la Thu-La. Among the poles is Provedel"
     },
     {
       "id": "ec1df418ac69f7b8b51d",
@@ -50990,7 +51295,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/vanden-borre-vader-van-remco-evenepoel-en-broer-van-saelemaekers-verzamelen-bij-anderlecht-dit-is-waarom",
       "date": "2026-12-22T07:15:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Vanden Borre, father of Remco Evenepoel and brother of Saelemaekers gather at Anderlecht: This is why"
     },
     {
       "id": "ef63c55d3ca786cd1c64",
@@ -51004,7 +51310,8 @@
       "url": "https://www.diariovasco.com/sociedad/estibador-represaliado-trama-puerto-valencia-hermana-enferma-20261222081303-ntrc.html",
       "date": "2026-12-22T07:14:36+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The stowaway who was reunited by the plot of the port of Valencia: \"My sister was ill with cancer. They called me and said,\" Is he dead yet? \""
     },
     {
       "id": "07a96dc0263b197cbf8b",
@@ -51018,7 +51325,8 @@
       "url": "https://www.aspor.com.tr/galatasaray/2026/12/22/galatasarayda-yaprak-dokumu-4-ismin-bileti-kesildi",
       "date": "2026-12-22T07:14:12+00:00",
       "country": "Turkey",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Leaf casting in Galatasaray! 4 discounted tickets"
     },
     {
       "id": "c8a7beb13502dc87cfd7",
@@ -51032,7 +51340,8 @@
       "url": "https://www.napolicalciolive.com/2026/12/22/inter-lazio-finale-di-supercoppa-a-san-siro-i-numeri-dicono-gol-e-spazi/",
       "date": "2026-12-22T07:13:15+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, Supercoppa final in San Siro: numbers say goals and spaces"
     },
     {
       "id": "503ad3e65ca45689adba",
@@ -51046,7 +51355,8 @@
       "url": "https://www.napolicalciolive.com/2026/12/22/inter-lazio-finale-di-supercoppa-a-san-siro-i-numeri-dicono-gol-e-spazi/",
       "date": "2026-12-22T07:13:15+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio, Supercoppa final in San Siro: numbers say goals and spaces"
     },
     {
       "id": "1430fc829a7b1dd3e801",
@@ -51061,7 +51371,8 @@
       "date": "2026-12-22T07:13:08+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Marin and Lang after the ADL attack: for the Sport Corriere they are not on the market"
     },
     {
       "id": "27fd27ee2457582ae030",
@@ -51075,7 +51386,8 @@
       "url": "https://www.footmercato.net/a9131718230742757681-monaco-des-clubs-allemands-se-penchent-sur-mika-biereth",
       "date": "2026-12-22T07:12:18+00:00",
       "country": "Unknown",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "Monaco: German clubs look at Mika Biereth"
     },
     {
       "id": "1da957a2749912266f2a",
@@ -51090,7 +51402,8 @@
       "date": "2026-12-22T07:12:17+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Gasperini wants reinforcements, D&#39;Amico is active: from Gittens to Oosterwolde and Dorgu, all names for Roma"
     },
     {
       "id": "40d0fb2c5ce9a4ee159a",
@@ -51106,13 +51419,10 @@
       "country": "Germany",
       "league": "Other / unclassified",
       "possible_players": [
-        "Auch Köln"
+        "Auch Köln",
+        "Also Cologne"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "90min.de",
-      "english_match_detected": false,
-      "story_key": "Schalke|auch koln"
+      "title_en": "Also Cologne and the HSV: Schalke in transfer races for Ligue 1 bench press?"
     },
     {
       "id": "4bdc623cd64b60026b51",
@@ -51128,13 +51438,10 @@
       "country": "Germany",
       "league": "Bundesliga",
       "possible_players": [
-        "Auch Köln"
+        "Auch Köln",
+        "Also Cologne"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "90min.de",
-      "english_match_detected": false,
-      "story_key": "Hamburg|auch koln"
+      "title_en": "Also Cologne and the HSV: Schalke in transfer races for Ligue 1 bench press?"
     },
     {
       "id": "474fa92434857982b99e",
@@ -51221,8 +51528,10 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Mariusz Jop",
-        "Wisły Kraków"
-      ]
+        "Wisły Kraków",
+        "Wisła Kraków"
+      ],
+      "title_en": "\"Internal transfers\". Mariusz Jop is very counting on these two players Wisła Kraków"
     },
     {
       "id": "1c7ecf08654f3715314e",
@@ -51329,7 +51638,8 @@
       "url": "https://www.romanews.eu/ghilardi-per-luis-henrique-roma-e-inter-pensano-allo-scambio/",
       "date": "2026-12-22T07:09:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "THE REPUBLIC | Ghilardi for Luis Henrique: Roma and Inter think about the exchange"
     },
     {
       "id": "4c220275de8402a97163",
@@ -51343,7 +51653,8 @@
       "url": "https://www.romanews.eu/ghilardi-per-luis-henrique-roma-e-inter-pensano-allo-scambio/",
       "date": "2026-12-22T07:09:00+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "THE REPUBLIC | Ghilardi for Luis Henrique: Roma and Inter think about the exchange"
     },
     {
       "id": "e08e541160fdac26b26d",
@@ -51357,7 +51668,8 @@
       "url": "https://www.voetbalnieuws.be/news/942039/kompany-wordt-beloond-bayern-vol-voor-droomaanwinst/",
       "date": "2026-12-22T07:09:00+00:00",
       "country": "Belgium",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "\"Kompany will be rewarded: Bayern full for dream acquisition'"
     },
     {
       "id": "328a3cf0a09e1562d3d4",
@@ -51375,7 +51687,8 @@
       "possible_players": [
         "Calciomercato Como",
         "Nico Paz"
-      ]
+      ],
+      "title_en": "Calciomercato Como: Nico Paz between stay and goodbye"
     },
     {
       "id": "8027f34cb91accd58f15",
@@ -51417,7 +51730,8 @@
       "url": "https://www.spaziomilan.it/2026/12/kovacic-proposto-al-milan-no-a-gennaio-pista-a-zero-per-il-post-modric/",
       "date": "2026-12-22T07:05:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Kovacic proposed to Milan: no in January, zero run for post-Modric"
     },
     {
       "id": "dc778e8020db1ac9d834",
@@ -51431,7 +51745,8 @@
       "url": "https://ajansspor.com/haber/galatasaray-musspor-turkiye-kupasi-maci-ne-zaman-saat-kacta-hangi-kanalda-741560",
       "date": "2026-12-22T07:04:13+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "When the Galatasaray-Muşspor matches the Turkish Cup, how many hours, which channel?"
     },
     {
       "id": "a236c657f9197ce0b684",
@@ -51498,7 +51813,8 @@
       "url": "https://www.fussballtransfers.com/a7695958811176088278-nach-krisengipfel-zwei-neue-fuer-gladbach",
       "date": "2026-12-22T07:03:01+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "After the crisis summit: two new ones for Gladbach"
     },
     {
       "id": "8ec926c03c07320f6607",
@@ -51513,7 +51829,8 @@
       "date": "2026-12-22T07:03:00+00:00",
       "country": "France",
       "league": "Ligue 1",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Mercato PSG: Campos makes an important decision for this winter"
     },
     {
       "id": "d3bf5f8fe33eb877d7da",
@@ -51528,7 +51845,8 @@
       "date": "2026-12-22T07:01:04+00:00",
       "country": "Turkey",
       "league": "Super Lig",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Flash scorer moves from Fenerbahçe! Transfer confession from Manager"
     },
     {
       "id": "1265460edd934eee34b5",
@@ -51598,7 +51916,8 @@
       "url": "https://fcbinside.de/2026/12/22/karl-in-der-kritik-matthaeus-verteidigt-bayern-youngster/",
       "date": "2026-12-22T07:00:38+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Karl in criticism: Matthäus defends Bavarian youth"
     },
     {
       "id": "0a5f8e35d312ae31527d",
@@ -51627,7 +51946,15 @@
       "date": "2026-12-22T07:00:12+00:00",
       "country": "France",
       "league": "Ligue 1",
-      "possible_players": []
+      "possible_players": [
+        "Press Review"
+      ],
+      "title_en": "Press Review: Update on the PSG Winter Mercato",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Parisfans",
+      "english_match_detected": false,
+      "story_key": "Paris Saint-Germain|press review"
     },
     {
       "id": "ffe017273cf429b93cc2",
@@ -51656,7 +51983,8 @@
       "date": "2026-12-22T07:00:11+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan, the silent plan of Cardinal for Endrick: so can skip the wall of Mourinho"
     },
     {
       "id": "79673fa5cee474de7700",
@@ -51670,7 +51998,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172773/tijd-voor-voetbal-begrijpt-keuze-van-simons-voor-leysen-bij-genk.html",
       "date": "2026-12-22T07:00:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Brughmans has to make way for Genk: \"No Courtois feeling yet\""
     },
     {
       "id": "a119f32e1601f06cacfc",
@@ -51713,7 +52042,8 @@
       "date": "2026-12-22T07:00:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Asse Mercato: this is fully validated for this Ligue 2 revelation!"
     },
     {
       "id": "39cf8d7bbf74a03046ce",
@@ -51745,7 +52075,8 @@
       "possible_players": [
         "Sieben Namen",
         "Welcher Stürmer"
-      ]
+      ],
+      "title_en": "How does FC Köln react to the Ache loss? Seven names, seven profiles – which striker could fit"
     },
     {
       "id": "e167a687dee70b52b9e1",
@@ -51874,7 +52205,8 @@
       "date": "2026-12-22T07:00:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "First grade... and with the unlocked market: Lotito dismisses voices on additional limitations for Lazio"
     },
     {
       "id": "553c9866b1e7c9881ac8",
@@ -51928,7 +52260,8 @@
       "possible_players": [
         "Calciomercato Juve",
         "De Laurentiis"
-      ]
+      ],
+      "title_en": "Football market Juve, Gatti pu&ograve; let: idea exchange with Naples! C&#39;enter the shooting of De Laurentiis"
     },
     {
       "id": "2e113554ef3c94904658",
@@ -51965,7 +52298,8 @@
       "date": "2026-12-22T06:54:10+00:00",
       "country": "Turkey",
       "league": "Super Lig",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "3 transfer proposal to Trabzonspor from sports writers 2 reviews"
     },
     {
       "id": "3c6276266b31049c7d28",
@@ -51993,7 +52327,8 @@
       "url": "https://www.voetbalprimeur.nl/nieuws/2172918/celtic-trainer-o-neill-vol-lof-over-oud-psv-er-joel-van-den-berg.html",
       "date": "2026-12-22T06:51:18+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Old-PSV takes his chance in Scotland: \"Exactly what we want from him.\""
     },
     {
       "id": "d635470fe35ec56e6911",
@@ -52007,7 +52342,8 @@
       "url": "https://www.romanews.eu/roma-obiettivo-rinforzare-le-fasce-spunta-anche-raum-del-lipsia/",
       "date": "2026-12-22T06:50:18+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "LA GAZZETTA | Roma, goal to strengthen the bands: Raum del Leipzig also emerges"
     },
     {
       "id": "a04297ee3b9d90737b6c",
@@ -52063,7 +52399,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/kaa-gent-sleept-zich-naar-nieuwjaar-maar-mag-het-op-wat-hopen-in-2027",
       "date": "2026-12-22T06:50:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "KAA Gent drags himself to New Year's, but can it hope for something in 2027?"
     },
     {
       "id": "e1e2528e8ee21e460aa8",
@@ -52081,6 +52418,7 @@
       "possible_players": [
         "Kaio César"
       ],
+      "title_en": "Rejected 5 million by Kaio César: his registration is far from Seville FC",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "orgullobiri.com",
@@ -52099,7 +52437,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153471797/inter-lazio_uno_show_garantito_uno_studio_prevede_una_partita_spettacolare/",
       "date": "2026-12-22T06:49:11+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio &egrave; a guaranteed show: a studio provides a spectacular match"
     },
     {
       "id": "8d4ce58bbbc65161c7a7",
@@ -52113,7 +52452,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153471797/inter-lazio_uno_show_garantito_uno_studio_prevede_una_partita_spettacolare/",
       "date": "2026-12-22T06:49:11+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Inter-Lazio &egrave; a guaranteed show: a studio provides a spectacular match"
     },
     {
       "id": "fb9d6684a3e4f5a0d14b",
@@ -52127,7 +52467,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153471795/la_lazio_sfida_linter_campione_per_la_supercoppa_il_match_scudetto_in_anteprima/",
       "date": "2026-12-22T06:48:50+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Latium challenges l&rsquo; Inter sample for the Super Cup: &egrave; the Scudetto match preview"
     },
     {
       "id": "496ac08bdc93e13b96ef",
@@ -52141,7 +52482,8 @@
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153471795/la_lazio_sfida_linter_campione_per_la_supercoppa_il_match_scudetto_in_anteprima/",
       "date": "2026-12-22T06:48:50+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Latium challenges l&rsquo; Inter sample for the Super Cup: &egrave; the Scudetto match preview"
     },
     {
       "id": "afacc993fda60b0eb87a",
@@ -52155,7 +52497,8 @@
       "url": "https://www.football365.fr/au-psg-le-veritable-patron-netait-pas-forcement-ibrahimovic-10334943.html",
       "date": "2026-12-22T06:46:50+00:00",
       "country": "France",
-      "league": "Ligue 1"
+      "league": "Ligue 1",
+      "title_en": "At the PSG, the real boss wasn't necessarily Ibrahimovic."
     },
     {
       "id": "6209b03c5e8060e4ec9b",
@@ -52173,6 +52516,7 @@
       "possible_players": [
         "Ghilardi-Luis Henrique"
       ],
+      "title_en": "CALCIOMERCATO | Roma, hypothesis exchange Ghilardi-Luis Henrique. Moretto: “Cold plate”",
       "related_reports": 2,
       "related_publishers": 2,
       "earliest_detected_source": "GialloRossi",
@@ -52191,7 +52535,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172881/ordonez-nadert-comeback-bij-club-brugge-na-maandenlange-afwezigheid.html",
       "date": "2026-12-22T06:46:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Comeback in the making: 'Ordonez back at Club Bruges in early 2027'"
     },
     {
       "id": "22bd5187d74cff779bc1",
@@ -52264,7 +52609,8 @@
       "url": "https://www.webaslan.com/futbol/galatasaray-da-musspor-maci-oncesi-rotasyon-plani-SXHBQ182119SXQ",
       "date": "2026-12-22T06:44:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Return plan before the Muşspor match in Galatasaray!"
     },
     {
       "id": "94a46490fdc9c8ca3624",
@@ -52278,7 +52624,8 @@
       "url": "https://www.vi.nl/nieuws/chelsea-defensie-aangepakt-alonso-probeert-er-een-serieus-team-van-te-maken",
       "date": "2026-12-22T06:43:48+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Chelsea defense: 'Alonso is trying to make a serious team out of it'"
     },
     {
       "id": "433738b5aba1e6b8e82c",
@@ -52292,7 +52639,8 @@
       "url": "https://orgullobiri.com/el-impresionante-video-del-vestuario-del-sevilla-fc-ante-el-racing-el-vengaaaa-de-garcia-plaza-y-la-frase-de-juan-iglesias/",
       "date": "2026-12-22T06:43:28+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The impressive video of the Seville FC costume to the Racing: the \"vengaaaa\" by García Plaza and the phrase by Juan Iglesias"
     },
     {
       "id": "74b9605e190f20fdb9e6",
@@ -52378,7 +52726,8 @@
       "url": "https://transfery.info/aktualnosci/awaria-klubowy-mistrz-swiata-wraca-do-chelsea/289500",
       "date": "2026-12-22T06:41:41+00:00",
       "country": "Unknown",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "\"Fail\". Club world champion returns to Chelsea"
     },
     {
       "id": "ce04e6c0a28f1e587a7f",
@@ -52393,7 +52742,8 @@
       "date": "2026-12-22T06:41:25+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Neymar, signed!"
     },
     {
       "id": "37eec0d74b590cae4f8c",
@@ -52421,7 +52771,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/probleem-voor-club-brugge-archeologische-resten-gevonden-op-site-nieuw-stadion-blauw-zwart",
       "date": "2026-12-22T06:40:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Problem with Club Bruges? Archaeological remains found on site new stadium blue-black"
     },
     {
       "id": "73bf11d81b45e8ab8771",
@@ -52435,7 +52786,8 @@
       "url": "https://www.walfoot.be/news/2026-12-22/manchester-city-sera-presque-fixe-sur-son-sort-a-cette-date",
       "date": "2026-12-22T06:40:00+00:00",
       "country": "Belgium",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Manchester City will (almost) be fixed on its fate on that date"
     },
     {
       "id": "5810ccf350585dc8e2f1",
@@ -52449,7 +52801,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/jurgen-klopp-kijkt-enorm-uit-naar-duel-met-rode-duivels-en-heeft-ook-iets-te-zeggen-over-bayern-van-kompany",
       "date": "2026-12-22T06:40:00+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Jürgen Klopp looks forward to a duel with Red Devils and has something to say about Bayern van Kompany"
     },
     {
       "id": "6d4f9d21a8cd78b5366c",
@@ -52463,7 +52816,8 @@
       "url": "https://ajansspor.com/haber/spor-yazarlari-trabzonspor-icin-ne-dedi-or-butun-tuslara-basti-ama-741556",
       "date": "2026-12-22T06:39:04+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "What did sports writers say for Trabzonspor?  ama \"Printed all keys but...  \""
     },
     {
       "id": "b9ae892b6a35229f19ac",
@@ -52477,7 +52831,8 @@
       "url": "https://www.webaslan.com/futbol/galatasaray-in-rakibi-musspor-hedef-son-16-SXHBQ182117SXQ",
       "date": "2026-12-22T06:38:00+00:00",
       "country": "Unknown",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "Galatasaray’s opponent Muşspor! Goal last 16"
     },
     {
       "id": "e4082c51c8369046db26",
@@ -52495,7 +52850,8 @@
       "possible_players": [
         "Luis Enrique",
         "Guéla Doué"
-      ]
+      ],
+      "title_en": "Mercato – Luis Enrique said no to Guéla Doué"
     },
     {
       "id": "d7c14c857452c116fa07",
@@ -52510,7 +52866,8 @@
       "date": "2026-12-22T06:35:00+00:00",
       "country": "Belgium",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Transfer order Genk: \"Then you know it's not right\""
     },
     {
       "id": "4ec64e60037b15ac0f71",
@@ -52546,7 +52903,8 @@
       "url": "https://www.fussballtransfers.com/a8553748051089125457-medien-kein-bvb-star-ist-unverkaeuflich",
       "date": "2026-12-22T06:33:29+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "Media: No BVB star is unsaleable"
     },
     {
       "id": "6cdbfbe4529728b7f7f6",
@@ -52560,7 +52918,8 @@
       "url": "https://www.romanews.eu/il-messaggero-wesley-punta-il-frosinone-con-lui-la-roma-e-tutta-unaltra-cosa/",
       "date": "2026-12-22T06:33:27+00:00",
       "country": "Unknown",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "THE MESSAGGERO | Wesley ‘point’ Frosinone: with him Rome is all another thing"
     },
     {
       "id": "b1266b4558168fc3078f",
@@ -52574,7 +52933,8 @@
       "url": "https://www.psvinside.nl/nieuws/ex-ajacied-spreekt-zich-uit-over-aanstaande-psv-move-de-bruyne",
       "date": "2026-12-22T06:33:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Ex-Ajacied comments on upcoming PSV move De Bruyne"
     },
     {
       "id": "e92e4b7bba2f19a59c30",
@@ -52589,7 +52949,8 @@
       "date": "2026-12-22T06:30:15+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Mercato: Cambuur's cash response to Hamache"
     },
     {
       "id": "448187887e7a741bbdd3",
@@ -52604,7 +52965,8 @@
       "date": "2026-12-22T06:30:07+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan, duel with Naples for the talent of 40 million Bruges: all details"
     },
     {
       "id": "bf94f4eef4cbf48c08bd",
@@ -52619,7 +52981,8 @@
       "date": "2026-12-22T06:30:07+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Calciomercato Milan, duel with Naples for the talent of 40 million Bruges: all details"
     },
     {
       "id": "b1090758fac5dfc32068",
@@ -52633,7 +52996,8 @@
       "url": "https://1908.nl/artikelen/el-ahmadi-over-moeilijke-jaren-bij-feyenoord-het-heeft-mij-gevormd",
       "date": "2026-12-22T06:30:03+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "El Ahmadi over difficult years at Feyenoord: \"It shaped me.\""
     },
     {
       "id": "2dab2619e1fb8b3bb0b6",
@@ -52649,8 +53013,10 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Ламину Ямалю"
-      ]
+        "Ламину Ямалю",
+        "Lamin Yamal"
+      ],
+      "title_en": "PSG made a decision on Lamin Yamal and is preparing a high-profile transfer"
     },
     {
       "id": "125e0626f3a81223064a",
@@ -52664,7 +53030,8 @@
       "url": "https://www.voetbalprimeur.be/nieuws/2172883/vanden-borre-en-proto-hard-voor-standard-na-clasico.html",
       "date": "2026-12-22T06:30:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Vanden Borre and Proto pass to Standard: \"No chance against Anderlecht\""
     },
     {
       "id": "18970fcae50874b5bbf7",
@@ -52738,7 +53105,8 @@
       "date": "2026-12-22T06:28:21+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "Transfer: Konyaspor discusses the young star of Corinthians"
     },
     {
       "id": "0e1fcbd3faf785c6935c",
@@ -52752,7 +53120,8 @@
       "url": "https://www.vi.nl/video/manchester-united-huurling-lijkt-alweer-te-vertrekken-bij-willem-ii",
       "date": "2026-12-22T06:25:00+00:00",
       "country": "Netherlands",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Manchester United contractor seems to be leaving Willem II again"
     },
     {
       "id": "1e54793cc6e58b1dccf0",
@@ -52766,7 +53135,8 @@
       "url": "https://www.ajaxshowtime.com/hoofdnieuws/tolu-gaat-de-straat-op-richting-kerstmis-ga-hier-in-amsterdam-van-alles-uitdelen-aan-minder-bedeelden",
       "date": "2026-12-22T06:25:00+00:00",
       "country": "Unknown",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Tolu helps homeless people in Amsterdam and says Ajax-wish: 'Only the title is good, haha'"
     },
     {
       "id": "c51526e99982464cd091",
@@ -52797,7 +53167,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Gigi Becali"
-      ]
+      ],
+      "title_en": "MERCATO Shock for Gigi Becali! Iranians announce 72 decisive hours for Hosseinnejad's transfer: NO to FCSB!"
     },
     {
       "id": "b841bbadd0d11f679805",
@@ -52811,7 +53182,8 @@
       "url": "https://igol.pl/aston-villa-wygrywa-w-londynie/",
       "date": "2026-12-22T06:20:11+00:00",
       "country": "Poland",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Aston Villa wins in London despite the jackpot! Two unrecognized Chelsea goals"
     },
     {
       "id": "ab56f7096262b0cc7596",
@@ -52825,7 +53197,8 @@
       "url": "https://igol.pl/aston-villa-wygrywa-w-londynie/",
       "date": "2026-12-22T06:20:11+00:00",
       "country": "Poland",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Aston Villa wins in London despite the jackpot! Two unrecognized Chelsea goals"
     },
     {
       "id": "496c1053c6869c5bb490",
@@ -52840,7 +53213,8 @@
       "date": "2026-12-22T06:20:00+00:00",
       "country": "Netherlands",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "On this date opens and closes winter transfer market 2026/27 in top competitions"
     },
     {
       "id": "d9f99ef01f3b6416df0a",
@@ -52854,7 +53228,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/anderlecht-kan-nog-bestraft-worden-na-clasico-in-sclessin",
       "date": "2026-12-22T06:20:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Anderlecht can still be punished after Clasico in Sclessin"
     },
     {
       "id": "582e99c51394e3000053",
@@ -52868,7 +53243,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/officieel-rik-de-mil-krijgt-voormalige-trainer-van-club-brugge-naast-zich-op-de-bank",
       "date": "2026-12-22T06:20:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "OFFICIAL: Rik De Mil gets former trainer from Club Bruges next to him on the couch"
     },
     {
       "id": "beb098f5cd9878dac2e4",
@@ -52897,7 +53273,8 @@
       "url": "https://www.footmercato.net/a1688834986460418992-rb-leipzig-nkunku-impossible-a-retenir",
       "date": "2026-12-22T06:14:37+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "RB Leipzig: Nkunku impossible to remember?"
     },
     {
       "id": "1a5c19b392dff4365584",
@@ -52926,7 +53303,8 @@
       "url": "https://www.gsp.ro/international/campionate/chelsea-aston-villa-premier-league-xabi-alonso-1011561.html",
       "date": "2026-12-22T06:13:05+00:00",
       "country": "Romania",
-      "league": "Premier League"
+      "league": "Premier League",
+      "title_en": "Chelsea, 7th Premier League defeat, even though he played with an extra 35 minutes!"
     },
     {
       "id": "9e85ec4bea1a879ad23a",
@@ -52940,7 +53318,8 @@
       "url": "https://www.record.com.mx/historia/jurgen-damm-cree-que-piojo-alvarado-es-mejor-que-arda-guler-2026122206132219668",
       "date": "2026-12-22T06:11:29+00:00",
       "country": "Mexico",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "With a level for Real Madrid? Jürgen Damm places the Alvarado Steam above Arda Güler"
     },
     {
       "id": "7053efd655fc28718205",
@@ -52957,7 +53336,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Transferdeadline Eredivisie"
-      ]
+      ],
+      "title_en": "Transfer deadline Eredivisie 2026/27: on this date closes winter transfer market"
     },
     {
       "id": "44086315f5baae4c22b0",
@@ -52971,7 +53351,8 @@
       "url": "https://www.voetbalnieuws.be/news/942034/dit-club-brugge-kampioen-erg-voor-ons-voetbal/",
       "date": "2026-12-22T06:09:00+00:00",
       "country": "Belgium",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "\"This Club Bruges champion? Very for us football\""
     },
     {
       "id": "9d59cefaca8ce445474d",
@@ -52988,7 +53369,8 @@
       "league": "Other / unclassified",
       "possible_players": [
         "Ian Cathro"
-      ]
+      ],
+      "title_en": "Mercato ASSE : Ian Cathro sets two priorities for this winter"
     },
     {
       "id": "48a79c8b0c2da015695e",
@@ -53002,7 +53384,8 @@
       "url": "https://www.twentefans.nl/napoli-president-fileert-oud-fc-twente-speler-speelden-9-tegen-13",
       "date": "2026-12-22T06:07:00+00:00",
       "country": "Netherlands",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "Napoli president fills former FC Twente player: \"Spells 9 to 13\""
     },
     {
       "id": "fa7d6f0afa8a6d9df1cb",
@@ -53016,7 +53399,8 @@
       "url": "https://www.twentefans.nl/napoli-president-fileert-oud-fc-twente-speler-speelden-9-tegen-13",
       "date": "2026-12-22T06:07:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Napoli president fills former FC Twente player: \"Spells 9 to 13\""
     },
     {
       "id": "5b1f8d16af31be6fd614",
@@ -53085,6 +53469,7 @@
       "possible_players": [
         "Zukunft der Talente"
       ],
+      "title_en": "Farewell from Munich? Bavaria plans talks about the future of talent",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "fcbinside.de",
@@ -53105,8 +53490,10 @@
       "country": "Spain",
       "league": "Other / unclassified",
       "possible_players": [
-        "El Corte Inglés"
-      ]
+        "El Corte Inglés",
+        "Canary Islands"
+      ],
+      "title_en": "Supermarkets open on December 24 and 25 in the Canary Islands: schedule of Hiperdino, Mercadona, Spar, El Corte Inglés, Aldi, Carrefour, Alcampo and Lidl"
     },
     {
       "id": "82811dfcc1fe2cb2ef78",
@@ -53152,7 +53539,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/anderlecht-titelkandidaat-hein-vanhaezebrouck-is-duidelijk",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Other bad title candidate? Hein Vanhaezebrouck is clear"
     },
     {
       "id": "d7f13521a84914f31b94",
@@ -53180,7 +53568,8 @@
       "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261222/1004265842/athletic-suma-tres-puntos-frente-betis-alto-precio.html",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "The Athletic adds three points to the Betis at a high price"
     },
     {
       "id": "8c5689da79fef5345f26",
@@ -53195,7 +53584,8 @@
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "The 10 players whose market value has increased most in 2026"
     },
     {
       "id": "9522dd9633abc2446b04",
@@ -53209,7 +53599,8 @@
       "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265774/patri-barca-club-mi-vida.html",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Unknown",
-      "league": "La Liga"
+      "league": "La Liga",
+      "title_en": "Patri: \"The Barça is the club of my life\""
     },
     {
       "id": "f3fbc7b7a08596daa7f8",
@@ -53223,7 +53614,8 @@
       "url": "https://www.calcionapoli24.it/rassegna_stampa/corsport-nel-napoli-tutti-cedibili-tranne-mctominay-la-priorit-il-n707685.html",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Italy",
-      "league": "Serie A"
+      "league": "Serie A",
+      "title_en": "CorSport - In Naples all transferable except McTominay: the priorit&agrave; &egrave; the renewal. Agents didn't ask for 10 million"
     },
     {
       "id": "16e637cf4463c222f038",
@@ -53241,6 +53633,7 @@
       "possible_players": [
         "Kaya Çilingiroğlu"
       ],
+      "title_en": "Kaya Çilingiroğlu: \"Galatasaray transferred to gas, not a very important player\"",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "habersarikirmizi.com",
@@ -53301,7 +53694,8 @@
       "url": "https://twenteinsite.nl/fc-twente-nieuws/jans-hekelt-scheve-media-aandacht-en-eist-erkenning-voor-fc-twente-altijd-aan-geergerd",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Jans dislikes crooked media attention and demands recognition for FC Twente: \"Always annoyed\""
     },
     {
       "id": "1e3f05666771e52cba8b",
@@ -53315,7 +53709,8 @@
       "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/dispuut-rond-biancone-krijgt-vervolg-vanhaezebrouck-reageert-op-broer-van-anderlecht-verdediger",
       "date": "2026-12-22T06:00:00+00:00",
       "country": "Unknown",
-      "league": "Other / unclassified"
+      "league": "Other / unclassified",
+      "title_en": "Dispatch around Biancone will be continued: Vanhaezebrouck reacts to brother of Anderlecht defender"
     },
     {
       "id": "5f52bfb7029b15243dc5",
@@ -53418,7 +53813,8 @@
       "url": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video",
       "date": "2026-12-22T05:58:26+00:00",
       "country": "Germany",
-      "league": "Bundesliga"
+      "league": "Bundesliga",
+      "title_en": "The number 22 and the dream start in the HSV shirt"
     },
     {
       "id": "d6aca09669567f245699",
@@ -53432,7 +53828,8 @@
       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/22/spor-yazarlarindan-mac-sonu-flas-trabzonspor-sozleri",
       "date": "2026-12-22T05:58:11+00:00",
       "country": "Turkey",
-      "league": "Super Lig"
+      "league": "Super Lig",
+      "title_en": "The end of the match from sports writers to Trabzonspor words!"
     },
     {
       "id": "3d737d8e49b9af620dcc",
@@ -53446,7 +53843,8 @@
       "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-trainer-zoektocht-arne-slot-terugkeer-de-kuip-winterstop",
       "date": "2026-12-22T05:55:02+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Feyenoord is looking for a trainer: why Arne Slot is an ideal option"
     },
     {
       "id": "1df83cefc2133ae9d4b7",
@@ -53606,7 +54004,8 @@
       "url": "https://1908.nl/artikelen/column-waarom-mag-een-feyenoord-trainer-geen-kind-van-de-club-zijn",
       "date": "2026-12-22T05:50:52+00:00",
       "country": "Netherlands",
-      "league": "Eredivisie"
+      "league": "Eredivisie",
+      "title_en": "Column • Why should a Feyenoord trainer not be a 'child of the club'?"
     },
     {
       "id": "242b71088f7c82ccc7ee",
@@ -53621,7 +54020,8 @@
       "date": "2026-12-22T05:50:00+00:00",
       "country": "Belgium",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "title_en": "\"Anderlecht reserves millions: first summer transfer determined'"
     },
     {
       "id": "2656e8d2ccabd8be3fca",
@@ -54542,67 +54942,6 @@
       "earliest_detected_source": "bavarianfootballworks.com",
       "english_match_detected": true,
       "story_key": "Bayern Munich|jan-christian dreesen"
-    },
-    {
-      "id": "f04eae626e9945422103",
-      "title": "Mercato PSG : Campos reçoit un avertissement pour cet hiver",
-      "author": "Jean-Luc D. Akenon",
-      "club": "Paris Saint-Germain",
-      "language": "French",
-      "source": "Foot Sur 7",
-      "kind": "transfer",
-      "publisher_domain": "foot-sur7.fr",
-      "url": "https://www.foot-sur7.fr/802755-mercato-psg-campos-recoit-un-avertissement-pour-cet-hiver",
-      "date": "2026-12-22T03:13:00+00:00",
-      "title_en": "Mercato PSG: Campos gets a warning for this winter",
-      "country": "France",
-      "league": "Ligue 1",
-      "possible_players": []
-    },
-    {
-      "id": "036fe85925ed1e6eb80d",
-      "title": "Ascolti DAZN 16&ordf; giornata Serie A Enilive: Atalanta-Napoli &egrave; la terza partita pi&ugrave; vista del weekend",
-      "author": "",
-      "club": "Napoli",
-      "language": "Italian",
-      "source": "calcionapoli24.it",
-      "kind": "news",
-      "publisher_domain": "calcionapoli24.it",
-      "url": "https://www.calcionapoli24.it/serie_a/ascolti-dazn-16-giornata-serie-a-enilive-atalanta-napoli-la-terza-partita-n707653.html",
-      "date": "2026-12-22T03:00:00+00:00",
-      "title_en": "Listen to DAZN 16&ordf; A Enilive Series: Atalanta-Napoli &egrave; the third game pi&ugrave; view of the weekend",
-      "country": "Italy",
-      "league": "Serie A"
-    },
-    {
-      "id": "79f76c459c40f2cc077c",
-      "title": "Ascolti DAZN 16&ordf; giornata Serie A Enilive: Atalanta-Napoli &egrave; la terza partita pi&ugrave; vista del weekend",
-      "author": "",
-      "club": "Atalanta",
-      "language": "Italian",
-      "source": "calcionapoli24.it",
-      "kind": "news",
-      "publisher_domain": "calcionapoli24.it",
-      "url": "https://www.calcionapoli24.it/serie_a/ascolti-dazn-16-giornata-serie-a-enilive-atalanta-napoli-la-terza-partita-n707653.html",
-      "date": "2026-12-22T03:00:00+00:00",
-      "title_en": "Listen to DAZN 16&ordf; A Enilive Series: Atalanta-Napoli &egrave; the third game pi&ugrave; view of the weekend",
-      "country": "Italy",
-      "league": "Serie A"
-    },
-    {
-      "id": "af86dfe4dc931aed65a5",
-      "title": "Necati Ateş, Galatasaraylıları heyecanlandırdı! \"Galatasaray, çok iyi bir oyuncuyla görüşüyor\"",
-      "author": "",
-      "club": "Galatasaray",
-      "language": "Turkish",
-      "source": "habersarikirmizi.com",
-      "kind": "news",
-      "publisher_domain": "habersarikirmizi.com",
-      "url": "https://habersarikirmizi.com/necati-ates-galatasaraylilari-heyecanlandirdi-galatasaray-cok-iyi-bir-oyuncuyla-gorusuyor",
-      "date": "2026-12-22T03:00:00+00:00",
-      "title_en": "Necati Fire was excited by Galatasaray! \"Galatasaray talks with a very good player\"",
-      "country": "Unknown",
-      "league": "Super Lig"
     }
   ],
   "sources": [
@@ -54671,10 +55010,10 @@
       "title": "Get French Football News",
       "language": "English",
       "url": "https://www.getfootballnewsfrance.com/feed/",
-      "status": "failed",
-      "reports": 0,
+      "status": "reachable",
+      "reports": 9,
       "transfer_reports": 0,
-      "unique_reports": 0,
+      "unique_reports": 6,
       "country": "Unknown"
     },
     {
@@ -54691,10 +55030,10 @@
       "title": "Fichajes",
       "language": "Spanish",
       "url": "https://www.fichajes.net/rss.xml",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 3,
+      "transfer_reports": 1,
+      "unique_reports": 3,
       "country": "Unknown"
     },
     {
@@ -54742,10 +55081,10 @@
       "title": "Get French Football News Transfers",
       "language": "English",
       "url": "https://www.getfootballnewsfrance.com/category/transfers/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 15,
+      "transfer_reports": 10,
+      "unique_reports": 10,
       "country": "Unknown"
     },
     {
@@ -54762,10 +55101,10 @@
       "title": "Get Italian Football News Transfers",
       "language": "English",
       "url": "https://www.getfootballnewsitaly.com/category/transfers/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 17,
+      "transfer_reports": 10,
+      "unique_reports": 10,
       "country": "Unknown"
     },
     {
@@ -54845,7 +55184,7 @@
       "title": "ge Futebol",
       "language": "Portuguese",
       "url": "https://ge.globo.com/rss/ge/futebol/",
-      "status": "reachable",
+      "status": "failed",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -54866,9 +55205,9 @@
       "language": "Portuguese",
       "url": "https://www.futebolinterior.com.br/feed/",
       "status": "reachable",
-      "reports": 2,
+      "reports": 3,
       "transfer_reports": 2,
-      "unique_reports": 2,
+      "unique_reports": 3,
       "country": "Brazil"
     },
     {
@@ -54876,9 +55215,9 @@
       "language": "Portuguese",
       "url": "https://www.fogaonet.com/feed/",
       "status": "reachable",
-      "reports": 67,
-      "transfer_reports": 4,
-      "unique_reports": 56,
+      "reports": 28,
+      "transfer_reports": 1,
+      "unique_reports": 24,
       "country": "Unknown"
     },
     {
@@ -55075,12 +55414,12 @@
       "title": "digisport.ro",
       "language": "Romanian",
       "url": "https://www.digisport.ro/rss",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 22,
+      "transfer_reports": 11,
+      "unique_reports": 21,
       "country": "Romania",
-      "validated_at": 1797778729.517675
+      "validated_at": 1797995451.155813
     },
     {
       "title": "Ghana Soccernet",
@@ -55126,7 +55465,7 @@
       "title": "KingFut",
       "language": "English",
       "url": "https://www.kingfut.com/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55156,10 +55495,10 @@
       "title": "ESPN Soccer",
       "language": "English",
       "url": "https://www.espn.com/espn/rss/soccer/news",
-      "status": "reachable",
-      "reports": 19,
-      "transfer_reports": 5,
-      "unique_reports": 13,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Unknown"
     },
     {
@@ -55233,14 +55572,15 @@
       "country": "Australia"
     },
     {
-      "title": "Friends of Football",
+      "title": "friendsoffootballnz.com",
       "language": "English",
       "url": "https://www.friendsoffootballnz.com/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
-      "country": "Unknown"
+      "status": "reachable",
+      "reports": 2,
+      "transfer_reports": 2,
+      "unique_reports": 2,
+      "country": "Unknown",
+      "validated_at": 1797995446.3983924
     },
     {
       "title": "Arriyadiyah",
@@ -55426,7 +55766,7 @@
       "title": "Soy del Rojo",
       "language": "Spanish",
       "url": "https://www.soydelrojo.com/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55436,7 +55776,7 @@
       "title": "Kick442",
       "language": "English",
       "url": "https://www.kick442.com/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55516,12 +55856,12 @@
       "title": "voetbalkrant.com",
       "language": "Dutch",
       "url": "https://www.voetbalkrant.com/rss",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 48,
+      "transfer_reports": 9,
+      "unique_reports": 41,
       "country": "Unknown",
-      "validated_at": 1797778725.234884
+      "validated_at": 1797995447.647545
     },
     {
       "title": "PSV Inside",
@@ -55577,7 +55917,7 @@
       "title": "Zambian Football",
       "language": "English",
       "url": "https://zambianfootball.co.zm/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55597,7 +55937,7 @@
       "title": "getfootballnewsspain.com",
       "language": "English",
       "url": "https://www.getfootballnewsspain.com/category/transfers/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55727,20 +56067,20 @@
       "title": "getfootballnewsitaly.com",
       "language": "English",
       "url": "https://www.getfootballnewsitaly.com/feed/",
-      "status": "failed",
-      "reports": 0,
+      "status": "reachable",
+      "reports": 14,
       "transfer_reports": 0,
-      "unique_reports": 0,
+      "unique_reports": 9,
       "country": "Unknown"
     },
     {
       "title": "getfootballnewsspain.com",
       "language": "English",
       "url": "https://www.getfootballnewsspain.com/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 15,
+      "transfer_reports": 2,
+      "unique_reports": 10,
       "country": "Unknown"
     },
     {
@@ -55968,20 +56308,20 @@
       "title": "madriduniversal.com",
       "language": "English",
       "url": "https://madriduniversal.com/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 14,
+      "transfer_reports": 1,
+      "unique_reports": 10,
       "country": "Unknown"
     },
     {
       "title": "barcauniversal.com",
       "language": "English",
       "url": "https://barcauniversal.com/feed/",
-      "status": "failed",
-      "reports": 0,
+      "status": "reachable",
+      "reports": 14,
       "transfer_reports": 0,
-      "unique_reports": 0,
+      "unique_reports": 9,
       "country": "Unknown"
     },
     {
@@ -56028,11 +56368,12 @@
       "title": "tothelaneandback.com",
       "language": "English",
       "url": "https://tothelaneandback.com/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
-      "country": "Unknown"
+      "status": "reachable",
+      "reports": 33,
+      "transfer_reports": 5,
+      "unique_reports": 19,
+      "country": "Unknown",
+      "validated_at": 1797995449.1239283
     },
     {
       "title": "thewesthamway.com",
@@ -56119,7 +56460,7 @@
       "title": "soka25east.com",
       "language": "English",
       "url": "https://soka25east.com/feed/",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -56169,12 +56510,13 @@
     {
       "title": "butfootballclub.fr",
       "language": "French",
-      "url": "https://www.butfootballclub.fr/feed",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
-      "country": "France"
+      "url": "https://www.butfootballclub.fr/feed/",
+      "status": "reachable",
+      "reports": 19,
+      "transfer_reports": 16,
+      "unique_reports": 17,
+      "country": "France",
+      "validated_at": 1797995448.04797
     },
     {
       "title": "foot01.com",
@@ -56230,10 +56572,10 @@
       "title": "record.pt",
       "language": "Portuguese",
       "url": "https://www.record.pt/rss",
-      "status": "failed",
-      "reports": 0,
+      "status": "reachable",
+      "reports": 1,
       "transfer_reports": 0,
-      "unique_reports": 0,
+      "unique_reports": 1,
       "country": "Portugal"
     },
     {
@@ -57281,12 +57623,12 @@
       "title": "come-on-fc.com",
       "language": "German",
       "url": "https://come-on-fc.com/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 3,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "Unknown",
-      "validated_at": 1797776290.2648964
+      "validated_at": 1797995449.761203
     },
     {
       "title": "depor.com",
@@ -57489,11 +57831,12 @@
       "title": "butfootballclub.fr",
       "language": "French",
       "url": "https://butfootballclub.fr/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
-      "country": "France"
+      "status": "reachable",
+      "reports": 19,
+      "transfer_reports": 16,
+      "unique_reports": 17,
+      "country": "France",
+      "validated_at": 1797995448.04797
     },
     {
       "title": "cagliarinews24.com",
@@ -57626,9 +57969,9 @@
       "language": "Spanish",
       "url": "https://record.com.mx/rss",
       "status": "reachable",
-      "reports": 4,
+      "reports": 3,
       "transfer_reports": 0,
-      "unique_reports": 3,
+      "unique_reports": 2,
       "country": "Mexico",
       "validated_at": 1797778426.7653944
     },
@@ -57828,12 +58171,12 @@
       "title": "walfoot.be",
       "language": "French",
       "url": "https://www.walfoot.be/rss",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 25,
+      "transfer_reports": 3,
+      "unique_reports": 23,
       "country": "Belgium",
-      "validated_at": 1797780512.9733899
+      "validated_at": 1797995448.3725274
     },
     {
       "title": "yenisafak.com",
@@ -58477,9 +58820,9 @@
       "language": "English",
       "url": "https://cominghomenewcastle.sbnation.com/rss/index.xml",
       "status": "reachable",
-      "reports": 4,
-      "transfer_reports": 2,
-      "unique_reports": 2,
+      "reports": 6,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "Unknown",
       "validated_at": 1797801374.3397496
     },
@@ -58618,13 +58961,13 @@
     {
       "title": "esporte.ig.com.br",
       "language": "Portuguese",
-      "url": "https://esporte.ig.com.br/rss.xml",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "url": "https://esporte.ig.com.br/rss",
+      "status": "reachable",
+      "reports": 29,
+      "transfer_reports": 3,
+      "unique_reports": 26,
       "country": "Brazil",
-      "validated_at": 1797805447.8730788
+      "validated_at": 1797995453.0965905
     },
     {
       "title": "odia.ig.com.br",
@@ -58674,12 +59017,12 @@
       "title": "portaldogremista.com.br",
       "language": "Portuguese",
       "url": "https://portaldogremista.com.br/feed/",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 7,
+      "transfer_reports": 4,
+      "unique_reports": 7,
       "country": "Brazil",
-      "validated_at": 1797805496.7631092
+      "validated_at": 1797995448.3913662
     },
     {
       "title": "gremionews.com.br",
@@ -59212,10 +59555,10 @@
       "title": "blog.domesoccer.jp",
       "language": "Japanese",
       "url": "https://blog.domesoccer.jp/rss.xml",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 1,
+      "unique_reports": 1,
       "country": "Japan",
       "validated_at": 1797910492.2332747
     },
@@ -59320,11 +59663,12 @@
       "title": "butfootballclub.fr",
       "language": "French",
       "url": "https://butfootballclub.fr/rss",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
-      "country": "France"
+      "status": "reachable",
+      "reports": 19,
+      "transfer_reports": 16,
+      "unique_reports": 17,
+      "country": "France",
+      "validated_at": 1797995448.04797
     },
     {
       "title": "cagliarinews24.com",
@@ -59519,10 +59863,40 @@
       "transfer_reports": 4,
       "unique_reports": 11,
       "country": "Netherlands"
+    },
+    {
+      "title": "voetbalprimeur.be",
+      "language": "Dutch",
+      "url": "https://voetbalprimeur.be/feed/news.xml?tagPath=%2Fclubs%2Ftransfernieuws-tag",
+      "status": "reachable",
+      "reports": 19,
+      "transfer_reports": 3,
+      "unique_reports": 14,
+      "country": "Belgium"
+    },
+    {
+      "title": "napolicalciolive.com",
+      "language": "Italian",
+      "url": "https://napolicalciolive.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 3,
+      "transfer_reports": 1,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "ghanasoccernet.com",
+      "language": "English",
+      "url": "https://www.ghanasoccernet.com/category/transfers/feed/",
+      "status": "reachable",
+      "reports": 4,
+      "transfer_reports": 3,
+      "unique_reports": 3,
+      "country": "Unknown"
     }
   ],
   "discovery_summary": {
-    "tested": 2444,
-    "validated": 239
+    "tested": 2450,
+    "validated": 245
   }
 }
