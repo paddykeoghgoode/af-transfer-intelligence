@@ -84,7 +84,10 @@ def main():
         if x["kind"]!="transfer": continue
         # Keep candidates from both original and translated headlines, deduplicated by spelling.
         candidates=names(x["title"])+names(x.get("title_en") or "")
-        x["possible_players"]=list({norm(n):n for n in candidates}.values())[:8]
+        if not (x.get("player_evidence")==["structured_article"] and len(x.get("possible_players") or [])==1):
+            x["possible_players"]=list({norm(n):n for n in candidates}.values())[:8]
+            for field in ("player_evidence","article_direction","article_report_type"):
+                x.pop(field,None)
         # Collection merges fields from the previous snapshot, so remove stale grouping results.
         for field in ("related_reports","related_publishers","earliest_detected_source","english_match_detected","story_key"):
             x.pop(field,None)
