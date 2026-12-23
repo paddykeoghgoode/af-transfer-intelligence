@@ -58,6 +58,10 @@ def build(data):
             if len(candidates)==1 and isinstance(candidates[0],str):
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
             out[-1]['direction'],out[-1]['report_type']=classify(r)
+            if (out[-1]['direction'],out[-1]['report_type'])==('unclassified','unclassified') and r.get('player_evidence')==['structured_article'] and (r.get('article_direction'),r.get('article_report_type')) in {('arrival','reported_interest'),('departure','reported_exit'),('unclassified','contract'),('unclassified','pundit_suggestion')}:
+                out[-1]['direction']=r['article_direction']
+                out[-1]['report_type']=r['article_report_type']
+                out[-1]['direction_evidence']='article_heading'
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
