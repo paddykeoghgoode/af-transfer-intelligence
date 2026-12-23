@@ -90,8 +90,11 @@ def extract(html, roster=(), learned=()):
             name=record.get('display_name','')
             key=normalise(name)
             if len(key.split())<2 or key in authors: continue
-            if re.search(r'\b'+re.escape(key)+r'\b',intro):
-                hits[key]=name
+            for alias in set([name]+record.get('aliases',[])):
+                alias_key=normalise(alias)
+                if len(alias_key.split())<2 or alias_key in authors: continue
+                if re.search(r'\b'+re.escape(alias_key)+r'\b',intro):
+                    hits[record.get('candidate_key') or key]=name
         if len(hits)==1:
             learned_player=next(iter(hits.values()))
             matched=[{'name':learned_player}]
