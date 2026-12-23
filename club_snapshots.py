@@ -11,6 +11,24 @@ def slug(name):
     return {'tottenham':'tottenham-hotspur','west-ham':'west-ham-united','brighton-and-hove-albion':'brighton','wolverhampton-wanderers':'wolves','newcastle':'newcastle-united','paris-saint-germain':'psg','republic-of-ireland':'ireland','category-premier-league-crystal-palace':'crystal-palace'}.get(s,s)
 
 
+PUBLISHER_NAMES = {
+    'talksport.com':'talkSPORT','theguardian.com':'The Guardian','skysports.com':'Sky Sports',
+    'football365.com':'Football365','caughtoffside.com':'CaughtOffside','teamtalk.com':'TEAMtalk',
+    'football-espana.net':'Football España','football-italia.net':'Football Italia',
+    'manchestereveningnews.co.uk':'Manchester Evening News','liverpoolecho.co.uk':'Liverpool Echo',
+    'sportwitness.co.uk':'Sport Witness','eyefootball.com':'Eyefootball','goal.com':'GOAL',
+    'marca.com':'Marca','espn.com':'ESPN','espn.in':'ESPN','mirror.co.uk':'The Mirror',
+    'thesun.co.uk':'The Sun','thisisanfield.com':'This Is Anfield','justarsenal.com':'Just Arsenal',
+    'oldtraffordfaithful.com':'Old Trafford Faithful','90min.com':'90min','tribalfootball.com':'Tribal Football',
+    'unitedinfocus.com':'United in Focus','footballtransfers.com':'FootballTransfers',
+}
+
+def normalize_publisher(row):
+    row=dict(row)
+    host=(urlsplit(row.get('url','')).hostname or '').lower().removeprefix('www.')
+    row['source']=PUBLISHER_NAMES.get(host,row.get('source',''))
+    return row
+
 def classify(row):
     """Classify explicit headline relationships relative to the associated club."""
     title=norm(row.get('title',''))
@@ -33,6 +51,7 @@ def build(data):
     groups={}
     now=datetime.now(timezone.utc)
     for r in data['items']:
+        r=normalize_publisher(r)
         if r.get('kind') != 'transfer': continue
         if str(r.get('language','')).strip().lower() not in ('english','en','en-gb','en-us'): continue
         club=slug(r.get('club',''))
@@ -112,6 +131,7 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
     seen=set()
     for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
         if row.get('kind')!='transfer': continue
+        row=normalize_publisher(row)
         key=article_key(row.get('url',''))
         club=slug(row.get('club',''))
         if not key or not club or (club,key) in seen: continue
