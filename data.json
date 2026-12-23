@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-23T03:16:56.377404+00:00",
+  "updated": "2026-12-23T03:21:15.878829+00:00",
   "items": [
     {
       "id": "ae9d121d57dcda1fa79b",
@@ -7885,6 +7885,20 @@
         "Silesia Wrocław"
       ],
       "title_en": "This is a transfer priority of the new president of Silesia Wrocław"
+    },
+    {
+      "id": "22b8fbc3c53aa8609601",
+      "title": "Chelsea record scorer Kerr rejoins club after NWSL spell",
+      "author": "",
+      "club": "Chelsea",
+      "language": "English",
+      "source": "RTÉ Soccer",
+      "kind": "news",
+      "publisher_domain": "rte.ie",
+      "url": "https://www.rte.ie/sport/soccer/2026/1222/1603853-chelsea-record-scorer-kerr-rejoins-club-after-nwsl-spell/",
+      "date": "2026-12-22T21:08:43+00:00",
+      "country": "Ireland",
+      "league": "Women's football / unclassified"
     },
     {
       "id": "bb45ba9bb198a00e5f6f",
@@ -26358,6 +26372,20 @@
       "league": "Premier League"
     },
     {
+      "id": "23aeb9f9f042a3153bdf",
+      "title": "Liverpool sweating on Van Dijk injury ahead of Hull clash",
+      "author": "",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "RTÉ Soccer",
+      "kind": "news",
+      "publisher_domain": "rte.ie",
+      "url": "https://www.rte.ie/sport/soccer/2026/1222/1603813-liverpool-sweating-on-van-dijk-injury-ahead-of-hull-clash/",
+      "date": "2026-12-22T15:21:36+00:00",
+      "country": "Ireland",
+      "league": "Premier League"
+    },
+    {
       "id": "ce18f21221a739dd8f6d",
       "title": "Panucci: \"Battendo la Lazio l'Inter muoverebbe gli equilibri\"",
       "author": "",
@@ -27298,6 +27326,20 @@
       "url": "https://www.heraldscotland.com/sport/26840240.rangers-learn-pyro-punishment-recent-displays-two-games/?ref=rss",
       "date": "2026-12-22T15:05:00+00:00",
       "country": "Unknown",
+      "league": "Other / unclassified"
+    },
+    {
+      "id": "d447070215e57c3eb9d7",
+      "title": "FA explain why Saints' appeal against Jander red card was rejected",
+      "author": "",
+      "club": "Southampton",
+      "language": "English",
+      "source": "Daily Echo Saints",
+      "kind": "news",
+      "publisher_domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/sport/26840278.southampton-appeal-jander-red-card-rejected/?ref=rss",
+      "date": "2026-12-22T15:05:00+00:00",
+      "country": "United Kingdom",
       "league": "Other / unclassified"
     },
     {
@@ -30946,6 +30988,20 @@
       "possible_players": []
     },
     {
+      "id": "23d6c993f69e8d1b8268",
+      "title": "What the FA's written reasons said as Saints fined after Middlesbrough win",
+      "author": "",
+      "club": "Southampton",
+      "language": "English",
+      "source": "Daily Echo Saints",
+      "kind": "news",
+      "publisher_domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/sport/26839846.southampton-fined-azaz-celebration-vs-middlesbrough/?ref=rss",
+      "date": "2026-12-22T13:44:29+00:00",
+      "country": "United Kingdom",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "08a6e07458c95f4bd57e",
       "title": "Trabzonspor'da kupa mesaisi başladı!",
       "author": "",
@@ -33475,6 +33531,20 @@
       "title_en": "Mercato OM: Lorenzi leads a revelation of Ligue 1 to 5 M€, Lyon on the lookout!"
     },
     {
+      "id": "c5cf42155c68f9f1df0c",
+      "title": "Saints receive FA fine after incident in victory over Middlesbrough",
+      "author": "",
+      "club": "Southampton",
+      "language": "English",
+      "source": "Daily Echo Saints",
+      "kind": "news",
+      "publisher_domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/sport/26839577.southampton-receive-fa-fine-middlesbrough-win/?ref=rss",
+      "date": "2026-12-22T12:51:07+00:00",
+      "country": "United Kingdom",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "1e21f5fa1f6b694df455",
       "title": "Διπλή μεταγραφική ενίσχυση για τον Σαρωνικό Αναβύσσου",
       "author": "Ιωάννης Τεριλίδης",
@@ -34271,6 +34341,48 @@
       "league": "Ligue 1"
     },
     {
+      "id": "23d75c5b5e93b2557704",
+      "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
+      "author": "",
+      "club": "Crystal Palace",
+      "language": "English",
+      "source": "Athletic Crystal Palace",
+      "kind": "news",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
+      "date": "2026-12-22T12:30:59+00:00",
+      "country": "Unknown",
+      "league": "Premier League"
+    },
+    {
+      "id": "571e02a23793a433ea6a",
+      "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
+      "author": "",
+      "club": "Fulham",
+      "language": "English",
+      "source": "Athletic Fulham",
+      "kind": "news",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
+      "date": "2026-12-22T12:30:59+00:00",
+      "country": "Unknown",
+      "league": "Premier League"
+    },
+    {
+      "id": "7d56d2f8fe6e53fdb647",
+      "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
+      "author": "",
+      "club": "Sunderland",
+      "language": "English",
+      "source": "Athletic Sunderland",
+      "kind": "news",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
+      "date": "2026-12-22T12:30:59+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "37051a48c5c50092c2d0",
       "title": "Calciomercato Milan, Tiago Gabriel torna di moda: contatto con il Lecce, ecco quanto costa",
       "author": "Redazione PM",
@@ -34802,6 +34914,20 @@
       "league": "Premier League"
     },
     {
+      "id": "fee4af4fef5792426bfd",
+      "title": "Decorated defender Gannon makes Dundalk return",
+      "author": "",
+      "club": "Dundalk",
+      "language": "English",
+      "source": "RTÉ Soccer",
+      "kind": "news",
+      "publisher_domain": "rte.ie",
+      "url": "https://www.rte.ie/sport/soccer/2026/1222/1603778-decorated-defender-gannon-makes-dundalk-return/",
+      "date": "2026-12-22T12:18:39+00:00",
+      "country": "Ireland",
+      "league": "League of Ireland"
+    },
+    {
       "id": "32a55daaa0571b14635c",
       "title": "Paul Scholes ber Manchester United hente fotballlegende (38) i stedet for Ollie Watkins",
       "author": "Michael Breines Oredam",
@@ -34889,6 +35015,20 @@
       "club": "Arsenal",
       "language": "English",
       "source": "dailyecho.co.uk",
+      "kind": "news",
+      "publisher_domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/sport/26839320.southampton-fc-women-confirm-arsenal-fa-cup-tie-details/?ref=rss",
+      "date": "2026-12-22T12:16:18+00:00",
+      "country": "United Kingdom",
+      "league": "Women's football / unclassified"
+    },
+    {
+      "id": "5f0f354c289379eba224",
+      "title": "Saints Women confirm date and ticket details for FA Cup tie against Arsenal",
+      "author": "",
+      "club": "Southampton",
+      "language": "English",
+      "source": "Daily Echo Saints",
       "kind": "news",
       "publisher_domain": "dailyecho.co.uk",
       "url": "https://www.dailyecho.co.uk/sport/26839320.southampton-fc-women-confirm-arsenal-fa-cup-tie-details/?ref=rss",
@@ -43792,6 +43932,23 @@
       "title_en": "Fenerbahçe’s hand arm is connected: 2 million Euros will be paid if it plays 1 minute"
     },
     {
+      "id": "ba2c04609da9c3093753",
+      "title": "Chido Obi likely to return from Willem II amid Hammarby, Championship links",
+      "author": "Raman",
+      "club": "Other clubs",
+      "language": "English",
+      "source": "thehardtackle.com",
+      "kind": "transfer",
+      "publisher_domain": "thehardtackle.com",
+      "url": "https://thehardtackle.com/transfer-news/2026/12/22/chido-obi-likely-to-return-from-willem-ii-amid-hammarby-championship-links/",
+      "date": "2026-12-22T09:33:09+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "Chido Obi"
+      ]
+    },
+    {
       "id": "47bef16a58e56e8be9eb",
       "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
       "author": "Ahad Shaukat",
@@ -46584,6 +46741,21 @@
       "possible_players": []
     },
     {
+      "id": "e3cd75c05251f925b89f",
+      "title": "Championship club placed under transfer embargo ahead of January window",
+      "author": "",
+      "club": "Southampton",
+      "language": "English",
+      "source": "Daily Echo Saints",
+      "kind": "transfer",
+      "publisher_domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/sport/26837983.championship-club-placed-efl-transfer-embargo/?ref=rss",
+      "date": "2026-12-22T08:53:54+00:00",
+      "country": "United Kingdom",
+      "league": "Other / unclassified",
+      "possible_players": []
+    },
+    {
       "id": "b883403d6649c6f68c1b",
       "title": "La curiosa petición de Gordon que el Barça no le concede y que es objeto de burlas",
       "author": "Javier Gascón Rios",
@@ -47096,6 +47268,50 @@
       "date": "2026-12-22T08:45:00+00:00",
       "country": "Unknown",
       "league": "Premier League"
+    },
+    {
+      "id": "f894b5d300e61f1d5482",
+      "title": "Chelsea, Manchester United urged to sign Alex Scott next year",
+      "author": "Badal Pareek",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "thehardtackle.com",
+      "kind": "transfer",
+      "publisher_domain": "thehardtackle.com",
+      "url": "https://thehardtackle.com/reactions/chelsea-manchester-united-urged-to-sign-alex-scott-next-year/",
+      "date": "2026-12-22T08:44:28+00:00",
+      "country": "Unknown",
+      "league": "Premier League",
+      "possible_players": [
+        "Alex Scott"
+      ],
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "thehardtackle.com",
+      "english_match_detected": true,
+      "story_key": "Manchester United|alex scott"
+    },
+    {
+      "id": "af76753098590a515bfb",
+      "title": "Chelsea, Manchester United urged to sign Alex Scott next year",
+      "author": "Badal Pareek",
+      "club": "Chelsea",
+      "language": "English",
+      "source": "thehardtackle.com",
+      "kind": "transfer",
+      "publisher_domain": "thehardtackle.com",
+      "url": "https://thehardtackle.com/reactions/chelsea-manchester-united-urged-to-sign-alex-scott-next-year/",
+      "date": "2026-12-22T08:44:28+00:00",
+      "country": "Unknown",
+      "league": "Premier League",
+      "possible_players": [
+        "Alex Scott"
+      ],
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "thehardtackle.com",
+      "english_match_detected": true,
+      "story_key": "Chelsea|alex scott"
     },
     {
       "id": "f8a09b776ac4189b10d0",
@@ -54705,265 +54921,44 @@
       "title_en": "Backs in Galatasaray remained in class!"
     },
     {
-      "id": "dce3a06cca976e51ea6c",
-      "title": "Transferklepper Ementa: Belgische topclub met klem genoemd",
-      "author": "VoetbalNieuws",
-      "club": "Other clubs",
-      "language": "Dutch",
-      "source": "voetbalnieuws.be",
-      "kind": "transfer",
-      "publisher_domain": "voetbalnieuws.be",
-      "url": "https://www.voetbalnieuws.be/news/942015/transferklepper-ementa-belgische-topclub-met-klem-genoemd/",
-      "date": "2026-12-22T05:12:00+00:00",
-      "country": "Belgium",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "Transferklepper Ementa"
-      ],
-      "title_en": "Transfer valve Ementa: Belgian topclub with emphasis"
-    },
-    {
-      "id": "3039ca1f7f95b2c22cec",
-      "title": "\"Милан\" принял решение по трансферу звёздного партнёра для Луки Модрича",
+      "id": "40abf9f80120a2a65227",
+      "title": "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
       "author": "",
-      "club": "Other clubs",
-      "language": "Russian",
-      "source": "vesti.kz",
-      "kind": "transfer",
-      "publisher_domain": "vesti.kz",
-      "url": "https://vesti.kz/england/milan-prinyal-reshenie-transferu-zvzdnogo-partnra-luki-392844/",
-      "date": "2026-12-22T05:03:03+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "Луки Модрича",
-        "Luka Modric"
-      ],
-      "title_en": "Milan decided on the transfer of star partner for Luka Modric"
-    },
-    {
-      "id": "5bd4a20c2e4620d4568d",
-      "title": "Mercato PSG : Une confirmation tombe pour Michael Olise !",
-      "author": "Jean-Luc D. Akenon",
-      "club": "Paris Saint-Germain",
-      "language": "French",
-      "source": "Foot Sur 7",
-      "kind": "transfer",
-      "publisher_domain": "foot-sur7.fr",
-      "url": "https://www.foot-sur7.fr/802749-mercato-psg-une-confirmation-tombe-pour-michael-olise",
-      "date": "2026-12-22T05:03:00+00:00",
-      "country": "France",
-      "league": "Ligue 1",
-      "possible_players": [
-        "Michael Olise"
-      ],
-      "title_en": "Mercato PSG: A confirmation falls for Michael Olise!",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "Foot Sur 7",
-      "english_match_detected": false,
-      "story_key": "Paris Saint-Germain|michael olise"
-    },
-    {
-      "id": "8340ea2725d5e37b7e6c",
-      "title": "Adnan Aybaba: \"Galatasaray'da Osimhen'den fazla gol atar, gidip alsınlar, bu adam farklı\"",
-      "author": "",
-      "club": "Galatasaray",
-      "language": "Turkish",
-      "source": "habersarikirmizi.com",
-      "kind": "news",
-      "publisher_domain": "habersarikirmizi.com",
-      "url": "https://habersarikirmizi.com/adnan-aybaba-galatasarayda-osimhenden-fazla-gol-atar-gidip-alsinlar-bu-adam-farkli",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "Unknown",
-      "league": "Super Lig",
-      "title_en": "Adnan Aybaba: \"In Galatasaray, he scored more goals than Osimhen, go and get, this man is different\""
-    },
-    {
-      "id": "5fc47363630e1dc8ff6d",
-      "title": "Daniel Farke has intriguing call to make for first time vs Aston Villa as Leeds United star missing",
-      "author": "",
-      "club": "Aston Villa",
-      "language": "English",
-      "source": "leeds-live.co.uk",
-      "kind": "news",
-      "publisher_domain": "leeds-live.co.uk",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-intriguing-call-make-35085561",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Premier League"
-    },
-    {
-      "id": "d99724319c3626c9cbca",
-      "title": "Daniel Farke has intriguing call to make for first time vs Aston Villa as Leeds United star missing",
-      "author": "",
-      "club": "Leeds United",
-      "language": "English",
-      "source": "leeds-live.co.uk",
-      "kind": "news",
-      "publisher_domain": "leeds-live.co.uk",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-intriguing-call-make-35085561",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Premier League"
-    },
-    {
-      "id": "1f46e753e0a3641ddbab",
-      "title": "Chelsea star hit with Premier League ban in fresh blow after Aston Villa loss",
-      "author": "",
-      "club": "Chelsea",
-      "language": "English",
-      "source": "football.london",
-      "kind": "news",
-      "publisher_domain": "football.london",
-      "url": "https://www.football.london/chelsea-fc/news/chelsea-aston-villa-levi-colwill-35088327",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "Unknown",
-      "league": "Premier League"
-    },
-    {
-      "id": "adf3f5e8bde11ed6c798",
-      "title": "Chelsea star hit with Premier League ban in fresh blow after Aston Villa loss",
-      "author": "",
-      "club": "Aston Villa",
-      "language": "English",
-      "source": "football.london",
-      "kind": "news",
-      "publisher_domain": "football.london",
-      "url": "https://www.football.london/chelsea-fc/news/chelsea-aston-villa-levi-colwill-35088327",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "Unknown",
-      "league": "Premier League"
-    },
-    {
-      "id": "b7ceca4c4f7d4348619d",
-      "title": "Promise David makes it clear he is not leaving Brighton anytime soon",
-      "author": "Ollie Martin",
       "club": "Brighton",
       "language": "English",
-      "source": "theargus.co.uk",
+      "source": "Athletic Sunderland",
       "kind": "news",
-      "publisher_domain": "theargus.co.uk",
-      "url": "https://www.theargus.co.uk/sport/26835887.brighton-loanee-promise-david-makes-clear-not-leaving/?ref=rss",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Premier League"
-    },
-    {
-      "id": "9ca7bc85bc68315aca52",
-      "title": "Everton need a full tactical reset - changing personnel isn't cutting it",
-      "author": "",
-      "club": "Everton",
-      "language": "English",
-      "source": "liverpoolecho.co.uk",
-      "kind": "news",
-      "publisher_domain": "liverpoolecho.co.uk",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-everton-sunderland-game-35087378",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Premier League"
-    },
-    {
-      "id": "8debd9aa4a7eb9e5bb18",
-      "title": "Dominik Szoboszlai reality now clear as Liverpool left with no option",
-      "author": "",
-      "club": "Liverpool",
-      "language": "English",
-      "source": "liverpoolecho.co.uk",
-      "kind": "news",
-      "publisher_domain": "liverpoolecho.co.uk",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-reality-now-clear-35086365",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Premier League"
-    },
-    {
-      "id": "08b21cec34229368c526",
-      "title": "'This is a proper team' - Stephenson predicts Wanderers response against Burnley",
-      "author": "",
-      "club": "Burnley",
-      "language": "English",
-      "source": "theboltonnews.co.uk",
-      "kind": "news",
-      "publisher_domain": "theboltonnews.co.uk",
-      "url": "https://www.theboltonnews.co.uk/sport/26835437.luca-stephenson-predicts-bolton-response-burnley/?ref=rss",
-      "date": "2026-12-22T05:00:00+00:00",
-      "country": "United Kingdom",
-      "league": "Other / unclassified"
-    },
-    {
-      "id": "be46c20424f65eac91a3",
-      "title": "Galatasaray'dan Asllani hamlesi!",
-      "author": "",
-      "club": "Galatasaray",
-      "language": "Turkish",
-      "source": "webaslan.com",
-      "kind": "news",
-      "publisher_domain": "webaslan.com",
-      "url": "https://www.webaslan.com/futbol/galatasaray-dan-asllani-hamlesi-SXHBQ182113SXQ",
-      "date": "2026-12-22T04:58:00+00:00",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7880429/2026/12/22/premier-league-rankings-performance-table/",
+      "date": "2026-12-22T05:13:22+00:00",
       "country": "Unknown",
-      "league": "Super Lig",
-      "title_en": "Asllani moves from Galatasaray!"
+      "league": "Premier League"
     },
     {
-      "id": "4582a4449fab48f7e51a",
-      "title": "Janikian confirma Fernando Alba como novo diretor do Corinthians",
+      "id": "098be182c32ad4ccf7c1",
+      "title": "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
       "author": "",
-      "club": "Corinthians",
-      "language": "Portuguese",
-      "source": "Futebol Interior",
+      "club": "Brentford",
+      "language": "English",
+      "source": "Athletic Brentford",
       "kind": "news",
-      "publisher_domain": "futebolinterior.com.br",
-      "url": "https://www.futebolinterior.com.br/fernando-alba-novo-diretor-corinthians/",
-      "date": "2026-12-22T04:53:53+00:00",
-      "country": "Brazil",
-      "league": "Other / unclassified",
-      "title_en": "Janikian confirms Fernando Alba as new director of the Corinthians"
-    },
-    {
-      "id": "edb1cd3e13e3b97a8010",
-      "title": "OM : une opportunité à 5 M€ pourrait faire bouger le mercato",
-      "author": "Antoine Clérat",
-      "club": "Other clubs",
-      "language": "French",
-      "source": "football365.fr",
-      "kind": "transfer",
-      "publisher_domain": "football365.fr",
-      "url": "https://www.football365.fr/om-une-opportunite-a-5-me-pourrait-faire-bouger-le-mercato-10334927.html",
-      "date": "2026-12-22T04:51:29+00:00",
-      "country": "France",
-      "league": "Other / unclassified",
-      "possible_players": [],
-      "title_en": "OM: an opportunity at €5 million could move the mercato"
-    },
-    {
-      "id": "199f050eab9f361c26c7",
-      "title": "Justin Lerma volvió a competir con el Borussia Dortmund después de semanas lesionado",
-      "author": "",
-      "club": "Borussia Dortmund",
-      "language": "Spanish",
-      "source": "futbolecuador.com",
-      "kind": "news",
-      "publisher_domain": "futbolecuador.com",
-      "url": "https://www.futbolecuador.com/site/noticia/el-extremo-tricolor-fue-titular-con-el-equipo-sub-21-en-la-premier-league-international-cup-de-inglaterra/172910?fromt=yes",
-      "date": "2026-12-22T04:45:20+00:00",
-      "title_en": "Justin Lerma again competed with Borussia Dortmund after weeks of injury",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7880429/2026/12/22/premier-league-rankings-performance-table/",
+      "date": "2026-12-22T05:13:22+00:00",
       "country": "Unknown",
-      "league": "Bundesliga"
+      "league": "Premier League"
     },
     {
-      "id": "15a65704bd92cdde2c76",
-      "title": "Moisés Caicedo hace lo que puede en un Chelsea que es una caja de sorpresas, y que hoy fue un desastre",
+      "id": "3f44a1fb75b99a981090",
+      "title": "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
       "author": "",
-      "club": "Chelsea",
-      "language": "Spanish",
-      "source": "futbolecuador.com",
+      "club": "Crystal Palace",
+      "language": "English",
+      "source": "Athletic Crystal Palace",
       "kind": "news",
-      "publisher_domain": "futbolecuador.com",
-      "url": "https://www.futbolecuador.com/site/noticia/los-blues-se-encontraron-en-el-camino-con-un-aston-villa-consolidado-y-que-fue-mas-hasta-con-un-hombre-menos/172912?fromt=yes",
-      "date": "2026-12-22T04:45:07+00:00",
-      "title_en": "Moses Caicedo does what he can in a Chelsea that is a box of surprises, and that today was a disaster",
+      "publisher_domain": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/7880429/2026/12/22/premier-league-rankings-performance-table/",
+      "date": "2026-12-22T05:13:22+00:00",
       "country": "Unknown",
       "league": "Premier League"
     }
@@ -55208,7 +55203,7 @@
       "title": "ge Futebol",
       "language": "Portuguese",
       "url": "https://ge.globo.com/rss/ge/futebol/",
-      "status": "reachable",
+      "status": "failed",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -57491,6 +57486,227 @@
       "country": "Unknown"
     },
     {
+      "title": "Beesotted",
+      "language": "English",
+      "url": "https://beesotted.com/feed",
+      "status": "reachable",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Bees United",
+      "language": "English",
+      "url": "https://beesunited.org.uk/feed",
+      "status": "reachable",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "United Kingdom"
+    },
+    {
+      "title": "Guardian Southampton",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/southampton/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Brentford",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/brentford/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Crystal Palace",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/crystalpalace/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Fulham",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/fulham/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Burnley",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/burnley/rss",
+      "status": "reachable",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Sunderland",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/sunderland/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Bournemouth",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/bournemouth/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Leicester",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/leicestercity/rss",
+      "status": "reachable",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Ipswich",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/ipswich/rss",
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Nottingham Forest",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/nottinghamforest/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Brighton",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/brighton/rss",
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Guardian Leeds",
+      "language": "English",
+      "url": "https://www.theguardian.com/football/leedsunited/rss",
+      "status": "reachable",
+      "reports": 1,
+      "transfer_reports": 0,
+      "unique_reports": 1,
+      "country": "Unknown"
+    },
+    {
+      "title": "Daily Echo Saints",
+      "language": "English",
+      "url": "https://www.dailyecho.co.uk/sport/saints/rss/",
+      "status": "reachable",
+      "reports": 18,
+      "transfer_reports": 4,
+      "unique_reports": 16,
+      "country": "United Kingdom",
+      "validated_at": 1797780905.7825656
+    },
+    {
+      "title": "Bournemouth Echo",
+      "language": "English",
+      "url": "https://www.bournemouthecho.co.uk/sport/cherries/rss/",
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "United Kingdom"
+    },
+    {
+      "title": "RTÉ Soccer",
+      "language": "English",
+      "url": "https://www.rte.ie/feeds/rss/?index=/sport/soccer/",
+      "status": "reachable",
+      "reports": 14,
+      "transfer_reports": 2,
+      "unique_reports": 12,
+      "country": "Ireland"
+    },
+    {
+      "title": "Athletic Brentford",
+      "language": "English",
+      "url": "https://www.nytimes.com/athletic/rss/football/brentford/",
+      "status": "reachable",
+      "reports": 7,
+      "transfer_reports": 0,
+      "unique_reports": 6,
+      "country": "Unknown"
+    },
+    {
+      "title": "Athletic Crystal Palace",
+      "language": "English",
+      "url": "https://www.nytimes.com/athletic/rss/football/crystal-palace/",
+      "status": "reachable",
+      "reports": 9,
+      "transfer_reports": 0,
+      "unique_reports": 8,
+      "country": "Unknown"
+    },
+    {
+      "title": "Athletic Fulham",
+      "language": "English",
+      "url": "https://www.nytimes.com/athletic/rss/football/fulham/",
+      "status": "reachable",
+      "reports": 8,
+      "transfer_reports": 0,
+      "unique_reports": 7,
+      "country": "Unknown"
+    },
+    {
+      "title": "Athletic Brighton",
+      "language": "English",
+      "url": "https://www.nytimes.com/athletic/rss/football/brighton/",
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
+      "country": "Unknown"
+    },
+    {
+      "title": "Athletic Sunderland",
+      "language": "English",
+      "url": "https://www.nytimes.com/athletic/rss/football/sunderland/",
+      "status": "reachable",
+      "reports": 8,
+      "transfer_reports": 0,
+      "unique_reports": 7,
+      "country": "Unknown"
+    },
+    {
       "title": "manutd.one",
       "language": "Russian",
       "url": "https://manutd.one/rss.xml",
@@ -57649,9 +57865,9 @@
       "language": "English",
       "url": "https://www.bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 11,
+      "reports": 10,
       "transfer_reports": 6,
-      "unique_reports": 8,
+      "unique_reports": 9,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
     },
@@ -58306,10 +58522,10 @@
       "title": "voetbalnieuws.be",
       "language": "Dutch",
       "url": "https://www.voetbalnieuws.be/feed/rsslong.php",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 27,
+      "transfer_reports": 6,
+      "unique_reports": 26,
       "country": "Belgium",
       "validated_at": 1797963446.4710214
     },
@@ -60060,10 +60276,90 @@
       "transfer_reports": 3,
       "unique_reports": 5,
       "country": "Unknown"
+    },
+    {
+      "title": "internews24.com",
+      "language": "Italian",
+      "url": "https://www.internews24.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 27,
+      "transfer_reports": 16,
+      "unique_reports": 16,
+      "country": "Unknown"
+    },
+    {
+      "title": "juventusnews24.com",
+      "language": "Italian",
+      "url": "https://www.juventusnews24.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 30,
+      "transfer_reports": 24,
+      "unique_reports": 24,
+      "country": "Unknown"
+    },
+    {
+      "title": "milannews24.com",
+      "language": "Italian",
+      "url": "https://www.milannews24.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 19,
+      "transfer_reports": 15,
+      "unique_reports": 15,
+      "country": "Unknown"
+    },
+    {
+      "title": "lazionews24.com",
+      "language": "Italian",
+      "url": "https://www.lazionews24.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 11,
+      "transfer_reports": 7,
+      "unique_reports": 7,
+      "country": "Unknown"
+    },
+    {
+      "title": "sampnews24.com",
+      "language": "Italian",
+      "url": "https://www.sampnews24.com/calciomercato/feed/",
+      "status": "reachable",
+      "reports": 10,
+      "transfer_reports": 10,
+      "unique_reports": 10,
+      "country": "Unknown"
+    },
+    {
+      "title": "prosport.ro",
+      "language": "Romanian",
+      "url": "https://www.prosport.ro/rss/football",
+      "status": "reachable",
+      "reports": 5,
+      "transfer_reports": 4,
+      "unique_reports": 5,
+      "country": "Romania"
+    },
+    {
+      "title": "insidefutbol.com",
+      "language": "English",
+      "url": "https://www.insidefutbol.com/feed/",
+      "status": "reachable",
+      "reports": 11,
+      "transfer_reports": 2,
+      "unique_reports": 10,
+      "country": "Unknown"
+    },
+    {
+      "title": "thehardtackle.com",
+      "language": "English",
+      "url": "https://thehardtackle.com/category/transfers/feed/",
+      "status": "reachable",
+      "reports": 16,
+      "transfer_reports": 10,
+      "unique_reports": 10,
+      "country": "Unknown"
     }
   ],
   "discovery_summary": {
-    "tested": 2452,
-    "validated": 247
+    "tested": 2469,
+    "validated": 255
   }
 }
