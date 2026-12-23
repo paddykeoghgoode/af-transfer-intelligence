@@ -79,6 +79,26 @@ def player_name(row):
     hits=[name for k,name in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',title)]
     return hits[0] if len(hits)==1 else ''
 
+def transfer_relationship(row, item):
+    """Only explicit named-player transfer wording establishes endpoints."""
+    name=item.get('player_name')
+    result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None)
+    if not name or item.get('report_type') in ('pundit_suggestion','contract'): return result
+    title=norm(row.get('title',''))
+    player=r'\b'+re.escape(norm(name))+r'\b'
+    for origin,pattern in CLUBS.items():
+        if origin==row.get('club') or origin=='Other clubs': continue
+        if item['direction']=='arrival' and re.search(player+r'\s+from\s+(?:'+pattern+r')\b',title,re.I):
+            result.update(from_club=origin,to_club=row['club'],relationship_evidence='headline_explicit')
+    if item['direction']=='departure':
+        for destination,pattern in CLUBS.items():
+            if destination==row.get('club') or destination=='Other clubs': continue
+            if re.search(player+r'.{0,80}\b(?:leave|leaving|depart|departing)\s+(?:'+CLUBS.get(row['club'],re.escape(row['club']))+r')\s+for\s+(?:'+pattern+r')\b',title,re.I):
+                result.update(from_club=row['club'],to_club=destination,relationship_evidence='headline_explicit')
+    if result['from_club']: result['current_club']=result['from_club']
+    return result
+
+
 def build(data):
     groups={}
     now=datetime.now(timezone.utc)
@@ -114,6 +134,7 @@ def build(data):
                 out[-1]['direction']=r['article_direction']
                 out[-1]['report_type']=r['article_report_type']
                 out[-1]['direction_evidence']='article_heading'
+            out[-1].update(transfer_relationship(r,out[-1]))
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
