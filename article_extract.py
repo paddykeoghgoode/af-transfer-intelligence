@@ -1,0 +1,50 @@
+"""Conservative article metadata extraction; no network access in parser."""
+from html.parser import HTMLParser
+import re
+import unicodedata
+
+def normalise(value):
+    return ''.join(c for c in unicodedata.normalize('NFKD', value.casefold()) if not unicodedata.combining(c))
+
+class ArticleParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack=[]
+        self.names=[]
+        self.headings=[]
+        self.metadata=[]
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if tag=='meta':
+            if a.get('property') in ('og:title','og:description') or a.get('name')=='description':
+                self.metadata.append(a.get('content',''))
+        if tag in ('meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track','col'):
+            return
+        person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
+        capture='person' if person and a.get('itemprop')=='name' else 'profile' if tag=='a' and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else ''
+        self.stack.append([tag,person,capture,[]])
+    def handle_data(self,data):
+        for frame in self.stack:
+            if frame[2]: frame[3].append(data)
+    def handle_endtag(self,tag):
+        for i in range(len(self.stack)-1,-1,-1):
+            if self.stack[i][0]==tag:
+                frames=self.stack[i:]
+                del self.stack[i:]
+                for _,_,kind,parts in frames:
+                    value=' '.join(''.join(parts).split())
+                    if kind=='heading' and value: self.headings.append(value[:500])
+                    if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){1,4}",value):
+                        self.names.append((value,kind))
+                break
+
+def extract(html):
+    parser=ArticleParser()
+    parser.feed(html[:1000000])
+    candidates={}
+    for name,kind in parser.names:
+        entry=candidates.setdefault(normalise(name),{'name':name,'evidence':[]})
+        if kind not in entry['evidence']: entry['evidence'].append(kind)
+    context=' '.join(parser.headings+parser.metadata)
+    matched=[v for k,v in candidates.items() if k in normalise(context)]
+    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 and len(candidates)==1 else None,'headings':parser.headings[:8]}
