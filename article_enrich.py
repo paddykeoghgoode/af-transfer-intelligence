@@ -4,7 +4,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
-from article_extract import extract
+from article_extract import extract, normalise
+from club_snapshots import player_name
 from club_snapshots import classify
 from history import read_archive, write_archive, parse_date, article_key
 from datetime import datetime, timezone, timedelta
@@ -26,14 +27,18 @@ def main():
     p=Path('data.json')
     data=json.loads(p.read_text())
     cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    roster=[]
+    roster=cache.get('__official_roster__',{}).get('players',[])
+    fresh=[]
     # Official FPL roster: stable season-scoped IDs and dated club membership.
     try:
         payload=json.loads(fetch('https://fantasy.premierleague.com/api/bootstrap-static/',8000000))
         teams={t['id']:t['name'] for t in payload['teams']}
         for p in payload['elements']:
             name=' '.join((p['first_name']+' '+p['second_name']).split())
-            roster.append(dict(player_id='fpl:2026-27:'+str(p['id']),name=name,aliases=list({name,p['web_name']}),current_club=teams.get(p['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
+            fresh.append(dict(player_id='fpl:2026-27:'+str(p['id']),name=name,aliases=list({name,p['web_name']}),current_club=teams.get(p['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
+        if fresh:
+            roster=fresh
+            cache['__official_roster__']=dict(players=roster,checked=time.time())
     except (OSError,ValueError,KeyError,TypeError):
         pass
     now=time.time()
@@ -97,6 +102,22 @@ def main():
                 direction,kind=inferred.pop()
                 row['article_direction']=direction
                 row['article_report_type']=kind
+    # Resolve existing named reports even when publisher fetching is unavailable.
+    aliases={}
+    for identity in roster:
+        for alias in identity.get('aliases',[]):
+            key=normalise(alias)
+            if len(key.split())>=2:
+                aliases.setdefault(key,{})[identity['player_id']]=identity
+    for row in rows:
+        if row.get('kind')!='transfer': continue
+        name=player_name(row)
+        matches=aliases.get(normalise(name),{})
+        if len(matches)==1:
+            identity=next(iter(matches.values()))
+            row['player_identity']=identity
+            row['possible_players']=[identity['name']]
+            row['identity_evidence']='official_roster_name_match'
     if manifest and recent:
         write_archive(Path('history'),historical,parse_date(manifest['updated']),manifest)
     tmp=p.with_suffix('.tmp')
