@@ -49,10 +49,7 @@ def main():
         if fresh:
             roster=fresh
             cache['__official_roster__']=dict(players=roster,checked=time.time())
-            metadata_path=Path('player-profile-metadata.json')
-            temp=metadata_path.with_suffix('.tmp')
-            temp.write_text(json.dumps({'source':'official_fpl','updated':observed_at,'players':profile_metadata},ensure_ascii=False,indent=2))
-            temp.replace(metadata_path)
+            data['player_metadata']={'source':'official_fpl','updated':observed_at,'players':profile_metadata}
     except (OSError,ValueError,KeyError,TypeError):
         pass
     registry_path=Path('player-registry.json')
