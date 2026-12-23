@@ -104,12 +104,49 @@ def update_registry(rows, path=Path('player-registry.json')):
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
     tmp.replace(path)
 
+def publish_history_indexes(rows, dest=Path('archive-index')):
+    """Publish bounded pages with provisional player keys, never verified identities."""
+    import hashlib
+    from history import atomic_write
+    groups={}
+    seen=set()
+    for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
+        if row.get('kind')!='transfer': continue
+        key=article_key(row.get('url',''))
+        club=slug(row.get('club',''))
+        if not key or not club or (club,key) in seen: continue
+        seen.add((club,key))
+        groups.setdefault(('clubs',club),[]).append(row)
+        names=row.get('possible_players') or []
+        if row.get('player_evidence')==['structured_article'] and len(names)==1 and isinstance(names[0],str):
+            name=norm(names[0])
+            if name:
+                pid=hashlib.sha256(name.encode()).hexdigest()[:24]
+                groups.setdefault(('players',pid),[]).append(row)
+    indexes={'clubs':{},'players':{}}
+    for (kind,key),items in groups.items():
+        folder=dest/kind/key
+        folder.mkdir(parents=True,exist_ok=True)
+        pages=[]
+        for i in range(0,len(items),100):
+            filename=f'{i//100+1}.json'
+            atomic_write(folder/filename,json.dumps({'schema':1,'items':items[i:i+100]},ensure_ascii=False).encode())
+            pages.append(filename)
+        info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
+        if kind=='players':
+            info.update(name=items[0]['possible_players'][0],identity_status='unverified')
+        atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())
+        indexes[kind][key]=info
+    dest.mkdir(parents=True,exist_ok=True)
+    atomic_write(dest/'index.json',json.dumps(indexes,ensure_ascii=False).encode())
+
 def main():
     data=json.loads(Path('data.json').read_text())
     historical,_=read_archive(Path('history'))
     data['items']=data['items']+historical
     feeds=build(data)
     update_registry(data['items'])
+    publish_history_indexes(data['items'])
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
     for club,feed in feeds.items():
