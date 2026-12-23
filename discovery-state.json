@@ -273,31 +273,31 @@
     "status": "validated"
   },
   "manutd.com": {
-    "checked": 1797963420.7492976,
+    "checked": 1798068662.1272547,
     "status": "unverified"
   },
   "unitedrant.co.uk": {
-    "checked": 1797963411.8038836,
+    "checked": 1798068650.699162,
     "status": "unverified"
   },
   "calciomercato.com": {
-    "checked": 1797963417.967121,
+    "checked": 1798068657.4465244,
     "status": "unverified"
   },
   "efotbal.cz": {
-    "checked": 1797963428.0246282,
+    "checked": 1798068665.6592295,
     "status": "unverified"
   },
   "eldesmarque.com": {
-    "checked": 1797963405.097794,
+    "checked": 1798068649.331324,
     "status": "unverified"
   },
   "encancha.cl": {
-    "checked": 1797963408.1200738,
+    "checked": 1798068645.3054903,
     "status": "unverified"
   },
   "espn.com": {
-    "checked": 1797963403.562896,
+    "checked": 1798068642.8807473,
     "status": "unverified"
   },
   "estadiodeportivo.com": {
@@ -310,7 +310,7 @@
     "status": "validated"
   },
   "fanatik.com.tr": {
-    "checked": 1797963437.778919,
+    "checked": 1798068669.931493,
     "status": "unverified"
   },
   "foot-national.com": {
@@ -323,7 +323,7 @@
     "status": "validated"
   },
   "foot01.com": {
-    "checked": 1797963407.2822762,
+    "checked": 1798068646.457207,
     "status": "unverified"
   },
   "footballtoday.com": {
@@ -336,7 +336,7 @@
     "status": "validated"
   },
   "fussball.news": {
-    "checked": 1797963424.2654097,
+    "checked": 1798068665.2231746,
     "status": "unverified"
   },
   "fussballtransfers.com": {
@@ -344,43 +344,48 @@
     "status": "unverified"
   },
   "futbolred.com": {
-    "checked": 1797963405.409089,
+    "checked": 1798068644.4254878,
     "status": "unverified"
   },
   "gazzetta.gr": {
-    "checked": 1797963416.9192755,
-    "status": "unverified"
+    "checked": 1798068643.157978,
+    "feed": [
+      "gazzetta.gr",
+      "Greek",
+      "https://gazzetta.gr/rss"
+    ],
+    "status": "validated"
   },
   "ligainsider.de": {
-    "checked": 1797963428.833982,
+    "checked": 1798068667.7214699,
     "status": "unverified"
   },
   "meczyki.pl": {
-    "checked": 1797963411.9003701,
+    "checked": 1798068651.2914202,
     "status": "unverified"
   },
   "ojogo.pt": {
-    "checked": 1797963403.7760954,
+    "checked": 1798068643.1273663,
     "status": "unverified"
   },
   "reviersport.de": {
-    "checked": 1797963410.6407886,
+    "checked": 1798068650.9690537,
     "status": "unverified"
   },
   "sport.es": {
-    "checked": 1797963412.028255,
+    "checked": 1798068651.3530374,
     "status": "unverified"
   },
   "tycsports.com": {
-    "checked": 1797963410.2783759,
+    "checked": 1798068650.9948094,
     "status": "unverified"
   },
   "ua-football.com": {
-    "checked": 1797963404.1578352,
+    "checked": 1798068643.5511649,
     "status": "unverified"
   },
   "zerozero.pt": {
-    "checked": 1797963405.8629055,
+    "checked": 1798068645.916634,
     "status": "unverified"
   },
   "ajax1.nl": {
@@ -8367,7 +8372,7 @@
     "status": "checked"
   },
   "les-transferts.com": {
-    "checked": 1797963406.6480408,
+    "checked": 1798068643.6303222,
     "status": "unverified"
   },
   "sochaux.fr": {
@@ -9387,31 +9392,31 @@
     "status": "unverified"
   },
   "extra:ajaxshowtime.com": {
-    "checked": 1797893549.6935928,
+    "checked": 1798068675.15663,
     "status": "checked"
   },
   "extra:fr12.nl": {
-    "checked": 1797893549.729527,
+    "checked": 1798068676.625085,
     "status": "checked"
   },
   "extra:foot-national.com": {
-    "checked": 1797893559.3021948,
+    "checked": 1798068690.1742656,
     "status": "checked"
   },
   "extra:spfc.net": {
-    "checked": 1797893559.3022015,
+    "checked": 1798068690.1742716,
     "status": "checked"
   },
   "extra:vasconoticias.com.br": {
-    "checked": 1797893579.3786972,
+    "checked": 1798068690.1742752,
     "status": "checked"
   },
   "extra:portaldogremista.com.br": {
-    "checked": 1797893579.3787029,
+    "checked": 1798068690.1742778,
     "status": "checked"
   },
   "extra:gremionews.com.br": {
-    "checked": 1797893579.3787057,
+    "checked": 1798068690.1742806,
     "status": "checked"
   },
   "extra:futebolbaiano.com.br": {
@@ -9419,35 +9424,35 @@
     "status": "checked"
   },
   "extra:oliberal.com": {
-    "checked": 1797893579.37871,
+    "checked": 1798068698.6346583,
     "status": "checked"
   },
   "extra:agazeta.com.br": {
-    "checked": 1797893579.3787124,
+    "checked": 1798068698.634665,
     "status": "checked"
   },
   "extra:gazetaweb.com": {
-    "checked": 1797893579.3787146,
+    "checked": 1798068698.6346684,
     "status": "checked"
   },
   "extra:ilmilanista.it": {
-    "checked": 1797893579.3787177,
+    "checked": 1798068698.6346724,
     "status": "checked"
   },
   "extra:linterista.it": {
-    "checked": 1797893579.3787203,
+    "checked": 1798068698.6346757,
     "status": "checked"
   },
   "extra:spaziointer.it": {
-    "checked": 1797893585.9167697,
+    "checked": 1798068700.9155545,
     "status": "checked"
   },
   "extra:labaroviola.com": {
-    "checked": 1797893585.9167747,
+    "checked": 1798068700.915562,
     "status": "checked"
   },
   "extra:fiorentinanews.com": {
-    "checked": 1797893585.916778,
+    "checked": 1798068700.9155657,
     "status": "checked"
   },
   "feed:https://www.toro.it/calciomercato/feed/": {
@@ -9460,11 +9465,11 @@
     "status": "validated"
   },
   "extra:toro.it": {
-    "checked": 1797893585.9167836,
+    "checked": 1798068700.9155686,
     "status": "checked"
   },
   "extra:clubdoria46.it": {
-    "checked": 1797893591.5393827,
+    "checked": 1798068706.7827885,
     "status": "checked"
   },
   "feed:https://www.barcawelt.de/category/transfers/feed/": {
@@ -9477,11 +9482,11 @@
     "status": "validated"
   },
   "extra:barcawelt.de": {
-    "checked": 1797893591.5393903,
+    "checked": 1798068706.7827961,
     "status": "checked"
   },
   "extra:allezparis.fr": {
-    "checked": 1797893591.5393932,
+    "checked": 1798068706.7828002,
     "status": "checked"
   },
   "feed:https://footballclubdemarseille.fr/rss": {
@@ -9494,7 +9499,7 @@
     "status": "validated"
   },
   "extra:footballclubdemarseille.fr": {
-    "checked": 1797893591.5393965,
+    "checked": 1798068706.7880292,
     "status": "checked"
   },
   "feed:https://www.schalketotal.de/category/transfers/feed/": {
@@ -9507,7 +9512,7 @@
     "status": "validated"
   },
   "extra:schalketotal.de": {
-    "checked": 1797893591.539401,
+    "checked": 1798068706.7880335,
     "status": "checked"
   },
   "feed:https://www.herthaimmer.de/category/transfers/feed/": {
@@ -9520,11 +9525,11 @@
     "status": "validated"
   },
   "extra:herthaimmer.de": {
-    "checked": 1797893605.073778,
+    "checked": 1798068724.7869425,
     "status": "checked"
   },
   "extra:twenteinsite.nl": {
-    "checked": 1797893605.0737836,
+    "checked": 1798068724.78695,
     "status": "checked"
   },
   "tochigisc.jp": {
@@ -11588,6 +11593,15 @@
       "leedsallover.com",
       "English",
       "https://leedsallover.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.footballclubdemarseille.fr/feed/": {
+    "checked": 1798068706.787964,
+    "feed": [
+      "footballclubdemarseille.fr",
+      "French",
+      "https://www.footballclubdemarseille.fr/feed/"
     ],
     "status": "validated"
   }
