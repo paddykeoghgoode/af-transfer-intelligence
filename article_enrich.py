@@ -7,6 +7,7 @@ from urllib.error import HTTPError
 from collections import Counter
 from urllib.robotparser import RobotFileParser
 from article_extract import extract, normalise
+from html import escape
 from club_snapshots import player_name, invalid_identity
 from club_snapshots import classify
 from history import read_archive, write_archive, parse_date, article_key
@@ -35,9 +36,9 @@ def main():
     try:
         payload=json.loads(fetch('https://fantasy.premierleague.com/api/bootstrap-static/',8000000))
         teams={t['id']:t['name'] for t in payload['teams']}
-        for p in payload['elements']:
-            name=' '.join((p['first_name']+' '+p['second_name']).split())
-            fresh.append(dict(player_id='fpl:2026-27:'+str(p['id']),name=name,aliases=list({name,p['web_name']}),current_club=teams.get(p['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
+        for player in payload['elements']:
+            name=' '.join((player['first_name']+' '+player['second_name']).split())
+            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=list({name,player['web_name']}),current_club=teams.get(player['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
         if fresh:
             roster=fresh
             cache['__official_roster__']=dict(players=roster,checked=time.time())
@@ -104,6 +105,10 @@ def main():
     # Apply cached evidence to all copies, including those skipped by the request budget.
     for row in rows:
         entry=cache.get(row.get('url',''),{})
+        if entry.get('snippet') and (not entry.get('player') or invalid_identity(entry['player'])):
+            result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',roster,learned)
+            if result.get('player') and not invalid_identity(result['player']):
+                entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'],identity=result.get('identity'))
         if entry.get('snippet'):
             row['snippet']=entry['snippet']
             row['snippet_type']='publisher_description'
@@ -134,6 +139,9 @@ def main():
             row['player_identity']=identity
             row['possible_players']=[identity['name']]
             row['identity_evidence']='official_roster_name_match'
+    tmp=CACHE.with_suffix('.tmp')
+    tmp.write_text(json.dumps(cache,ensure_ascii=False))
+    tmp.replace(CACHE)
     if manifest and recent:
         write_archive(Path('history'),historical,parse_date(manifest['updated']),manifest)
     tmp=p.with_suffix('.tmp')
