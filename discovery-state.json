@@ -8775,15 +8775,15 @@
     "status": "unverified"
   },
   "extra:nordjyske.dk": {
-    "checked": 1797868278.3661041,
+    "checked": 1798049642.01163,
     "status": "checked"
   },
   "extra:linfodrome.com": {
-    "checked": 1797868278.366112,
+    "checked": 1798049642.0116415,
     "status": "checked"
   },
   "extra:vesti.kz": {
-    "checked": 1797868278.3661168,
+    "checked": 1798049647.541124,
     "status": "checked"
   },
   "feed:https://meta-ratings.kz/rss/google/news-futbol/": {
@@ -8796,15 +8796,15 @@
     "status": "validated"
   },
   "extra:meta-ratings.kz": {
-    "checked": 1797868278.3661215,
+    "checked": 1798049662.4446306,
     "status": "checked"
   },
   "extra:gsp.ro": {
-    "checked": 1797868278.3661249,
+    "checked": 1798049662.4446435,
     "status": "checked"
   },
   "extra:iamsport.ro": {
-    "checked": 1797868278.366128,
+    "checked": 1798049662.4446504,
     "status": "checked"
   },
   "feed:https://football-talk.co.uk/rss": {
@@ -8817,75 +8817,75 @@
     "status": "validated"
   },
   "extra:football-talk.co.uk": {
-    "checked": 1797868278.3661375,
+    "checked": 1798049662.444656,
     "status": "checked"
   },
   "extra:anfieldindex.com": {
-    "checked": 1797868278.3661423,
+    "checked": 1798049662.44466,
     "status": "checked"
   },
   "extra:westhamzone.com": {
-    "checked": 1797868278.3661473,
+    "checked": 1798049662.4446642,
     "status": "checked"
   },
   "extra:cominghomenewcastle.sbnation.com": {
-    "checked": 1797868278.366151,
+    "checked": 1798049662.4446673,
     "status": "checked"
   },
   "extra:motleedsnews.com": {
-    "checked": 1797868278.3661559,
+    "checked": 1798049662.4446707,
     "status": "checked"
   },
   "extra:leedsallover.com": {
-    "checked": 1797868306.08937,
+    "checked": 1798049662.4446745,
     "status": "checked"
   },
   "extra:canaries.co.uk": {
-    "checked": 1797868306.089378,
+    "checked": 1798049662.4446785,
     "status": "checked"
   },
   "extra:cafc.co.uk": {
-    "checked": 1797868306.089382,
+    "checked": 1798049662.4446816,
     "status": "checked"
   },
   "extra:wba.co.uk": {
-    "checked": 1797868306.089386,
+    "checked": 1798049662.4446852,
     "status": "checked"
   },
   "extra:skybluestalk.co.uk": {
-    "checked": 1797868306.089389,
+    "checked": 1798049662.4446886,
     "status": "checked"
   },
   "extra:lutontown.co.uk": {
-    "checked": 1797868306.0893931,
+    "checked": 1798049662.4446921,
     "status": "checked"
   },
   "extra:barnsleyfc.co.uk": {
-    "checked": 1797868306.0893965,
+    "checked": 1798049662.444695,
     "status": "checked"
   },
   "extra:harrogatetownafc.com": {
-    "checked": 1797868306.0894008,
+    "checked": 1798049662.4446976,
     "status": "checked"
   },
   "extra:bromleyfc.co.uk": {
-    "checked": 1797868306.0894043,
+    "checked": 1798049662.4447007,
     "status": "checked"
   },
   "extra:cnnportugal.iol.pt": {
-    "checked": 1797868306.0894084,
+    "checked": 1798049662.4447029,
     "status": "checked"
   },
   "extra:esporte.ig.com.br": {
-    "checked": 1797868314.1265085,
+    "checked": 1798049680.2057517,
     "status": "checked"
   },
   "extra:odia.ig.com.br": {
-    "checked": 1797868314.1265159,
+    "checked": 1798049680.2057636,
     "status": "checked"
   },
   "extra:aratuon.com.br": {
-    "checked": 1797868314.12652,
+    "checked": 1798049680.2057674,
     "status": "checked"
   },
   "claretandhugh.info": {
@@ -11552,6 +11552,42 @@
       "wiwsport.com",
       "French",
       "https://wiwsport.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "empireofthekop.com": {
+    "checked": 1798049627.2817135,
+    "feed": [
+      "empireofthekop.com",
+      "English",
+      "https://www.empireofthekop.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://iamsport.ro/rss/football": {
+    "checked": 1798049631.3919263,
+    "feed": [
+      "iamsport.ro",
+      "Romanian",
+      "https://iamsport.ro/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.football-talk.co.uk/feed/": {
+    "checked": 1798049646.242432,
+    "feed": [
+      "football-talk.co.uk",
+      "English",
+      "https://www.football-talk.co.uk/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://leedsallover.com/category/transfers/feed/": {
+    "checked": 1798049638.929346,
+    "feed": [
+      "leedsallover.com",
+      "English",
+      "https://leedsallover.com/category/transfers/feed/"
     ],
     "status": "validated"
   }
