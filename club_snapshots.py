@@ -121,6 +121,19 @@ def transfer_relationship(row, item):
     return result
 
 
+def description_membership(row, name):
+    """A named positional description is a reported membership, not verified roster data."""
+    if not name: return None
+    description=norm(row.get('snippet') or '')
+    player=r'\b'+re.escape(norm(name))+r'\b'
+    roles=r'(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|center-back|full-back)'
+    matches=set()
+    for club,pattern in CLUBS.items():
+        if club=='Other clubs': continue
+        if re.search(r'(?:'+pattern+r")(?:['’]s)?\s+"+roles+r'\s+'+player,description,re.I):
+            matches.add(club)
+    return next(iter(matches)) if len(matches)==1 else None
+
 def build(data):
     groups={}
     now=datetime.now(timezone.utc)
@@ -165,6 +178,13 @@ def build(data):
                     out[-1]['current_club_evidence']='official_roster'
                 if not out[-1]['from_club'] and out[-1]['current_club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=out[-1]['current_club']
+                    out[-1]['from_club_evidence']='current_club_inferred'
+            membership=description_membership(r,out[-1].get('player_name'))
+            if membership and not out[-1].get('current_club'):
+                out[-1]['current_club']=membership
+                out[-1]['current_club_evidence']='publisher_description'
+                if membership!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
+                    out[-1]['from_club']=membership
                     out[-1]['from_club_evidence']='current_club_inferred'
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
@@ -227,6 +247,14 @@ def update_registry(rows, path=Path('player-registry.json')):
         if identity and row.get('player_evidence')==['official_roster_article'] and identity.get('source')=='official_fpl':
             identities=entry.setdefault('authoritative_identities',{})
             identities[identity['player_id']]=identity
+        membership=description_membership(row,name)
+        if membership:
+            claims=entry.setdefault('membership_claims',{})
+            host=(urlsplit(row.get('url','')).hostname or '').removeprefix('www.')
+            if host:
+                previous=claims.get(host,{})
+                if row.get('date','')>=previous.get('date',''):
+                    claims[host]=dict(club=membership,date=row.get('date',''),url=row.get('url',''),evidence='publisher_description')
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
     registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True)[:10000])
     tmp=path.with_suffix('.tmp')
