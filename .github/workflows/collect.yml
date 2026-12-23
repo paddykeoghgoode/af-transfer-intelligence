@@ -98,6 +98,7 @@ jobs:
           cp index.html profiles.js history.js data.json public/
           cp -r history public/history
           cp -r clubs public/clubs
+          cp -r archive-index public/archive-index
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
