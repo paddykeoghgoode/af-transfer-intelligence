@@ -100,8 +100,8 @@ SEED_PLAYERS = [
     "Branthwaite"
   ],
   [
-    "Roberto Fernández",
-    "Roberto Fernandez"
+    "Roberto Fernandez",
+    "Roberto Fernández"
   ],
   [
     "Ivan Toney",
