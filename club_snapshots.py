@@ -1,7 +1,9 @@
 """Publish bounded, attributed club feeds from enriched data.json."""
 import json, re, unicodedata
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from history import read_archive, article_key
+from enrich import norm
 from urllib.parse import urlsplit
 
 def slug(name):
@@ -10,14 +12,16 @@ def slug(name):
 
 def build(data):
     groups={}
+    now=datetime.now(timezone.utc)
     for r in data['items']:
+        if r.get('kind') != 'transfer': continue
         if str(r.get('language','')).strip().lower() not in ('english','en','en-gb','en-us'): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
         if not club or club=='other-clubs' or u.scheme not in ('http','https') or not u.hostname or not r.get('title') or not r.get('source'): continue
         try:
             date=datetime.fromisoformat(r['date'].replace('Z','+00:00'))
-            if date.tzinfo is None: continue
+            if date.tzinfo is None or not now-timedelta(days=7) <= date <= now+timedelta(minutes=10): continue
         except (ValueError,KeyError,TypeError): continue
         if u.hostname.lower().removeprefix('www.')=='attackingfootball.com': continue
         groups.setdefault(club,[]).append((date,r))
@@ -25,20 +29,33 @@ def build(data):
     for club in ["southampton","arsenal","liverpool","manchester-united","manchester-city","chelsea","real-madrid","barcelona","england","ireland","tottenham-hotspur","newcastle-united","aston-villa","everton","leeds-united","leicester-city","wrexham","birmingham-city","celtic","rangers","bayern-munich","psg","juventus","ac-milan","inter-milan","bournemouth","brentford","brighton","burnley","crystal-palace","fulham","nottingham-forest","sunderland","west-ham-united","wolves","hull-city","coventry-city","ipswich-town"]: groups.setdefault(club,[])
     result={}
     for club,rows in groups.items():
-        seen=set(); stories=set(); out=[]
+        seen=set(); out=[]
         for date,r in sorted(rows,key=lambda x:x[0],reverse=True):
-            key=r.get('story_key') if r.get('kind')=='transfer' else None
-            if r['url'] in seen or (key and key in stories): continue
-            seen.add(r['url'])
-            if key: stories.add(key)
-            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source') if k in r})
-            if len(out)>=30: break
-        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out}
+            key=article_key(r['url']) or r['url']
+            if key in seen: continue
+            seen.add(key)
+            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen') if k in r})
+            candidates=r.get('possible_players') or []
+            if len(candidates)==1 and isinstance(candidates[0],str):
+                out[-1].update(player=candidates[0],player_name=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
+            out[-1]['direction']='unclassified'
+            if re.search(r'\b(?:pundit|urges|should sign|calls for)\b',r['title'],re.I): out[-1]['report_type']='pundit_suggestion'
+            if len(out)>=100: break
+        timelines={}
+        for item in out:
+            if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
+        for items in timelines.values():
+            for item in items:
+                item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
+        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'max_reports':100}
     result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
     return result
 
 def main():
-    feeds=build(json.loads(Path('data.json').read_text()))
+    data=json.loads(Path('data.json').read_text())
+    historical,_=read_archive(Path('history'))
+    data['items']=data['items']+historical
+    feeds=build(data)
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
     for club,feed in feeds.items():
