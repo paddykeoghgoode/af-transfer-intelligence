@@ -334,11 +334,11 @@
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T15:16:30.461858+00:00"
+        "observed_at": "2026-12-23T21:27:49.826269+00:00"
       }
     },
     "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-23T15:16:30.461858+00:00"
+    "membership_observed_at": "2026-12-23T21:27:49.826269+00:00"
   },
   "ethan nwaneri": {
     "aliases": [
@@ -559,6 +559,39 @@
     },
     "membership_source": "wikipedia_squad"
   },
+  "idea wesley fofana": {
+    "aliases": [
+      "Fofana",
+      "Idea Wesley Fofana",
+      "Wesley Fofana"
+    ],
+    "clubs_linked": [
+      "AC Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "idea wesley fofana",
+    "display_name": "Idea Wesley Fofana",
+    "current_club": "Chelsea",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T18:20:42+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:145": {
+        "player_id": "fpl:2026-27:145",
+        "name": "Wesley Fofana",
+        "aliases": [
+          "Fofana",
+          "Wesley Fofana"
+        ],
+        "current_club": "Chelsea",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T21:27:49.826269+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T21:27:49.826269+00:00"
+  },
   "ollie watkins": {
     "aliases": [
       "Ollie Watkins",
@@ -636,6 +669,39 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-23T21:27:49.826269+00:00",
     "last_report": "2026-12-23T18:15:14+00:00"
+  },
+  "eli junior kroupi": {
+    "aliases": [
+      "Eli Junior Kroupi",
+      "Junior Kroupi",
+      "Kroupi.Jr"
+    ],
+    "clubs_linked": [
+      "Arsenal"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "eli junior kroupi",
+    "display_name": "Eli Junior Kroupi",
+    "current_club": "Bournemouth",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T18:15:14+00:00",
+    "authoritative_identities": {
+      "fpl:2026-27:78": {
+        "player_id": "fpl:2026-27:78",
+        "name": "Junior Kroupi",
+        "aliases": [
+          "Kroupi.Jr",
+          "Junior Kroupi"
+        ],
+        "current_club": "Bournemouth",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T21:27:49.826269+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-23T21:27:49.826269+00:00"
   },
   "cristhian mosquera": {
     "aliases": [
@@ -2308,12 +2374,12 @@
         "player_id": "fpl:2026-27:449",
         "name": "Lewis Hall",
         "aliases": [
-          "Hall",
-          "Lewis Hall"
+          "Lewis Hall",
+          "Hall"
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T15:16:30.461858+00:00"
+        "observed_at": "2026-12-23T21:27:49.826269+00:00"
       }
     },
     "membership_source": "official_fpl",
@@ -21589,6 +21655,22 @@
     "learning_status": "provisional",
     "last_report": "2026-12-23T18:45:00+00:00"
   },
+  "naples revolution": {
+    "aliases": [
+      "Naples Revolution"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "naples revolution",
+    "display_name": "Naples Revolution",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T18:45:00+00:00"
+  },
   "de laurentiis": {
     "aliases": [
       "De Laurentiis"
@@ -21606,6 +21688,22 @@
     "last_report": "2026-12-23T18:40:27+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "change rugani": {
+    "aliases": [
+      "Change Rugani"
+    ],
+    "clubs_linked": [
+      "Juventus"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "change rugani",
+    "display_name": "Change Rugani",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T18:39:31+00:00"
   },
   "cessione rrahmani": {
     "aliases": [
@@ -21657,22 +21755,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "idea wesley fofana": {
-    "aliases": [
-      "Idea Wesley Fofana"
-    ],
-    "clubs_linked": [
-      "AC Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "idea wesley fofana",
-    "display_name": "Idea Wesley Fofana",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-23T18:20:42+00:00"
-  },
   "idea beto": {
     "aliases": [
       "Idea Beto"
@@ -21688,22 +21770,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T18:20:00+00:00"
-  },
-  "eli junior kroupi": {
-    "aliases": [
-      "Eli Junior Kroupi"
-    ],
-    "clubs_linked": [
-      "Arsenal"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "eli junior kroupi",
-    "display_name": "Eli Junior Kroupi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-23T18:15:14+00:00"
   },
   "jadon sancho": {
     "aliases": [
