@@ -62,3 +62,19 @@ class ClubFeedContractTests(unittest.TestCase):
     def test_structured_mononym(self):
         a=report('Manchester United monitoring midfielder',possible_players=['Éderson'],player_evidence=['structured_article'])
         self.assertEqual(build({'items':[a]})['manchester-united']['items'][0]['player_candidate'],'Éderson')
+
+    def test_registry_and_coverage(self):
+        from club_snapshots import update_registry
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        import json
+        a=report('Manchester United monitoring Roberto Fernandez')
+        b=report('Manchester United Make Contact', 'https://example.com/b', possible_players=['Make Contact'])
+        with TemporaryDirectory() as folder:
+            path=Path(folder)/'registry.json'
+            update_registry([a,b],path)
+            registry=json.loads(path.read_text())
+            self.assertEqual(set(registry),{'roberto fernandez'})
+            self.assertIsNone(registry['roberto fernandez']['current_club'])
+        coverage=build({'items':[a,b]})['manchester-united']['coverage']
+        self.assertEqual(coverage['named_reports'],1)
