@@ -7,7 +7,7 @@ from urllib.error import HTTPError
 from collections import Counter
 from urllib.robotparser import RobotFileParser
 from article_extract import extract, normalise
-from club_snapshots import player_name
+from club_snapshots import player_name, invalid_identity
 from club_snapshots import classify
 from history import read_archive, write_archive, parse_date, article_key
 from datetime import datetime, timezone, timedelta
@@ -45,7 +45,7 @@ def main():
         pass
     registry_path=Path('player-registry.json')
     registry=json.loads(registry_path.read_text()) if registry_path.exists() else {}
-    learned=[entry for entry in registry.values() if entry.get('learning_status')=='corroborated' and len(entry.get('article_sources',{}))>=2 and len(entry.get('authoritative_identities',{}))<=1]
+    learned=[entry for entry in registry.values() if not invalid_identity(entry.get('display_name','')) and entry.get('identity_status')!='quarantined' and entry.get('learning_status')=='corroborated' and len(entry.get('article_sources',{}))>=2 and len(entry.get('authoritative_identities',{}))<=1]
     now=time.time()
     cache={k:v for k,v in cache.items() if now-v.get('checked',0)<14*86400}
     historical, manifest=read_archive(Path('history'))
