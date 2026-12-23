@@ -82,7 +82,7 @@ def player_name(row):
 def transfer_relationship(row, item):
     """Only explicit named-player transfer wording establishes endpoints."""
     name=item.get('player_name')
-    result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None)
+    result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None,to_clubs=[],interested_clubs=[])
     if not name or item.get('report_type') in ('pundit_suggestion','contract'): return result
     title=norm(row.get('title',''))
     player=r'\b'+re.escape(norm(name))+r'\b'
@@ -96,6 +96,21 @@ def transfer_relationship(row, item):
             if re.search(player+r'.{0,80}\b(?:leave|leaving|depart|departing)\s+(?:'+CLUBS.get(row['club'],re.escape(row['club']))+r')\s+for\s+(?:'+pattern+r')\b',title,re.I):
                 result.update(from_club=row['club'],to_club=destination,relationship_evidence='headline_explicit')
     if result['from_club']: result['current_club']=result['from_club']
+    # Match explicit interest clauses, including coordinated club lists.
+    clubs=[(club,pattern) for club,pattern in CLUBS.items() if club!='Other clubs']
+    combined='(?:'+'|'.join('(?:'+pattern+')' for _,pattern in clubs)+')'
+    group=combined+r'(?:\s*(?:,|and|&|or)\s*'+combined+r'){0,5}'
+    interested=set()
+    for match in re.finditer(r'(?P<clubs>'+group+r')\s+(?:(?:are|is|both|reportedly)\s+){0,4}(?:interested in signing|keen to sign|monitoring|tracking|targeting|eyeing|linked with)\s+'+player,title,re.I):
+        for club,pattern in clubs:
+            if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
+    if result['to_club']: interested.add(result['to_club'])
+    interested.discard(result['from_club'])
+    result['interested_clubs']=sorted(interested)
+    result['to_clubs']=sorted(interested)
+    if len(interested)>1:
+        result['to_club']=None
+        result['relationship_evidence']='headline_explicit'
     return result
 
 
