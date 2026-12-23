@@ -1,7 +1,214 @@
 {
   "demo": false,
-  "updated": "2026-12-23T14:15:38.708398+00:00",
+  "updated": "2026-12-23T14:20:51.128917+00:00",
   "items": [
+    {
+      "id": "7c1e47a1b9d098b3347b",
+      "title": "Boulahrouz ziet groot probleem bij Feyenoord: \"Ze kunnen zich niet vastbijten\"",
+      "author": "",
+      "club": "Feyenoord",
+      "language": "Dutch",
+      "source": "1908.nl",
+      "kind": "news",
+      "publisher_domain": "1908.nl",
+      "url": "https://1908.nl/artikelen/boulahrouz-ziet-groot-probleem-bij-feyenoord-ze-kunnen-zich-niet-vastbijten",
+      "date": "2026-12-23T14:21:02+00:00",
+      "title_en": "Boulahrouz sees big problem at Feyenoord: \"They can't bite.\"",
+      "country": "Netherlands",
+      "league": "Eredivisie"
+    },
+    {
+      "id": "79cd706dfad9838f2439",
+      "title": "Real Madrid in no hurry to resolve forward’s contract situation ahead of return from injury vs Getafe",
+      "author": "Raghavendra Goudar",
+      "club": "Real Madrid",
+      "language": "English",
+      "source": "madriduniversal.com",
+      "kind": "news",
+      "publisher_domain": "madriduniversal.com",
+      "url": "https://madriduniversal.com/real-madrid-in-no-hurry-to-resolve-forwards-contract-situation-ahead-of-return-from-injury-vs-getafe/",
+      "date": "2026-12-23T14:20:00+00:00",
+      "country": "Unknown",
+      "league": "La Liga"
+    },
+    {
+      "id": "f104d589e895bfa7d037",
+      "title": "Sigue la crisis en Corinthians: el plantel se negó a volver a entrenar",
+      "author": "www.ole.com.ar",
+      "club": "Corinthians",
+      "language": "Spanish",
+      "source": "ole.com.ar",
+      "kind": "news",
+      "publisher_domain": "ole.com.ar",
+      "url": "https://www.ole.com.ar/futbol-internacional/america/jugadores-corinthians-brasil-niegan-entrenar-deudas_0_9Iim8mmPyf.html",
+      "date": "2026-12-23T14:19:17+00:00",
+      "title_en": "The crisis in Corinthians follows: the plant refused to retrain",
+      "country": "Argentina",
+      "league": "Other / unclassified"
+    },
+    {
+      "id": "6faf2122b5d77c1fe1a3",
+      "title": "Premier League januarvindu 2027: Dette planlegger hver enkelt klubb – Chelsea",
+      "author": "Michael Breines Oredam",
+      "club": "Chelsea",
+      "language": "Norwegian",
+      "source": "Sporten",
+      "kind": "news",
+      "publisher_domain": "sporten.com",
+      "url": "https://sporten.com/premier-league-januarvindu-2027-dette-planlegger-hver-enkelt-klubb-chelsea/",
+      "date": "2026-12-23T14:19:10+00:00",
+      "country": "Unknown",
+      "league": "Premier League"
+    },
+    {
+      "id": "1a598ababb6de05e2e4c",
+      "title": "Virgil van Dijk still uncertain for Hull – yet to return to Liverpool training",
+      "author": "Joanna Durkan",
+      "club": "Liverpool",
+      "language": "English",
+      "source": "thisisanfield.com",
+      "kind": "news",
+      "publisher_domain": "thisisanfield.com",
+      "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-still-uncertain-for-hull-injury-latest/",
+      "date": "2026-12-23T14:17:40+00:00",
+      "country": "Unknown",
+      "league": "Premier League"
+    },
+    {
+      "id": "e94c713bc17c0a8e03f4",
+      "title": "PSG to compete with Barça to sign Dinamo Tbilissi’s Tornike Kvaratskhelia",
+      "author": "Léo Aschi",
+      "club": "Barcelona",
+      "language": "English",
+      "source": "Get French Football News Transfers",
+      "kind": "transfer",
+      "publisher_domain": "getfootballnewsfrance.com",
+      "url": "https://www.getfootballnewsfrance.com/2026/psg-to-compete-with-barca-to-sign-dinamo-tbilissis-tornike-kvaratskhelia/",
+      "date": "2026-12-23T14:17:33+00:00",
+      "country": "Unknown",
+      "league": "La Liga",
+      "possible_players": [
+        "Dinamo Tbilissi’s Tornike Kvaratskhelia"
+      ],
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Get French Football News Transfers",
+      "english_match_detected": true,
+      "story_key": "Barcelona|dinamo tbilissi's tornike kvaratskhelia"
+    },
+    {
+      "id": "b3f03afeeaff47a6e857",
+      "title": "PSG to compete with Barça to sign Dinamo Tbilissi’s Tornike Kvaratskhelia",
+      "author": "Léo Aschi",
+      "club": "Paris Saint-Germain",
+      "language": "English",
+      "source": "Get French Football News Transfers",
+      "kind": "transfer",
+      "publisher_domain": "getfootballnewsfrance.com",
+      "url": "https://www.getfootballnewsfrance.com/2026/psg-to-compete-with-barca-to-sign-dinamo-tbilissis-tornike-kvaratskhelia/",
+      "date": "2026-12-23T14:17:33+00:00",
+      "country": "Unknown",
+      "league": "Ligue 1",
+      "possible_players": [
+        "Dinamo Tbilissi’s Tornike Kvaratskhelia"
+      ],
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Get French Football News Transfers",
+      "english_match_detected": true,
+      "story_key": "Paris Saint-Germain|dinamo tbilissi's tornike kvaratskhelia"
+    },
+    {
+      "id": "dce61879cdcb2435b32e",
+      "title": "Romano Issues Update on Man Utd Signing Real Madrid Centre-Back Eder Militao",
+      "author": "Daniel Feliciano",
+      "club": "Manchester United",
+      "language": "English",
+      "source": "givemesport.com",
+      "kind": "transfer",
+      "publisher_domain": "givemesport.com",
+      "url": "https://www.givemesport.com/man-utd-signing-real-madrid-eder-militao-romano-update/",
+      "date": "2026-12-23T14:17:28+00:00",
+      "country": "Unknown",
+      "league": "Premier League",
+      "possible_players": [
+        "Éder Militão"
+      ],
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
+    },
+    {
+      "id": "8aef63aa9f37cd9830ed",
+      "title": "Romano Issues Update on Man Utd Signing Real Madrid Centre-Back Eder Militao",
+      "author": "Daniel Feliciano",
+      "club": "Real Madrid",
+      "language": "English",
+      "source": "givemesport.com",
+      "kind": "transfer",
+      "publisher_domain": "givemesport.com",
+      "url": "https://www.givemesport.com/man-utd-signing-real-madrid-eder-militao-romano-update/",
+      "date": "2026-12-23T14:17:28+00:00",
+      "country": "Unknown",
+      "league": "La Liga",
+      "possible_players": [
+        "Éder Militão"
+      ],
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
+    },
+    {
+      "id": "6486a40a0c7b6220fa5c",
+      "title": "Calciomercato Juventus: le proposte dei tifosi alla società: acquisti, cessioni e formazione ideale. Dite la vostra!",
+      "author": "",
+      "club": "Juventus",
+      "language": "Italian",
+      "source": "tuttojuve.com",
+      "kind": "transfer",
+      "publisher_domain": "tuttojuve.com",
+      "url": "https://www.tuttojuve.com/lettera-del-tifoso/calciomercato-juventus-proposte-tifosi-societa-acquisti-cessioni-formazione-ideale-dite-vostra-804172",
+      "date": "2026-12-23T14:17:14+00:00",
+      "title_en": "Calciomercato Juventus: the proposals of the fans to the society: purchases, disposals and ideal training. Say yours!",
+      "country": "Unknown",
+      "league": "Serie A",
+      "possible_players": [],
+      "snippet": "In vista del mercato di gennaio, TuttoJuve.com dà voce ai tifosi bianconeri: inviate le vostre lettere a redazione@tuttojuve.com",
+      "snippet_type": "publisher_description"
+    },
+    {
+      "id": "a0f0b06bb847ce3343b3",
+      "title": "La Fundación del Betis se vuelca con la recuperación de Doñana",
+      "author": "Alejandro",
+      "club": "Real Betis",
+      "language": "Spanish",
+      "source": "muchodeporte.com",
+      "kind": "news",
+      "publisher_domain": "muchodeporte.com",
+      "url": "https://www.muchodeporte.com/real-betis/la-fundacion-del-betis-se-vuelca-con-la-recuperacion-de-donana/",
+      "date": "2026-12-23T14:16:55+00:00",
+      "title_en": "The Betis Foundation turns with the recovery of Doñana",
+      "country": "Unknown",
+      "league": "La Liga"
+    },
     {
       "id": "db5507ac3e3e2f4f13b4",
       "title": "BOTAFOGO ANUNCIA CONTRATAÇÃO DE PAULO PEZZOLANO PARA A TEMPORADA 2027",
@@ -19,6 +226,70 @@
       "possible_players": [],
       "snippet": "Chegou o treinador! O Botafogo anunciou nesta quarta-feira (23/12) o uruguaio Paulo Pezzolano como novo técnico da equipe, com contrato até dezembro de ...",
       "snippet_type": "publisher_description"
+    },
+    {
+      "id": "e8afc1110cf69b39ea18",
+      "title": "Commenti su Juventus, corsa al quarto posto: i 6 punti da Roma e Como e il gennaio di Spalletti di Juventus, Koopmeiners e Yildiz: il piano di Spalletti",
+      "author": "Juventus, Koopmeiners e Yildiz: il piano di Spalletti",
+      "club": "Juventus",
+      "language": "Italian",
+      "source": "spazioj.it",
+      "kind": "news",
+      "publisher_domain": "spazioj.it",
+      "url": "https://www.spazioj.it/2026/12/23/juventus-corsa-al-quarto-posto-i-6-punti-da-roma-e-como-e-il-gennaio-di-spalletti/",
+      "date": "2026-12-23T14:16:04+00:00",
+      "title_en": "Comments on Juventus, race in fourth place: 6 points from Rome and Como and January of Spalletti of Juventus, Koopmeiners and Yildiz: the plan of Spalletti",
+      "country": "Italy",
+      "league": "Serie A"
+    },
+    {
+      "id": "3977a9150b540d8ad753",
+      "title": "Commenti su Juventus, corsa al quarto posto: i 6 punti da Roma e Como e il gennaio di Spalletti di Juventus, Koopmeiners e Yildiz: il piano di Spalletti",
+      "author": "Juventus, Koopmeiners e Yildiz: il piano di Spalletti",
+      "club": "Roma",
+      "language": "Italian",
+      "source": "spazioj.it",
+      "kind": "news",
+      "publisher_domain": "spazioj.it",
+      "url": "https://www.spazioj.it/2026/12/23/juventus-corsa-al-quarto-posto-i-6-punti-da-roma-e-como-e-il-gennaio-di-spalletti/",
+      "date": "2026-12-23T14:16:04+00:00",
+      "title_en": "Comments on Juventus, race in fourth place: 6 points from Rome and Como and January of Spalletti of Juventus, Koopmeiners and Yildiz: the plan of Spalletti",
+      "country": "Italy",
+      "league": "Serie A"
+    },
+    {
+      "id": "3bd37b110c8b80f23981",
+      "title": "Juventus, mercato a centrocampo: riflessioni su eventuali innesti",
+      "author": "",
+      "club": "Juventus",
+      "language": "Italian",
+      "source": "tuttojuve.com",
+      "kind": "transfer",
+      "publisher_domain": "tuttojuve.com",
+      "url": "https://www.tuttojuve.com/calciomercato/juventus-mercato-centrocampo-riflessioni-eventuali-innesti-805454",
+      "date": "2026-12-23T14:15:40+00:00",
+      "title_en": "Juventus, midfield market: reflections on possible triggers",
+      "country": "Unknown",
+      "league": "Serie A",
+      "possible_players": []
+    },
+    {
+      "id": "0b75cb75475e65a098c0",
+      "title": "São Paulo pega empréstimo de R$ 83 milhões para arcar com compromissos de fim de ano",
+      "author": "Thais Bueno Cirino",
+      "club": "Other clubs",
+      "language": "Portuguese",
+      "source": "Gazeta Esportiva",
+      "kind": "transfer",
+      "publisher_domain": "gazetaesportiva.com",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-emprestimo-r-83-milhoes-compromissos-financeiros-2026/",
+      "date": "2026-12-23T14:15:01+00:00",
+      "title_en": "São Paulo takes loan of R $ 83 million to bear with year-end commitments",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "São Paulo"
+      ]
     },
     {
       "id": "72cdb2b48d72366c7657",
@@ -55,6 +326,21 @@
       "date": "2026-12-23T14:15:00+00:00",
       "title_en": "Without Champions Napoli cutser&agrave; the pi&ugrave salaries; high: there are three 'sentors' at risk",
       "country": "Italy",
+      "league": "Serie A"
+    },
+    {
+      "id": "483c21024513270a5199",
+      "title": "Lazio, Zaccagni si porta la Supercoppa a letto. Chiara Nasti: \"Notte Supercampione\"",
+      "author": "",
+      "club": "Lazio",
+      "language": "Italian",
+      "source": "TuttoMercatoWeb",
+      "kind": "news",
+      "publisher_domain": "tuttomercatoweb.com",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-zaccagni-porta-supercoppa-letto-chiara-nasti-notte-supercampione-2306668",
+      "date": "2026-12-23T14:15:00+00:00",
+      "title_en": "Lazio, Zaccagni takes the Supercoppa to bed. Chiara Nasti: \"Night Supercampion\"",
+      "country": "Unknown",
       "league": "Serie A"
     },
     {
@@ -103,6 +389,25 @@
       "title_en": "Calhanoglu lacks as the air at this Inter: the paradox of the Turkish and that unavoidable question on the choices of Chivu",
       "country": "Unknown",
       "league": "Serie A"
+    },
+    {
+      "id": "b243030cf7ff9232d296",
+      "title": "À 16 ans, le Camerounais Brayann Kenmoe fait déjà tourner les têtes en Allemagne",
+      "author": "Naïm Beneddra",
+      "club": "Other clubs",
+      "language": "French",
+      "source": "afrik-foot.com",
+      "kind": "transfer",
+      "publisher_domain": "afrik-foot.com",
+      "url": "https://www.afrik-foot.com/a-16-ans-le-camerounais-brayann-kenmoe-fait-deja-tourner-les-tetes-en-allemagne",
+      "date": "2026-12-23T14:14:11+00:00",
+      "title_en": "At 16, Cameroon's Brayann Kenmoe is already turning his heads in Germany",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "Camerounais Brayann Kenmoe",
+        "Cameroon's Brayann Kenmoe"
+      ]
     },
     {
       "id": "7124f367eae26ae92984",
@@ -183,6 +488,54 @@
       "league": "Ligue 1"
     },
     {
+      "id": "faca57659bba1b16ac4a",
+      "title": "Trabzonspor’da Sebatspor maçı hazırlıkları tamamlandı!",
+      "author": "",
+      "club": "Trabzonspor",
+      "language": "Turkish",
+      "source": "61saat.com",
+      "kind": "news",
+      "publisher_domain": "61saat.com",
+      "url": "https://www.61saat.com/trabzonsporda-sebatspor-maci-hazirliklari-tamamlandi",
+      "date": "2026-12-23T14:12:00+00:00",
+      "title_en": "The preparation of the game of Sebatspor in Trabzonspor was completed!",
+      "country": "Unknown",
+      "league": "Super Lig"
+    },
+    {
+      "id": "0187faf0736dd9c186b1",
+      "title": "Galatasaray'a dünya devinden stoper! Transfere yeşil ışık yandı",
+      "author": "",
+      "club": "Galatasaray",
+      "language": "Turkish",
+      "source": "takvim.com.tr",
+      "kind": "transfer",
+      "publisher_domain": "takvim.com.tr",
+      "url": "https://www.takvim.com.tr/spor/galatasaray/2026/12/23/galatasaraydan-psgnin-yildizina-kanca-fransizlar-duyurdu",
+      "date": "2026-12-23T14:11:40+00:00",
+      "title_en": "Galatasaray stops from the world giant! Transfered green light",
+      "country": "Turkey",
+      "league": "Super Lig",
+      "possible_players": [],
+      "snippet": "Galatasaray, ara transfer döneminde PSG’nin Brezilyalı stoperi Lucas Beraldo’yu gündemine aldı.",
+      "snippet_type": "publisher_description"
+    },
+    {
+      "id": "0b2ebb08aa200192614a",
+      "title": "Real Madrid, Rodrygo vede la luce dopo dieci mesi di calvario: \"Rimarrete stupiti\"",
+      "author": "",
+      "club": "Real Madrid",
+      "language": "Italian",
+      "source": "TuttoMercatoWeb",
+      "kind": "news",
+      "publisher_domain": "tuttomercatoweb.com",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/real-madrid-rodrygo-vede-luce-dieci-calvario-rimarrete-stupiti-2306660",
+      "date": "2026-12-23T14:11:31+00:00",
+      "title_en": "Real Madrid, Rodrygo sees light after ten months of calvary: \"You will be amazed\"",
+      "country": "Unknown",
+      "league": "La Liga"
+    },
+    {
       "id": "eadd5aad10bfcdc81e6b",
       "title": "Fasofoot Ligue 2 : Prince Congo, l’étincelle des Pirates",
       "author": "Ousmane Zoungrana",
@@ -254,6 +607,36 @@
       "possible_players": [],
       "snippet": "Le PSG s'intéresse bel et bien à Tornike Kvaratskhelia, le petit frère de Khvicha. Mais à seulement 16 ans, le jeune Géorgien se heurte à",
       "snippet_type": "publisher_description"
+    },
+    {
+      "id": "1cf3e58621de63470e5e",
+      "title": "<![CDATA[ Mansão de Cole Palmer assaltada durante o Chelsea-Aston Villa ]]>",
+      "author": "",
+      "club": "Chelsea",
+      "language": "Portuguese",
+      "source": "record.pt",
+      "kind": "news",
+      "publisher_domain": "record.pt",
+      "url": "https://www.record.pt/internacional/paises/inglaterra/chelsea/detalhe/mansao-de-cole-palmer-assaltada-durante-o-chelsea-aston-villa",
+      "date": "2026-12-23T14:10:42+00:00",
+      "title_en": "<![CDATA[Cole Palmer Manor robbed during Chelsea-Aston Villa ]]>",
+      "country": "Portugal",
+      "league": "Premier League"
+    },
+    {
+      "id": "4cb49698f131c10a4a34",
+      "title": "<![CDATA[ Mansão de Cole Palmer assaltada durante o Chelsea-Aston Villa ]]>",
+      "author": "",
+      "club": "Aston Villa",
+      "language": "Portuguese",
+      "source": "record.pt",
+      "kind": "news",
+      "publisher_domain": "record.pt",
+      "url": "https://www.record.pt/internacional/paises/inglaterra/chelsea/detalhe/mansao-de-cole-palmer-assaltada-durante-o-chelsea-aston-villa",
+      "date": "2026-12-23T14:10:42+00:00",
+      "title_en": "<![CDATA[Cole Palmer Manor robbed during Chelsea-Aston Villa ]]>",
+      "country": "Portugal",
+      "league": "Premier League"
     },
     {
       "id": "687e80e4b972c924b24b",
@@ -349,6 +732,21 @@
       "league": "Premier League"
     },
     {
+      "id": "fb913d1c584549f0f392",
+      "title": "Trabzonspor Kadın Futbol Takımı sahasında kazandı!",
+      "author": "",
+      "club": "Trabzonspor",
+      "language": "Turkish",
+      "source": "61saat.com",
+      "kind": "news",
+      "publisher_domain": "61saat.com",
+      "url": "https://www.61saat.com/trabzonspor-kadin-futbol-takimi-sahasinda-kazandi",
+      "date": "2026-12-23T14:09:00+00:00",
+      "title_en": "Trabzonspor won the Women's Football Team site!",
+      "country": "Unknown",
+      "league": "Women's football / unclassified"
+    },
+    {
       "id": "459beb15086275c8f0ce",
       "title": "Manchester United zadomowił się na dnie, na którym żadne światełko w tunelu nie zaświeci. Jak wyglądała droga do upadku?",
       "author": "",
@@ -407,9 +805,23 @@
       "title_en": "Is Julián closing a destination? The reason the PSG would rule out its registration",
       "country": "Argentina",
       "league": "Ligue 1",
-      "possible_players": [],
+      "possible_players": [
+        "Julián Alvarez"
+      ],
       "snippet": "El delantero argentino estaba entre los candidatos del París Saint-Germain para reforzar el ataque ante las lesiones de Khvicha Kvaratskhelia y Désiré Doué, pero habría",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:julian alvarez",
+        "name": "Julián Alvarez",
+        "aliases": [
+          "Julián Alvarez"
+        ],
+        "current_club": "Atlético Madrid",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "observed_at": "2026-12-23T14:22:32.757134+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "f4e7c67929fef259d56b",
@@ -550,13 +962,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Eder Militao"
+        "Éder Militão"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|eder militao"
+      "story_key": "Manchester United|eder militao",
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "cbcf894d3a320ccf5f56",
@@ -572,13 +996,25 @@
       "country": "Unknown",
       "league": "La Liga",
       "possible_players": [
-        "Eder Militao"
+        "Éder Militão"
       ],
       "related_reports": 2,
       "related_publishers": 2,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Real Madrid|eder militao"
+      "story_key": "Real Madrid|eder militao",
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "67719a274efa37f52e69",
@@ -626,7 +1062,21 @@
       "date": "2026-12-23T14:05:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Alex Freeman"
+      ],
+      "player_identity": {
+        "player_id": "wiki:alex freeman",
+        "name": "Alex Freeman",
+        "aliases": [
+          "Alex Freeman"
+        ],
+        "current_club": "Villarreal CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Villarreal_CF",
+        "observed_at": "2026-12-23T14:22:45.774509+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "2e9d95e6869c0060cdfe",
@@ -1470,6 +1920,24 @@
       "snippet_type": "publisher_description"
     },
     {
+      "id": "d458bdc4f2a2b8b70cc8",
+      "title": "Munster v Leinster - How To Watch And Kick-Off Time As New Signing Set For Munster Debut",
+      "author": "Eoin Harrington",
+      "club": "Other clubs",
+      "language": "English",
+      "source": "balls.ie",
+      "kind": "transfer",
+      "publisher_domain": "balls.ie",
+      "url": "https://www.balls.ie/rugby/munster-leinster-how-to-watch-team-news-tv-info-670116",
+      "date": "2026-12-23T13:55:03+00:00",
+      "country": "Ireland",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "And Kick-Off Time",
+        "Munster Debut"
+      ]
+    },
+    {
       "id": "98dd28fa5636422a79f9",
       "title": "'Open sollicitatie' bij PSV gespot: 'De vraag is: kan hij Van Bommel vervangen?'",
       "author": "",
@@ -1598,12 +2066,12 @@
         "player_id": "fpl:2026-27:519",
         "name": "Conor Gallagher",
         "aliases": [
-          "Gallagher",
-          "Conor Gallagher"
+          "Conor Gallagher",
+          "Gallagher"
         ],
         "current_club": "Spurs",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276768+00:00"
+        "observed_at": "2026-12-23T14:22:49.810941+00:00"
       },
       "snippet": "Everton have entered the race to sign Conor Gallagher in January as Tottenham prepare to move him on.",
       "snippet_type": "publisher_description",
@@ -1632,12 +2100,12 @@
         "player_id": "fpl:2026-27:519",
         "name": "Conor Gallagher",
         "aliases": [
-          "Gallagher",
-          "Conor Gallagher"
+          "Conor Gallagher",
+          "Gallagher"
         ],
         "current_club": "Spurs",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276768+00:00"
+        "observed_at": "2026-12-23T14:22:49.810941+00:00"
       },
       "snippet": "Everton have entered the race to sign Conor Gallagher in January as Tottenham prepare to move him on.",
       "snippet_type": "publisher_description",
@@ -1952,12 +2420,12 @@
         "player_id": "fpl:2026-27:9",
         "name": "Piero Hincapié",
         "aliases": [
-          "Piero Hincapié",
-          "Hincapie"
+          "Hincapie",
+          "Piero Hincapié"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274777+00:00"
+        "observed_at": "2026-12-23T14:22:49.808448+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -2149,9 +2617,20 @@
       "country": "Unknown",
       "league": "Ligue 1",
       "possible_players": [
-        "Julián Alvarez",
-        "Julián Alvarez's"
-      ]
+        "Julián Alvarez"
+      ],
+      "player_identity": {
+        "player_id": "wiki:julian alvarez",
+        "name": "Julián Alvarez",
+        "aliases": [
+          "Julián Alvarez"
+        ],
+        "current_club": "Atlético Madrid",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "observed_at": "2026-12-23T14:22:32.757134+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "6bb2f7df1ff66182b225",
@@ -2440,6 +2919,21 @@
       "league": "Serie A"
     },
     {
+      "id": "df5ae635ab7fecf47a15",
+      "title": "Quote Milan vincente Europa League, le scommesse sui rossoneri",
+      "author": "",
+      "club": "AC Milan",
+      "language": "Italian",
+      "source": "milannews.it",
+      "kind": "news",
+      "publisher_domain": "milannews.it",
+      "url": "https://www.milannews.it/scommesse/quote-antepost/quote-milan-vincente-europa-league-624909",
+      "date": "2026-12-23T13:35:00+00:00",
+      "title_en": "Share Milan winning Europa League, the bets on the redoneries",
+      "country": "Italy",
+      "league": "Serie A"
+    },
+    {
       "id": "b530b163bb638072ab58",
       "title": "Inter postpone Dimarco tests after Supercoppa Italiana injury withdrawal",
       "author": "Peter Young",
@@ -2555,12 +3049,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -3455,12 +3949,12 @@
         "player_id": "fpl:2026-27:398",
         "name": "Phil Foden",
         "aliases": [
-          "Foden",
-          "Phil Foden"
+          "Phil Foden",
+          "Foden"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276350+00:00"
+        "observed_at": "2026-12-23T14:22:49.809852+00:00"
       },
       "snippet": "Phil Foden aparece como el nombre más llamativo del próximo mercado, con el Bayern interesando y tres clubes ingleses al acecho",
       "snippet_type": "publisher_description",
@@ -3869,12 +4363,12 @@
         "player_id": "fpl:2026-27:9",
         "name": "Piero Hincapié",
         "aliases": [
-          "Piero Hincapié",
-          "Hincapie"
+          "Hincapie",
+          "Piero Hincapié"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274777+00:00"
+        "observed_at": "2026-12-23T14:22:49.808448+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -3957,13 +4451,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Eder Militao"
+        "Éder Militão"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|eder militao"
+      "story_key": "Manchester United|eder militao",
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "dcdcf5ef826615455c12",
@@ -4372,12 +4878,12 @@
         "player_id": "fpl:2026-27:637",
         "name": "Robinio Vaz",
         "aliases": [
-          "Robinio Vaz",
-          "Vaz"
+          "Vaz",
+          "Robinio Vaz"
         ],
         "current_club": "Hull City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275991+00:00"
+        "observed_at": "2026-12-23T14:22:49.809518+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -4734,12 +5240,12 @@
         "player_id": "fpl:2026-27:94",
         "name": "Kevin Schade",
         "aliases": [
-          "Kevin Schade",
-          "Schade"
+          "Schade",
+          "Kevin Schade"
         ],
         "current_club": "Brentford",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275134+00:00"
+        "observed_at": "2026-12-23T14:22:49.808741+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -4885,6 +5391,35 @@
       ]
     },
     {
+      "id": "1d51284b34c286d04f58",
+      "title": "Valentin Barco agents working on sealing January loan exit",
+      "author": "Keshav Awasty",
+      "club": "Other clubs",
+      "language": "English",
+      "source": "thehardtackle.com",
+      "kind": "transfer",
+      "publisher_domain": "thehardtackle.com",
+      "url": "https://thehardtackle.com/transfer-news/2026/12/23/valentin-barco-agents-working-on-sealing-january-loan-exit/",
+      "date": "2026-12-23T13:00:56+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "Valentín Barco"
+      ],
+      "player_identity": {
+        "player_id": "fpl:2026-27:568",
+        "name": "Valentín Barco",
+        "aliases": [
+          "Barco",
+          "Valentín Barco"
+        ],
+        "current_club": "Chelsea",
+        "source": "official_fpl",
+        "observed_at": "2026-12-23T14:22:49.808986+00:00"
+      },
+      "identity_evidence": "official_roster_name_match"
+    },
+    {
       "id": "e18b59324ba5106f7e87",
       "title": "\"Enjoying it\": £47m star hints at wanting Liverpool transfer next year",
       "author": "Ash Kilner",
@@ -4911,7 +5446,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276299+00:00"
+        "observed_at": "2026-12-23T14:22:49.809805+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -5000,23 +5535,23 @@
       "possible_players": [
         "Dean Henderson"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "thehardtackle.com",
-      "english_match_detected": true,
-      "story_key": "Crystal Palace|dean henderson",
       "player_identity": {
         "player_id": "fpl:2026-27:198",
         "name": "Dean Henderson",
         "aliases": [
-          "Dean Henderson",
-          "Henderson"
+          "Henderson",
+          "Dean Henderson"
         ],
         "current_club": "Crystal Palace",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275566+00:00"
+        "observed_at": "2026-12-23T14:22:49.809130+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "thehardtackle.com",
+      "english_match_detected": true,
+      "story_key": "Crystal Palace|dean henderson"
     },
     {
       "id": "841ba360ceffb1e6558b",
@@ -5034,23 +5569,23 @@
       "possible_players": [
         "Dean Henderson"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "thehardtackle.com",
-      "english_match_detected": true,
-      "story_key": "Nottingham Forest|dean henderson",
       "player_identity": {
         "player_id": "fpl:2026-27:198",
         "name": "Dean Henderson",
         "aliases": [
-          "Dean Henderson",
-          "Henderson"
+          "Henderson",
+          "Dean Henderson"
         ],
         "current_club": "Crystal Palace",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275566+00:00"
+        "observed_at": "2026-12-23T14:22:49.809130+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "thehardtackle.com",
+      "english_match_detected": true,
+      "story_key": "Nottingham Forest|dean henderson"
     },
     {
       "id": "f55edaa35b8583c0d4ea",
@@ -5066,13 +5601,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Eder Militao"
+        "Éder Militão"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|eder militao"
+      "story_key": "Manchester United|eder militao",
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "68e1afc562ad3b8237fd",
@@ -5088,13 +5635,25 @@
       "country": "Unknown",
       "league": "La Liga",
       "possible_players": [
-        "Eder Militao"
+        "Éder Militão"
       ],
       "related_reports": 2,
       "related_publishers": 2,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Real Madrid|eder militao"
+      "story_key": "Real Madrid|eder militao",
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "8db16eb55912510f5b85",
@@ -5161,7 +5720,26 @@
       "date": "2026-12-23T13:00:38+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Germán Valera"
+      ],
+      "player_evidence": [
+        "article_role"
+      ],
+      "snippet": "Manchester United may look to sign 24-year-old Spanish winger German Valera from La Liga club Elche in the winter transfer window.",
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:german valera",
+        "name": "Germán Valera",
+        "aliases": [
+          "Germán Valera"
+        ],
+        "current_club": "Elche CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Elche_CF",
+        "observed_at": "2026-12-23T14:22:35.946927+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "f86e7b75016513880830",
@@ -5176,7 +5754,26 @@
       "date": "2026-12-23T13:00:38+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Germán Valera"
+      ],
+      "player_evidence": [
+        "article_role"
+      ],
+      "snippet": "Manchester United may look to sign 24-year-old Spanish winger German Valera from La Liga club Elche in the winter transfer window.",
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:german valera",
+        "name": "Germán Valera",
+        "aliases": [
+          "Germán Valera"
+        ],
+        "current_club": "Elche CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Elche_CF",
+        "observed_at": "2026-12-23T14:22:35.946927+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "1958fe3c824c64ed75bf",
@@ -5199,12 +5796,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "snippet": "L’OM aimerait tenter sa chance avec un jeune défenseur de Manchester United cet hiver. L’encadrement de la masse salariale de la DNCG n’est plus en",
       "snippet_type": "publisher_description",
@@ -5588,12 +6185,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -5622,12 +6219,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -5689,23 +6286,23 @@
       "possible_players": [
         "Ethan Ampadu"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "motleedsnews.com",
-      "english_match_detected": true,
-      "story_key": "Chelsea|rory jennings",
       "player_identity": {
         "player_id": "fpl:2026-27:338",
         "name": "Ethan Ampadu",
         "aliases": [
-          "Ampadu",
-          "Ethan Ampadu"
+          "Ethan Ampadu",
+          "Ampadu"
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276154+00:00"
+        "observed_at": "2026-12-23T14:22:49.809661+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "motleedsnews.com",
+      "english_match_detected": true,
+      "story_key": "Chelsea|rory jennings"
     },
     {
       "id": "93224287c81817c82b18",
@@ -5871,20 +6468,6 @@
       "league": "Serie A"
     },
     {
-      "id": "01de877c32cf0c977e79",
-      "title": "SFA confirm Rangers Boxing Day referee and VAR appointments for Kilmarnock clash",
-      "author": "Stewart Wilson",
-      "club": "Rangers",
-      "language": "English",
-      "source": "heraldscotland.com",
-      "kind": "news",
-      "publisher_domain": "heraldscotland.com",
-      "url": "https://www.heraldscotland.com/sport/26843150.david-dickinson-named-referee-kilmarnock-vs-rangers/?ref=rss",
-      "date": "2026-12-23T12:52:00+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified"
-    },
-    {
       "id": "9fd0ed4aeea4deed0930",
       "title": "<![CDATA[ Jogador do Manresa denuncia ter sido vítima de assédio sexual no aeroporto de Barcelona ]]>",
       "author": "",
@@ -5939,7 +6522,7 @@
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274789+00:00"
+        "observed_at": "2026-12-23T14:22:49.808457+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -5968,7 +6551,7 @@
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274789+00:00"
+        "observed_at": "2026-12-23T14:22:49.808457+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -6060,7 +6643,9 @@
       "title_en": "Go without a goal? Naples can greet two attackers still 'dry'",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Lucca verso il Genoa, Neres tentato dal Brasile: due attaccanti del Napoli a secco di gol in stagione, verso l'addio",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "da238c9ef8471f8ba573",
@@ -6359,12 +6944,12 @@
         "player_id": "fpl:2026-27:419",
         "name": "Lisandro Martínez",
         "aliases": [
-          "Lisandro Martínez",
-          "Martinez"
+          "Martinez",
+          "Lisandro Martínez"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276432+00:00"
+        "observed_at": "2026-12-23T14:22:49.809932+00:00"
       },
       "snippet": "Lisandro Martínez i-a cerut conducerii lui Manchester United să analizeze eventualele oferte pentru el în perioada de transferuri din ianuarie. Fundașul argentinian a ajuns deja",
       "snippet_type": "publisher_description",
@@ -6661,9 +7246,20 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Pape Gueye",
-        "Pope Gueye's"
-      ]
+        "Pape Gueye"
+      ],
+      "player_identity": {
+        "player_id": "wiki:pape gueye",
+        "name": "Pape Gueye",
+        "aliases": [
+          "Pape Gueye"
+        ],
+        "current_club": "Villarreal CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Villarreal_CF",
+        "observed_at": "2026-12-23T14:22:45.774509+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "434a3d2aa1b4868514a5",
@@ -6862,6 +7458,20 @@
       "league": "Other / unclassified"
     },
     {
+      "id": "01de877c32cf0c977e79",
+      "title": "SFA confirm Rangers Boxing Day referee and VAR appointments for Kilmarnock clash",
+      "author": "",
+      "club": "Rangers",
+      "language": "English",
+      "source": "heraldscotland.com",
+      "kind": "news",
+      "publisher_domain": "heraldscotland.com",
+      "url": "https://www.heraldscotland.com/sport/26843150.david-dickinson-named-referee-kilmarnock-vs-rangers/?ref=rss",
+      "date": "2026-12-23T12:42:14+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified"
+    },
+    {
       "id": "8b8852fa6c79ec6eb8da",
       "title": "Diego Simeone, 15 anni all'Atletico Madrid. Com'era il calcio quando arrivò il Cholo",
       "author": "",
@@ -6975,12 +7585,12 @@
         "player_id": "fpl:2026-27:53",
         "name": "Johan Manzambi",
         "aliases": [
-          "Manzambi",
-          "Johan Manzambi"
+          "Johan Manzambi",
+          "Manzambi"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274936+00:00"
+        "observed_at": "2026-12-23T14:22:49.808578+00:00"
       },
       "snippet": "Le PSG a arrivé une nouvelle poste pour compenser les absences de Désiré Doué et de Kvicha Kvaratskhelia : Johan Manzambi (Aston Villa, 21 ans).",
       "snippet_type": "publisher_description",
@@ -7010,12 +7620,12 @@
         "player_id": "fpl:2026-27:53",
         "name": "Johan Manzambi",
         "aliases": [
-          "Manzambi",
-          "Johan Manzambi"
+          "Johan Manzambi",
+          "Manzambi"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274936+00:00"
+        "observed_at": "2026-12-23T14:22:49.808578+00:00"
       },
       "snippet": "Le PSG a arrivé une nouvelle poste pour compenser les absences de Désiré Doué et de Kvicha Kvaratskhelia : Johan Manzambi (Aston Villa, 21 ans).",
       "snippet_type": "publisher_description",
@@ -7280,12 +7890,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -7314,12 +7924,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -7461,7 +8071,21 @@
       "date": "2026-12-23T12:34:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Éder Militão"
+      ],
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "74b3ceb737cc3acc8627",
@@ -7476,7 +8100,21 @@
       "date": "2026-12-23T12:34:00+00:00",
       "country": "Unknown",
       "league": "La Liga",
-      "possible_players": []
+      "possible_players": [
+        "Éder Militão"
+      ],
+      "player_identity": {
+        "player_id": "wiki:eder militao",
+        "name": "Éder Militão",
+        "aliases": [
+          "Éder Militão"
+        ],
+        "current_club": "Real Madrid CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-23T14:22:42.612625+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "6cf643369f9f62ea7632",
@@ -7599,12 +8237,12 @@
         "player_id": "fpl:2026-27:9",
         "name": "Piero Hincapié",
         "aliases": [
-          "Piero Hincapié",
-          "Hincapie"
+          "Hincapie",
+          "Piero Hincapié"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274777+00:00"
+        "observed_at": "2026-12-23T14:22:49.808448+00:00"
       },
       "snippet": "Arsenal have announced that Piero Hincapie has signed a new long-term deal. The Gunners, in a statement, said:”Piero Hincapie has signed a new long-term",
       "snippet_type": "publisher_description",
@@ -7633,12 +8271,12 @@
         "player_id": "fpl:2026-27:39",
         "name": "Kosta Nedeljkovic",
         "aliases": [
-          "Nedeljkovic",
-          "Kosta Nedeljkovic"
+          "Kosta Nedeljkovic",
+          "Nedeljkovic"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274896+00:00"
+        "observed_at": "2026-12-23T14:22:49.808545+00:00"
       },
       "snippet": "McInnes pleased to have duo in contention as he explains why Curtis was given fresh deal",
       "snippet_type": "publisher_description",
@@ -8018,9 +8656,23 @@
       "date": "2026-12-23T12:30:00+00:00",
       "country": "Unknown",
       "league": "La Liga",
-      "possible_players": [],
+      "possible_players": [
+        "Hamza Abdelkarim"
+      ],
       "snippet": "According to Egyptian journalist Ibrahim Fayq (h/t SPORT), Hamza Abdelkarim’s representatives would welcome the possibility of a loan move to Ajax as Barcelona prepare to",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:hamza abdelkarim",
+        "name": "Hamza Abdelkarim",
+        "aliases": [
+          "Hamza Abdelkarim"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "8dcfc29a936719ac46bd",
@@ -8035,9 +8687,23 @@
       "date": "2026-12-23T12:30:00+00:00",
       "country": "Unknown",
       "league": "Eredivisie",
-      "possible_players": [],
+      "possible_players": [
+        "Hamza Abdelkarim"
+      ],
       "snippet": "According to Egyptian journalist Ibrahim Fayq (h/t SPORT), Hamza Abdelkarim’s representatives would welcome the possibility of a loan move to Ajax as Barcelona prepare to",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:hamza abdelkarim",
+        "name": "Hamza Abdelkarim",
+        "aliases": [
+          "Hamza Abdelkarim"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "4c707dcf73aa56a040f2",
@@ -8059,12 +8725,12 @@
         "player_id": "fpl:2026-27:422",
         "name": "Noussair Mazraoui",
         "aliases": [
-          "Mazraoui",
-          "Noussair Mazraoui"
+          "Noussair Mazraoui",
+          "Mazraoui"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276440+00:00"
+        "observed_at": "2026-12-23T14:22:49.809939+00:00"
       },
       "snippet": "Manchester United's Noussair Mazraoui is on Everton's radar as the club seeks to address its issues in January, as sale conditions are made clear.",
       "snippet_type": "publisher_description",
@@ -8524,12 +9190,12 @@
         "player_id": "fpl:2026-27:9",
         "name": "Piero Hincapié",
         "aliases": [
-          "Piero Hincapié",
-          "Hincapie"
+          "Hincapie",
+          "Piero Hincapié"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274777+00:00"
+        "observed_at": "2026-12-23T14:22:49.808448+00:00"
       },
       "snippet": "Bordalás espera llegadas El Getafe ya trabaja en reforzar la plantilla. En todos los estamentos del club son conscientes de que es necesario fichar ju",
       "snippet_type": "publisher_description",
@@ -8645,7 +9311,7 @@
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275758+00:00"
+        "observed_at": "2026-12-23T14:22:49.809328+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -8690,12 +9356,12 @@
         "player_id": "fpl:2026-27:451",
         "name": "Alex Murphy",
         "aliases": [
-          "Alex Murphy",
-          "A.Murphy"
+          "A.Murphy",
+          "Alex Murphy"
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276527+00:00"
+        "observed_at": "2026-12-23T14:22:49.810044+00:00"
       },
       "snippet": "The Magpies have lined up a possible summer transfer which would mark the end of Republic of Ireland youngsters time on Tyneside",
       "snippet_type": "publisher_description",
@@ -8901,12 +9567,12 @@
         "player_id": "fpl:2026-27:449",
         "name": "Lewis Hall",
         "aliases": [
-          "Hall",
-          "Lewis Hall"
+          "Lewis Hall",
+          "Hall"
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276520+00:00"
+        "observed_at": "2026-12-23T14:22:49.810039+00:00"
       },
       "snippet": "Manchester United chiefs want to sign a new centre-forward for Pochettino",
       "snippet_type": "publisher_description",
@@ -8935,12 +9601,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -8969,12 +9635,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -9223,9 +9889,20 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Eder Sarabia",
         "Marc Aguado"
-      ]
+      ],
+      "player_identity": {
+        "player_id": "wiki:marc aguado",
+        "name": "Marc Aguado",
+        "aliases": [
+          "Marc Aguado"
+        ],
+        "current_club": "Elche CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Elche_CF",
+        "observed_at": "2026-12-23T14:22:35.946927+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "e929ff18ed6f5fec0356",
@@ -9371,12 +10048,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 3,
@@ -9405,12 +10082,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -9614,12 +10291,12 @@
         "player_id": "fpl:2026-27:637",
         "name": "Robinio Vaz",
         "aliases": [
-          "Robinio Vaz",
-          "Vaz"
+          "Vaz",
+          "Robinio Vaz"
         ],
         "current_club": "Hull City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275991+00:00"
+        "observed_at": "2026-12-23T14:22:49.809518+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -9813,7 +10490,19 @@
       "snippet_type": "publisher_description",
       "player_evidence": [
         "article_role"
-      ]
+      ],
+      "player_identity": {
+        "player_id": "wiki:carl starfelt",
+        "name": "Carl Starfelt",
+        "aliases": [
+          "Carl Starfelt"
+        ],
+        "current_club": "RC Celta de Vigo",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+        "observed_at": "2026-12-23T14:22:34.339378+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "ea8094da928446ef1748",
@@ -9883,7 +10572,19 @@
       "related_publishers": 1,
       "earliest_detected_source": "barcauniversal.com",
       "english_match_detected": true,
-      "story_key": "Barcelona|marc bernal"
+      "story_key": "Barcelona|marc bernal",
+      "player_identity": {
+        "player_id": "wiki:marc bernal",
+        "name": "Marc Bernal",
+        "aliases": [
+          "Marc Bernal"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "fb53e4bea835ff14e27e",
@@ -10028,12 +10729,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -10057,12 +10758,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -10549,7 +11250,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 5,
@@ -10583,7 +11284,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -11606,7 +12307,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -11996,7 +12697,7 @@
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276319+00:00"
+        "observed_at": "2026-12-23T14:22:49.809825+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -12518,7 +13219,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276490+00:00"
+        "observed_at": "2026-12-23T14:22:49.810002+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -13310,9 +14011,6 @@
       "possible_players": [
         "Arnaud Kalimuendo"
       ],
-      "player_evidence": [
-        "official_roster_article"
-      ],
       "player_identity": {
         "player_id": "fpl:2026-27:493",
         "name": "Arnaud Kalimuendo",
@@ -13322,11 +14020,14 @@
         ],
         "current_club": "Nott'm Forest",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276678+00:00"
+        "observed_at": "2026-12-23T14:22:49.810179+00:00"
       },
       "snippet": "Ciblé par l’OL au mercato hivernal, Arnaud Kalimuendo (Nottingham Forest, 24 ans) pourrait pencher du côté du RC Lens, où il a déjà évolué dans",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "player_evidence": [
+        "official_roster_article"
+      ]
     },
     {
       "id": "7452b796e31883681daa",
@@ -13439,11 +14140,23 @@
       "possible_players": [
         "Robbie Ure"
       ],
+      "snippet": "Sevilla are set to shelve their plans to send Scotland striker Ure out on loan next month after he netted his first home goal for",
+      "snippet_type": "publisher_description",
       "player_evidence": [
         "article_role"
       ],
-      "snippet": "Sevilla are set to shelve their plans to send Scotland striker Ure out on loan next month after he netted his first home goal for",
-      "snippet_type": "publisher_description"
+      "player_identity": {
+        "player_id": "wiki:robbie ure",
+        "name": "Robbie Ure",
+        "aliases": [
+          "Robbie Ure"
+        ],
+        "current_club": "Sevilla FC",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Sevilla_FC",
+        "observed_at": "2026-12-23T14:22:44.317252+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "84e71eb28c1883cd0563",
@@ -13823,9 +14536,23 @@
       "date": "2026-12-23T11:12:04+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [],
+      "possible_players": [
+        "Alejandro Balde"
+      ],
       "snippet": "Liverpool will need either €30m or to agree to a mandatory clause if they are to sign Alejandro Balde from Barcelona in the January transfer",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "0ec908ac4244e9999d74",
@@ -13873,9 +14600,23 @@
       "date": "2026-12-23T11:11:32+00:00",
       "country": "Unknown",
       "league": "La Liga",
-      "possible_players": [],
+      "possible_players": [
+        "Karim Adeyemi"
+      ],
       "snippet": "Borussia Dortmund believe Karim Adeyemi’s move to Barcelona could continue generating significant income for the club, with sporting director Lars Ricken defending the decision to",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:karim adeyemi",
+        "name": "Karim Adeyemi",
+        "aliases": [
+          "Karim Adeyemi"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "8609b3d6dea74bc8f1b4",
@@ -13890,9 +14631,23 @@
       "date": "2026-12-23T11:11:32+00:00",
       "country": "Unknown",
       "league": "Bundesliga",
-      "possible_players": [],
+      "possible_players": [
+        "Karim Adeyemi"
+      ],
       "snippet": "Borussia Dortmund believe Karim Adeyemi’s move to Barcelona could continue generating significant income for the club, with sporting director Lars Ricken defending the decision to",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:karim adeyemi",
+        "name": "Karim Adeyemi",
+        "aliases": [
+          "Karim Adeyemi"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "e72bcf86778c064b4e25",
@@ -13991,7 +14746,14 @@
       "date": "2026-12-23T11:10:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Darwin Nunez"
+      ],
+      "player_evidence": [
+        "article_role"
+      ],
+      "snippet": "Mauricio Pochettino is pushing Manchester United to sign Al-Hilal striker Darwin Nunez this winter.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "a0e3fca6c020a4b32612",
@@ -14013,12 +14775,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -14066,7 +14828,9 @@
       "title_en": "Speakers in the sight of Branco and Fredberg! The jewel of Carrarese intrigued the Sampdoria",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Calciomercato Sampdoria, piace Gabriele Parlanti della Carrarese: qualità, duttilità e un importante vantaggio nella composizione della rosa blucerchiata",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "302bee530cf5f488c288",
@@ -14082,7 +14846,9 @@
       "title_en": "Change everything in Lucca: Accardi risks losing his plan A, advances Genoa",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Calciomercato Cagliari, si complica la pista che porta a Lorenzo Lucca del Napoli: il Genoa è in pole per assicurarsi l’attaccante ex Udinese e Pisa",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "577884fb32baec2b81e1",
@@ -14143,7 +14909,9 @@
       "title_en": "SATSE Canarias reports lack of nurses in the middle of Christmas for summer cuts in recruitment",
       "country": "Spain",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "La organización sindical pide que se cumpla lo acordado en la última Mesa Sectorial de Sanidad y se negocie la modificación de la actual normativa",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "08718b1760cb0a117aa4",
@@ -14173,7 +14941,9 @@
       "date": "2026-12-23T11:09:24+00:00",
       "country": "United Kingdom",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Championship club Burnley's transfer embargo has now been lifted after outstanding accounts were submitted.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "c4709ad9eb036580f01c",
@@ -14188,7 +14958,9 @@
       "date": "2026-12-23T11:09:24+00:00",
       "country": "United Kingdom",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Championship club Burnley's transfer embargo has now been lifted after outstanding accounts were submitted.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "900ab7bb2e2c81810c9c",
@@ -14298,7 +15070,9 @@
       "date": "2026-12-23T11:07:12+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Alexander Isak and Yankuba Minteh’s transfers to Newcastle United are under investigation in Sweden. The Sweden international striker joined the Premier League side from Real",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "e267925e9734c8031f3b",
@@ -14325,7 +15099,7 @@
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275706+00:00"
+        "observed_at": "2026-12-23T14:22:49.809282+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -14481,7 +15255,9 @@
       "title_en": "Pochettino presses for the United to close its first registration",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "El entrenador argentino quiere que lleguen cuanto antes los refuerzos, el club es el último de la Premier y la presión es asfixiante",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "d5dedc24d5872221ecbc",
@@ -15184,13 +15960,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Roberto Fernandez"
+        "Roberto Fernández"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|roberto fernandez"
+      "story_key": "Manchester United|roberto fernandez",
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "fd223e9026110ebb341a",
@@ -15273,12 +16061,12 @@
         "player_id": "fpl:2026-27:249",
         "name": "Thierno Barry",
         "aliases": [
-          "Thierno Barry",
-          "Barry"
+          "Barry",
+          "Thierno Barry"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275752+00:00"
+        "observed_at": "2026-12-23T14:22:49.809323+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -15978,12 +16766,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -16012,12 +16800,12 @@
         "player_id": "fpl:2026-27:231",
         "name": "Michael Keane",
         "aliases": [
-          "Keane",
-          "Michael Keane"
+          "Michael Keane",
+          "Keane"
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275708+00:00"
+        "observed_at": "2026-12-23T14:22:49.809284+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -16250,7 +17038,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -17672,8 +18460,20 @@
       "country": "France",
       "league": "Other / unclassified",
       "possible_players": [
-        "Arnau Ortiz's"
-      ]
+        "Arnau Ortiz"
+      ],
+      "player_identity": {
+        "player_id": "wiki:arnau ortiz",
+        "name": "Arnau Ortiz",
+        "aliases": [
+          "Arnau Ortiz"
+        ],
+        "current_club": "Atlético Madrid",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "observed_at": "2026-12-23T14:22:32.757134+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "3139a082b4d78199ea1e",
@@ -18063,7 +18863,19 @@
       "related_publishers": 1,
       "earliest_detected_source": "africatopsports.com",
       "english_match_detected": false,
-      "story_key": "Real Betis|ramy bensebaini"
+      "story_key": "Real Betis|ramy bensebaini",
+      "player_identity": {
+        "player_id": "wiki:ramy bensebaini",
+        "name": "Ramy Bensebaini",
+        "aliases": [
+          "Ramy Bensebaini"
+        ],
+        "current_club": "Borussia Dortmund",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+        "observed_at": "2026-12-23T14:22:48.867873+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "061e686a25bac34be8be",
@@ -19715,23 +20527,23 @@
       "possible_players": [
         "Sepp van den Berg"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "heraldscotland.com",
-      "english_match_detected": true,
-      "story_key": "Celtic|shaun maloney",
       "player_identity": {
         "player_id": "fpl:2026-27:85",
         "name": "Sepp van den Berg",
         "aliases": [
-          "Van den Berg",
-          "Sepp van den Berg"
+          "Sepp van den Berg",
+          "Van den Berg"
         ],
         "current_club": "Brentford",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275108+00:00"
+        "observed_at": "2026-12-23T14:22:49.808720+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "heraldscotland.com",
+      "english_match_detected": true,
+      "story_key": "Celtic|shaun maloney"
     },
     {
       "id": "22a3615b06f533e62b7b",
@@ -20031,13 +20843,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Roberto Fernandez"
+        "Roberto Fernández"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|roberto fernandez"
+      "story_key": "Manchester United|roberto fernandez",
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "566bbdd25b4503a2a994",
@@ -20920,12 +21744,12 @@
         "player_id": "fpl:2026-27:319",
         "name": "Sam Szmodics",
         "aliases": [
-          "Szmodics",
-          "Sam Szmodics"
+          "Sam Szmodics",
+          "Szmodics"
         ],
         "current_club": "Ipswich Town",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276062+00:00"
+        "observed_at": "2026-12-23T14:22:49.809588+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -21660,7 +22484,21 @@
       "date": "2026-12-23T09:16:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Alejandro Balde"
+      ],
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "74f4ae3dc640310d668b",
@@ -21677,10 +22515,20 @@
       "country": "Unknown",
       "league": "La Liga",
       "possible_players": [
-        "Mercado Betis",
-        "Fran García",
-        "Betis Market"
-      ]
+        "Fran García"
+      ],
+      "player_identity": {
+        "player_id": "wiki:fran garcia",
+        "name": "Fran García",
+        "aliases": [
+          "Fran García"
+        ],
+        "current_club": "Real Betis",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Betis",
+        "observed_at": "2026-12-23T14:22:41.753607+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "2f3ea5b2d4dfd2dde779",
@@ -21756,9 +22604,20 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Robin Le Normand",
-        "Luis Henrique"
-      ]
+        "Robin Le Normand"
+      ],
+      "player_identity": {
+        "player_id": "wiki:robin le normand",
+        "name": "Robin Le Normand",
+        "aliases": [
+          "Robin Le Normand"
+        ],
+        "current_club": "Atlético Madrid",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "observed_at": "2026-12-23T14:22:32.757134+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "e573410377bf3b59dbb1",
@@ -22516,12 +23375,12 @@
         "player_id": "fpl:2026-27:363",
         "name": "Giovanni Leoni",
         "aliases": [
-          "Giovanni Leoni",
-          "Leoni"
+          "Leoni",
+          "Giovanni Leoni"
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276243+00:00"
+        "observed_at": "2026-12-23T14:22:49.809744+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -22830,7 +23689,7 @@
         ],
         "current_club": "Fulham",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275816+00:00"
+        "observed_at": "2026-12-23T14:22:49.809379+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -22864,7 +23723,7 @@
         ],
         "current_club": "Fulham",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275816+00:00"
+        "observed_at": "2026-12-23T14:22:49.809379+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -22940,7 +23799,7 @@
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275758+00:00"
+        "observed_at": "2026-12-23T14:22:49.809328+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -24380,7 +25239,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 5,
@@ -24414,7 +25273,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -24843,7 +25702,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276490+00:00"
+        "observed_at": "2026-12-23T14:22:49.810002+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -24872,12 +25731,12 @@
         "player_id": "fpl:2026-27:183",
         "name": "Jack Rudoni",
         "aliases": [
-          "Rudoni",
-          "Jack Rudoni"
+          "Jack Rudoni",
+          "Rudoni"
         ],
         "current_club": "Coventry City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275493+00:00"
+        "observed_at": "2026-12-23T14:22:49.809067+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -24922,13 +25781,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Roberto Fernandez"
+        "Roberto Fernández"
       ],
       "related_reports": 3,
       "related_publishers": 3,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Manchester United|roberto fernandez"
+      "story_key": "Manchester United|roberto fernandez",
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "5b1a3ee824fdb54a9eff",
@@ -24944,13 +25815,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Ruben Vargas"
+        "Rubén Vargas"
       ],
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "thehardtackle.com",
       "english_match_detected": true,
-      "story_key": "Newcastle United|ruben vargas"
+      "story_key": "Newcastle United|ruben vargas",
+      "player_identity": {
+        "player_id": "wiki:ruben vargas",
+        "name": "Rubén Vargas",
+        "aliases": [
+          "Rubén Vargas"
+        ],
+        "current_club": "Sevilla FC",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Sevilla_FC",
+        "observed_at": "2026-12-23T14:22:44.317252+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "b30a571164877cd38346",
@@ -25127,12 +26010,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -25341,9 +26224,21 @@
       "country": "Italy",
       "league": "Other / unclassified",
       "possible_players": [
-        "Da Udogie"
+        "Alejandro Balde"
       ],
-      "title_en": "From Udogie to Balde, Juve moves on the market: l&#39; Ait-Nouri &egrave; possible. But c&rsquo;&egrave; also Tagliafico. . ."
+      "title_en": "From Udogie to Balde, Juve moves on the market: l&#39; Ait-Nouri &egrave; possible. But c&rsquo;&egrave; also Tagliafico. . .",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "243ae385c8a0503fa74b",
@@ -25718,7 +26613,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276287+00:00"
+        "observed_at": "2026-12-23T14:22:49.809786+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -26010,12 +26905,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -26039,12 +26934,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -26141,7 +27036,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 5,
@@ -26185,12 +27080,12 @@
         "player_id": "fpl:2026-27:55",
         "name": "Ollie Watkins",
         "aliases": [
-          "Ollie Watkins",
-          "Watkins"
+          "Watkins",
+          "Ollie Watkins"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274943+00:00"
+        "observed_at": "2026-12-23T14:22:49.808584+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -26251,7 +27146,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -26281,7 +27176,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -26548,7 +27443,21 @@
       "date": "2026-12-23T08:00:10+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Roberto Fernández"
+      ],
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "f9b7322102f572afedef",
@@ -26692,12 +27601,12 @@
         "player_id": "fpl:2026-27:56",
         "name": "Tammy Abraham",
         "aliases": [
-          "Abraham",
-          "Tammy Abraham"
+          "Tammy Abraham",
+          "Abraham"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274947+00:00"
+        "observed_at": "2026-12-23T14:22:49.808587+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -27142,7 +28051,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -27180,12 +28089,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -28845,12 +29754,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 3,
@@ -28971,12 +29880,12 @@
         "player_id": "fpl:2026-27:398",
         "name": "Phil Foden",
         "aliases": [
-          "Foden",
-          "Phil Foden"
+          "Phil Foden",
+          "Foden"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276350+00:00"
+        "observed_at": "2026-12-23T14:22:49.809852+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30153,12 +31062,12 @@
         "player_id": "fpl:2026-27:26",
         "name": "Kai Havertz",
         "aliases": [
-          "Havertz",
-          "Kai Havertz"
+          "Kai Havertz",
+          "Havertz"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274844+00:00"
+        "observed_at": "2026-12-23T14:22:49.808505+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30182,12 +31091,12 @@
         "player_id": "fpl:2026-27:26",
         "name": "Kai Havertz",
         "aliases": [
-          "Havertz",
-          "Kai Havertz"
+          "Kai Havertz",
+          "Havertz"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274844+00:00"
+        "observed_at": "2026-12-23T14:22:49.808505+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30481,12 +31390,12 @@
         "player_id": "fpl:2026-27:463",
         "name": "Nick Woltemade",
         "aliases": [
-          "Nick Woltemade",
-          "Woltemade"
+          "Woltemade",
+          "Nick Woltemade"
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276553+00:00"
+        "observed_at": "2026-12-23T14:22:49.810070+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -30575,12 +31484,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30659,7 +31568,19 @@
       "related_publishers": 1,
       "earliest_detected_source": "Teamtalk",
       "english_match_detected": true,
-      "story_key": "Manchester United|alejandro balde"
+      "story_key": "Manchester United|alejandro balde",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "0bc4c825c844e130d404",
@@ -30681,7 +31602,19 @@
       "related_publishers": 1,
       "earliest_detected_source": "Teamtalk",
       "english_match_detected": true,
-      "story_key": "Liverpool|alejandro balde"
+      "story_key": "Liverpool|alejandro balde",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "6f5b9150bb857e288321",
@@ -30703,7 +31636,19 @@
       "related_publishers": 1,
       "earliest_detected_source": "Teamtalk",
       "english_match_detected": true,
-      "story_key": "Barcelona|alejandro balde"
+      "story_key": "Barcelona|alejandro balde",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "998181c833addd8fba95",
@@ -30762,7 +31707,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30792,7 +31737,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -30931,12 +31876,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -30965,12 +31910,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -30999,12 +31944,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -31569,12 +32514,12 @@
         "player_id": "fpl:2026-27:406",
         "name": "Mateo Kovačić",
         "aliases": [
-          "Kovačić",
-          "Mateo Kovačić"
+          "Mateo Kovačić",
+          "Kovačić"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276365+00:00"
+        "observed_at": "2026-12-23T14:22:49.809869+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -32310,7 +33255,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276490+00:00"
+        "observed_at": "2026-12-23T14:22:49.810002+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -32428,7 +33373,7 @@
         ],
         "current_club": "Fulham",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275777+00:00"
+        "observed_at": "2026-12-23T14:22:49.809346+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -32530,23 +33475,23 @@
       "possible_players": [
         "Valentín Barco"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "footballtransfers.com",
-      "english_match_detected": true,
-      "story_key": "Arsenal|marcus thuram",
       "player_identity": {
         "player_id": "fpl:2026-27:568",
         "name": "Valentín Barco",
         "aliases": [
-          "Valentín Barco",
-          "Barco"
+          "Barco",
+          "Valentín Barco"
         ],
         "current_club": "Chelsea",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275427+00:00"
+        "observed_at": "2026-12-23T14:22:49.808986+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "footballtransfers.com",
+      "english_match_detected": true,
+      "story_key": "Arsenal|marcus thuram"
     },
     {
       "id": "54bb0e85b2eb8b6f62b6",
@@ -33039,12 +33984,12 @@
         "player_id": "fpl:2026-27:375",
         "name": "Trey Nyoni",
         "aliases": [
-          "Trey Nyoni",
-          "Nyoni"
+          "Nyoni",
+          "Trey Nyoni"
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276275+00:00"
+        "observed_at": "2026-12-23T14:22:49.809776+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -33200,12 +34145,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -33234,12 +34179,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -33283,12 +34228,12 @@
         "player_id": "fpl:2026-27:343",
         "name": "Daniel James",
         "aliases": [
-          "Daniel James",
-          "James"
+          "James",
+          "Daniel James"
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276167+00:00"
+        "observed_at": "2026-12-23T14:22:49.809672+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -33317,12 +34262,12 @@
         "player_id": "fpl:2026-27:343",
         "name": "Daniel James",
         "aliases": [
-          "Daniel James",
-          "James"
+          "James",
+          "Daniel James"
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276167+00:00"
+        "observed_at": "2026-12-23T14:22:49.809672+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -34107,7 +35052,7 @@
         ],
         "current_club": "Brighton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275286+00:00"
+        "observed_at": "2026-12-23T14:22:49.808870+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -35782,7 +36727,7 @@
         ],
         "current_club": "Fulham",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275777+00:00"
+        "observed_at": "2026-12-23T14:22:49.809346+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -36070,13 +37015,25 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Roberto Fernandez"
+        "Roberto Fernández"
       ],
       "snippet": "Manchester United are weighing up a January move for Espanyol striker Roberto Fernandez, who has a £25 million release clause in his contract.",
       "snippet_type": "publisher_description",
       "player_evidence": [
         "article_role"
-      ]
+      ],
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "4afd9b35e93311628ab2",
@@ -36169,12 +37126,12 @@
         "player_id": "fpl:2026-27:69",
         "name": "Alex Scott",
         "aliases": [
-          "Scott",
-          "Alex Scott"
+          "Alex Scott",
+          "Scott"
         ],
         "current_club": "Bournemouth",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275039+00:00"
+        "observed_at": "2026-12-23T14:22:49.808659+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 3,
@@ -36560,12 +37517,12 @@
         "player_id": "fpl:2026-27:406",
         "name": "Mateo Kovačić",
         "aliases": [
-          "Kovačić",
-          "Mateo Kovačić"
+          "Mateo Kovačić",
+          "Kovačić"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276365+00:00"
+        "observed_at": "2026-12-23T14:22:49.809869+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -36599,12 +37556,12 @@
         "player_id": "fpl:2026-27:406",
         "name": "Mateo Kovačić",
         "aliases": [
-          "Kovačić",
-          "Mateo Kovačić"
+          "Mateo Kovačić",
+          "Kovačić"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276365+00:00"
+        "observed_at": "2026-12-23T14:22:49.809869+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -36654,12 +37611,12 @@
         "player_id": "fpl:2026-27:370",
         "name": "Federico Chiesa",
         "aliases": [
-          "Federico Chiesa",
-          "Chiesa"
+          "Chiesa",
+          "Federico Chiesa"
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276259+00:00"
+        "observed_at": "2026-12-23T14:22:49.809764+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -36689,12 +37646,12 @@
         "player_id": "fpl:2026-27:370",
         "name": "Federico Chiesa",
         "aliases": [
-          "Federico Chiesa",
-          "Chiesa"
+          "Chiesa",
+          "Federico Chiesa"
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276259+00:00"
+        "observed_at": "2026-12-23T14:22:49.809764+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "player_evidence": [
@@ -37112,10 +38069,24 @@
       "date": "2026-12-22T23:23:22+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [],
+      "possible_players": [
+        "Alejandro Balde"
+      ],
       "title_en": "Barcelona, free way to the sale of Balde and opening at discount on the price: the details",
       "snippet": "Alejandro Balde può lasciare il Barcellona a gennaio: Manchester United e Liverpool interessati, i blaugrana chiedono 30 milioni di euro.",
-      "snippet_type": "publisher_description"
+      "snippet_type": "publisher_description",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "cdccca645519627dff23",
@@ -37434,11 +38405,6 @@
       "possible_players": [
         "Guglielmo Vicario"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "Soccer News",
-      "english_match_detected": true,
-      "story_key": "Juventus|lorenzo palmisani's",
       "player_identity": {
         "player_id": "fpl:2026-27:494",
         "name": "Guglielmo Vicario",
@@ -37448,9 +38414,14 @@
         ],
         "current_club": "Spurs",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276704+00:00"
+        "observed_at": "2026-12-23T14:22:49.810879+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Soccer News",
+      "english_match_detected": true,
+      "story_key": "Juventus|lorenzo palmisani's"
     },
     {
       "id": "a2bd3870cae7270921f7",
@@ -37964,7 +38935,21 @@
       "date": "2026-12-22T22:51:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Roberto Fernández"
+      ],
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "7e5926dda06353f0c17c",
@@ -38035,12 +39020,12 @@
         "player_id": "fpl:2026-27:7",
         "name": "Myles Lewis-Skelly",
         "aliases": [
-          "Myles Lewis-Skelly",
-          "Lewis-Skelly"
+          "Lewis-Skelly",
+          "Myles Lewis-Skelly"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274755+00:00"
+        "observed_at": "2026-12-23T14:22:49.808427+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 2,
@@ -38094,7 +39079,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 5,
@@ -43311,12 +44296,12 @@
         "player_id": "fpl:2026-27:398",
         "name": "Phil Foden",
         "aliases": [
-          "Foden",
-          "Phil Foden"
+          "Phil Foden",
+          "Foden"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276350+00:00"
+        "observed_at": "2026-12-23T14:22:49.809852+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -43340,12 +44325,12 @@
         "player_id": "fpl:2026-27:398",
         "name": "Phil Foden",
         "aliases": [
-          "Foden",
-          "Phil Foden"
+          "Phil Foden",
+          "Foden"
         ],
         "current_club": "Man City",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276350+00:00"
+        "observed_at": "2026-12-23T14:22:49.809852+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -43582,12 +44567,12 @@
         "player_id": "fpl:2026-27:55",
         "name": "Ollie Watkins",
         "aliases": [
-          "Ollie Watkins",
-          "Watkins"
+          "Watkins",
+          "Ollie Watkins"
         ],
         "current_club": "Aston Villa",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274943+00:00"
+        "observed_at": "2026-12-23T14:22:49.808584+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -43654,7 +44639,21 @@
       "date": "2026-12-22T20:40:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Gregor Kobel"
+      ],
+      "player_identity": {
+        "player_id": "wiki:gregor kobel",
+        "name": "Gregor Kobel",
+        "aliases": [
+          "Gregor Kobel"
+        ],
+        "current_club": "Borussia Dortmund",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+        "observed_at": "2026-12-23T14:22:48.867873+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "78895233732a97e4bed1",
@@ -43681,7 +44680,7 @@
         ],
         "current_club": "Spurs",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276756+00:00"
+        "observed_at": "2026-12-23T14:22:49.810931+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -44906,7 +45905,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276419+00:00"
+        "observed_at": "2026-12-23T14:22:49.809922+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -45086,12 +46085,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -45928,12 +46927,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -46254,12 +47253,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -46283,12 +47282,12 @@
         "player_id": "fpl:2026-27:431",
         "name": "Amad Diallo",
         "aliases": [
-          "Amad Diallo",
-          "Amad"
+          "Amad",
+          "Amad Diallo"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276463+00:00"
+        "observed_at": "2026-12-23T14:22:49.809966+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -46364,7 +47363,7 @@
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276492+00:00"
+        "observed_at": "2026-12-23T14:22:49.810006+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -47669,12 +48668,12 @@
         "player_id": "fpl:2026-27:568",
         "name": "Valentín Barco",
         "aliases": [
-          "Valentín Barco",
-          "Barco"
+          "Barco",
+          "Valentín Barco"
         ],
         "current_club": "Chelsea",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275427+00:00"
+        "observed_at": "2026-12-23T14:22:49.808986+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -49591,11 +50590,6 @@
       "possible_players": [
         "Tarik Muharemović"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "motleedsnews.com",
-      "english_match_detected": true,
-      "story_key": "Tottenham|adam pope",
       "player_identity": {
         "player_id": "fpl:2026-27:334",
         "name": "Tarik Muharemović",
@@ -49605,9 +50599,14 @@
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276138+00:00"
+        "observed_at": "2026-12-23T14:22:49.809651+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "motleedsnews.com",
+      "english_match_detected": true,
+      "story_key": "Tottenham|adam pope"
     },
     {
       "id": "aba72e031f15beafaaa7",
@@ -49733,12 +50732,12 @@
         "player_id": "fpl:2026-27:568",
         "name": "Valentín Barco",
         "aliases": [
-          "Valentín Barco",
-          "Barco"
+          "Barco",
+          "Valentín Barco"
         ],
         "current_club": "Chelsea",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275427+00:00"
+        "observed_at": "2026-12-23T14:22:49.808986+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -50323,13 +51322,25 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Better Than Brown"
+        "Alejandro Balde"
       ],
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "givemesport.com",
       "english_match_detected": true,
-      "story_key": "Liverpool|better than brown"
+      "story_key": "Liverpool|better than brown",
+      "player_identity": {
+        "player_id": "wiki:alejandro balde",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Balde"
+        ],
+        "current_club": "FC Barcelona",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-23T14:22:33.583885+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "b36cf168b154048af440",
@@ -51244,12 +52255,12 @@
         "player_id": "fpl:2026-27:343",
         "name": "Daniel James",
         "aliases": [
-          "Daniel James",
-          "James"
+          "James",
+          "Daniel James"
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276167+00:00"
+        "observed_at": "2026-12-23T14:22:49.809672+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -52053,12 +53064,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -52087,12 +53098,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 1,
@@ -52857,12 +53868,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53478,12 +54489,12 @@
         "player_id": "fpl:2026-27:26",
         "name": "Kai Havertz",
         "aliases": [
-          "Havertz",
-          "Kai Havertz"
+          "Kai Havertz",
+          "Havertz"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274844+00:00"
+        "observed_at": "2026-12-23T14:22:49.808505+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53507,12 +54518,12 @@
         "player_id": "fpl:2026-27:26",
         "name": "Kai Havertz",
         "aliases": [
-          "Havertz",
-          "Kai Havertz"
+          "Kai Havertz",
+          "Havertz"
         ],
         "current_club": "Arsenal",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.274844+00:00"
+        "observed_at": "2026-12-23T14:22:49.808505+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53652,12 +54663,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53739,12 +54750,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53769,12 +54780,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -53799,12 +54810,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -54028,10 +55039,21 @@
       "country": "France",
       "league": "Ligue 1",
       "possible_players": [
-        "Gregor Kobel",
-        "Lucas Chevalier"
+        "Gregor Kobel"
       ],
-      "title_en": "Mercato PSG: Gregor Kobel instead of Lucas Chevalier?"
+      "title_en": "Mercato PSG: Gregor Kobel instead of Lucas Chevalier?",
+      "player_identity": {
+        "player_id": "wiki:gregor kobel",
+        "name": "Gregor Kobel",
+        "aliases": [
+          "Gregor Kobel"
+        ],
+        "current_club": "Borussia Dortmund",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+        "observed_at": "2026-12-23T14:22:48.867873+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "4d00eadfdf1856875750",
@@ -54058,7 +55080,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 5,
@@ -54092,7 +55114,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -54191,9 +55213,20 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "La Liga",
-        "Red Devils"
-      ]
+        "Alex Freeman"
+      ],
+      "player_identity": {
+        "player_id": "wiki:alex freeman",
+        "name": "Alex Freeman",
+        "aliases": [
+          "Alex Freeman"
+        ],
+        "current_club": "Villarreal CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Villarreal_CF",
+        "observed_at": "2026-12-23T14:22:45.774509+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "7e65b18fbbf3984c34f6",
@@ -54209,9 +55242,20 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "La Liga",
-        "Red Devils"
-      ]
+        "Alex Freeman"
+      ],
+      "player_identity": {
+        "player_id": "wiki:alex freeman",
+        "name": "Alex Freeman",
+        "aliases": [
+          "Alex Freeman"
+        ],
+        "current_club": "Villarreal CF",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/Villarreal_CF",
+        "observed_at": "2026-12-23T14:22:45.774509+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "7b5f474d2dbb209cebad",
@@ -54359,7 +55403,21 @@
       "date": "2026-12-22T17:01:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [
+        "Roberto Fernández"
+      ],
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "4521f6a4cd5f5cc38a89",
@@ -54506,12 +55564,12 @@
         "player_id": "fpl:2026-27:343",
         "name": "Daniel James",
         "aliases": [
-          "Daniel James",
-          "James"
+          "James",
+          "Daniel James"
         ],
         "current_club": "Leeds",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276167+00:00"
+        "observed_at": "2026-12-23T14:22:49.809672+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -54786,12 +55844,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -54815,12 +55873,12 @@
         "player_id": "fpl:2026-27:424",
         "name": "Harry Amass",
         "aliases": [
-          "Harry Amass",
-          "Amass"
+          "Amass",
+          "Harry Amass"
         ],
         "current_club": "Man Utd",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276445+00:00"
+        "observed_at": "2026-12-23T14:22:49.809943+00:00"
       },
       "identity_evidence": "official_roster_name_match"
     },
@@ -54887,11 +55945,6 @@
       "possible_players": [
         "Jarrad Branthwaite"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "goodisonnews.com",
-      "english_match_detected": true,
-      "story_key": "Manchester United|julien laurens",
       "player_identity": {
         "player_id": "fpl:2026-27:230",
         "name": "Jarrad Branthwaite",
@@ -54901,9 +55954,14 @@
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275706+00:00"
+        "observed_at": "2026-12-23T14:22:49.809282+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "goodisonnews.com",
+      "english_match_detected": true,
+      "story_key": "Manchester United|julien laurens"
     },
     {
       "id": "500c8b59f5d33d9a0408",
@@ -54921,11 +55979,6 @@
       "possible_players": [
         "Jarrad Branthwaite"
       ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "goodisonnews.com",
-      "english_match_detected": true,
-      "story_key": "Everton|julien laurens",
       "player_identity": {
         "player_id": "fpl:2026-27:230",
         "name": "Jarrad Branthwaite",
@@ -54935,9 +55988,14 @@
         ],
         "current_club": "Everton",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.275706+00:00"
+        "observed_at": "2026-12-23T14:22:49.809282+00:00"
       },
-      "identity_evidence": "official_roster_name_match"
+      "identity_evidence": "official_roster_name_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "goodisonnews.com",
+      "english_match_detected": true,
+      "story_key": "Everton|julien laurens"
     },
     {
       "id": "c4c153a5c008211377ea",
@@ -55155,7 +56213,7 @@
         ],
         "current_club": "Liverpool",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276257+00:00"
+        "observed_at": "2026-12-23T14:22:49.809762+00:00"
       },
       "identity_evidence": "official_roster_name_match",
       "related_reports": 4,
@@ -55311,14 +56369,26 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Roberto Fernandez"
+        "Roberto Fernández"
       ],
       "title_en": "Naples wants Roberto Fernandez! Moretto: \"Contacts concrete, there is a particular clause\"",
       "related_reports": 1,
       "related_publishers": 1,
       "earliest_detected_source": "Tutto Napoli",
       "english_match_detected": false,
-      "story_key": "Napoli|roberto fernandez"
+      "story_key": "Napoli|roberto fernandez",
+      "player_identity": {
+        "player_id": "wiki:roberto fernandez",
+        "name": "Roberto Fernández",
+        "aliases": [
+          "Roberto Fernández"
+        ],
+        "current_club": "RCD Espanyol",
+        "source": "wikipedia_squad",
+        "source_url": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-23T14:22:36.640851+00:00"
+      },
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "1697d9bedfbc77104f69",
@@ -56866,448 +57936,6 @@
       "country": "Italy",
       "league": "Serie A",
       "title_en": "Lazio, Panucci: \"It reminds me of Greece and Leicester. In the final against Inter...\""
-    },
-    {
-      "id": "8de348b8bfb82b81ae8b",
-      "title": "Gary Neville says Araujo has ‘transformed Liverpool’, get the deal done",
-      "author": "Angus Sinclair",
-      "club": "Liverpool",
-      "language": "English",
-      "source": "rousingthekop.com",
-      "kind": "news",
-      "publisher_domain": "rousingthekop.com",
-      "url": "https://www.rousingthekop.com/2026/12/22/gary-neville-says-araujo-has-transformed-liverpool-get-the-deal-done/",
-      "date": "2026-12-22T16:30:00+00:00",
-      "country": "Unknown",
-      "league": "Premier League"
-    },
-    {
-      "id": "849cd7c4078242e2c9c1",
-      "title": "OM Mercato : ça chauffe avec un numéro 9 pour l’été prochain !",
-      "author": "Fabien Chorlet",
-      "club": "Other clubs",
-      "language": "French",
-      "source": "butfootballclub.fr",
-      "kind": "transfer",
-      "publisher_domain": "butfootballclub.fr",
-      "url": "https://www.butfootballclub.fr/1723500-om-mercato-ca-chauffe-avec-un-numero-9-pour-lete-prochain/",
-      "date": "2026-12-22T16:30:00+00:00",
-      "country": "France",
-      "league": "Other / unclassified",
-      "possible_players": [],
-      "title_en": "OM Mercato: it heats up with a number 9 for next summer!"
-    },
-    {
-      "id": "41b4be78a34b747645ad",
-      "title": "Roberto Fern&aacute;ndez-Napoli, Moretto: &quot;L'Espanyol lo cede per la clausola, piace moltissimo a Manna&quot;",
-      "author": "",
-      "club": "Napoli",
-      "language": "Italian",
-      "source": "calcionapoli24.it",
-      "kind": "transfer",
-      "publisher_domain": "calcionapoli24.it",
-      "url": "https://www.calcionapoli24.it/calcio_mercato/roberto-fernndez-napoli-moretto-l-espanyol-lo-cede-per-la-clausola-piace-moltissimo-a-n707768.html",
-      "date": "2026-12-22T16:30:00+00:00",
-      "country": "Italy",
-      "league": "Serie A",
-      "possible_players": [
-        "Roberto Fern"
-      ],
-      "title_en": "Roberto Fern&aacute;ndez-Napoli, Moretto: &quot;L'Espanyol cedes it for the clause, very much likes Manna&quot;",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "calcionapoli24.it",
-      "english_match_detected": false,
-      "story_key": "Napoli|roberto fern"
-    },
-    {
-      "id": "a87bcd57df9345197d67",
-      "title": "Júnior Santos pode deixar Botafogo e acertar com Juventude",
-      "author": "",
-      "club": "Botafogo",
-      "language": "Portuguese",
-      "source": "odia.ig.com.br",
-      "kind": "news",
-      "publisher_domain": "odia.ig.com.br",
-      "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7333985-junior-santos-pode-deixar-botafogo-e-acertar-com-juventude.html",
-      "date": "2026-12-22T16:30:00+00:00",
-      "country": "Brazil",
-      "league": "Other / unclassified",
-      "title_en": "Junior Santos can leave Botafogo and get it right with Youth"
-    },
-    {
-      "id": "84020becd8d32150aab8",
-      "title": "Walsall sign ex-Manchester City academy winger Ashton Muir",
-      "author": "George Bennett",
-      "club": "Manchester City",
-      "language": "English",
-      "source": "expressandstar.com",
-      "kind": "transfer",
-      "publisher_domain": "expressandstar.com",
-      "url": "https://www.expressandstar.com/sport/football/walsall-fc/walsall-sign-ex-manchester-city-academy-winger-ashton-muir-9522886",
-      "date": "2026-12-22T16:29:54+00:00",
-      "country": "Unknown",
-      "league": "Premier League",
-      "possible_players": [
-        "Ashton Muir"
-      ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "expressandstar.com",
-      "english_match_detected": true,
-      "story_key": "Manchester City|ashton muir"
-    },
-    {
-      "id": "dc8abb80fcc83d4d6eb2",
-      "title": "'Almost done' - Fabrizio Romano confirms Tottenham are 'closing in' on new Sporting Director",
-      "author": "Bharad Thirumalai",
-      "club": "Tottenham",
-      "language": "English",
-      "source": "spurs-web.com",
-      "kind": "news",
-      "publisher_domain": "spurs-web.com",
-      "url": "https://www.spurs-web.com/spurs-news/piero-ausilio-to-tottenham-update-fabrizio-romano-reveals-everything-he-knows/",
-      "date": "2026-12-22T16:29:50+00:00",
-      "country": "Unknown",
-      "league": "Premier League"
-    },
-    {
-      "id": "da6b4331da4a14c2947e",
-      "title": "Nottingham Forest transfer news: Tricky Trees ‘set’ asking price for goalkeeper as January exit looms",
-      "author": "Joshua Cole",
-      "club": "Nottingham Forest",
-      "language": "English",
-      "source": "footballwhispers.com",
-      "kind": "transfer",
-      "publisher_domain": "footballwhispers.com",
-      "url": "https://footballwhispers.com/blog/nottingham-forest-transfer-news-tricky-trees-set-asking-price-for-goalkeeper-as-january-exit-looms/",
-      "date": "2026-12-22T16:28:57+00:00",
-      "country": "Unknown",
-      "league": "Premier League",
-      "possible_players": [
-        "Tricky Trees"
-      ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "footballwhispers.com",
-      "english_match_detected": true,
-      "story_key": "Nottingham Forest|tricky trees"
-    },
-    {
-      "id": "4be2b5eaef5ca403f5b0",
-      "title": "Roma propose Ghilardi-Henrique swap to Inter as Nerazzurri seek central defender",
-      "author": "Julian Faustini",
-      "club": "Inter Milan",
-      "language": "English",
-      "source": "getfootballnewsitaly.com",
-      "kind": "news",
-      "publisher_domain": "getfootballnewsitaly.com",
-      "url": "https://www.getfootballnewsitaly.com/2026/roma-propose-ghilardi-henrique-swap-to-inter-as-nerazzurri-seek-central-defender/",
-      "date": "2026-12-22T16:28:43+00:00",
-      "country": "Unknown",
-      "league": "Serie A"
-    },
-    {
-      "id": "d526901bff5ab65c0d16",
-      "title": "Roma propose Ghilardi-Henrique swap to Inter as Nerazzurri seek central defender",
-      "author": "Julian Faustini",
-      "club": "Roma",
-      "language": "English",
-      "source": "getfootballnewsitaly.com",
-      "kind": "news",
-      "publisher_domain": "getfootballnewsitaly.com",
-      "url": "https://www.getfootballnewsitaly.com/2026/roma-propose-ghilardi-henrique-swap-to-inter-as-nerazzurri-seek-central-defender/",
-      "date": "2026-12-22T16:28:43+00:00",
-      "country": "Unknown",
-      "league": "Serie A"
-    },
-    {
-      "id": "a2cacb78df4fb49299d7",
-      "title": "Napoli-André, si accelera! Spedita bozza di contratto, cifre e durata dell'accordo",
-      "author": "",
-      "club": "Napoli",
-      "language": "Italian",
-      "source": "Tutto Napoli",
-      "kind": "news",
-      "publisher_domain": "tuttonapoli.net",
-      "url": "https://www.tuttonapoli.net/in-primo-piano/napoli-andre-accelera-sky-spedita-bozza-contratto-cifre-durata-accordo-665474",
-      "date": "2026-12-22T16:28:43+00:00",
-      "country": "Unknown",
-      "league": "Serie A",
-      "title_en": "Napoli-André, speed up! Expenditure of contract, figures and duration of the agreement"
-    },
-    {
-      "id": "b51c048ced0d7ec4083e",
-      "title": "TV: Palmeiras vai tentar novos modelos de negócio por Danilo, do Botafogo; Santos também não desiste",
-      "author": "",
-      "club": "Palmeiras",
-      "language": "Portuguese",
-      "source": "FogaoNET",
-      "kind": "news",
-      "publisher_domain": "fogaonet.com",
-      "url": "https://www.fogaonet.com/noticias-do-botafogo/palmeiras-novos-modelos-negocio-danilo-botafogo-santos-nao-desiste/",
-      "date": "2026-12-22T16:28:37+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "title_en": "TV: Palmeiras will try new business models by Danilo of Botafogo; Santos doesn't give up either."
-    },
-    {
-      "id": "f701ff2131e88e6f5157",
-      "title": "TV: Palmeiras vai tentar novos modelos de negócio por Danilo, do Botafogo; Santos também não desiste",
-      "author": "",
-      "club": "Botafogo",
-      "language": "Portuguese",
-      "source": "FogaoNET",
-      "kind": "news",
-      "publisher_domain": "fogaonet.com",
-      "url": "https://www.fogaonet.com/noticias-do-botafogo/palmeiras-novos-modelos-negocio-danilo-botafogo-santos-nao-desiste/",
-      "date": "2026-12-22T16:28:37+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "title_en": "TV: Palmeiras will try new business models by Danilo of Botafogo; Santos doesn't give up either."
-    },
-    {
-      "id": "3a514a53787d08a67b1e",
-      "title": "Falkirk boss John McGlynn on what he expects from January transfer window",
-      "author": "Press Association Sport Staff",
-      "club": "Other clubs",
-      "language": "English",
-      "source": "heraldscotland.com",
-      "kind": "transfer",
-      "publisher_domain": "heraldscotland.com",
-      "url": "https://www.heraldscotland.com/sport/26840897.mcglynn-expects-falkirks-january-transfer-window/?ref=rss",
-      "date": "2026-12-22T16:28:32+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "John McGlynn"
-      ]
-    },
-    {
-      "id": "64413ce7a5f73d4cfba9",
-      "title": "Ronald Araujo thoughts on Liverpool transfer revealed after &#8216;transformative&#8217; verdict",
-      "author": "",
-      "club": "Liverpool",
-      "language": "English",
-      "source": "Teamtalk",
-      "kind": "transfer",
-      "publisher_domain": "teamtalk.com",
-      "url": "https://www.teamtalk.com/liverpool/ronald-araujo-reds-transfer",
-      "date": "2026-12-22T16:28:05+00:00",
-      "country": "Unknown",
-      "league": "Premier League",
-      "possible_players": [
-        "Ronald Araujo"
-      ],
-      "player_identity": {
-        "player_id": "fpl:2026-27:579",
-        "name": "Ronald Araujo",
-        "aliases": [
-          "Ronald Araujo",
-          "Araujo"
-        ],
-        "current_club": "Liverpool",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T14:17:29.276299+00:00"
-      },
-      "identity_evidence": "official_roster_name_match",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "Teamtalk",
-      "english_match_detected": true,
-      "story_key": "Liverpool|ronald araujo"
-    },
-    {
-      "id": "3c89c11850449b333cc0",
-      "title": "Former Carlisle United captain denied Blues reunion after loan recall",
-      "author": "",
-      "club": "Other clubs",
-      "language": "English",
-      "source": "newsandstar.co.uk",
-      "kind": "transfer",
-      "publisher_domain": "newsandstar.co.uk",
-      "url": "https://www.newsandstar.co.uk/sport/26840886.grimsby-town-recall-sam-lavelle-hartlepool-united-loan/?ref=rss",
-      "date": "2026-12-22T16:27:48+00:00",
-      "country": "United Kingdom",
-      "league": "Other / unclassified",
-      "possible_players": []
-    },
-    {
-      "id": "9082a239cdd6534964cb",
-      "title": "OL : le retour de Karim Benzema toujours dans les tuyaux ?",
-      "author": "",
-      "club": "Other clubs",
-      "language": "French",
-      "source": "foot-national.com",
-      "kind": "transfer",
-      "publisher_domain": "foot-national.com",
-      "url": "https://www.foot-national.com/mercato/ol-le-retour-de-karim-benzema-toujours-dans-les-tuyaux-970830",
-      "date": "2026-12-22T16:27:00+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "Karim Benzema"
-      ],
-      "title_en": "OL: the return of Karim Benzema still in the pipes?"
-    },
-    {
-      "id": "764c16cfef200253bc74",
-      "title": "Calciomercato Milan, Jashari rimarrà in rossonero a gennaio | Pm news",
-      "author": "Alessia Scataglini",
-      "club": "AC Milan",
-      "language": "Italian",
-      "source": "pianetamilan.it",
-      "kind": "transfer",
-      "publisher_domain": "pianetamilan.it",
-      "url": "https://www.pianetamilan.it/calciomercato/news-calciomercato/calciomercato-milan-jashari-rimarra-in-rossonero-a-gennaio-pm-news/",
-      "date": "2026-12-22T16:26:55+00:00",
-      "country": "Italy",
-      "league": "Serie A",
-      "possible_players": [],
-      "title_en": "Calciomercato Milan, Jashari will remain in Rossonero in January | Pm news"
-    },
-    {
-      "id": "37e74ea791df79509f77",
-      "title": "Jude Bellingham 'humbled' to tears as he's granted Freeman of Dudley borough award",
-      "author": "",
-      "club": "Birmingham City",
-      "language": "English",
-      "source": "Birmingham Live",
-      "kind": "news",
-      "publisher_domain": "birminghammail.co.uk",
-      "url": "https://www.birminghammail.co.uk/black-country/jude-bellingham-humbled-tears-hes-35092819",
-      "date": "2026-12-22T16:26:01+00:00",
-      "country": "United Kingdom",
-      "league": "Other / unclassified"
-    },
-    {
-      "id": "2c9963e212ed100e496b",
-      "title": "Gift Orban : qui est l’attaquant nigérian qui marque plus de buts que Osimhen et Salah en Turquie ?",
-      "author": "Elmut Pinto",
-      "club": "Other clubs",
-      "language": "French",
-      "source": "africatopsports.com",
-      "kind": "transfer",
-      "publisher_domain": "africatopsports.com",
-      "url": "https://africatopsports.com/football/gift-orban-qui-est-lattaquant-nigerian-qui-marque-plus-de-buts-que-osimhen-et-salah-en-turquie/",
-      "date": "2026-12-22T16:25:41+00:00",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "Gift Orban"
-      ],
-      "title_en": "Gift Orban: Who is the Nigerian striker who scores more goals than Osimhen and Salah in Turkey?"
-    },
-    {
-      "id": "c0a8d505366750860b96",
-      "title": "Fenerbahçe-Erzincanspor | CANLI (Ziraat Türkiye Kupası 5. Tur)",
-      "author": "",
-      "club": "Fenerbahce",
-      "language": "Turkish",
-      "source": "aspor.com.tr",
-      "kind": "news",
-      "publisher_domain": "aspor.com.tr",
-      "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahce-erzincanspor-canli-ziraat-turkiye-kupasi-5-tur",
-      "date": "2026-12-22T16:25:31+00:00",
-      "country": "Turkey",
-      "league": "Super Lig",
-      "title_en": "Fenerbahçe-Erchainanspor ANLI LIVE (Ziraat Turkey Cup 5. Tour)"
-    },
-    {
-      "id": "ee253a35c12c03ae6f65",
-      "title": "Fenerbahçe'den Ziraat Türkiye Kupası'nda yarım düzine gol! Kanarya son 16'da",
-      "author": "",
-      "club": "Fenerbahce",
-      "language": "Turkish",
-      "source": "aspor.com.tr",
-      "kind": "news",
-      "publisher_domain": "aspor.com.tr",
-      "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahceden-ziraat-turkiye-kupasinda-yarim-duzine-gol-kanarya-son-16da",
-      "date": "2026-12-22T16:25:31+00:00",
-      "country": "Turkey",
-      "league": "Super Lig",
-      "title_en": "Half dozen goals in the Turkish Cup of Fame from Fenerbahçe! Canary in the last 16"
-    },
-    {
-      "id": "959c883638884b8f776e",
-      "title": "Supercoppa Italiana, minuto di silenzio prima di Inter-Lazio: il motivo",
-      "author": "",
-      "club": "Inter Milan",
-      "language": "Italian",
-      "source": "lalaziosiamonoi.it",
-      "kind": "news",
-      "publisher_domain": "lalaziosiamonoi.it",
-      "url": "https://www.lalaziosiamonoi.it/in-evidenza/supercoppa-italiana-minuto-silenzio-inter-lazio-motivo-257829",
-      "date": "2026-12-22T16:25:00+00:00",
-      "country": "Italy",
-      "league": "Serie A",
-      "title_en": "Italian Super Cup, silence minute before Inter-Lazio: the reason"
-    },
-    {
-      "id": "6e0e0c1159e78f123d1d",
-      "title": "Supercoppa Italiana, minuto di silenzio prima di Inter-Lazio: il motivo",
-      "author": "",
-      "club": "Lazio",
-      "language": "Italian",
-      "source": "lalaziosiamonoi.it",
-      "kind": "news",
-      "publisher_domain": "lalaziosiamonoi.it",
-      "url": "https://www.lalaziosiamonoi.it/in-evidenza/supercoppa-italiana-minuto-silenzio-inter-lazio-motivo-257829",
-      "date": "2026-12-22T16:25:00+00:00",
-      "country": "Italy",
-      "league": "Serie A",
-      "title_en": "Italian Super Cup, silence minute before Inter-Lazio: the reason"
-    },
-    {
-      "id": "7db73d1eaf9e21f3fc0a",
-      "title": "Conferme sullo scambio Luis Henrique Ghilardi: svelate le cifre e la possibile svolta",
-      "author": "Alberto Petrosilli",
-      "club": "Inter Milan",
-      "language": "Italian",
-      "source": "internews24.com",
-      "kind": "transfer",
-      "publisher_domain": "internews24.com",
-      "url": "https://www.internews24.com/mercato-inter-conferme-scambio-luis-henrique-ghilardi-biafora/",
-      "date": "2026-12-22T16:25:00+00:00",
-      "country": "Unknown",
-      "league": "Serie A",
-      "possible_players": [
-        "Luis Henrique Ghilardi"
-      ],
-      "title_en": "Luis Henrique Ghilardi: unveil the figures and the possible breakthrough",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "internews24.com",
-      "english_match_detected": false,
-      "story_key": "Inter Milan|luis henrique ghilardi"
-    },
-    {
-      "id": "f57d53ae632a5432bd42",
-      "title": "Bellingham on 'unconditional love' for hometown Dudley",
-      "author": "",
-      "club": "England",
-      "language": "English",
-      "source": "BBC Sport England",
-      "kind": "news",
-      "publisher_domain": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T16:24:56+00:00",
-      "country": "United Kingdom",
-      "league": "Other / unclassified"
-    },
-    {
-      "id": "8620e39d996e53c7ef01",
-      "title": "Paris Saint-Germain announce ground-breaking partnership with leading Scottish school",
-      "author": "",
-      "club": "Paris Saint-Germain",
-      "language": "English",
-      "source": "heraldscotland.com",
-      "kind": "news",
-      "publisher_domain": "heraldscotland.com",
-      "url": "https://www.heraldscotland.com/sport/26840748.paris-saint-germain-announce-partnership-leading-scottish-school/?ref=rss",
-      "date": "2026-12-22T16:24:00+00:00",
-      "country": "Unknown",
-      "league": "Ligue 1"
     }
   ],
   "sources": [
@@ -57377,9 +58005,9 @@
       "language": "English",
       "url": "https://www.getfootballnewsfrance.com/feed/",
       "status": "reachable",
-      "reports": 8,
-      "transfer_reports": 0,
-      "unique_reports": 6,
+      "reports": 10,
+      "transfer_reports": 1,
+      "unique_reports": 7,
       "country": "Unknown"
     },
     {
@@ -57488,9 +58116,9 @@
       "language": "Italian",
       "url": "https://www.tuttomercatoweb.com/rss/",
       "status": "reachable",
-      "reports": 14,
+      "reports": 15,
       "transfer_reports": 0,
-      "unique_reports": 10,
+      "unique_reports": 11,
       "country": "Unknown"
     },
     {
@@ -57562,7 +58190,7 @@
       "url": "https://www.gazetaesportiva.com/feed/",
       "status": "reachable",
       "reports": 19,
-      "transfer_reports": 3,
+      "transfer_reports": 4,
       "unique_reports": 18,
       "country": "Unknown"
     },
@@ -57782,9 +58410,9 @@
       "language": "Romanian",
       "url": "https://www.digisport.ro/rss",
       "status": "reachable",
-      "reports": 22,
-      "transfer_reports": 11,
-      "unique_reports": 19,
+      "reports": 21,
+      "transfer_reports": 10,
+      "unique_reports": 18,
       "country": "Romania",
       "validated_at": 1797995451.155813
     },
@@ -57822,10 +58450,10 @@
       "title": "Africa Top Sports",
       "language": "French",
       "url": "https://www.africatopsports.com/feed/",
-      "status": "reachable",
-      "reports": 2,
-      "transfer_reports": 2,
-      "unique_reports": 2,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Unknown"
     },
     {
@@ -57985,9 +58613,9 @@
       "language": "English",
       "url": "https://www.teamtalk.com/feed",
       "status": "reachable",
-      "reports": 44,
-      "transfer_reports": 16,
-      "unique_reports": 30,
+      "reports": 42,
+      "transfer_reports": 15,
+      "unique_reports": 29,
       "country": "Unknown"
     },
     {
@@ -58005,9 +58633,9 @@
       "language": "English",
       "url": "https://www.footballinsider247.com/feed/",
       "status": "reachable",
-      "reports": 16,
+      "reports": 14,
       "transfer_reports": 3,
-      "unique_reports": 14,
+      "unique_reports": 12,
       "country": "Unknown"
     },
     {
@@ -58197,9 +58825,9 @@
       "language": "Norwegian",
       "url": "https://www.sporten.com/feed/",
       "status": "reachable",
-      "reports": 8,
+      "reports": 9,
       "transfer_reports": 0,
-      "unique_reports": 7,
+      "unique_reports": 8,
       "country": "Unknown"
     },
     {
@@ -58378,9 +59006,9 @@
       "language": "Italian",
       "url": "https://www.tuttojuve.com/rss/",
       "status": "reachable",
-      "reports": 22,
-      "transfer_reports": 6,
-      "unique_reports": 13,
+      "reports": 23,
+      "transfer_reports": 7,
+      "unique_reports": 14,
       "country": "Unknown"
     },
     {
@@ -58388,9 +59016,9 @@
       "language": "Italian",
       "url": "https://www.milannews.it/rss/",
       "status": "reachable",
-      "reports": 17,
+      "reports": 16,
       "transfer_reports": 9,
-      "unique_reports": 17,
+      "unique_reports": 16,
       "country": "Italy"
     },
     {
@@ -58589,7 +59217,7 @@
       "url": "https://thehardtackle.com/feed/",
       "status": "reachable",
       "reports": 15,
-      "transfer_reports": 8,
+      "transfer_reports": 9,
       "unique_reports": 10,
       "country": "Unknown"
     },
@@ -58608,7 +59236,7 @@
       "language": "English",
       "url": "https://www.thisisanfield.com/feed/",
       "status": "reachable",
-      "reports": 17,
+      "reports": 16,
       "transfer_reports": 4,
       "unique_reports": 14,
       "country": "Unknown"
@@ -58770,9 +59398,9 @@
       "language": "English",
       "url": "https://www.goodisonnews.com/feed/",
       "status": "reachable",
-      "reports": 63,
-      "transfer_reports": 26,
-      "unique_reports": 52,
+      "reports": 68,
+      "transfer_reports": 29,
+      "unique_reports": 55,
       "country": "Unknown"
     },
     {
@@ -58790,9 +59418,9 @@
       "language": "English",
       "url": "https://www.planetfootball.com/feed",
       "status": "reachable",
-      "reports": 1,
-      "transfer_reports": 0,
-      "unique_reports": 1,
+      "reports": 2,
+      "transfer_reports": 1,
+      "unique_reports": 2,
       "country": "Unknown"
     },
     {
@@ -58943,9 +59571,9 @@
       "language": "Portuguese",
       "url": "https://www.record.pt/rss",
       "status": "reachable",
-      "reports": 6,
+      "reports": 8,
       "transfer_reports": 1,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "Portugal"
     },
     {
@@ -59004,9 +59632,9 @@
       "language": "Spanish",
       "url": "https://www.ole.com.ar/rss/",
       "status": "reachable",
-      "reports": 6,
+      "reports": 7,
       "transfer_reports": 1,
-      "unique_reports": 5,
+      "unique_reports": 6,
       "country": "Argentina"
     },
     {
@@ -59086,9 +59714,9 @@
       "language": "Polish",
       "url": "https://transfery.info/rss",
       "status": "reachable",
-      "reports": 8,
-      "transfer_reports": 5,
-      "unique_reports": 8,
+      "reports": 7,
+      "transfer_reports": 4,
+      "unique_reports": 7,
       "country": "Unknown"
     },
     {
@@ -60086,9 +60714,9 @@
       "language": "Dutch",
       "url": "https://1908.nl/rss.xml",
       "status": "reachable",
-      "reports": 34,
+      "reports": 35,
       "transfer_reports": 0,
-      "unique_reports": 30,
+      "unique_reports": 31,
       "country": "Netherlands",
       "validated_at": 1797775087.055242
     },
@@ -60196,9 +60824,9 @@
       "language": "Italian",
       "url": "https://www.spazioj.it/comments/feed/",
       "status": "reachable",
-      "reports": 34,
+      "reports": 36,
       "transfer_reports": 4,
-      "unique_reports": 17,
+      "unique_reports": 18,
       "country": "Italy",
       "validated_at": 1797775924.8842793
     },
@@ -60218,8 +60846,8 @@
       "language": "English",
       "url": "https://www.bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 9,
-      "transfer_reports": 6,
+      "reports": 10,
+      "transfer_reports": 5,
       "unique_reports": 8,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
@@ -60610,9 +61238,9 @@
       "language": "Spanish",
       "url": "https://www.muchodeporte.com/rss.xml",
       "status": "reachable",
-      "reports": 6,
+      "reports": 7,
       "transfer_reports": 2,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "Unknown",
       "validated_at": 1797777665.3077042
     },
@@ -60726,9 +61354,9 @@
       "language": "Turkish",
       "url": "https://www.takvim.com.tr/rss/anasayfa",
       "status": "reachable",
-      "reports": 8,
-      "transfer_reports": 1,
-      "unique_reports": 7,
+      "reports": 9,
+      "transfer_reports": 2,
+      "unique_reports": 8,
       "country": "Turkey",
       "validated_at": 1797778745.6749701
     },
@@ -60887,9 +61515,9 @@
       "language": "French",
       "url": "https://www.walfoot.be/rss",
       "status": "reachable",
-      "reports": 26,
+      "reports": 25,
       "transfer_reports": 1,
-      "unique_reports": 24,
+      "unique_reports": 23,
       "country": "Belgium",
       "validated_at": 1797995448.3725274
     },
@@ -61008,7 +61636,7 @@
       "language": "English",
       "url": "https://heraldscotland.com/sport/football/rss",
       "status": "reachable",
-      "reports": 42,
+      "reports": 43,
       "transfer_reports": 14,
       "unique_reports": 40,
       "country": "Unknown",
@@ -61106,9 +61734,9 @@
       "language": "English",
       "url": "https://inews.co.uk/category/football/feed/",
       "status": "reachable",
-      "reports": 9,
-      "transfer_reports": 3,
-      "unique_reports": 6,
+      "reports": 5,
+      "transfer_reports": 1,
+      "unique_reports": 3,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
@@ -61117,7 +61745,7 @@
       "language": "English",
       "url": "https://givemesport.com/feed/",
       "status": "reachable",
-      "reports": 4,
+      "reports": 5,
       "transfer_reports": 3,
       "unique_reports": 3,
       "country": "Unknown",
@@ -61150,9 +61778,9 @@
       "language": "English",
       "url": "https://ibroxnews.com/feed/",
       "status": "reachable",
-      "reports": 36,
-      "transfer_reports": 14,
-      "unique_reports": 36,
+      "reports": 38,
+      "transfer_reports": 15,
+      "unique_reports": 38,
       "country": "Unknown",
       "validated_at": 1797780871.8390422
     },
@@ -61525,9 +62153,9 @@
       "language": "English",
       "url": "https://westhamzone.com/feed/",
       "status": "reachable",
-      "reports": 35,
-      "transfer_reports": 15,
-      "unique_reports": 29,
+      "reports": 37,
+      "transfer_reports": 16,
+      "unique_reports": 31,
       "country": "Unknown",
       "validated_at": 1797801372.7423077
     },
@@ -61547,9 +62175,9 @@
       "language": "English",
       "url": "https://motleedsnews.com/feed/",
       "status": "reachable",
-      "reports": 27,
-      "transfer_reports": 15,
-      "unique_reports": 26,
+      "reports": 28,
+      "transfer_reports": 16,
+      "unique_reports": 27,
       "country": "Unknown",
       "validated_at": 1797801376.7762806
     },
@@ -61964,7 +62592,7 @@
       "language": "English",
       "url": "https://www.heraldscotland.com/sport/football/rss",
       "status": "reachable",
-      "reports": 42,
+      "reports": 43,
       "transfer_reports": 14,
       "unique_reports": 40,
       "country": "Unknown",
@@ -62195,9 +62823,9 @@
       "language": "Turkish",
       "url": "https://61saat.com/rss",
       "status": "reachable",
-      "reports": 16,
+      "reports": 17,
       "transfer_reports": 0,
-      "unique_reports": 14,
+      "unique_reports": 15,
       "country": "Unknown",
       "validated_at": 1797893426.8865833
     },
@@ -62327,9 +62955,9 @@
       "language": "Turkish",
       "url": "https://61saat.com/rss/football",
       "status": "reachable",
-      "reports": 16,
+      "reports": 17,
       "transfer_reports": 0,
-      "unique_reports": 14,
+      "unique_reports": 15,
       "country": "Unknown",
       "validated_at": 1797893426.8865833
     },
@@ -62359,10 +62987,10 @@
       "title": "africatopsports.com",
       "language": "French",
       "url": "https://africatopsports.com/category/transfers/feed/",
-      "status": "reachable",
-      "reports": 10,
-      "transfer_reports": 10,
-      "unique_reports": 10,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Unknown"
     },
     {
@@ -62401,9 +63029,9 @@
       "language": "English",
       "url": "https://www.dailyrecord.co.uk/rss.xml",
       "status": "reachable",
-      "reports": 9,
-      "transfer_reports": 2,
-      "unique_reports": 7,
+      "reports": 8,
+      "transfer_reports": 1,
+      "unique_reports": 6,
       "country": "United Kingdom",
       "validated_at": 1797982420.2992756
     },
@@ -62969,9 +63597,9 @@
       "language": "English",
       "url": "https://balls.ie/feed/",
       "status": "reachable",
-      "reports": 6,
-      "transfer_reports": 1,
-      "unique_reports": 5,
+      "reports": 7,
+      "transfer_reports": 2,
+      "unique_reports": 6,
       "country": "Ireland",
       "validated_at": 1798027382.6987236
     }
@@ -62984,11 +63612,11 @@
     "attempted_this_run": 12,
     "cache_outcomes": {
       "legacy_unknown": 168,
-      "no_player": 60,
-      "player_found": 15,
+      "no_player": 69,
+      "player_found": 17,
       "http_301": 2,
       "error_TimeoutError": 2,
-      "http_403": 5
+      "http_403": 6
     }
   }
 }
