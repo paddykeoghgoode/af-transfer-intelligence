@@ -513,9 +513,14 @@ def update_registry(rows, path=Path('player-registry.json')):
                 evidence[host]=row.get('url','')
         entry['learning_status']='corroborated' if len(evidence)>=2 else 'provisional'
         identity=row.get('player_identity')
-        if identity and row.get('player_evidence')==['official_roster_article'] and identity.get('source')=='official_fpl':
+        if identity and (row.get('player_evidence')==['official_roster_article'] or row.get('identity_evidence')=='official_roster_name_match') and identity.get('source')=='official_fpl':
             identities=entry.setdefault('authoritative_identities',{})
             identities[identity['player_id']]=identity
+            if len(identities)==1:
+                entry['current_club']=identity.get('current_club')
+                entry['membership_source']='official_fpl'
+                entry['membership_observed_at']=identity.get('observed_at')
+                entry['aliases']=sorted(set(entry['aliases']+identity.get('aliases',[])))[:20]
         membership=description_membership(row,name)
         if membership:
             claims=entry.setdefault('membership_claims',{})
