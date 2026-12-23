@@ -69,7 +69,7 @@ def main():
                     result=extract(fetch(url,1000000),roster)
                     entry['snippet']=result.get('snippet','')
                     if result.get('player'):
-                        entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['structured_article'],identity=result.get('identity'))
+                        entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['article_role'] if result.get('role_player')==result.get('player') else ['structured_article'],identity=result.get('identity'))
                         entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
             except (OSError,ValueError): pass
             cache[url]=entry
