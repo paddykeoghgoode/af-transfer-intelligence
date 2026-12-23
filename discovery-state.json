@@ -6886,27 +6886,27 @@
     "status": "checked"
   },
   "extra:lemonde.fr": {
-    "checked": 1797805563.4033303,
+    "checked": 1797998186.751835,
     "status": "checked"
   },
   "extra:mykhel.com": {
-    "checked": 1797805563.4033337,
+    "checked": 1797998187.4234247,
     "status": "checked"
   },
   "extra:thehindu.com": {
-    "checked": 1797805563.4033365,
+    "checked": 1797998187.4234352,
     "status": "checked"
   },
   "extra:shekicks.net": {
-    "checked": 1797805563.4033396,
+    "checked": 1797998201.6336648,
     "status": "checked"
   },
   "extra:fawslfulltime.co.uk": {
-    "checked": 1797805563.4033422,
+    "checked": 1797998201.6336796,
     "status": "checked"
   },
   "extra:ourgamemag.com": {
-    "checked": 1797805563.4033449,
+    "checked": 1797998201.633684,
     "status": "checked"
   },
   "feed:https://habersarikirmizi.com/rss/football": {
@@ -6919,43 +6919,43 @@
     "status": "validated"
   },
   "extra:habersarikirmizi.com": {
-    "checked": 1797805563.4033484,
+    "checked": 1797998201.6336896,
     "status": "checked"
   },
   "extra:pianetamilan.it": {
-    "checked": 1797805563.403351,
+    "checked": 1797998201.6336935,
     "status": "checked"
   },
   "extra:spaziomilan.it": {
-    "checked": 1797805577.5439277,
+    "checked": 1797998213.6098886,
     "status": "checked"
   },
   "extra:passioneinter.com": {
-    "checked": 1797805577.5439332,
+    "checked": 1797998213.6098998,
     "status": "checked"
   },
   "extra:spazioj.it": {
-    "checked": 1797805577.5439363,
+    "checked": 1797998213.6099043,
     "status": "checked"
   },
   "extra:futbolecuador.com": {
-    "checked": 1797805577.5439394,
+    "checked": 1797998213.6099093,
     "status": "checked"
   },
   "extra:geissblog.koeln": {
-    "checked": 1797805577.543942,
+    "checked": 1797998213.609913,
     "status": "checked"
   },
   "extra:heraldo.es": {
-    "checked": 1797805577.543945,
+    "checked": 1797998213.6099164,
     "status": "checked"
   },
   "extra:igol.pl": {
-    "checked": 1797805577.5439475,
+    "checked": 1797998213.6099188,
     "status": "checked"
   },
   "extra:infocielo.com": {
-    "checked": 1797805577.5439508,
+    "checked": 1797998213.6099215,
     "status": "checked"
   },
   "feed:https://isport.blesk.cz/rss/football": {
@@ -6968,31 +6968,31 @@
     "status": "validated"
   },
   "extra:isport.blesk.cz": {
-    "checked": 1797805577.5439537,
+    "checked": 1797998213.6099272,
     "status": "checked"
   },
   "extra:muchodeporte.com": {
-    "checked": 1797805577.543956,
+    "checked": 1797998213.6099298,
     "status": "checked"
   },
   "extra:orgullobiri.com": {
-    "checked": 1797805587.896192,
+    "checked": 1797998213.609933,
     "status": "checked"
   },
   "extra:pianetalecce.it": {
-    "checked": 1797805587.8961985,
+    "checked": 1797998213.6099348,
     "status": "checked"
   },
   "extra:pianetaserieb.it": {
-    "checked": 1797805587.8962014,
+    "checked": 1797998213.6099386,
     "status": "checked"
   },
   "extra:record.com.mx": {
-    "checked": 1797805587.8962045,
+    "checked": 1797998213.6099412,
     "status": "checked"
   },
   "extra:sportnet.hr": {
-    "checked": 1797805587.8962073,
+    "checked": 1797998213.6099446,
     "status": "checked"
   },
   "parana-online.com.br": {
@@ -7531,7 +7531,7 @@
     "status": "unverified"
   },
   "extra:takvim.com.tr": {
-    "checked": 1797813201.422289,
+    "checked": 1797998214.3365839,
     "status": "checked"
   },
   "extra:teletica.com": {
@@ -11181,6 +11181,33 @@
       "utdreport.co.uk",
       "English",
       "https://www.utdreport.co.uk/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://fawslfulltime.co.uk/category/transfers/feed/": {
+    "checked": 1797998181.836617,
+    "feed": [
+      "fawslfulltime.co.uk",
+      "English",
+      "https://fawslfulltime.co.uk/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.habersarikirmizi.com/rss/football": {
+    "checked": 1797998183.0146594,
+    "feed": [
+      "habersarikirmizi.com",
+      "Turkish",
+      "https://www.habersarikirmizi.com/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.isport.blesk.cz/rss/football": {
+    "checked": 1797998203.39636,
+    "feed": [
+      "isport.blesk.cz",
+      "Czech",
+      "https://www.isport.blesk.cz/rss/football"
     ],
     "status": "validated"
   }
