@@ -1,4 +1,64 @@
 {
+  "stade rennais": {
+    "aliases": [
+      "Stade Rennais"
+    ],
+    "clubs_linked": [
+      "Marseille",
+      "Other clubs",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "stade rennais",
+    "display_name": "Stade Rennais",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:20:00+00:00"
+  },
+  "michael keane": {
+    "aliases": [
+      "Michael Keane"
+    ],
+    "clubs_linked": [
+      "Crystal Palace",
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "michael keane",
+    "display_name": "Michael Keane",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:16:14+00:00"
+  },
+  "addio de bruyne": {
+    "aliases": [
+      "Addio De Bruyne"
+    ],
+    "clubs_linked": [
+      "Napoli",
+      "PSV"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "addio de bruyne",
+    "display_name": "Addio De Bruyne",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:15:00+00:00"
+  },
+  "le bon": {
+    "aliases": [
+      "Le Bon"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "le bon",
+    "display_name": "Le Bon",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:13:42+00:00"
+  },
   "calciomercato inter": {
     "aliases": [
       "Calciomercato Inter"
@@ -659,21 +719,6 @@
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T10:46:51+00:00"
   },
-  "michael keane": {
-    "aliases": [
-      "Michael Keane"
-    ],
-    "clubs_linked": [
-      "Crystal Palace",
-      "Everton"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "michael keane",
-    "display_name": "Michael Keane",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T10:46:02+00:00"
-  },
   "el sabadell": {
     "aliases": [
       "El Sabadell"
@@ -1086,21 +1131,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T09:40:00+00:00"
-  },
-  "stade rennais": {
-    "aliases": [
-      "Stade Rennais"
-    ],
-    "clubs_linked": [
-      "Marseille",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "stade rennais",
-    "display_name": "Stade Rennais",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T09:20:00+00:00"
   },
   "michael olise": {
     "aliases": [
@@ -8408,21 +8438,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T08:00:38+00:00"
-  },
-  "addio de bruyne": {
-    "aliases": [
-      "Addio De Bruyne"
-    ],
-    "clubs_linked": [
-      "Napoli",
-      "PSV"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "addio de bruyne",
-    "display_name": "Addio De Bruyne",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T07:45:00+00:00"
   },
   "emily gielnik": {
     "aliases": [
