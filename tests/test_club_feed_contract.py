@@ -119,3 +119,12 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertEqual(description_membership(row,'Tarik Muharemovic'),'Leeds United')
         self.assertIsNone(description_membership(row,'Gary Neville'))
         self.assertIsNone(description_membership({'snippet':'Chelsea and Leeds United are monitoring Tarik Muharemovic'},'Tarik Muharemovic'))
+
+    def test_learned_membership_conflicts_and_age(self):
+        from club_snapshots import learned_membership
+        entry={'membership_claims':{'a.example':{'club':'Fulham','date':'2026-12-20T00:00:00+00:00','url':'https://a.example/1'},'b.example':{'club':'Fulham','date':'2026-12-21T00:00:00+00:00','url':'https://b.example/1'}}}
+        self.assertEqual(learned_membership(entry,'2026-12-23T00:00:00+00:00')['club'],'Fulham')
+        self.assertIsNone(learned_membership(entry,'2027-03-01T00:00:00+00:00'))
+        self.assertIsNone(learned_membership(entry,'2026-12-19T00:00:00+00:00'))
+        entry['membership_claims']['b.example']['club']='Everton'
+        self.assertIsNone(learned_membership(entry,'2026-12-23T00:00:00+00:00'))
