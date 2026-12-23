@@ -134,3 +134,12 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertTrue(invalid_identity('Stade Rennais'))
         self.assertEqual(invalid_identity('Addio De Bruyne'),'headline_fragment')
         self.assertIsNone(invalid_identity('Harry Kane'))
+
+
+class SeedIdentityTests(unittest.TestCase):
+    def test_seed_context(self):
+        from club_snapshots import seed_player
+        self.assertEqual(seed_player({'title':'Man Utd Make Contact to Sign Igor Thiago Instead of Ollie Watkins in January'}),'Igor Thiago')
+        self.assertEqual(seed_player({'title':'Man Utd receive transfer response','url':'https://example.com/eder-militao'}),'Éder Militão')
+        self.assertEqual(seed_player({'title':'Dutch striker responds','snippet':'Thom van Bergen intends to stay at Groningen'}),'Thom van Bergen')
+        self.assertEqual(seed_player({'title':'Ivan Toney and Ollie Watkins'}),'')
