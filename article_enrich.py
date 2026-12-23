@@ -32,16 +32,24 @@ def main():
     cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
     roster=cache.get('__official_roster__',{}).get('players',[])
     fresh=[]
-    # Official FPL roster: stable season-scoped IDs and dated club membership.
+    profile_metadata=[]
+    # Official FPL roster: stable season-scoped IDs, club membership and playing position.
     try:
         payload=json.loads(fetch('https://fantasy.premierleague.com/api/bootstrap-static/',8000000))
-        teams={t['id']:t['name'] for t in payload['teams']}
+        teams={t['id']:t for t in payload['teams']}
+        positions={1:'Goalkeeper',2:'Defender',3:'Midfielder',4:'Forward'}
+        observed_at=datetime.now(timezone.utc).isoformat()
         for player in payload['elements']:
             name=' '.join((player['first_name']+' '+player['second_name']).split())
-            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=list({name,player['web_name']}),current_club=teams.get(player['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
+            team=teams.get(player['team'],{})
+            club=team.get('name')
+            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=list({name,player['web_name']}),current_club=club,source='official_fpl',observed_at=observed_at))
+            if club and positions.get(player.get('element_type')):
+                profile_metadata.append(dict(name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(player['team'])+'.png',source='official_fpl',observed_at=observed_at))
         if fresh:
             roster=fresh
             cache['__official_roster__']=dict(players=roster,checked=time.time())
+            data['player_metadata']={'source':'official_fpl','updated':observed_at,'players':profile_metadata}
     except (OSError,ValueError,KeyError,TypeError):
         pass
     registry_path=Path('player-registry.json')
