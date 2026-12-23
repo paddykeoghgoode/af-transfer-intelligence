@@ -13,9 +13,13 @@ class ArticleParser(HTMLParser):
         self.names=[]
         self.headings=[]
         self.metadata=[]
+        self.descriptions=[]
+        self.authors=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='meta':
+            if a.get('name')=='author' or a.get('property')=='article:author': self.authors.append(a.get('content',''))
+            if a.get('property')=='og:description' or a.get('name')=='description': self.descriptions.append(a.get('content',''))
             if a.get('property') in ('og:title','og:description') or a.get('name')=='description':
                 self.metadata.append(a.get('content',''))
         if tag in ('meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track','col'):
@@ -45,6 +49,10 @@ def extract(html):
     for name,kind in parser.names:
         entry=candidates.setdefault(normalise(name),{'name':name,'evidence':[]})
         if kind not in entry['evidence']: entry['evidence'].append(kind)
-    context=' '.join(parser.headings+parser.metadata)
+    context=' '.join(parser.headings[:2]+parser.metadata)
+    authors={normalise(a) for a in parser.authors}
+    candidates={k:v for k,v in candidates.items() if k not in authors}
+    snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
+    snippet=' '.join(snippet.split()[:25])
     matched=[v for k,v in candidates.items() if k in normalise(context)]
-    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 and len(candidates)==1 else None,'headings':parser.headings[:8]}
+    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 and len(candidates)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
