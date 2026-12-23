@@ -11541,5 +11541,18 @@
   "africatopsports.com": {
     "checked": 1798028642.23864,
     "status": "unverified"
+  },
+  "championat.com": {
+    "checked": 1798028848.4377646,
+    "status": "unverified"
+  },
+  "wiwsport.com": {
+    "checked": 1798028813.672631,
+    "feed": [
+      "wiwsport.com",
+      "French",
+      "https://wiwsport.com/feed/"
+    ],
+    "status": "validated"
   }
 }

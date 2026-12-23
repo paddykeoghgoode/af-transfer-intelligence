@@ -1,4 +1,54 @@
 {
+  "bivio emerson": {
+    "aliases": [
+      "Bivio Emerson"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bivio emerson",
+    "display_name": "Bivio Emerson",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:25:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "luis henrique-ghilardi": {
+    "aliases": [
+      "Luis Henrique-Ghilardi"
+    ],
+    "clubs_linked": [
+      "Inter Milan",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "luis henrique-ghilardi",
+    "display_name": "Luis Henrique-Ghilardi",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:24:34+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "market values updates": {
+    "aliases": [
+      "Market Values Updates"
+    ],
+    "clubs_linked": [
+      "AC Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "market values updates",
+    "display_name": "Market Values Updates",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:20:55+00:00"
+  },
   "stade rennais": {
     "aliases": [
       "Stade Rennais"
@@ -248,23 +298,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T11:49:19+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "bivio emerson": {
-    "aliases": [
-      "Bivio Emerson"
-    ],
-    "clubs_linked": [
-      "Juventus",
-      "Roma"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "bivio emerson",
-    "display_name": "Bivio Emerson",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T11:45:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -2375,23 +2408,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T06:20:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "luis henrique-ghilardi": {
-    "aliases": [
-      "Luis Henrique-Ghilardi"
-    ],
-    "clubs_linked": [
-      "Inter Milan",
-      "Roma"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "luis henrique-ghilardi",
-    "display_name": "Luis Henrique-Ghilardi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T06:05:09+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -5332,6 +5348,22 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "tarik muharemovic": {
+    "aliases": [
+      "Tarik Muharemovic"
+    ],
+    "clubs_linked": [
+      "Leeds United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tarik muharemovic",
+    "display_name": "Tarik Muharemovic",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-22T12:00:00+00:00"
+  },
   "danny welbeck": {
     "aliases": [
       "Danny Welbeck"
@@ -6156,6 +6188,22 @@
     "last_report": "2026-12-22T08:53:47.837000+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "jamie carragher": {
+    "aliases": [
+      "Jamie Carragher"
+    ],
+    "clubs_linked": [
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "jamie carragher",
+    "display_name": "Jamie Carragher",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-22T08:53:40+00:00"
   },
   "donyell malen": {
     "aliases": [
