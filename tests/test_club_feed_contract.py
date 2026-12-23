@@ -128,3 +128,9 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertIsNone(learned_membership(entry,'2026-12-19T00:00:00+00:00'))
         entry['membership_claims']['b.example']['club']='Everton'
         self.assertIsNone(learned_membership(entry,'2026-12-23T00:00:00+00:00'))
+
+    def test_invalid_identity(self):
+        from club_snapshots import invalid_identity
+        self.assertTrue(invalid_identity('Stade Rennais'))
+        self.assertEqual(invalid_identity('Addio De Bruyne'),'headline_fragment')
+        self.assertIsNone(invalid_identity('Harry Kane'))
