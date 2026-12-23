@@ -83,9 +83,16 @@ def transfer_relationship(row, item):
     """Only explicit named-player transfer wording establishes endpoints."""
     name=item.get('player_name')
     result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None,to_clubs=[],interested_clubs=[])
-    if not name or item.get('report_type') in ('pundit_suggestion','contract'): return result
+    if not name or item.get('report_type')=='contract': return result
     title=norm(row.get('title',''))
     player=r'\b'+re.escape(norm(name))+r'\b'
+    if item.get('report_type')=='pundit_suggestion':
+        for origin,pattern in CLUBS.items():
+            if origin!=row.get('club') and re.search(r'\bcurrent\s+(?:'+pattern+r')\s+(?:deal|contract)\b',title,re.I):
+                result.update(current_club=origin,from_club=origin,relationship_evidence='headline_explicit')
+        if re.search(r'\b(?:sign|move for)\s+'+player,title):
+            result['to_clubs']=[row['club']]
+        return result
     for origin,pattern in CLUBS.items():
         if origin==row.get('club') or origin=='Other clubs': continue
         if item['direction']=='arrival' and re.search(player+r'\s+from\s+(?:'+pattern+r')\b',title,re.I):
@@ -150,10 +157,15 @@ def build(data):
                 out[-1]['report_type']=r['article_report_type']
                 out[-1]['direction_evidence']='article_heading'
             out[-1].update(transfer_relationship(r,out[-1]))
-            if r.get('player_identity') and r.get('player_evidence')==['official_roster_article']:
+            if r.get('player_identity') and (r.get('player_evidence')==['official_roster_article'] or r.get('identity_evidence')=='official_roster_name_match'):
                 identity=r['player_identity']
                 out[-1].update(player_id=identity['player_id'],player_identity=identity)
-                if not out[-1]['current_club']: out[-1]['current_club']=identity.get('current_club')
+                if not out[-1]['current_club']:
+                    out[-1]['current_club']=identity.get('current_club')
+                    out[-1]['current_club_evidence']='official_roster'
+                if not out[-1]['from_club'] and out[-1]['current_club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
+                    out[-1]['from_club']=out[-1]['current_club']
+                    out[-1]['from_club_evidence']='current_club_inferred'
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
