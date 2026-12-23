@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
 from article_extract import extract
+from club_snapshots import classify
 from history import read_archive, write_archive, parse_date, article_key
 from datetime import datetime, timezone, timedelta
 
@@ -57,6 +58,7 @@ def main():
                     result=extract(fetch(url,1000000))
                     if result.get('player'):
                         entry.update(player=result['player'],evidence=['structured_article'])
+                        entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
             except (OSError,ValueError): pass
             cache[url]=entry
         if entry.get('player'):
@@ -71,6 +73,13 @@ def main():
         if entry.get('player'):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
+            headline=classify(row)
+            inferred={classify(dict(row,title=h)) for h in entry.get('headings',[])}
+            inferred.discard(('unclassified','unclassified'))
+            if headline==('unclassified','unclassified') and len(inferred)==1:
+                direction,kind=inferred.pop()
+                row['article_direction']=direction
+                row['article_report_type']=kind
     if manifest and recent:
         write_archive(Path('history'),historical,parse_date(manifest['updated']),manifest)
     tmp=p.with_suffix('.tmp')
