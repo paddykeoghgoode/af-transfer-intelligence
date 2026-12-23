@@ -264,7 +264,7 @@
     "status": "validated"
   },
   "fr12.nl": {
-    "checked": 1797868123.9387448,
+    "checked": 1798001228.9768722,
     "feed": [
       "fr12.nl",
       "Dutch",
@@ -5945,7 +5945,7 @@
     "status": "validated"
   },
   "lutontown.co.uk": {
-    "checked": 1797805017.5633066,
+    "checked": 1798001228.4475267,
     "feed": [
       "lutontown.co.uk",
       "English",
@@ -11245,6 +11245,170 @@
   },
   "sdna.gr": {
     "checked": 1797999202.257798,
+    "status": "unverified"
+  },
+  "canadiansoccerdaily.com": {
+    "checked": 1798001227.3982196,
+    "feed": [
+      "canadiansoccerdaily.com",
+      "English",
+      "https://canadiansoccerdaily.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "talksport.com": {
+    "checked": 1798001241.947944,
+    "status": "unverified"
+  },
+  "justarsenal.com": {
+    "checked": 1798001229.769113,
+    "feed": [
+      "justarsenal.com",
+      "English",
+      "https://www.justarsenal.com/feed"
+    ],
+    "status": "validated"
+  },
+  "101greatgoals.com": {
+    "checked": 1798001262.9081864,
+    "status": "unverified"
+  },
+  "foottheball.com": {
+    "checked": 1798001265.9665132,
+    "status": "unverified"
+  },
+  "oldtraffordfaithful.com": {
+    "checked": 1798001257.134368,
+    "status": "unverified"
+  },
+  "e360hubs.com": {
+    "checked": 1798001237.0297272,
+    "status": "unverified"
+  },
+  "mancitynews.com": {
+    "checked": 1798001229.1600678,
+    "feed": [
+      "mancitynews.com",
+      "English",
+      "https://mancitynews.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "footballshoot.com": {
+    "checked": 1798001230.7253044,
+    "feed": [
+      "footballshoot.com",
+      "English",
+      "https://www.footballshoot.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "thesun.co.uk": {
+    "checked": 1798001233.4496653,
+    "feed": [
+      "thesun.co.uk",
+      "English",
+      "https://thesun.co.uk/category/football/feed/"
+    ],
+    "status": "validated"
+  },
+  "mirror.co.uk": {
+    "checked": 1798001251.6407242,
+    "status": "unverified"
+  },
+  "90min.com": {
+    "checked": 1798001241.137724,
+    "status": "unverified"
+  },
+  "premierleague.com": {
+    "checked": 1798001234.5959868,
+    "status": "unverified"
+  },
+  "sportbible.com": {
+    "checked": 1798001228.1965818,
+    "feed": [
+      "sportbible.com",
+      "English",
+      "https://www.sportbible.com/index.rss"
+    ],
+    "status": "validated"
+  },
+  "goal.com": {
+    "checked": 1798001243.0944884,
+    "status": "unverified"
+  },
+  "marca.com": {
+    "checked": 1798001227.4187,
+    "feed": [
+      "marca.com",
+      "Spanish",
+      "https://www.marca.com/rss/googlenews/portada.xml"
+    ],
+    "status": "validated"
+  },
+  "sbnation.com": {
+    "checked": 1798001235.4504328,
+    "status": "unverified"
+  },
+  "transfermarkt.us": {
+    "checked": 1798001230.4700737,
+    "status": "unverified"
+  },
+  "sportinglife.com": {
+    "checked": 1798001241.193906,
+    "status": "unverified"
+  },
+  "goalballlive.com": {
+    "checked": 1798001260.3245716,
+    "status": "unverified"
+  },
+  "chelseanews.com": {
+    "checked": 1798001256.9619231,
+    "status": "unverified"
+  },
+  "footballwhispers.com": {
+    "checked": 1798001228.2768576,
+    "feed": [
+      "footballwhispers.com",
+      "English",
+      "https://footballwhispers.com/feed.xml"
+    ],
+    "status": "validated"
+  },
+  "weallfollowunited.com": {
+    "checked": 1798001256.9177268,
+    "status": "unverified"
+  },
+  "tottenhamblog.com": {
+    "checked": 1798001236.7933536,
+    "status": "unverified"
+  },
+  "tribalfootball.com": {
+    "checked": 1798001265.3350494,
+    "status": "unverified"
+  },
+  "si.com": {
+    "checked": 1798001240.3318424,
+    "status": "unverified"
+  },
+  "espn.in": {
+    "checked": 1798001230.969434,
+    "status": "unverified"
+  },
+  "walkon.com": {
+    "checked": 1798001258.7122774,
+    "status": "unverified"
+  },
+  "thisisfutbol.com": {
+    "checked": 1798001264.283549,
+    "status": "unverified"
+  },
+  "goonernews.com": {
+    "checked": 1798001259.9621627,
+    "status": "unverified"
+  },
+  "bleacherreport.com": {
+    "checked": 1798001241.150376,
     "status": "unverified"
   }
 }
