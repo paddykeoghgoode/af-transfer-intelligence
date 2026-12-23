@@ -61,7 +61,7 @@ def player_name(row):
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
     title=norm(row.get('title',''))
-    hits=[name for k,name in candidates.items() if k in title]
+    hits=[name for k,name in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',title)]
     return hits[0] if len(hits)==1 else ''
 
 def build(data):
@@ -110,7 +110,8 @@ def build(data):
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
         for items in timelines.values():
             canonical=items[0]["player_candidate"]
-            for item in items: item["player_candidate"]=canonical
+            for item in items:
+                item.update(player_candidate=canonical, player=canonical, player_name=canonical)
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'report_count':len(out)}
