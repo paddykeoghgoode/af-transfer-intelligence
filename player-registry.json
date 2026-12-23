@@ -1,10 +1,113 @@
 {
+  "stade rennais": {
+    "aliases": [
+      "Stade Rennais"
+    ],
+    "clubs_linked": [
+      "Marseille",
+      "Other clubs",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "stade rennais",
+    "display_name": "Stade Rennais",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "cessione lucca": {
+    "aliases": [
+      "Cessione Lucca"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "cessione lucca",
+    "display_name": "Cessione Lucca",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:00:00+00:00"
+  },
+  "joshua zirkzee": {
+    "aliases": [
+      "Joshua Zirkzee"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Everton",
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "joshua zirkzee",
+    "display_name": "Joshua Zirkzee",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:54:46+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "holder provstgaard": {
+    "aliases": [
+      "Holder Provstgaard"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "holder provstgaard",
+    "display_name": "Holder Provstgaard",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:50:37+00:00"
+  },
+  "camilo duran": {
+    "aliases": [
+      "Camilo Duran"
+    ],
+    "clubs_linked": [
+      "Celtic"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "camilo duran",
+    "display_name": "Camilo Duran",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:50:00+00:00"
+  },
+  "adnan aziz": {
+    "aliases": [
+      "Adnan Aziz"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "adnan aziz",
+    "display_name": "Adnan Aziz",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:48:37+00:00"
+  },
   "ibrahim maza": {
     "aliases": [
       "Ibrahim Maza"
     ],
     "clubs_linked": [
-      "Other clubs"
+      "Barcelona",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
     ],
     "identity_status": "unverified",
     "candidate_key": "ibrahim maza",
@@ -13,7 +116,77 @@
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
-    "last_report": "2026-12-23T12:30:35+00:00"
+    "last_report": "2026-12-23T12:45:46+00:00"
+  },
+  "michael olise": {
+    "aliases": [
+      "Michael Olise"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Chelsea",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "michael olise",
+    "display_name": "Michael Olise",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:45:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "pape gueye": {
+    "aliases": [
+      "Pape Gueye"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "pape gueye",
+    "display_name": "Pape Gueye",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:44:09+00:00"
+  },
+  "james penrice": {
+    "aliases": [
+      "James Penrice"
+    ],
+    "clubs_linked": [
+      "Rangers"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "james penrice",
+    "display_name": "James Penrice",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:43:14+00:00"
+  },
+  "michael keane": {
+    "aliases": [
+      "Michael Keane"
+    ],
+    "clubs_linked": [
+      "Crystal Palace",
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "michael keane",
+    "display_name": "Michael Keane",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:37:10+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
   },
   "dalla turchia": {
     "aliases": [
@@ -133,24 +306,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "stade rennais": {
-    "aliases": [
-      "Stade Rennais"
-    ],
-    "clubs_linked": [
-      "Marseille",
-      "Other clubs",
-      "Paris Saint-Germain"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "stade rennais",
-    "display_name": "Stade Rennais",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T12:20:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "braiden graham": {
     "aliases": [
       "Braiden Graham"
@@ -166,23 +321,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T12:20:00+00:00"
-  },
-  "michael keane": {
-    "aliases": [
-      "Michael Keane"
-    ],
-    "clubs_linked": [
-      "Crystal Palace",
-      "Everton"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "michael keane",
-    "display_name": "Michael Keane",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T12:16:14+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "addio de bruyne": {
     "aliases": [
@@ -494,23 +632,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T11:30:16+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "joshua zirkzee": {
-    "aliases": [
-      "Joshua Zirkzee"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Manchester United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "joshua zirkzee",
-    "display_name": "Joshua Zirkzee",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T11:30:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -1418,27 +1539,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T09:40:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "michael olise": {
-    "aliases": [
-      "Michael Olise"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Chelsea",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "michael olise",
-    "display_name": "Michael Olise",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T09:15:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
