@@ -58,3 +58,7 @@ class ClubFeedContractTests(unittest.TestCase):
     def test_active_club_link_retained(self):
         a=report('Man United monitoring Roberto Fernandez after Man United failed move')
         self.assertEqual(len(build({'items':[a]})['manchester-united']['items']),1)
+
+    def test_structured_mononym(self):
+        a=report('Manchester United monitoring midfielder',possible_players=['Éderson'],player_evidence=['structured_article'])
+        self.assertEqual(build({'items':[a]})['manchester-united']['items'][0]['player_candidate'],'Éderson')
