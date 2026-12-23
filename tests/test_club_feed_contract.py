@@ -87,3 +87,11 @@ class ClubFeedContractTests(unittest.TestCase):
         item=build({'items':[b]})['manchester-united']['items'][0]
         self.assertIsNone(item['current_club'])
         self.assertIsNone(item['from_club'])
+
+    def test_multiple_interested_clubs(self):
+        a=report('Manchester United and Chelsea are monitoring Roberto Fernandez')
+        item=build({'items':[a]})['manchester-united']['items'][0]
+        self.assertEqual(item['to_clubs'],['Chelsea','Manchester United'])
+        self.assertEqual(item['interested_clubs'],item['to_clubs'])
+        self.assertIsNone(item['to_club'])
+        self.assertIsNone(item['current_club'])
