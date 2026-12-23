@@ -78,3 +78,12 @@ class ClubFeedContractTests(unittest.TestCase):
             self.assertIsNone(registry['roberto fernandez']['current_club'])
         coverage=build({'items':[a,b]})['manchester-united']['coverage']
         self.assertEqual(coverage['named_reports'],1)
+
+    def test_explicit_transfer_endpoints(self):
+        a=report('Manchester United interested in signing Roberto Fernandez from Chelsea')
+        item=build({'items':[a]})['manchester-united']['items'][0]
+        self.assertEqual((item['from_club'],item['to_club']),('Chelsea','Manchester United'))
+        b=report('Manchester United monitoring Roberto Fernandez')
+        item=build({'items':[b]})['manchester-united']['items'][0]
+        self.assertIsNone(item['current_club'])
+        self.assertIsNone(item['from_club'])
