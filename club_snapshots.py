@@ -530,31 +530,32 @@ def update_registry(rows, path=Path('player-registry.json')):
                 if row.get('date','')>=previous.get('date',''):
                     claims[host]=dict(club=membership,date=row.get('date',''),url=row.get('url',''),evidence='publisher_description')
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
-    # Import the entire cached official roster, not just players in news reports.
-    cache_path=Path('article-cache.json')
-    if cache_path.exists():
-        roster=json.loads(cache_path.read_text()).get('__official_roster__',{})
-        checked=roster.get('checked',0)
-        import time
-        if 0 <= time.time()-checked <= 86400:
-            for identity in roster.get('players',[]):
-                name=identity.get('name','')
-                if not name or not identity.get('player_id') or identity.get('source')!='official_fpl': continue
-                key=norm(name)
-                entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key})
-                identities=entry.setdefault('authoritative_identities',{})
-                identities[identity['player_id']]=identity
-                entry['aliases']=sorted(set(entry.get('aliases',[])+[name]+identity.get('aliases',[])))[:20]
-                if len(identities)==1:
-                    entry.update(current_club=identity.get('current_club'),membership_source='official_fpl',membership_observed_at=identity.get('observed_at'),identity_status='verified')
-                else:
-                    entry.update(current_club=None,identity_status='ambiguous')
-    for names in SEED_PLAYERS:
-        name=names[0]
-        key=norm(name)
-        entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key,'current_club':None})
-        entry['aliases']=sorted(set(entry.get('aliases',[])+names))[:20]
-        entry['curated_seed']=True
+    if path == Path('player-registry.json'):
+        # Import the entire cached official roster, not just players in news reports.
+        cache_path=Path('article-cache.json')
+        if cache_path.exists():
+            roster=json.loads(cache_path.read_text()).get('__official_roster__',{})
+            checked=roster.get('checked',0)
+            import time
+            if 0 <= time.time()-checked <= 86400:
+                for identity in roster.get('players',[]):
+                    name=identity.get('name','')
+                    if not name or not identity.get('player_id') or identity.get('source')!='official_fpl': continue
+                    key=norm(name)
+                    entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key})
+                    identities=entry.setdefault('authoritative_identities',{})
+                    identities[identity['player_id']]=identity
+                    entry['aliases']=sorted(set(entry.get('aliases',[])+[name]+identity.get('aliases',[])))[:20]
+                    if len(identities)==1:
+                        entry.update(current_club=identity.get('current_club'),membership_source='official_fpl',membership_observed_at=identity.get('observed_at'),identity_status='verified')
+                    else:
+                        entry.update(current_club=None,identity_status='ambiguous')
+        for names in SEED_PLAYERS:
+            name=names[0]
+            key=norm(name)
+            entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key,'current_club':None})
+            entry['aliases']=sorted(set(entry.get('aliases',[])+names))[:20]
+            entry['curated_seed']=True
     for entry in registry.values():
         reason=invalid_identity(entry.get('display_name',''))
         if reason:
