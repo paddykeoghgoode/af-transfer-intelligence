@@ -26,6 +26,16 @@ def main():
     p=Path('data.json')
     data=json.loads(p.read_text())
     cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    roster=[]
+    # Official FPL roster: stable season-scoped IDs and dated club membership.
+    try:
+        payload=json.loads(fetch('https://fantasy.premierleague.com/api/bootstrap-static/',8000000))
+        teams={t['id']:t['name'] for t in payload['teams']}
+        for p in payload['elements']:
+            name=' '.join((p['first_name']+' '+p['second_name']).split())
+            roster.append(dict(player_id='fpl:2026-27:'+str(p['id']),name=name,aliases=list({name,p['web_name']}),current_club=teams.get(p['team']),source='official_fpl',observed_at=datetime.now(timezone.utc).isoformat()))
+    except (OSError,ValueError,KeyError,TypeError):
+        pass
     now=time.time()
     cache={k:v for k,v in cache.items() if now-v.get('checked',0)<14*86400}
     historical, manifest=read_archive(Path('history'))
@@ -56,16 +66,17 @@ def main():
                     robots[origin]=rp
                 if robots[origin].can_fetch(AGENT,url):
                     time.sleep(1)
-                    result=extract(fetch(url,1000000))
+                    result=extract(fetch(url,1000000),roster)
                     entry['snippet']=result.get('snippet','')
                     if result.get('player'):
-                        entry.update(player=result['player'],evidence=['structured_article'])
+                        entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['structured_article'],identity=result.get('identity'))
                         entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
             except (OSError,ValueError): pass
             cache[url]=entry
         if entry.get('player'):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
+            if entry.get('identity'): row['player_identity']=entry['identity']
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
@@ -78,6 +89,7 @@ def main():
         if entry.get('player'):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
+            if entry.get('identity'): row['player_identity']=entry['identity']
             headline=classify(row)
             inferred={classify(dict(row,title=h)) for h in entry.get('headings',[])}
             inferred.discard(('unclassified','unclassified'))
