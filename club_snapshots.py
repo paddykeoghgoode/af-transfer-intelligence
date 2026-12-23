@@ -72,11 +72,30 @@ def build(data):
     result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
     return result
 
+def update_registry(rows, path=Path('player-registry.json')):
+    """Persistent candidate index, not a verified identity database."""
+    registry=json.loads(path.read_text()) if path.exists() else {}
+    for row in rows:
+        names=row.get('possible_players') or []
+        if row.get('player_evidence') != ['structured_article'] or len(names)!=1 or not isinstance(names[0],str): continue
+        name=names[0].strip()
+        if not name: continue
+        key=norm(name)
+        entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified'})
+        entry['aliases']=sorted(set(entry['aliases']+[name]))[:20]
+        entry['clubs_linked']=sorted(set(entry['clubs_linked']+[row.get('club','')])-{''})[:100]
+        entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
+    registry=dict(sorted(registry.items(),key=lambda x:x[1].get('last_report',''),reverse=True)[:10000])
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
+    tmp.replace(path)
+
 def main():
     data=json.loads(Path('data.json').read_text())
     historical,_=read_archive(Path('history'))
     data['items']=data['items']+historical
     feeds=build(data)
+    update_registry(data['items'])
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
     for club,feed in feeds.items():
