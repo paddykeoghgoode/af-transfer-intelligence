@@ -18,8 +18,8 @@ from collect import FEEDS, excluded, is_transfer
 from enrich import names, norm, publisher_country, report_league
 
 SCHEMA = 1
-RETENTION_DAYS = 180
-MAX_ROWS = 30_000
+RETENTION_DAYS = None
+MAX_ROWS = None
 MAX_BACKFILL_SNAPSHOTS = 350
 MONTH_FILE = re.compile(r"\d{4}-(?:0[1-9]|1[0-2])\.json")
 TEXT_FIELDS = ("id", "url", "date", "title", "title_en", "club", "league", "source",
@@ -82,7 +82,7 @@ def clean_row(row, observed, now, feeds=None):
         return None
     key, club = row_key(row)
     published = parse_date(row.get("date"))
-    if not key or not published or published > now + dt.timedelta(minutes=10) or published < now - dt.timedelta(days=RETENTION_DAYS):
+    if not key or not published or published > now + dt.timedelta(minutes=10):
         return None
     if excluded(row["title"], row["url"]) or excluded(row.get("title_en", ""), row["url"]):
         return None
@@ -145,7 +145,7 @@ def merge_archive(existing, snapshots, now, *, max_rows=MAX_ROWS):
     for raw in existing:
         published = parse_date(raw.get("date"))
         key = row_key(raw)
-        if raw.get("kind") == "transfer" and key[0] and published and now - dt.timedelta(days=RETENTION_DAYS) <= published <= now + dt.timedelta(minutes=10):
+        if raw.get("kind") == "transfer" and key[0] and published and published <= now + dt.timedelta(minutes=10):
             # Previous shards were validated when written. Do not run name
             # extraction over the entire archive on every collection.
             rows[key] = dict(raw)
@@ -247,7 +247,7 @@ def git_backfill():
     """Recover available real snapshots once, newest bounded range, never demo data."""
     try:
         log = subprocess.check_output(
-            ["git", "log", "--format=%H", f"--since={RETENTION_DAYS}.days",
+            ["git", "log", "--format=%H", 
              f"--max-count={MAX_BACKFILL_SNAPSHOTS}", "--", "data.json"],
             text=True,
         ).splitlines()
@@ -278,7 +278,7 @@ def main():
     existing, manifest = read_archive(args.archive)
     if manifest and observed < parse_date(manifest["updated"]):
         raise SystemExit("Current snapshot is older than the retained archive; refusing to overwrite")
-    historical = git_backfill() if args.backfill or manifest is None else ()
+    historical = git_backfill() if args.backfill or manifest is None or manifest.get("retention_days") is not None else ()
     backfilled = 0
     def recovered():
         nonlocal backfilled
