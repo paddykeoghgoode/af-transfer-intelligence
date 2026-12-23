@@ -6252,91 +6252,91 @@
     "status": "checked"
   },
   "extra:voetbalkrant.com": {
-    "checked": 1797805094.8741794,
+    "checked": 1797997953.3524346,
     "status": "checked"
   },
   "extra:getfootballnewsspain.com": {
-    "checked": 1797805112.3485444,
+    "checked": 1797997963.688096,
     "status": "checked"
   },
   "extra:madriduniversal.com": {
-    "checked": 1797805112.3485546,
+    "checked": 1797997963.6881049,
     "status": "checked"
   },
   "extra:tothelaneandback.com": {
-    "checked": 1797805112.3485594,
+    "checked": 1797997964.7539995,
     "status": "checked"
   },
   "extra:soka25east.com": {
-    "checked": 1797805140.7274697,
+    "checked": 1797997964.7540095,
     "status": "checked"
   },
   "extra:record.pt": {
-    "checked": 1797805140.7274845,
+    "checked": 1797997966.0612404,
     "status": "checked"
   },
   "extra:newsfeed.kicker.de": {
-    "checked": 1797805140.7274888,
+    "checked": 1797997966.0612469,
     "status": "checked"
   },
   "extra:giallorossi.net": {
-    "checked": 1797805140.727493,
+    "checked": 1797997966.0612504,
     "status": "checked"
   },
   "extra:romanews.eu": {
-    "checked": 1797805140.7274966,
+    "checked": 1797997966.0612545,
     "status": "checked"
   },
   "extra:teleradiostereo.it": {
-    "checked": 1797805140.7275,
+    "checked": 1797997986.5654001,
     "status": "checked"
   },
   "extra:transfermarkt.de": {
-    "checked": 1797805140.7275038,
+    "checked": 1797997986.5654085,
     "status": "checked"
   },
   "extra:transfermarkt.at": {
-    "checked": 1797805140.7275078,
+    "checked": 1797997986.5654125,
     "status": "checked"
   },
   "extra:transfermarkt.ch": {
-    "checked": 1797805140.7275102,
+    "checked": 1797997986.5654159,
     "status": "checked"
   },
   "extra:transfermarkt.com.tr": {
-    "checked": 1797805140.727513,
+    "checked": 1797997986.5654197,
     "status": "checked"
   },
   "extra:transfermarkt.it": {
-    "checked": 1797805140.727516,
+    "checked": 1797997986.565423,
     "status": "checked"
   },
   "extra:transfermarkt.pl": {
-    "checked": 1797805140.7275202,
+    "checked": 1797997986.5654256,
     "status": "checked"
   },
   "extra:transfermarkt.co.uk": {
-    "checked": 1797805140.7275229,
+    "checked": 1797997986.565429,
     "status": "checked"
   },
   "extra:transfermarkt.es": {
-    "checked": 1797805140.7275262,
+    "checked": 1797997986.5654323,
     "status": "checked"
   },
   "extra:transfermarkt.nl": {
-    "checked": 1797805140.7275293,
+    "checked": 1797997986.5654356,
     "status": "checked"
   },
   "extra:transfermarkt.pt": {
-    "checked": 1797805140.7275329,
+    "checked": 1797997986.5654385,
     "status": "checked"
   },
   "extra:fussballtransfers.com": {
-    "checked": 1797805140.7275362,
+    "checked": 1797997986.5654414,
     "status": "checked"
   },
   "extra:manutd.one": {
-    "checked": 1797805165.0565922,
+    "checked": 1797998001.0939674,
     "status": "checked"
   },
   "feed:https://utdreport.co.uk/category/transfers/feed/": {
@@ -6349,7 +6349,7 @@
     "status": "validated"
   },
   "extra:utdreport.co.uk": {
-    "checked": 1797805165.0566034,
+    "checked": 1797998001.093978,
     "status": "checked"
   },
   "rss.maxifoot.com": {
@@ -6882,7 +6882,7 @@
     "status": "validated"
   },
   "extra:eyefootball.com": {
-    "checked": 1797805563.4033234,
+    "checked": 1797998001.093982,
     "status": "checked"
   },
   "extra:lemonde.fr": {
@@ -11172,6 +11172,15 @@
       "sportsworldghana.com",
       "English",
       "https://www.sportsworldghana.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.utdreport.co.uk/category/transfers/feed/": {
+    "checked": 1797997978.9736583,
+    "feed": [
+      "utdreport.co.uk",
+      "English",
+      "https://www.utdreport.co.uk/category/transfers/feed/"
     ],
     "status": "validated"
   }
