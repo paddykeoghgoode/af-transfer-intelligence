@@ -44,7 +44,7 @@ class ArticleParser(HTMLParser):
                         self.names.append((value,kind))
                 break
 
-def extract(html):
+def extract(html, roster=()):
     parser=ArticleParser()
     parser.feed(html[:1000000])
     candidates={}
@@ -61,4 +61,17 @@ def extract(html):
     if not matched:
         intro=normalise(' '.join(parser.paragraphs[:3]))
         matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',intro)]
-    return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    identity=None
+    if not matched:
+        intro=normalise(' '.join(parser.metadata+parser.paragraphs[:3]))
+        hits={}
+        for record in roster:
+            for alias in record.get('aliases',[]):
+                key=normalise(alias)
+                if len(key.split())<2 or key in authors: continue
+                if re.search(r'\b'+re.escape(key)+r'\b',intro):
+                    hits[record['player_id']]=record
+        if len(hits)==1:
+            identity=next(iter(hits.values()))
+            matched=[{'name':identity['name']}]
+    return {'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}

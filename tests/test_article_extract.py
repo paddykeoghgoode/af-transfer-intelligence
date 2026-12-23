@@ -26,3 +26,8 @@ class ArticleExtractionTests(unittest.TestCase):
     def test_mononym(self):
         html='<article><h1>Forest work on transfer</h1><p>Nottingham Forest are working to sign <a href="/profile/Ederson/">Éderson</a> from his current club this winter.</p></article>'
         self.assertEqual(extract(html)['player'],'Éderson')
+
+    def test_roster_plain_text(self):
+        roster=[dict(player_id='test:1',name='John Smith',aliases=['John Smith'])]
+        html='<article><h1>Club looking at midfielder</h1><p>The club are working to sign John Smith this winter.</p></article>'
+        self.assertEqual(extract(html,roster)['identity']['player_id'],'test:1')
