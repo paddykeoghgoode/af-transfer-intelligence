@@ -42,3 +42,10 @@ class ClubFeedContractTests(unittest.TestCase):
         self.assertEqual(len(feed['items']),146)
         self.assertEqual({r['player_candidate'] for r in feed['items'] if r['related_reports']==145}.__len__(),1)
         self.assertEqual(next(r for r in feed['items'] if r['player_candidate']=='Harry Kane')['evidence_type'],'opinion')
+
+    def test_move_headline(self):
+        self.assertEqual(classify(report('Pochettino driving January Man Utd move to sign 46-cap star'))[0], 'arrival')
+    def test_tipped_headline(self):
+        self.assertEqual(classify(report('Man Utd tipped to sign Jarrad Branthwaite in January')), ('unclassified','pundit_suggestion'))
+    def test_unrelated_move(self):
+        self.assertEqual(classify(report('Nottingham Forest move for striker after Man United medical failure'))[0], 'unclassified')
