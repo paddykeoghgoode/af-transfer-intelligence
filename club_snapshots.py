@@ -37,11 +37,12 @@ def classify(row):
     names=[club]+aliases.get(club,[])
     if not club: return 'unclassified','unclassified'
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
-    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign)\b',title):
+    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in)\b',title))
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|set to sign|close to signing|in talks to sign|make a move for|plotting a move for|pursuing|chasing|linked with)\b',title))
+    arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
@@ -60,7 +61,7 @@ def player_name(row):
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
     title=norm(row.get('title',''))
-    hits=[name for k,name in candidates.items() if k in title]
+    hits=[name for k,name in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',title)]
     return hits[0] if len(hits)==1 else ''
 
 def build(data):
@@ -109,7 +110,8 @@ def build(data):
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
         for items in timelines.values():
             canonical=items[0]["player_candidate"]
-            for item in items: item["player_candidate"]=canonical
+            for item in items:
+                item.update(player_candidate=canonical, player=canonical, player_name=canonical)
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'report_count':len(out)}
