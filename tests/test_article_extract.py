@@ -11,3 +11,10 @@ class ArticleExtractionTests(unittest.TestCase):
     def test_author_only(self):
         html='<h1>United transfer news</h1><span itemtype="https://schema.org/Person"><span itemprop="name">John Smith</span></span>'
         self.assertIsNone(extract(html)['player'])
+
+    def test_unrelated_profile(self):
+        html='<h1>United want John Smith</h1><a href="/profile/A/">John Smith</a><a href="/profile/B/">James Jones</a>'
+        self.assertEqual(extract(html)['player'],'John Smith')
+    def test_partial_name_not_matched(self):
+        html='<h1>United want John Smithson</h1><a href="/profile/A/">John Smith</a>'
+        self.assertIsNone(extract(html)['player'])
