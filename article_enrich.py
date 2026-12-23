@@ -130,10 +130,22 @@ def main():
             key=normalise(alias)
             if len(key.split())>=2:
                 aliases.setdefault(key,{})[identity['player_id']]=identity
+    # Resolve unique official full-name aliases directly from report text.
+    import re
+    patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), identities) for key,identities in aliases.items()]
     for row in rows:
         if row.get('kind')!='transfer': continue
         name=player_name(row)
         matches=aliases.get(normalise(name),{})
+        if not row.get('player_evidence'):
+            title=normalise(row.get('title','')).split(' instead of ',1)[0]
+            for context in (title,normalise(row.get('snippet','')),normalise(urlsplit(row.get('url','')).path.replace('-',' '))):
+                found={}
+                for pattern,identities in patterns:
+                    if pattern.search(context): found.update(identities)
+                if found:
+                    matches=found
+                    break
         if len(matches)==1:
             identity=next(iter(matches.values()))
             row['player_identity']=identity
