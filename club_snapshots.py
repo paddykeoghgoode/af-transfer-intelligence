@@ -37,11 +37,12 @@ def classify(row):
     names=[club]+aliases.get(club,[])
     if not club: return 'unclassified','unclassified'
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
-    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign)\b',title):
+    if re.search(r'\b(?:pundit|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in)\b',title))
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|set to sign|close to signing|in talks to sign|make a move for|plotting a move for|pursuing|chasing|linked with)\b',title))
+    arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
