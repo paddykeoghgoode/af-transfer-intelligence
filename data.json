@@ -1,7 +1,71 @@
 {
   "demo": false,
-  "updated": "2026-12-23T04:01:34.989123+00:00",
+  "updated": "2026-12-23T04:13:30.227594+00:00",
   "items": [
+    {
+      "id": "1a31f3bc0930a27c4d22",
+      "title": "J1昇格クラブ→加入1年で移籍「ほんまに来た」　18位→10位へ「強化部さん有能過ぎます」",
+      "author": "",
+      "club": "Other clubs",
+      "language": "Japanese",
+      "source": "football-zone.net",
+      "kind": "transfer",
+      "publisher_domain": "football-zone.net",
+      "url": "https://www.football-zone.net/archives/692107",
+      "date": "2026-12-23T04:10:00+00:00",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": []
+    },
+    {
+      "id": "ce4ac91bd39fcbe34548",
+      "title": "Universitario anunció el fichaje de Hernán Lupu: “Nuevo baluarte crema”",
+      "author": "Rodrigo  Jáuregui",
+      "club": "Other clubs",
+      "language": "Spanish",
+      "source": "trome.com",
+      "kind": "transfer",
+      "publisher_domain": "trome.com",
+      "url": "https://trome.com/deportes/futbol-peruano/universitario-anuncio-el-fichaje-de-hernan-lupu-para-temporada-2027-regresa-a-ate-video-noticia/",
+      "date": "2026-12-23T04:01:38+00:00",
+      "title_en": "University announced Hernán Lupu's registration: \"New cream bulwark\"",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": [
+        "Hernán Lupu",
+        "Hernán Lupu's"
+      ]
+    },
+    {
+      "id": "3529c27b7baaf2321d5d",
+      "title": "Luka Jovic, sottovalutato sia alla Fiorentina che al Milan. 33 gol in un anno e mezzo all'AEK",
+      "author": "",
+      "club": "AC Milan",
+      "language": "Italian",
+      "source": "TuttoMercatoWeb",
+      "kind": "news",
+      "publisher_domain": "tuttomercatoweb.com",
+      "url": "https://www.tuttomercatoweb.com/nato-oggi/luka-jovic-sottovalutato-fiorentina-milan-33-gol-aek-2306340",
+      "date": "2026-12-23T04:00:01+00:00",
+      "title_en": "Luka Jovic, underrated both at Fiorentina and Milan. 33 goals in a year and a half at the AEK",
+      "country": "Unknown",
+      "league": "Serie A"
+    },
+    {
+      "id": "b9cdfc3ce36f391c41ea",
+      "title": "Luka Jovic, sottovalutato sia alla Fiorentina che al Milan. 33 gol in un anno e mezzo all'AEK",
+      "author": "",
+      "club": "Fiorentina",
+      "language": "Italian",
+      "source": "TuttoMercatoWeb",
+      "kind": "news",
+      "publisher_domain": "tuttomercatoweb.com",
+      "url": "https://www.tuttomercatoweb.com/nato-oggi/luka-jovic-sottovalutato-fiorentina-milan-33-gol-aek-2306340",
+      "date": "2026-12-23T04:00:01+00:00",
+      "title_en": "Luka Jovic, underrated both at Fiorentina and Milan. 33 goals in a year and a half at the AEK",
+      "country": "Unknown",
+      "league": "Serie A"
+    },
     {
       "id": "b02ef5ce4cda599037b2",
       "title": "Bayern Munich star Manuel Neuer works out, joined by teammates",
@@ -82,6 +146,23 @@
       "possible_players": []
     },
     {
+      "id": "aa8ff7895b3628069a9a",
+      "title": "Man City January transfer plans, 115 impact, appeal hearing latest and what to expect",
+      "author": "",
+      "club": "Manchester City",
+      "language": "English",
+      "source": "manchestereveningnews.co.uk",
+      "kind": "transfer",
+      "publisher_domain": "manchestereveningnews.co.uk",
+      "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-city-january-transfer-plans-35091730",
+      "date": "2026-12-23T04:00:00+00:00",
+      "country": "United Kingdom",
+      "league": "Premier League",
+      "possible_players": [],
+      "snippet": "Manchester City's appeal against the Premier League's core verdict has concluded and everyone must now wait for the outcome",
+      "snippet_type": "publisher_description"
+    },
+    {
       "id": "50db67054d23c6af379d",
       "title": "Ligue des champions CAF : Dahane Beida désigné pour MC Alger – Young Africans",
       "author": "Edinam Franck Defly",
@@ -119,6 +200,21 @@
       ]
     },
     {
+      "id": "94e09264da3a8b110938",
+      "title": "<![CDATA[ Luis Suárez livre para o dérbi com o Benfica ]]>",
+      "author": "",
+      "club": "Benfica",
+      "language": "Portuguese",
+      "source": "record.pt",
+      "kind": "news",
+      "publisher_domain": "record.pt",
+      "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/luis-suarez-livre-para-o-derbi-com-o-benfica",
+      "date": "2026-12-23T03:50:00+00:00",
+      "title_en": "<![CDATA[Luis Suárez free for the derby with Benfica ]]>",
+      "country": "Portugal",
+      "league": "Primeira Liga"
+    },
+    {
       "id": "271768de450eaf93997f",
       "title": "Supermercados abiertos en Mallorca en Nochebuena: estos son los horarios",
       "author": "Redacción Digital",
@@ -135,25 +231,6 @@
       "possible_players": [
         "Open Supermarkets",
         "Christmas Eve"
-      ]
-    },
-    {
-      "id": "ce4ac91bd39fcbe34548",
-      "title": "Universitario anunció el fichaje de Hernán Lupu: “Nuevo baluarte crema”",
-      "author": "Rodrigo  Jáuregui",
-      "club": "Other clubs",
-      "language": "Spanish",
-      "source": "trome.com",
-      "kind": "transfer",
-      "publisher_domain": "trome.com",
-      "url": "https://trome.com/deportes/futbol-peruano/universitario-anuncio-el-fichaje-de-hernan-lupu-para-temporada-2027-regresa-a-ate-video-noticia/",
-      "date": "2026-12-23T03:46:43+00:00",
-      "title_en": "University announced Hernán Lupu's registration: \"New cream bulwark\"",
-      "country": "Unknown",
-      "league": "Other / unclassified",
-      "possible_players": [
-        "Hernán Lupu",
-        "Hernán Lupu's"
       ]
     },
     {
@@ -312,7 +389,9 @@
       "related_publishers": 1,
       "earliest_detected_source": "aspor.com.tr",
       "english_match_detected": false,
-      "story_key": "Besiktas|hadj moussa"
+      "story_key": "Besiktas|hadj moussa",
+      "snippet": "Beşiktaş'ın transfer gündemindeki Anis Hadj Moussa, Feyenoord taraftarıyla yaşadığı gerginlikle gündeme geldi. Kardeşinin sosyal medya paylaşımı ayrılık iddiaları güçlendi. İşte detaylar...",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "28a1ff0136f181e8bd19",
@@ -650,7 +729,9 @@
       "title_en": "Barra hires half ex-Guarani after passing by football Indonesia",
       "country": "Brazil",
       "league": "Other / unclassified",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "O Barra Futebol Clube confirmou a contratação do meia-atacante Gustavo França Amadio para a temporada 2027.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "1e3b91e4c07da8a20c16",
@@ -939,7 +1020,9 @@
       "related_publishers": 1,
       "earliest_detected_source": "bavarianfootballworks.com",
       "english_match_detected": true,
-      "story_key": "Bayern Munich|manuel neuer"
+      "story_key": "Bayern Munich|manuel neuer",
+      "snippet": "The club is still fully expecting Neuer to retire…",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "76c0fe06c98b32012d74",
@@ -1581,7 +1664,9 @@
       "related_publishers": 1,
       "earliest_detected_source": "tothelaneandback.com",
       "english_match_detected": true,
-      "story_key": "Tottenham|lauren davidson"
+      "story_key": "Tottenham|lauren davidson",
+      "snippet": "Meet Lauren Davidson, the Tottenham signing whose dramatic 92nd-minute winner clinched the Scottish title.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "140c9b945a9c60759684",
@@ -1641,7 +1726,9 @@
       "country": "France",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "Mercato ASSE: the first decisions are clear for January"
+      "title_en": "Mercato ASSE: the first decisions are clear for January",
+      "snippet": "À l'ASSE, le mercato d'hiver se prépare déjà. Des départs sont à l'étude, des arrivées aussi. En janvier 2027, Luan Gadegbeku, Joshua Duffus et Nadir",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "5c6e9fd9c987128b6731",
@@ -1657,7 +1744,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [],
-      "title_en": "Football market Juventus h24 -Højbjerg is the perfect goal for midfield, increases competition for Varela"
+      "title_en": "Football market Juventus h24 -Højbjerg is the perfect goal for midfield, increases competition for Varela",
+      "snippet": "Calciomercato Juventus h24 -Højbjerg è l'obiettivo perfetto per il centrocampo, aumenta la concorrenza per Varela",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "e5b302e3458eb4deb0df",
@@ -1746,7 +1835,9 @@
       "date": "2026-12-23T00:12:23+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": []
+      "possible_players": [],
+      "snippet": "Manchester United are weighing up a January move for Espanyol striker Roberto Fernandez, who has a £25 million release clause in his contract.",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "4afd9b35e93311628ab2",
@@ -1767,7 +1858,9 @@
         "Rodolfo Rotondi's",
         "Blue Cross"
       ],
-      "title_en": "Boca's fans' reaction to Rodolfo Rotondi's possible registration from the Blue Cross"
+      "title_en": "Boca's fans' reaction to Rodolfo Rotondi's possible registration from the Blue Cross",
+      "snippet": "El nombre del argentino apareció en el radar del Xeneize como alternativa para 2027, desatando un debate entre quienes aprueban su entrega y los que",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "9e936c0074559ca2adf8",
@@ -1878,7 +1971,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [],
-      "title_en": "Football marketed no stop - Indiscretions, negotiations and retroscene of 22 December"
+      "title_en": "Football marketed no stop - Indiscretions, negotiations and retroscene of 22 December",
+      "snippet": "Tutte le indiscrezioni delle ultime 24 ore, le voci di mercato e i retroscena sui principali protagonisti di Serie A e calcio estero",
+      "snippet_type": "publisher_description"
     },
     {
       "id": "896031cba0f234778a23",
@@ -54879,101 +54974,6 @@
       "country": "Turkey",
       "league": "Super Lig",
       "title_en": "The end of the match from sports writers to Trabzonspor words!"
-    },
-    {
-      "id": "3d737d8e49b9af620dcc",
-      "title": "Feyenoord zoekt een trainer: waarom Arne Slot wel en niet een ideale optie is",
-      "author": "Lars Leeftink",
-      "club": "Feyenoord",
-      "language": "Dutch",
-      "source": "FC Update",
-      "kind": "news",
-      "publisher_domain": "fcupdate.nl",
-      "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-trainer-zoektocht-arne-slot-terugkeer-de-kuip-winterstop",
-      "date": "2026-12-22T05:55:02+00:00",
-      "country": "Netherlands",
-      "league": "Eredivisie",
-      "title_en": "Feyenoord is looking for a trainer: why Arne Slot is an ideal option"
-    },
-    {
-      "id": "1df83cefc2133ae9d4b7",
-      "title": "Michael Owen destroys Pochettino for tactics that are killing Man Utd &#8211; &#8216;He’s exposing his team&#8217;",
-      "author": "",
-      "club": "Manchester United",
-      "language": "English",
-      "source": "Teamtalk",
-      "kind": "news",
-      "publisher_domain": "teamtalk.com",
-      "url": "https://www.teamtalk.com/manchester-united/mauricio-pochettino-told-why-his-tactics-are-killing-man-utd",
-      "date": "2026-12-22T05:53:27+00:00",
-      "country": "Unknown",
-      "league": "Premier League"
-    },
-    {
-      "id": "927f55fb4762247d266e",
-      "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
-      "author": "Badal Pareek",
-      "club": "Juventus",
-      "language": "English",
-      "source": "thehardtackle.com",
-      "kind": "transfer",
-      "publisher_domain": "thehardtackle.com",
-      "url": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed/",
-      "date": "2026-12-22T05:52:48+00:00",
-      "country": "Unknown",
-      "league": "Serie A",
-      "possible_players": [
-        "Nick Woltemade"
-      ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "thehardtackle.com",
-      "english_match_detected": true,
-      "story_key": "Juventus|nick woltemade"
-    },
-    {
-      "id": "85571397ea4171927ab2",
-      "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
-      "author": "Badal Pareek",
-      "club": "Newcastle United",
-      "language": "English",
-      "source": "thehardtackle.com",
-      "kind": "transfer",
-      "publisher_domain": "thehardtackle.com",
-      "url": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed/",
-      "date": "2026-12-22T05:52:48+00:00",
-      "country": "Unknown",
-      "league": "Premier League",
-      "possible_players": [
-        "Nick Woltemade"
-      ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "thehardtackle.com",
-      "english_match_detected": true,
-      "story_key": "Newcastle United|nick woltemade"
-    },
-    {
-      "id": "4b9d2e422b680d38e3fa",
-      "title": "Besiktas strongly pursuing Federico Chiesa move",
-      "author": "Badal Pareek",
-      "club": "Besiktas",
-      "language": "English",
-      "source": "thehardtackle.com",
-      "kind": "transfer",
-      "publisher_domain": "thehardtackle.com",
-      "url": "https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move/",
-      "date": "2026-12-22T05:52:47+00:00",
-      "country": "Unknown",
-      "league": "Super Lig",
-      "possible_players": [
-        "Federico Chiesa"
-      ],
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "thehardtackle.com",
-      "english_match_detected": true,
-      "story_key": "Besiktas|federico chiesa"
     }
   ],
   "sources": [
@@ -55216,7 +55216,7 @@
       "title": "ge Futebol",
       "language": "Portuguese",
       "url": "https://ge.globo.com/rss/ge/futebol/",
-      "status": "reachable",
+      "status": "failed",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -55578,9 +55578,9 @@
       "language": "Japanese",
       "url": "https://www.football-zone.net/feed",
       "status": "reachable",
-      "reports": 3,
-      "transfer_reports": 3,
-      "unique_reports": 3,
+      "reports": 4,
+      "transfer_reports": 4,
+      "unique_reports": 4,
       "country": "Unknown"
     },
     {
@@ -56605,9 +56605,9 @@
       "language": "Portuguese",
       "url": "https://www.record.pt/rss",
       "status": "reachable",
-      "reports": 2,
+      "reports": 3,
       "transfer_reports": 0,
-      "unique_reports": 2,
+      "unique_reports": 3,
       "country": "Portugal"
     },
     {
@@ -56777,7 +56777,7 @@
       "title": "sdna.gr",
       "language": "Greek",
       "url": "https://www.sdna.gr/rss.xml",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -58420,9 +58420,9 @@
       "language": "Japanese",
       "url": "https://www.football-zone.net/rss",
       "status": "reachable",
-      "reports": 3,
-      "transfer_reports": 3,
-      "unique_reports": 3,
+      "reports": 4,
+      "transfer_reports": 4,
+      "unique_reports": 4,
       "country": "Unknown"
     },
     {
@@ -60083,9 +60083,9 @@
       "language": "English",
       "url": "https://manchestereveningnews.co.uk/rss.xml",
       "status": "reachable",
-      "reports": 2,
-      "transfer_reports": 2,
-      "unique_reports": 2,
+      "reports": 3,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "United Kingdom",
       "validated_at": 1797982421.1275074
     },
@@ -60460,7 +60460,7 @@
     }
   ],
   "discovery_summary": {
-    "tested": 2481,
+    "tested": 2482,
     "validated": 264
   }
 }

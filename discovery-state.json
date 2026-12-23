@@ -7572,7 +7572,7 @@
     "status": "checked"
   },
   "extra:walfoot.be": {
-    "checked": 1797813208.7588828,
+    "checked": 1797999210.1425529,
     "status": "checked"
   },
   "extra:yenisafak.com": {
@@ -11242,5 +11242,9 @@
       "https://www.glasgowworld.com/sport/football/rss"
     ],
     "status": "validated"
+  },
+  "sdna.gr": {
+    "checked": 1797999202.257798,
+    "status": "unverified"
   }
 }
