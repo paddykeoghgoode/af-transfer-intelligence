@@ -1,4 +1,290 @@
 {
+  "ponte preta": {
+    "aliases": [
+      "Ponte Preta"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ponte preta",
+    "display_name": "Ponte Preta",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:51:03+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "tiago gabriel": {
+    "aliases": [
+      "Tiago Gabriel"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Napoli",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tiago gabriel",
+    "display_name": "Tiago Gabriel",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:50:37+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "defesa do cruzeiro": {
+    "aliases": [
+      "Defesa do Cruzeiro"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "defesa do cruzeiro",
+    "display_name": "Defesa do Cruzeiro",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:43:00+00:00"
+  },
+  "red bull salzburg": {
+    "aliases": [
+      "Red Bull Salzburg"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "red bull salzburg",
+    "display_name": "Red Bull Salzburg",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:42:10+00:00"
+  },
+  "jose ignacio navarro": {
+    "aliases": [
+      "José Ignacio Navarro"
+    ],
+    "clubs_linked": [
+      "Sevilla"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "jose ignacio navarro",
+    "display_name": "José Ignacio Navarro",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:34:16+00:00"
+  },
+  "harry amass": {
+    "aliases": [
+      "Harry Amass"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Manchester United",
+      "Marseille",
+      "Other clubs",
+      "West Ham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "harry amass",
+    "display_name": "Harry Amass",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:33:36+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "bruno fernandes": {
+    "aliases": [
+      "Bruno Fernandes"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bruno fernandes",
+    "display_name": "Bruno Fernandes",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:26:20+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "bivio emerson": {
+    "aliases": [
+      "Bivio Emerson"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bivio emerson",
+    "display_name": "Bivio Emerson",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:25:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "lo sparta praga": {
+    "aliases": [
+      "Lo Sparta Praga"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "lo sparta praga",
+    "display_name": "Lo Sparta Praga",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:23:53+00:00"
+  },
+  "sao paulo": {
+    "aliases": [
+      "São Paulo"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "sao paulo",
+    "display_name": "São Paulo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:18:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "folarin balogun": {
+    "aliases": [
+      "Folarin Balogun"
+    ],
+    "clubs_linked": [
+      "Everton",
+      "Manchester United",
+      "Monaco"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "folarin balogun",
+    "display_name": "Folarin Balogun",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:17:47+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "piero hincapie": {
+    "aliases": [
+      "Piero Hincapié"
+    ],
+    "clubs_linked": [
+      "Arsenal"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "piero hincapie",
+    "display_name": "Piero Hincapié",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:16:29+00:00"
+  },
+  "eder militao": {
+    "aliases": [
+      "Eder Militao"
+    ],
+    "clubs_linked": [
+      "Manchester United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "eder militao",
+    "display_name": "Eder Militao",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:15:14+00:00"
+  },
+  "christmas eve": {
+    "aliases": [
+      "Christmas Eve"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "christmas eve",
+    "display_name": "Christmas Eve",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:11:34+00:00"
+  },
+  "matthias jaissle": {
+    "aliases": [
+      "Matthias Jaissle"
+    ],
+    "clubs_linked": [
+      "Newcastle United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "matthias jaissle",
+    "display_name": "Matthias Jaissle",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:10:45+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "maxi araujo": {
+    "aliases": [
+      "Maxi Araujo",
+      "Maxi Araújo"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Juventus",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "maxi araujo",
+    "display_name": "Maxi Araújo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:09:11+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "hicham boudaoui": {
+    "aliases": [
+      "Hicham Boudaoui"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "hicham boudaoui",
+    "display_name": "Hicham Boudaoui",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:03:00+00:00"
+  },
   "anis hadj moussa": {
     "aliases": [
       "Anis Hadj Moussa"
@@ -14,6 +300,22 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T13:02:38+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "effetto allegri": {
+    "aliases": [
+      "Effetto Allegri"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "effetto allegri",
+    "display_name": "Effetto Allegri",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:00:40+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -45,6 +347,55 @@
     "identity_status": "unverified",
     "candidate_key": "cessione lucca",
     "display_name": "Cessione Lucca",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:00:00+00:00"
+  },
+  "michael keane": {
+    "aliases": [
+      "Michael Keane"
+    ],
+    "clubs_linked": [
+      "Crystal Palace",
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "michael keane",
+    "display_name": "Michael Keane",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T13:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "hugh keevins": {
+    "aliases": [
+      "Hugh Keevins"
+    ],
+    "clubs_linked": [
+      "Rangers"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "hugh keevins",
+    "display_name": "Hugh Keevins",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T13:00:00+00:00"
+  },
+  "rory jennings": {
+    "aliases": [
+      "Rory Jennings"
+    ],
+    "clubs_linked": [
+      "Chelsea"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "rory jennings",
+    "display_name": "Rory Jennings",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "article_sources": {},
@@ -189,23 +540,6 @@
     "learning_status": "provisional",
     "last_report": "2026-12-23T12:43:14+00:00"
   },
-  "michael keane": {
-    "aliases": [
-      "Michael Keane"
-    ],
-    "clubs_linked": [
-      "Crystal Palace",
-      "Everton"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "michael keane",
-    "display_name": "Michael Keane",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T12:37:10+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "dalla turchia": {
     "aliases": [
       "Dalla Turchia"
@@ -239,23 +573,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:26:22+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "bivio emerson": {
-    "aliases": [
-      "Bivio Emerson"
-    ],
-    "clubs_linked": [
-      "Juventus",
-      "Roma"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "bivio emerson",
-    "display_name": "Bivio Emerson",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T12:25:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -340,6 +657,22 @@
     "learning_status": "provisional",
     "last_report": "2026-12-23T12:20:00+00:00"
   },
+  "douglas luiz": {
+    "aliases": [
+      "Douglas Luiz"
+    ],
+    "clubs_linked": [
+      "Juventus"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "douglas luiz",
+    "display_name": "Douglas Luiz",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:17:27+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "addio de bruyne": {
     "aliases": [
       "Addio De Bruyne"
@@ -419,6 +752,22 @@
       }
     }
   },
+  "vfl osnabruck": {
+    "aliases": [
+      "VfL Osnabrück"
+    ],
+    "clubs_linked": [
+      "Schalke"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "vfl osnabruck",
+    "display_name": "VfL Osnabrück",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:10:50+00:00"
+  },
   "robinio vaz": {
     "aliases": [
       "Robinio Vaz"
@@ -484,6 +833,22 @@
     "last_report": "2026-12-23T12:00:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "promising swindon": {
+    "aliases": [
+      "Promising Swindon"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "promising swindon",
+    "display_name": "Promising Swindon",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:00:00+00:00"
   },
   "calciomercato torino": {
     "aliases": [
@@ -794,24 +1159,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "tiago gabriel": {
-    "aliases": [
-      "Tiago Gabriel"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Napoli",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "tiago gabriel",
-    "display_name": "Tiago Gabriel",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T11:12:53+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "jarrad branthwaite": {
     "aliases": [
       "Jarrad Branthwaite"
@@ -1062,22 +1409,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T10:55:59+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "douglas luiz": {
-    "aliases": [
-      "Douglas Luiz"
-    ],
-    "clubs_linked": [
-      "Juventus"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "douglas luiz",
-    "display_name": "Douglas Luiz",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T10:50:06+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -1818,6 +2149,24 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "ruben vargas": {
+    "aliases": [
+      "Ruben Vargas",
+      "Rubén Vargas"
+    ],
+    "clubs_linked": [
+      "Newcastle United",
+      "Sevilla"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ruben vargas",
+    "display_name": "Rubén Vargas",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T08:22:04+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "amad diallo": {
     "aliases": [
       "Amad Diallo"
@@ -2236,22 +2585,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "sao paulo": {
-    "aliases": [
-      "São Paulo"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "sao paulo",
-    "display_name": "São Paulo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T07:18:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "ollie watkins": {
     "aliases": [
       "Ollie Watkins"
@@ -2399,26 +2732,6 @@
     "identity_status": "unverified",
     "candidate_key": "nick woltemade",
     "display_name": "Nick Woltemade",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T07:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "harry amass": {
-    "aliases": [
-      "Harry Amass"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Manchester United",
-      "Marseille",
-      "Other clubs",
-      "West Ham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "harry amass",
-    "display_name": "Harry Amass",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T07:00:00+00:00",
@@ -2941,22 +3254,6 @@
     },
     "learning_status": "provisional"
   },
-  "effetto allegri": {
-    "aliases": [
-      "Effetto Allegri"
-    ],
-    "clubs_linked": [
-      "Napoli"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "effetto allegri",
-    "display_name": "Effetto Allegri",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T01:00:40+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "antonee robinson": {
     "aliases": [
       "Antonee Robinson"
@@ -3082,24 +3379,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T22:30:22+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "bruno fernandes": {
-    "aliases": [
-      "Bruno Fernandes"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "bruno fernandes",
-    "display_name": "Bruno Fernandes",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T22:30:16+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -4573,7 +4852,8 @@
   },
   "lisandro martinez": {
     "aliases": [
-      "Lisandro Martinez"
+      "Lisandro Martinez",
+      "Lisandro Martínez"
     ],
     "clubs_linked": [
       "Chelsea",
@@ -4581,7 +4861,7 @@
     ],
     "identity_status": "unverified",
     "candidate_key": "lisandro martinez",
-    "display_name": "Lisandro Martinez",
+    "display_name": "Lisandro Martínez",
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T15:51:45+00:00",
@@ -4733,23 +5013,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "folarin balogun": {
-    "aliases": [
-      "Folarin Balogun"
-    ],
-    "clubs_linked": [
-      "Manchester United",
-      "Monaco"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "folarin balogun",
-    "display_name": "Folarin Balogun",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T15:31:27+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "ratselhaftes dementi": {
     "aliases": [
       "Rätselhaftes Dementi"
@@ -4827,22 +5090,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T15:18:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "matthias jaissle": {
-    "aliases": [
-      "Matthias Jaissle"
-    ],
-    "clubs_linked": [
-      "Newcastle United"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "matthias jaissle",
-    "display_name": "Matthias Jaissle",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T15:13:36+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -8517,25 +8764,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "maxi araujo": {
-    "aliases": [
-      "Maxi Araujo",
-      "Maxi Araújo"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Juventus",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "maxi araujo",
-    "display_name": "Maxi Araújo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T16:15:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "kvaratskhelia al barcellona": {
     "aliases": [
       "Kvaratskhelia al Barcellona"
@@ -10695,22 +10923,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "ruben vargas": {
-    "aliases": [
-      "Rubén Vargas"
-    ],
-    "clubs_linked": [
-      "Sevilla"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "ruben vargas",
-    "display_name": "Rubén Vargas",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-20T17:29:34+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "broer hadj moussa": {
     "aliases": [
       "Broer Hadj Moussa"
@@ -12221,22 +12433,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-20T00:05:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "ponte preta": {
-    "aliases": [
-      "Ponte Preta"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "ponte preta",
-    "display_name": "Ponte Preta",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-19T22:52:40+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
