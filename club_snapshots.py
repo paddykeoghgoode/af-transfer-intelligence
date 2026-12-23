@@ -47,6 +47,22 @@ def classify(row):
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
 
+def player_name(row):
+    # Reject verbs, clubs and commentators before forming a story key.
+    candidates={}
+    for raw in row.get('possible_players') or []:
+        if not isinstance(raw,str): continue
+        name=re.sub(r"^(?:USMNT|United|City|Chelsea|Arsenal|Liverpool)['’]s\s+",'',raw.strip(),flags=re.I)
+        name=re.sub(r"['’]s$",'',name)
+        key=norm(' '.join(name.split()))
+        if not 2<=len(key.split())<=5 or key==norm(row.get('club','')): continue
+        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|paul scholes|mauricio pochettino)\b',key): continue
+        candidates[key]=name
+    if len(candidates)==1: return next(iter(candidates.values()))
+    title=norm(row.get('title',''))
+    hits=[name for k,name in candidates.items() if k in title]
+    return hits[0] if len(hits)==1 else ''
+
 def build(data):
     groups={}
     now=datetime.now(timezone.utc)
@@ -73,8 +89,8 @@ def build(data):
             if key in seen: continue
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
-            candidates=r.get('possible_players') or []
-            if len(candidates)==1 and isinstance(candidates[0],str):
+            candidates=[player_name(r)]
+            if candidates[0]:
                 out[-1].update(player=candidates[0],player_name=candidates[0],player_candidate=candidates[0],story_key=club+'|'+norm(candidates[0]),player_confidence='heuristic')
             out[-1]['direction'],out[-1]['report_type']=classify(r)
             if (out[-1]['direction'],out[-1]['report_type'])==('unclassified','unclassified') and r.get('player_evidence')==['structured_article'] and (r.get('article_direction'),r.get('article_report_type')) in {('arrival','reported_interest'),('departure','reported_exit'),('unclassified','contract'),('unclassified','pundit_suggestion')}:
@@ -84,14 +100,19 @@ def build(data):
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
-            if len(out)>=100: break
+            if out[-1]['report_type']=='pundit_suggestion': out[-1]['evidence_type']='opinion'
+            elif r.get('evidence_type') in ('original','corroborated','speculation'): out[-1]['evidence_type']=r['evidence_type']
+            elif re.search(r'\b(?:could|might|may|rumou?red)\b',norm(r['title'])): out[-1]['evidence_type']='speculation'
+            else: out[-1]['evidence_type']='unverified'
         timelines={}
         for item in out:
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
         for items in timelines.values():
+            canonical=items[0]["player_candidate"]
+            for item in items: item["player_candidate"]=canonical
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
-        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'max_reports':100}
+        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'report_count':len(out)}
     # Link only identical articles across club feeds, not merely matching names.
     shared={}
     for club,feed in result.items():
