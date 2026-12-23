@@ -18,3 +18,7 @@ class ArticleExtractionTests(unittest.TestCase):
     def test_partial_name_not_matched(self):
         html='<h1>United want John Smithson</h1><a href="/profile/A/">John Smith</a>'
         self.assertIsNone(extract(html)['player'])
+
+    def test_player_missing_from_headline(self):
+        html='<article><h1>Forest work on transfer</h1><p>Nottingham Forest are working to sign <a href="/profile/Ederson/">Ederson Silva</a> from his current club this winter.</p></article>'
+        self.assertEqual(extract(html)['player'],'Ederson Silva')

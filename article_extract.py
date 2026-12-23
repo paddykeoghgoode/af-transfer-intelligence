@@ -15,6 +15,7 @@ class ArticleParser(HTMLParser):
         self.metadata=[]
         self.descriptions=[]
         self.authors=[]
+        self.paragraphs=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='meta':
@@ -25,7 +26,7 @@ class ArticleParser(HTMLParser):
         if tag in ('meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track','col'):
             return
         person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
-        capture='person' if person and a.get('itemprop')=='name' else 'profile' if tag=='a' and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else ''
+        capture='person' if person and a.get('itemprop')=='name' else 'profile' if tag=='a' and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' for x in self.stack) else ''
         self.stack.append([tag,person,capture,[]])
     def handle_data(self,data):
         for frame in self.stack:
@@ -37,6 +38,7 @@ class ArticleParser(HTMLParser):
                 del self.stack[i:]
                 for _,_,kind,parts in frames:
                     value=' '.join(''.join(parts).split())
+                    if kind=='paragraph' and len(value.split())>=8: self.paragraphs.append(value[:1500])
                     if kind=='heading' and value: self.headings.append(value[:500])
                     if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){1,4}",value):
                         self.names.append((value,kind))
@@ -55,4 +57,7 @@ def extract(html):
     snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
     snippet=' '.join(snippet.split()[:25])
     matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',normalise(context))]
+    if not matched:
+        intro=normalise(' '.join(parser.paragraphs[:3]))
+        matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',intro)]
     return {'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
