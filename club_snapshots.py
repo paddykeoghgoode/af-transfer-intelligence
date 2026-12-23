@@ -103,14 +103,13 @@ def build(data):
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
-            if len(out)>=100: break
         timelines={}
         for item in out:
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
         for items in timelines.values():
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
-        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'max_reports':100}
+        result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'max_reports':None}
     # Link only identical articles across club feeds, not merely matching names.
     shared={}
     for club,feed in result.items():
@@ -181,7 +180,7 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
 def main():
     data=json.loads(Path('data.json').read_text())
     historical,_=read_archive(Path('history'))
-    data['items']=historical+data['items']
+    data['items']=data['items']+historical
     feeds=build(data)
     update_registry(data['items'])
     publish_history_indexes(data['items'])
