@@ -40,7 +40,7 @@ class ArticleParser(HTMLParser):
                     value=' '.join(''.join(parts).split())
                     if kind=='paragraph' and len(value.split())>=8: self.paragraphs.append(value[:1500])
                     if kind=='heading' and value: self.headings.append(value[:500])
-                    if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){1,4}",value):
+                    if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){0,4}",value):
                         self.names.append((value,kind))
                 break
 
@@ -49,6 +49,7 @@ def extract(html):
     parser.feed(html[:1000000])
     candidates={}
     for name,kind in parser.names:
+        if ' ' not in name and normalise(name) not in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'}: continue
         entry=candidates.setdefault(normalise(name),{'name':name,'evidence':[]})
         if kind not in entry['evidence']: entry['evidence'].append(kind)
     context=' '.join(parser.headings[:2]+parser.metadata)
