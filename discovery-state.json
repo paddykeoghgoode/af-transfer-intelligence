@@ -11528,5 +11528,14 @@
       "https://expressandstar.com/sport/football/rss"
     ],
     "status": "validated"
+  },
+  "balls.ie": {
+    "checked": 1798027382.6987236,
+    "feed": [
+      "balls.ie",
+      "English",
+      "https://balls.ie/feed/"
+    ],
+    "status": "validated"
   }
 }
