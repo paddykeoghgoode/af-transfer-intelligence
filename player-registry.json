@@ -1,4 +1,56 @@
 {
+  "ibrahim maza": {
+    "aliases": [
+      "Ibrahim Maza"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ibrahim maza",
+    "display_name": "Ibrahim Maza",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:30:35+00:00"
+  },
+  "dalla turchia": {
+    "aliases": [
+      "Dalla Turchia"
+    ],
+    "clubs_linked": [
+      "Galatasaray",
+      "Napoli",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "dalla turchia",
+    "display_name": "Dalla Turchia",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:30:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "gregory lorenzi": {
+    "aliases": [
+      "Gregory Lorenzi",
+      "Grégory Lorenzi"
+    ],
+    "clubs_linked": [
+      "Fenerbahce",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "gregory lorenzi",
+    "display_name": "Grégory Lorenzi",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:26:22+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "bivio emerson": {
     "aliases": [
       "Bivio Emerson"
@@ -33,6 +85,22 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "david moyes": {
+    "aliases": [
+      "David Moyes"
+    ],
+    "clubs_linked": [
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "david moyes",
+    "display_name": "David Moyes",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:22:57+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "market values updates": {
     "aliases": [
       "Market Values Updates"
@@ -48,6 +116,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T12:20:55+00:00"
+  },
+  "iste galatasaray'ın": {
+    "aliases": [
+      "İşte Galatasaray'ın"
+    ],
+    "clubs_linked": [
+      "Galatasaray"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "iste galatasaray'ın",
+    "display_name": "İşte Galatasaray'ın",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T12:20:36+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
   },
   "stade rennais": {
     "aliases": [
@@ -66,6 +150,22 @@
     "last_report": "2026-12-23T12:20:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
+  },
+  "braiden graham": {
+    "aliases": [
+      "Braiden Graham"
+    ],
+    "clubs_linked": [
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "braiden graham",
+    "display_name": "Braiden Graham",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T12:20:00+00:00"
   },
   "michael keane": {
     "aliases": [
@@ -2312,22 +2412,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T06:36:28+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "iste galatasaray'ın": {
-    "aliases": [
-      "İşte Galatasaray'ın"
-    ],
-    "clubs_linked": [
-      "Galatasaray"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "iste galatasaray'ın",
-    "display_name": "İşte Galatasaray'ın",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T06:35:08+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -4889,22 +4973,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "dalla turchia": {
-    "aliases": [
-      "Dalla Turchia"
-    ],
-    "clubs_linked": [
-      "Roma"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "dalla turchia",
-    "display_name": "Dalla Turchia",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T14:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "ricardo ade": {
     "aliases": [
       "Ricardo Adé"
@@ -5229,22 +5297,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-22T12:26:36+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "david moyes": {
-    "aliases": [
-      "David Moyes"
-    ],
-    "clubs_linked": [
-      "Everton"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "david moyes",
-    "display_name": "David Moyes",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-22T12:17:22+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
@@ -8653,22 +8705,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T14:33:21+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "gregory lorenzi": {
-    "aliases": [
-      "Grégory Lorenzi"
-    ],
-    "clubs_linked": [
-      "Fenerbahce"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "gregory lorenzi",
-    "display_name": "Grégory Lorenzi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T14:33:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
