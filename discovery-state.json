@@ -1284,23 +1284,23 @@
     "status": "unverified"
   },
   "extra:1908.nl": {
-    "checked": 1797963501.3786302,
+    "checked": 1798149147.6735523,
     "status": "checked"
   },
   "extra:4-4-2.com": {
-    "checked": 1797963510.0211542,
+    "checked": 1798149170.3595026,
     "status": "checked"
   },
   "extra:90min.de": {
-    "checked": 1797963510.0211594,
+    "checked": 1798149170.35951,
     "status": "checked"
   },
   "extra:africafoot.com": {
-    "checked": 1797963511.568306,
+    "checked": 1798149170.3595135,
     "status": "checked"
   },
   "extra:africatopsports.com": {
-    "checked": 1797963511.5683138,
+    "checked": 1798149170.3595195,
     "status": "checked"
   },
   "feed:https://afrik-foot.com/category/football/feed/": {
@@ -1313,7 +1313,7 @@
     "status": "validated"
   },
   "extra:afrik-foot.com": {
-    "checked": 1797963511.5683181,
+    "checked": 1798149170.3595247,
     "status": "checked"
   },
   "feed:https://ajansspor.com/rss/football": {
@@ -1326,43 +1326,43 @@
     "status": "validated"
   },
   "extra:ajansspor.com": {
-    "checked": 1797963524.2549803,
+    "checked": 1798149170.359529,
     "status": "checked"
   },
   "extra:aleagues.com.au": {
-    "checked": 1797963524.254988,
+    "checked": 1798149170.3595324,
     "status": "checked"
   },
   "extra:alfredopedulla.com": {
-    "checked": 1797963524.2549918,
+    "checked": 1798149170.3595352,
     "status": "checked"
   },
   "extra:allnigeriasoccer.com": {
-    "checked": 1797963524.254995,
+    "checked": 1798149170.3595383,
     "status": "checked"
   },
   "extra:anfieldwatch.co.uk": {
-    "checked": 1797963524.2549987,
+    "checked": 1798149170.3595407,
     "status": "checked"
   },
   "extra:antenadosnofutebol.com.br": {
-    "checked": 1797963524.2550015,
+    "checked": 1798149170.3595436,
     "status": "checked"
   },
   "extra:arriyadiyah.com": {
-    "checked": 1797963524.2550042,
+    "checked": 1798149170.359546,
     "status": "checked"
   },
   "extra:arseblog.news": {
-    "checked": 1797963524.2550068,
+    "checked": 1798149170.3595483,
     "status": "checked"
   },
   "extra:aspor.com.tr": {
-    "checked": 1797963524.2550101,
+    "checked": 1798149170.3595507,
     "status": "checked"
   },
   "extra:balls.ie": {
-    "checked": 1797963527.050105,
+    "checked": 1798149170.3595536,
     "status": "checked"
   },
   "fotbolltransfers.com": {
@@ -1684,7 +1684,7 @@
     "status": "unverified"
   },
   "extra:barcauniversal.com": {
-    "checked": 1797963527.0501118,
+    "checked": 1798149170.3595564,
     "status": "checked"
   },
   "feed:https://bavarianfootballworks.com/rss/index.xml": {
@@ -1697,7 +1697,7 @@
     "status": "validated"
   },
   "extra:bavarianfootballworks.com": {
-    "checked": 1797963527.0501156,
+    "checked": 1798149170.3595595,
     "status": "checked"
   },
   "feed:https://belfasttelegraph.co.uk/sport/football/rss": {
@@ -1710,11 +1710,11 @@
     "status": "validated"
   },
   "extra:belfasttelegraph.co.uk": {
-    "checked": 1797963527.050119,
+    "checked": 1798149170.3595626,
     "status": "checked"
   },
   "extra:bernabeudigital.com": {
-    "checked": 1797963527.050123,
+    "checked": 1798149170.3595653,
     "status": "checked"
   },
   "feed:https://butfootballclub.fr/feed/": {
@@ -1727,7 +1727,7 @@
     "status": "validated"
   },
   "extra:butfootballclub.fr": {
-    "checked": 1797963527.0501275,
+    "checked": 1798149184.7035098,
     "status": "checked"
   },
   "feed:https://cagliarinews24.com/calciomercato/feed/": {
@@ -1740,7 +1740,7 @@
     "status": "validated"
   },
   "extra:cagliarinews24.com": {
-    "checked": 1797963527.0501318,
+    "checked": 1798149184.703516,
     "status": "checked"
   },
   "feed:https://calcioline.com/feed/": {
@@ -1753,7 +1753,7 @@
     "status": "validated"
   },
   "extra:calcioline.com": {
-    "checked": 1797963553.6072922,
+    "checked": 1798149184.70352,
     "status": "checked"
   },
   "feed:https://calciomercato.it/feed/": {
@@ -10791,7 +10791,7 @@
     "status": "unverified"
   },
   "extra:pogonsportnet.pl": {
-    "checked": 1797963501.3786235,
+    "checked": 1798149147.6735396,
     "status": "checked"
   },
   "feed:https://africatopsports.com/category/transfers/feed/": {
@@ -11693,6 +11693,60 @@
       "61saat.com",
       "Turkish",
       "https://www.61saat.com/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://africatopsports.com/category/football/feed/": {
+    "checked": 1798149139.2773685,
+    "feed": [
+      "africatopsports.com",
+      "French",
+      "https://africatopsports.com/category/football/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://afrik-foot.com/football/rss": {
+    "checked": 1798149140.1563897,
+    "feed": [
+      "afrik-foot.com",
+      "French",
+      "https://afrik-foot.com/football/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.ajansspor.com/rss/football": {
+    "checked": 1798149163.4200695,
+    "feed": [
+      "ajansspor.com",
+      "Turkish",
+      "https://www.ajansspor.com/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.belfasttelegraph.co.uk/sport/football/rss": {
+    "checked": 1798149158.3433652,
+    "feed": [
+      "belfasttelegraph.co.uk",
+      "English",
+      "https://www.belfasttelegraph.co.uk/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.butfootballclub.fr/rss": {
+    "checked": 1798149184.7034125,
+    "feed": [
+      "butfootballclub.fr",
+      "French",
+      "https://www.butfootballclub.fr/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.calcioline.com/feed/": {
+    "checked": 1798149172.2690794,
+    "feed": [
+      "calcioline.com",
+      "Italian",
+      "https://www.calcioline.com/feed/"
     ],
     "status": "validated"
   }
