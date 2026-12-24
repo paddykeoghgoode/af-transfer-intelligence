@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-24T02:34:52.007670+00:00",
+  "updated": "2026-12-24T02:40:23.453250+00:00",
   "items": [
     {
       "id": "f9a99e129b5e59c5e393",
@@ -41156,7 +41156,7 @@
     },
     {
       "id": "c6cdaa2b96ffb401138b",
-      "title": "Liverpool confident Rio Ngumoha will sign new deal despite Bayern interest",
+      "title": "Liverpool hopeful of Rio Ngumoha stay despite Bayern Munich pursuit",
       "author": "",
       "club": "Liverpool",
       "language": "English",
@@ -41190,7 +41190,7 @@
     },
     {
       "id": "545f715078fe4e531e4e",
-      "title": "Liverpool confident Rio Ngumoha will sign new deal despite Bayern interest",
+      "title": "Liverpool hopeful of Rio Ngumoha stay despite Bayern Munich pursuit",
       "author": "",
       "club": "Bayern Munich",
       "language": "English",
@@ -62239,7 +62239,7 @@
       "title": "Le Monde Football",
       "language": "English",
       "url": "https://www.lemonde.fr/en/football/rss_full.xml",
-      "status": "failed",
+      "status": "reachable",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -63220,9 +63220,9 @@
       "language": "English",
       "url": "https://www.bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 12,
-      "transfer_reports": 5,
-      "unique_reports": 9,
+      "reports": 8,
+      "transfer_reports": 3,
+      "unique_reports": 8,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
     },
@@ -64097,9 +64097,9 @@
       "language": "Italian",
       "url": "https://lanazione.it/rss",
       "status": "reachable",
-      "reports": 5,
+      "reports": 3,
       "transfer_reports": 2,
-      "unique_reports": 4,
+      "unique_reports": 3,
       "country": "Italy",
       "validated_at": 1797780868.5172224
     },
@@ -64108,9 +64108,9 @@
       "language": "English",
       "url": "https://inews.co.uk/category/football/feed/",
       "status": "reachable",
-      "reports": 9,
+      "reports": 11,
       "transfer_reports": 3,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
@@ -64538,9 +64538,9 @@
       "language": "English",
       "url": "https://cominghomenewcastle.sbnation.com/rss/index.xml",
       "status": "reachable",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "reports": 5,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "Unknown",
       "validated_at": 1797801374.3397496
     },
@@ -65916,9 +65916,9 @@
       "language": "English",
       "url": "https://inews.co.uk/football/rss",
       "status": "reachable",
-      "reports": 9,
+      "reports": 11,
       "transfer_reports": 3,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
@@ -66055,7 +66055,7 @@
     }
   ],
   "discovery_summary": {
-    "tested": 2551,
+    "tested": 2552,
     "validated": 294
   }
 }
