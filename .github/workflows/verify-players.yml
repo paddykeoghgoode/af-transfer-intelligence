@@ -1,0 +1,66 @@
+name: Verify players and publish
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: af-transfer-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Test verification
+        run: python3 -m unittest discover -s tests
+      - name: Import Wikipedia squads
+        timeout-minutes: 15
+        run: python3 wiki_roster.py
+      - name: Generate club snapshots
+        run: python3 club_snapshots.py
+      - name: Save snapshot and history
+        run: |
+          git config user.name "AF collection bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -f translation-cache.json || echo '{}' > translation-cache.json
+          test -f article-cache.json || echo '{}' > article-cache.json
+          test -f wiki-roster.json || echo '{}' > wiki-roster.json
+          test -f wikidata-identities.json || echo '{}' > wikidata-identities.json
+          git add -A -- wikidata-identities.json wiki-roster.json player-registry.json article-cache.json data.json discovery-state.json translation-cache.json history
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh verified player identities"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then break; fi
+              git fetch origin main
+              if ! git rebase origin/main; then git rebase --abort; exit 1; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+            done
+          fi
+      - name: Prepare public site
+        run: |
+          mkdir -p public
+          cp index.html profiles.js history.js data.json public/
+          cp -r history public/history
+          cp -r clubs public/clubs
+          cp -r archive-index public/archive-index
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
