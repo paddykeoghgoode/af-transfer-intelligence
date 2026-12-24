@@ -625,6 +625,18 @@ def update_registry(rows, path=Path('player-registry.json')):
                     entry['current_club']=squad['club'] if len(claims)==1 else None
                     entry['membership_source']='wikipedia_squad'
     for entry in registry.values():
+        # Expire old squad claims without overriding authoritative identities.
+        claims=entry.get('wiki_memberships')
+        if isinstance(claims,dict):
+            now=datetime.now(timezone.utc)
+            fresh={}
+            for club,claim in claims.items():
+                observed=parse_date(claim.get('observed_at'))
+                if observed and timedelta(0)<=now-observed<=timedelta(days=7):
+                    fresh[club]=claim
+            entry['wiki_memberships']=fresh
+            if not entry.get('authoritative_identities') and entry.get('membership_source')=='wikipedia_squad':
+                entry['current_club']=next(iter(fresh)) if len(fresh)==1 else None
         reason=invalid_identity(entry.get('display_name',''))
         if reason:
             entry.update(identity_status='quarantined',quarantine_reason=reason,learning_status='quarantined')
