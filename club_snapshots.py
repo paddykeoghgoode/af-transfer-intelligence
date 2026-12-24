@@ -504,6 +504,27 @@ def build(data, registry=None):
             if out[-1].get('player_name') and out[-1].get('current_club') and not out[-1].get('player_current_club'):
                 out[-1]['player_current_club']=out[-1]['current_club']
                 out[-1]['player_metadata_source']=out[-1].get('current_club_evidence','unknown')
+            # Keep card membership separate from report-derived transfer relationships.
+            entry=registry.get(norm(name),{}) if name else {}
+            identities=entry.get('authoritative_identities',{})
+            card=out[-1]
+            if entry.get('identity_status')=='verified' and len(identities)==1:
+                pid,identity=next(iter(identities.items()))
+                if identity.get('source')=='wikidata' and re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) and identity.get('player_id')==pid and not card.get('player_id'):
+                    card.update(player_id=pid,player_identity_status='verified',player_identity_source=identity.get('source_url'))
+            if card.get('player_metadata_source')!='official_fpl':
+                fresh=[]
+                for member,claim in entry.get('wiki_memberships',{}).items():
+                    observed=parse_date(claim.get('observed_at'))
+                    if observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('source'):
+                        fresh.append((member,claim))
+                for field in ('player_current_club','player_crest_url','player_position','player_metadata_source'):
+                    card.pop(field,None)
+                if len(fresh)==1 and entry.get('identity_status') not in ('quarantined','ambiguous'):
+                    member,claim=fresh[0]
+                    card.update(player_current_club=member,player_metadata_source='wikipedia_squad')
+                    if claim.get('position') in ('GK','DF','MF','FW'):
+                        card['player_position']=claim['position']
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
