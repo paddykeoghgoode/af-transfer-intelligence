@@ -14,9 +14,9 @@
     "identity_status": "unverified",
     "candidate_key": "harry kane",
     "display_name": "Harry Kane",
-    "current_club": null,
+    "current_club": "FC Bayern Munich",
     "evidence_status": "headline_candidate",
-    "last_report": "2026-12-24T01:45:00+00:00",
+    "last_report": "2026-12-24T02:15:00+00:00",
     "article_sources": {},
     "learning_status": "provisional",
     "authoritative_identities": {},
@@ -26,7 +26,8 @@
         "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
         "observed_at": "2026-12-23T14:34:59.755941+00:00"
       }
-    }
+    },
+    "membership_source": "wikipedia_squad"
   },
   "alex scott": {
     "aliases": [
@@ -1558,7 +1559,7 @@
     "identity_status": "unverified",
     "candidate_key": "mohamed simakan",
     "display_name": "Mohamed Simakan",
-    "current_club": null,
+    "current_club": "Al Nassr FC",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T15:00:00+00:00",
     "article_sources": {},
@@ -1570,7 +1571,8 @@
         "source": "https://en.wikipedia.org/wiki/Al_Nassr_FC",
         "observed_at": "2026-12-23T15:33:00.055260+00:00"
       }
-    }
+    },
+    "membership_source": "wikipedia_squad"
   },
   "bruno fernandes": {
     "aliases": [
@@ -2192,10 +2194,10 @@
       "Manchester United",
       "Other clubs"
     ],
-    "identity_status": "unverified",
+    "identity_status": "verified",
     "candidate_key": "chido obi",
     "display_name": "Chido Obi",
-    "current_club": null,
+    "current_club": "Man Utd",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T12:16:14+00:00",
     "article_sources": {},
@@ -2219,7 +2221,9 @@
         "source": "https://en.wikipedia.org/wiki/Willem_II_%28football_club%29",
         "observed_at": "2026-12-23T16:35:16.861044+00:00"
       }
-    }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-24T01:54:34.557005+00:00"
   },
   "richarlison": {
     "aliases": [
@@ -2499,7 +2503,7 @@
     "identity_status": "unverified",
     "candidate_key": "victor froholdt",
     "display_name": "Victor Froholdt",
-    "current_club": null,
+    "current_club": "FC Porto",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T08:51:24+00:00",
     "article_sources": {},
@@ -2511,7 +2515,8 @@
         "source": "https://en.wikipedia.org/wiki/FC_Porto",
         "observed_at": "2026-12-23T15:16:26.384122+00:00"
       }
-    }
+    },
+    "membership_source": "wikipedia_squad"
   },
   "federico chiesa": {
     "aliases": [
@@ -2798,7 +2803,7 @@
     "identity_status": "unverified",
     "candidate_key": "david raum",
     "display_name": "David Raum",
-    "current_club": null,
+    "current_club": "RB Leipzig",
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-23T06:30:13+00:00",
     "article_sources": {},
@@ -2810,7 +2815,8 @@
         "source": "https://en.wikipedia.org/wiki/RB_Leipzig",
         "observed_at": "2026-12-23T14:34:57.437111+00:00"
       }
-    }
+    },
+    "membership_source": "wikipedia_squad"
   },
   "trey nyoni": {
     "aliases": [
