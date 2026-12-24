@@ -447,6 +447,14 @@ def build(data, registry=None):
                 if not out[-1]['from_club'] and out[-1]['current_club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=out[-1]['current_club']
                     out[-1]['from_club_evidence']='current_club_inferred'
+            if r.get('identity_evidence')=='wikipedia_squad_match' and r.get('player_identity'):
+                identity=r['player_identity']
+                if identity.get('player_id'):
+                    out[-1].update(player_id=identity['player_id'],player_identity=identity)
+                if identity.get('current_club') and not out[-1].get('player_current_club'):
+                    out[-1].update(player_current_club=identity['current_club'],player_metadata_source='wikipedia_squad')
+                if identity.get('position') and not out[-1].get('player_position'):
+                    out[-1]['player_position']=identity['position']
             if r.get('identity_evidence')=='wikipedia_squad_match' and r.get('player_identity') and not out[-1].get('current_club'):
                 identity=r['player_identity']
                 out[-1].update(current_club=identity.get('current_club'),current_club_evidence='wikipedia_squad',current_club_sources=[identity.get('source_url')])
