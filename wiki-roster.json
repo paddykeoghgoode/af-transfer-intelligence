@@ -3639,7 +3639,7 @@
     "league": "English additional clubs",
     "club": "Southampton F.C.",
     "source": "https://en.wikipedia.org/wiki/Southampton_F.C.",
-    "observed_at": "2026-12-23T16:30:28.450054+00:00",
+    "observed_at": "2026-12-24T07:51:56.343597+00:00",
     "players": [
       "Aaron Ramsdale",
       "Cam Bragg",
@@ -3667,13 +3667,14 @@
       "Welington",
       "Zach Abbott"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Stoke City F.C.": {
     "league": "English additional clubs",
     "club": "Stoke City F.C.",
     "source": "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
-    "observed_at": "2026-12-23T16:30:29.056777+00:00",
+    "observed_at": "2026-12-24T07:51:57.085909+00:00",
     "players": [
       "Aaron Cresswell",
       "Ato Ampah",
@@ -3703,13 +3704,14 @@
       "Tomáš Rigo",
       "Viktor Johansson"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Swansea City A.F.C.": {
     "league": "English additional clubs",
     "club": "Swansea City A.F.C.",
     "source": "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
-    "observed_at": "2026-12-23T16:30:29.668677+00:00",
+    "observed_at": "2026-12-24T07:51:57.825903+00:00",
     "players": [
       "Adam Idah",
       "Andy Fisher",
@@ -3738,13 +3740,14 @@
       "Tom Iorpenda",
       "Žan Vipotnik"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Watford F.C.": {
     "league": "English additional clubs",
     "club": "Watford F.C.",
     "source": "https://en.wikipedia.org/wiki/Watford_F.C.",
-    "observed_at": "2026-12-23T16:30:30.396727+00:00",
+    "observed_at": "2026-12-24T07:51:58.577325+00:00",
     "players": [
       "Amin Nabizada",
       "Branimir Mlačić",
@@ -3775,13 +3778,14 @@
       "Soumaïla Coulibaly",
       "Stephy Mavididi"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "West Bromwich Albion F.C.": {
     "league": "English additional clubs",
     "club": "West Bromwich Albion F.C.",
     "source": "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C.",
-    "observed_at": "2026-12-23T16:30:31.019241+00:00",
+    "observed_at": "2026-12-24T07:51:59.447562+00:00",
     "players": [
       "Aune Heggebø",
       "Barney Stewart",
@@ -3806,13 +3810,14 @@
       "Tammer Bany",
       "Toby Collyer"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Cagliari Calcio": {
     "league": "Italian additional clubs",
     "club": "Cagliari Calcio",
     "source": "https://en.wikipedia.org/wiki/Cagliari_Calcio",
-    "observed_at": "2026-12-23T16:30:31.676730+00:00",
+    "observed_at": "2026-12-24T07:52:00.268988+00:00",
     "players": [
       "Adam Obert",
       "Alen Sherri",
@@ -3846,13 +3851,14 @@
       "Yukinari Sugawara",
       "Zé Pedro"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Genoa CFC": {
     "league": "Italian additional clubs",
     "club": "Genoa CFC",
     "source": "https://en.wikipedia.org/wiki/Genoa_CFC",
-    "observed_at": "2026-12-23T16:30:32.348741+00:00",
+    "observed_at": "2026-12-24T07:52:01.263240+00:00",
     "players": [
       "Alessandro Marcandalli",
       "Alex Amorim",
@@ -3883,13 +3889,14 @@
       "Tommaso Baldanzi",
       "Vitinha"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Hellas Verona FC": {
     "league": "Italian additional clubs",
     "club": "Hellas Verona FC",
     "source": "https://en.wikipedia.org/wiki/Hellas_Verona_FC",
-    "observed_at": "2026-12-23T16:30:33.902096+00:00",
+    "observed_at": "2026-12-24T07:52:02.173534+00:00",
     "players": [
       "Abdou Harroui",
       "Amin Sarr",
@@ -3924,13 +3931,14 @@
       "Tobias Slotsager",
       "Tomáš Suslov"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "US Lecce": {
     "league": "Italian additional clubs",
     "club": "US Lecce",
     "source": "https://en.wikipedia.org/wiki/US_Lecce",
-    "observed_at": "2026-12-23T16:30:35.777255+00:00",
+    "observed_at": "2026-12-24T07:52:03.015224+00:00",
     "players": [
       "Alexandru Borbei",
       "Ali Dembélé",
@@ -3965,13 +3973,14 @@
       "Wladimiro Falcone",
       "Youssef Maleh"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Parma Calcio 1913": {
     "league": "Italian additional clubs",
     "club": "Parma Calcio 1913",
     "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
-    "observed_at": "2026-12-23T16:30:36.405464+00:00",
+    "observed_at": "2026-12-24T07:52:03.962200+00:00",
     "players": [
       "Abdou-Salam Konate",
       "Abdoulaye Ndiaye",
@@ -4002,13 +4011,14 @@
       "Thomás de Martis",
       "Vincent Sierro"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Pisa SC": {
     "league": "Italian additional clubs",
     "club": "Pisa SC",
     "source": "https://en.wikipedia.org/wiki/Pisa_SC",
-    "observed_at": "2026-12-23T16:30:36.979635+00:00",
+    "observed_at": "2026-12-24T07:52:04.781773+00:00",
     "players": [
       "Alessandro Confente",
       "Andrea Petagna",
@@ -4040,13 +4050,14 @@
       "Tomás Esteves",
       "İsak Vural"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "US Sassuolo Calcio": {
     "league": "Italian additional clubs",
     "club": "US Sassuolo Calcio",
     "source": "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio",
-    "observed_at": "2026-12-23T16:30:37.548858+00:00",
+    "observed_at": "2026-12-24T07:52:05.610522+00:00",
     "players": [
       "Andrea Ghion",
       "Arijanet Muric",
@@ -4082,13 +4093,14 @@
       "Vasilije Adžić",
       "Yeferson Paz"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Torino FC": {
     "league": "Italian additional clubs",
     "club": "Torino FC",
     "source": "https://en.wikipedia.org/wiki/Torino_FC",
-    "observed_at": "2026-12-23T16:30:38.147385+00:00",
+    "observed_at": "2026-12-24T07:52:06.338154+00:00",
     "players": [
       "Alessio Cacciamani",
       "Andrea Luongo",
@@ -4120,13 +4132,14 @@
       "Saúl Coco",
       "Zakaria Aboukhlal"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Udinese Calcio": {
     "league": "Italian additional clubs",
     "club": "Udinese Calcio",
     "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
-    "observed_at": "2026-12-23T16:30:38.736960+00:00",
+    "observed_at": "2026-12-24T07:52:07.195296+00:00",
     "players": [
       "Alessandro Zanoli",
       "Bartosz Mrozek",
@@ -4157,13 +4170,14 @@
       "Unai Gómez",
       "Vakoun Bayo"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "US Cremonese": {
     "league": "Italian additional clubs",
     "club": "US Cremonese",
     "source": "https://en.wikipedia.org/wiki/US_Cremonese",
-    "observed_at": "2026-12-23T16:30:39.294433+00:00",
+    "observed_at": "2026-12-24T07:52:08.025672+00:00",
     "players": [
       "Adin Ličina",
       "Adrian Lickūnas",
@@ -4194,13 +4208,14 @@
       "Tommaso Berti",
       "Yuri Rocchetti"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Venezia FC": {
     "league": "Italian additional clubs",
     "club": "Venezia FC",
     "source": "https://en.wikipedia.org/wiki/Venezia_FC",
-    "observed_at": "2026-12-23T16:30:39.930978+00:00",
+    "observed_at": "2026-12-24T07:52:08.845438+00:00",
     "players": [
       "Akor Adams",
       "Albion Rrahmani",
@@ -4238,13 +4253,14 @@
       "Toni Fernández",
       "Þórir Jóhann Helgason"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Palermo FC": {
     "league": "Italian additional clubs",
     "club": "Palermo FC",
     "source": "https://en.wikipedia.org/wiki/Palermo_FC",
-    "observed_at": "2026-12-23T16:30:40.588279+00:00",
+    "observed_at": "2026-12-24T07:52:09.592656+00:00",
     "players": [
       "Alessandro Gabrielloni",
       "Andrea Bozzolan",
@@ -4273,13 +4289,14 @@
       "Tommaso Augello",
       "Tommaso Cassandro"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "AZ Alkmaar": {
     "league": "Dutch additional clubs",
     "club": "AZ Alkmaar",
     "source": "https://en.wikipedia.org/wiki/AZ_Alkmaar",
-    "observed_at": "2026-12-23T16:30:41.250388+00:00",
+    "observed_at": "2026-12-24T07:52:10.377049+00:00",
     "players": [
       "Andrea Natali",
       "Ayoub Oufkir",
@@ -4310,13 +4327,14 @@
       "Weslley Patati",
       "Wouter Goes"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "FC Utrecht": {
     "league": "Dutch additional clubs",
     "club": "FC Utrecht",
     "source": "https://en.wikipedia.org/wiki/FC_Utrecht",
-    "observed_at": "2026-12-23T16:30:41.876656+00:00",
+    "observed_at": "2026-12-24T07:52:11.271841+00:00",
     "players": [
       "Adrian Blake",
       "Alonzo Engwanda",
@@ -4347,13 +4365,14 @@
       "Yoann Cathline",
       "Ángel Alarcón"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "FC Twente": {
     "league": "Dutch additional clubs",
     "club": "FC Twente",
     "source": "https://en.wikipedia.org/wiki/FC_Twente",
-    "observed_at": "2026-12-23T16:30:42.529480+00:00",
+    "observed_at": "2026-12-24T07:52:12.134423+00:00",
     "players": [
       "Aske Adelgaard",
       "Bart van Rooij",
@@ -4382,13 +4401,14 @@
       "Yannick Gerritsen",
       "Younes Taha"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "SC Heerenveen": {
     "league": "Dutch additional clubs",
     "club": "SC Heerenveen",
     "source": "https://en.wikipedia.org/wiki/SC_Heerenveen",
-    "observed_at": "2026-12-23T16:30:43.110143+00:00",
+    "observed_at": "2026-12-24T07:52:12.842732+00:00",
     "players": [
       "Anass Bouziane",
       "Andries Noppert",
@@ -4415,13 +4435,14 @@
       "Timo Schreuder",
       "Vasilios Zagaritis"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "FC Groningen": {
     "league": "Dutch additional clubs",
     "club": "FC Groningen",
     "source": "https://en.wikipedia.org/wiki/FC_Groningen",
-    "observed_at": "2026-12-23T16:30:43.675959+00:00",
+    "observed_at": "2026-12-24T07:52:13.537871+00:00",
     "players": [
       "Alvin Nordin",
       "Brynjólfur Willumsson",
@@ -4448,13 +4469,14 @@
       "Tyrique Mercera",
       "Wouter Prins"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "NEC Nijmegen": {
     "league": "Dutch additional clubs",
     "club": "NEC Nijmegen",
     "source": "https://en.wikipedia.org/wiki/NEC_Nijmegen",
-    "observed_at": "2026-12-23T16:30:44.267064+00:00",
+    "observed_at": "2026-12-24T07:52:14.411835+00:00",
     "players": [
       "Ahmetcan Kaplan",
       "Almugera Kabar",
@@ -4483,13 +4505,14 @@
       "Willum Þór Willumsson",
       "Yassin Moslih"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Sparta Rotterdam": {
     "league": "Dutch additional clubs",
     "club": "Sparta Rotterdam",
     "source": "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
-    "observed_at": "2026-12-23T16:30:44.893646+00:00",
+    "observed_at": "2026-12-24T07:52:15.273740+00:00",
     "players": [
       "Alwande Roaldsøy",
       "Andrej Kostić",
@@ -4513,7 +4536,8 @@
       "Shunsuke Mito",
       "Teo Quintero"
     ],
-    "attempted": 1798043428.2754865
+    "player_sources": {},
+    "attempted": 1798098716.0352244
   },
   "Go Ahead Eagles": {
     "league": "Dutch additional clubs",
