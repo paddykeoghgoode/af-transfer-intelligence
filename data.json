@@ -1,7 +1,22 @@
 {
   "demo": false,
-  "updated": "2026-12-24T02:08:34.315507+00:00",
+  "updated": "2026-12-24T02:13:46.267956+00:00",
   "items": [
+    {
+      "id": "40da4b0f14413249f2e3",
+      "title": "Ex-Palmeiras e alvo do São Paulo, zagueiro deve permanecer na MLS",
+      "author": "Jogada 10",
+      "club": "Palmeiras",
+      "language": "Portuguese",
+      "source": "esporte.ig.com.br",
+      "kind": "news",
+      "publisher_domain": "esporte.ig.com.br",
+      "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-23/ex-palmeiras-e-alvo-do-sao-paulo--zagueiro-deve-permanecer-na-mls.html",
+      "date": "2026-12-24T02:06:57+00:00",
+      "title_en": "Former Palms and target of São Paulo, quarterback must remain in MLS",
+      "country": "Brazil",
+      "league": "Other / unclassified"
+    },
     {
       "id": "c0838cca01bf5e385ad6",
       "title": "Botafogo e Vitória demonstram interesse em Samuel Xavier, lateral do Fluminense",
@@ -60122,37 +60137,6 @@
       "country": "Unknown",
       "league": "La Liga",
       "title_en": "Vinicius, on the rivalry with Barça and Atlético: \"If his fans knew me outside the field...\""
-    },
-    {
-      "id": "0abb850fc9e30566a574",
-      "title": "Scatto Milan per Tiago Gabriel, è lui il favorito nella corsa al sostituto di Gila: Jorge Mendes già al lavoro, resistono due alternative",
-      "author": "Luca Fioretti",
-      "club": "AC Milan",
-      "language": "Italian",
-      "source": "calcionews24.com",
-      "kind": "transfer",
-      "publisher_domain": "calcionews24.com",
-      "url": "https://www.calcionews24.com/scatto-milan-tiago-gabriel-difensore-mendes-calciomercato-ultime-notizie/",
-      "date": "2026-12-23T07:30:00+00:00",
-      "country": "Unknown",
-      "league": "Serie A",
-      "possible_players": [
-        "Tiago Gabriel",
-        "Jorge Mendes"
-      ],
-      "title_en": "Scatto Milan for Tiago Gabriel, he is the favorite in the race at the replacement of Gila: Jorge Mendes already at work, there are two alternatives",
-      "player_identity": {
-        "player_id": "wiki:tiago gabriel",
-        "name": "Tiago Gabriel",
-        "aliases": [
-          "Tiago Gabriel"
-        ],
-        "current_club": "US Lecce",
-        "source": "wikipedia_squad",
-        "source_url": "https://en.wikipedia.org/wiki/US_Lecce",
-        "observed_at": "2026-12-23T16:30:35.777255+00:00"
-      },
-      "identity_evidence": "wikipedia_squad_match"
     }
   ],
   "sources": [
@@ -64136,9 +64120,9 @@
       "language": "English",
       "url": "https://inews.co.uk/category/football/feed/",
       "status": "reachable",
-      "reports": 9,
+      "reports": 11,
       "transfer_reports": 3,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
@@ -64709,9 +64693,9 @@
       "language": "Portuguese",
       "url": "https://esporte.ig.com.br/rss",
       "status": "reachable",
-      "reports": 33,
+      "reports": 34,
       "transfer_reports": 4,
-      "unique_reports": 29,
+      "unique_reports": 30,
       "country": "Brazil",
       "validated_at": 1797995453.0965905
     },
@@ -65944,9 +65928,9 @@
       "language": "English",
       "url": "https://inews.co.uk/football/rss",
       "status": "reachable",
-      "reports": 9,
+      "reports": 11,
       "transfer_reports": 3,
-      "unique_reports": 6,
+      "unique_reports": 7,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
