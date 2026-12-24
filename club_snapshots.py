@@ -46,13 +46,13 @@ def classify(row):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)?(?: to sign)?|ready(?: to sign|\s+(?:a\s+)?move)|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for|target\b|signing\b)\b',title))
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)? to sign|ready to sign|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for)\b',title))
     arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
     arrival = arrival or bool(re.search(r'\b(?:wants?|pushing)\s+'+c+r'\s+to\s+sign\b',title))
     arrival = arrival or bool(re.search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
     arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
     arrival = arrival or bool(re.search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
-    arrival = arrival or bool(re.search(r'\bcompete\s+with\s+'+c+r'.{0,40}\brace\b',title))
+    # A rival mentioned in a race does not establish an arrival direction.
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     departure = departure or bool(re.search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
     departure = departure or bool(re.search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
@@ -773,13 +773,13 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         names=row.get('possible_players') or []
         ev=tuple(row.get('player_evidence') or ())
         iev=row.get('identity_evidence')
-        trusted_ev=ev in {('structured_article',),('official_roster_article',),('article_role',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
+        trusted_ev=ev in {('structured_article',),('official_roster_article',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
         identity_name=(row.get('player_identity') or {}).get('name') if iev in ('official_roster_name_match','wikipedia_squad_match') else None
         candidate=identity_name.strip() if isinstance(identity_name,str) and identity_name.strip() else (names[0].strip() if len(names)==1 and isinstance(names[0],str) else '')
         if trusted_ev and candidate:
             name=norm(candidate)
             author_key=norm(row.get('author') or '')
-            if name and (not author_key or name!=author_key) and not invalid_identity(candidate):
+            if name and (not author_key or name!=author_key) and not invalid_identity(candidate) and len((registry or {}).get(name,{}).get('authoritative_identities',{}))<=1 and (registry or {}).get(name,{}).get('identity_status') not in ('ambiguous','quarantined'):
                 pid=hashlib.sha256(name.encode()).hexdigest()[:24]
                 groups.setdefault(('players',pid),[]).append(row)
                 group_names.setdefault(pid,candidate)
