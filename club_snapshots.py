@@ -719,8 +719,9 @@ def update_registry(rows, path=Path('player-registry.json')):
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
     tmp.replace(path)
 
-def publish_history_indexes(rows, dest=Path('archive-index')):
-    """Publish bounded pages with provisional player keys, never verified identities."""
+def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
+    """Preserve provisional archive keys and publish verified identity aliases."""
+    registry=registry or {}
     import hashlib
     from history import atomic_write
     groups={}
@@ -755,6 +756,15 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
             info['publishers']=len({item.get('publisher_domain') or item.get('source') for item in items if item.get('publisher_domain') or item.get('source')})
         atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())
         indexes[kind][key]=info
+    aliases={}
+    for key,info in indexes['players'].items():
+        entry=registry.get(norm(info['name']),{})
+        identities=entry.get('authoritative_identities',{})
+        if entry.get('identity_status')!='verified' or len(identities)!=1: continue
+        pid,identity=next(iter(identities.items()))
+        if identity.get('source')!='wikidata' or not re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) or identity.get('player_id')!=pid: continue
+        aliases.setdefault(pid,[]).append(key)
+    indexes['verified_player_aliases']={pid:sorted(keys) for pid,keys in aliases.items()}
     dest.mkdir(parents=True,exist_ok=True)
     atomic_write(dest/'index.json',json.dumps(indexes,ensure_ascii=False).encode())
 
@@ -765,7 +775,7 @@ def main():
     update_registry(data['items'])
     registry=json.loads(Path('player-registry.json').read_text())
     feeds=build(data,registry)
-    publish_history_indexes(data['items'])
+    publish_history_indexes(data['items'],registry=registry)
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
     for club,feed in feeds.items():
