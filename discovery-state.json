@@ -11659,5 +11659,18 @@
   "extra:westhamworld.co.uk": {
     "checked": 1798078114.2158566,
     "status": "checked"
+  },
+  "arseblog.news": {
+    "checked": 1798078934.4405916,
+    "feed": [
+      "arseblog.news",
+      "English",
+      "https://arseblog.news/feed/"
+    ],
+    "status": "validated"
+  },
+  "footballpakistan.com": {
+    "checked": 1798078968.8501122,
+    "status": "unverified"
   }
 }
