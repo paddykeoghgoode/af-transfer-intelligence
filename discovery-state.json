@@ -915,7 +915,7 @@
     "status": "validated"
   },
   "come-on-fc.com": {
-    "checked": 1797995449.761203,
+    "checked": 1798110005.9341493,
     "feed": [
       "come-on-fc.com",
       "German",
@@ -2219,11 +2219,11 @@
     "status": "checked"
   },
   "barcauniversal.com": {
-    "checked": 1797994316.226727,
+    "checked": 1798110009.632539,
     "status": "unverified"
   },
   "butfootballclub.fr": {
-    "checked": 1797995448.04797,
+    "checked": 1798110008.1898763,
     "feed": [
       "butfootballclub.fr",
       "French",
@@ -2232,19 +2232,24 @@
     "status": "validated"
   },
   "fichajes.net": {
-    "checked": 1797995473.5729842,
-    "status": "unverified"
+    "checked": 1798110005.1160114,
+    "feed": [
+      "fichajes.net",
+      "Spanish",
+      "https://www.fichajes.net/rss.xml"
+    ],
+    "status": "validated"
   },
   "getfootballnewsfrance.com": {
-    "checked": 1797994320.7986996,
+    "checked": 1798110014.8011055,
     "status": "unverified"
   },
   "getfootballnewsitaly.com": {
-    "checked": 1797994322.6161232,
+    "checked": 1798110016.509534,
     "status": "unverified"
   },
   "getfootballnewsspain.com": {
-    "checked": 1797994321.6594517,
+    "checked": 1798110015.951897,
     "status": "unverified"
   },
   "giallorossi.net": {
@@ -2261,15 +2266,15 @@
     "status": "unverified"
   },
   "kingfut.com": {
-    "checked": 1797994315.1523023,
+    "checked": 1798110009.2722776,
     "status": "unverified"
   },
   "madriduniversal.com": {
-    "checked": 1797994320.418832,
+    "checked": 1798110014.9165456,
     "status": "unverified"
   },
   "record.pt": {
-    "checked": 1797995479.9446561,
+    "checked": 1798110038.3970573,
     "status": "unverified"
   },
   "soka25east.com": {
@@ -2277,11 +2282,16 @@
     "status": "unverified"
   },
   "soydelrojo.com": {
-    "checked": 1797995479.4834456,
-    "status": "unverified"
+    "checked": 1798110004.7334106,
+    "feed": [
+      "soydelrojo.com",
+      "Spanish",
+      "https://soydelrojo.com/feed/"
+    ],
+    "status": "validated"
   },
   "tothelaneandback.com": {
-    "checked": 1797995449.1239283,
+    "checked": 1798110007.2181284,
     "feed": [
       "tothelaneandback.com",
       "English",
@@ -2290,7 +2300,7 @@
     "status": "validated"
   },
   "zambianfootball.co.zm": {
-    "checked": 1797995464.5414917,
+    "checked": 1798110024.2132556,
     "status": "unverified"
   },
   "portaldoatleticano.com.br": {
@@ -5474,7 +5484,7 @@
     "status": "unverified"
   },
   "beesotted.com": {
-    "checked": 1797998463.7558074,
+    "checked": 1798110037.7908976,
     "status": "unverified"
   },
   "brentfordfc.com": {
@@ -5804,7 +5814,7 @@
     "status": "unverified"
   },
   "ourgamemag.com": {
-    "checked": 1797998467.0016737,
+    "checked": 1798110018.6839979,
     "status": "unverified"
   },
   "scotwomensfootball.com": {
@@ -6809,7 +6819,7 @@
     "status": "unverified"
   },
   "portaldogremista.com.br": {
-    "checked": 1797995448.3913662,
+    "checked": 1798110037.907358,
     "feed": [
       "portaldogremista.com.br",
       "Portuguese",
@@ -9605,7 +9615,7 @@
     "status": "unverified"
   },
   "blog.domesoccer.jp": {
-    "checked": 1797998433.5894783,
+    "checked": 1798110008.3100297,
     "feed": [
       "blog.domesoccer.jp",
       "Japanese",
@@ -10548,19 +10558,19 @@
     "status": "checked"
   },
   "extra:americamonumental.bolavip.com": {
-    "checked": 1797936583.3976643,
+    "checked": 1798110041.447198,
     "status": "checked"
   },
   "extra:chivaspasion.bolavip.com": {
-    "checked": 1797936583.3976676,
+    "checked": 1798110041.4472082,
     "status": "checked"
   },
   "extra:vamoscruzazul.bolavip.com": {
-    "checked": 1797936583.3976696,
+    "checked": 1798110041.4472132,
     "status": "checked"
   },
   "extra:vanguardia.com.mx": {
-    "checked": 1797936583.3976715,
+    "checked": 1798110043.3484678,
     "status": "checked"
   },
   "ge.globo.com": {
@@ -10991,7 +11001,7 @@
     "status": "validated"
   },
   "friendsoffootballnz.com": {
-    "checked": 1797995446.3983924,
+    "checked": 1798110015.9609342,
     "feed": [
       "friendsoffootballnz.com",
       "English",
@@ -11300,7 +11310,7 @@
     "status": "validated"
   },
   "footballshoot.com": {
-    "checked": 1798001230.7253044,
+    "checked": 1798110008.4038587,
     "feed": [
       "footballshoot.com",
       "English",
