@@ -504,6 +504,19 @@ def build(data, registry=None):
             if out[-1].get('player_name') and out[-1].get('current_club') and not out[-1].get('player_current_club'):
                 out[-1]['player_current_club']=out[-1]['current_club']
                 out[-1]['player_metadata_source']=out[-1].get('current_club_evidence','unknown')
+            # Export verified international identities independently of report speculation.
+            entry=registry.get(norm(name),{}) if name else {}
+            identities=entry.get('authoritative_identities',{})
+            if entry.get('identity_status')=='verified' and len(identities)==1:
+                pid,identity=next(iter(identities.items()))
+                if identity.get('source')=='wikidata' and re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) and identity.get('player_id')==pid:
+                    out[-1].update(player_id=pid,player_identity_status='verified',player_identity_source=identity.get('source_url'))
+                    claims=entry.get('wiki_memberships',{})
+                    fresh=[(club,claim) for club,claim in claims.items() if parse_date(claim.get('observed_at')) and timedelta(0)<=now-parse_date(claim['observed_at'])<=timedelta(days=7)]
+                    if len(fresh)==1:
+                        member,claim=fresh[0]
+                        out[-1].update(player_current_club=member,player_metadata_source='wikipedia_squad')
+                        if claim.get('position'): out[-1]['player_position']=claim['position']
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
