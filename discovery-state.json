@@ -11617,5 +11617,43 @@
   "extra:gazzetta.gr": {
     "checked": 1798077112.7861457,
     "status": "checked"
+  },
+  "westhamworld.co.uk": {
+    "checked": 1798077798.3722498,
+    "feed": [
+      "westhamworld.co.uk",
+      "English",
+      "https://westhamworld.co.uk/sitemap/news.xml"
+    ],
+    "status": "validated"
+  },
+  "extra:geordiebootboys.com": {
+    "checked": 1798077800.0436087,
+    "status": "checked"
+  },
+  "extra:toffeeweb.com": {
+    "checked": 1798077821.2203662,
+    "status": "checked"
+  },
+  "extra:avillafan.com": {
+    "checked": 1798077821.4310412,
+    "status": "checked"
+  },
+  "extra:filbertway.com": {
+    "checked": 1798077821.431054,
+    "status": "checked"
+  },
+  "feed:https://arsenalnews.co.uk/category/transfers/feed/": {
+    "checked": 1798077800.0311732,
+    "feed": [
+      "arsenalnews.co.uk",
+      "English",
+      "https://arsenalnews.co.uk/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:arsenalnews.co.uk": {
+    "checked": 1798077821.4310641,
+    "status": "checked"
   }
 }
