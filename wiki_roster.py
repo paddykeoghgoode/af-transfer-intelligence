@@ -30,6 +30,7 @@ class SquadParser(HTMLParser):
             self.cell=True; self.buf=[]; self.cell_links=[]
         if tag=='a' and self.cell:
             href=a.get('href','')
+            if href.startswith('./'): href='/wiki/'+href[2:]
             if href.startswith('/wiki/') and ':' not in unquote(href[6:]) and '#' not in href:
                 self.cell_links.append(href)
     def handle_data(self,data):
@@ -57,10 +58,10 @@ def main():
     cache=json.loads(path.read_text()) if path.exists() else {}
     clubs=[(league,club) for league,items in LEAGUES.items() for club in items.split('|')]
     now=time.time()
-    pending=sorted(clubs,key=lambda x:cache.get(x[1],{}).get('attempted',0))
+    pending=sorted(clubs,key=lambda x:(bool(cache.get(x[1],{}).get('player_sources')),cache.get(x[1],{}).get('attempted',0)))
     for league,club in pending[:24]:
         old=cache.get(club,{})
-        if now-old.get('attempted',0)<86400: continue
+        if now-old.get('attempted',0)<86400 and (old.get('player_sources') or now-old.get('attempted',0)<3600): continue
         url='https://en.wikipedia.org/wiki/'+quote(club.replace(' ','_'))
         try:
             req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
