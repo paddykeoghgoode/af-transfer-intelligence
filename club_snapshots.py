@@ -569,7 +569,7 @@ def update_registry(rows, path=Path('player-registry.json')):
                 evidence[host]=row.get('url','')
         entry['learning_status']='corroborated' if len(evidence)>=2 else 'provisional'
         identity=row.get('player_identity')
-        if identity and (row.get('player_evidence')==['official_roster_article'] or row.get('identity_evidence')=='official_roster_name_match') and identity.get('source')=='official_fpl':
+        if identity and (row.get('player_evidence')==['official_roster_article'] or row.get('identity_evidence')=='official_roster_name_match') and identity.get('source')=='official_fpl' and identity.get('player_id') and norm(name) in {norm(n) for n in [identity.get('name','')]+identity.get('aliases',[]) if isinstance(n,str)}:
             identities=entry.setdefault('authoritative_identities',{})
             identities[identity['player_id']]=identity
             if len(identities)==1:
@@ -625,6 +625,19 @@ def update_registry(rows, path=Path('player-registry.json')):
                     entry['current_club']=squad['club'] if len(claims)==1 else None
                     entry['membership_source']='wikipedia_squad'
     for entry in registry.values():
+        # Reject article-derived identities whose names do not match the registry key.
+        identities=entry.get('authoritative_identities',{})
+        if identities:
+            key=entry.get('candidate_key') or norm(entry.get('display_name',''))
+            valid={pid: identity for pid,identity in identities.items()
+                   if identity.get('source')=='official_fpl' and pid==identity.get('player_id')
+                   and key in {norm(n) for n in [identity.get('name','')]+identity.get('aliases',[]) if isinstance(n,str)}}
+            if valid != identities:
+                entry['authoritative_identities']=valid
+                entry.update(identity_status='ambiguous' if len(valid)>1 else 'unverified',current_club=None)
+                if entry.get('membership_source')=='official_fpl':
+                    entry.pop('membership_source',None)
+                    entry.pop('membership_observed_at',None)
         # Expire old squad claims without overriding authoritative identities.
         claims=entry.get('wiki_memberships')
         if isinstance(claims,dict):
