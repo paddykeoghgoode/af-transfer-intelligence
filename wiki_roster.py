@@ -133,8 +133,25 @@ def resolve_sources(cache):
             print('Wikidata batch deferred:',type(exc).__name__)
         time.sleep(1)
 
+    # Backfill P18 for existing identities without resetting identity verification.
+    missing=[entry for entry in resolved.values() if 'image_filename' not in entry and re.fullmatch(r'Q[1-9][0-9]*',entry.get('qid',''))][:400]
+    for offset in range(0,len(missing),40):
+        batch=missing[offset:offset+40]
+        try:
+            entities=api('https://www.wikidata.org/w/api.php',{'action':'wbgetentities','ids':'|'.join(sorted({entry['qid'] for entry in batch})),'props':'claims'})['entities']
+            for entry in batch:
+                entity=entities.get(entry['qid'],{})
+                if 'claims' not in entity:continue
+                claims=entity['claims'].get('P18',[])
+                values=[c.get('mainsnak',{}).get('datavalue',{}).get('value') for c in claims if c.get('rank')!='deprecated']
+                entry['image_filename']=next((v for v in values if isinstance(v,str)),None)
+            tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(resolved,ensure_ascii=False,indent=2));tmp.replace(path)
+        except (OSError,ValueError,KeyError) as exc:
+            print('Photo filename backfill deferred:',type(exc).__name__)
+        time.sleep(1)
+
     # Bounded photo metadata enrichment, including previously verified identities.
-    for title,entry in list((k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400)[:20]:
+    for title,entry in list((k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400)[:40]:
         try:
             photo=resolve_photo(entry['image_filename'])
             if photo:entry['photo']=photo
