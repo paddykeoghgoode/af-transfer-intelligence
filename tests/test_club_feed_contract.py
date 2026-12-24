@@ -218,3 +218,10 @@ class TransferDataQualityTests(unittest.TestCase):
             index=json.loads((dest/'index.json').read_text())
             names={v['name'] for v in index['players'].values()}
             self.assertEqual(names,{'Jean-Philippe Mateta'})
+
+
+class ClubAliasTests(unittest.TestCase):
+    def test_international_aliases(self):
+        from club_snapshots import club_headline_aliases
+        for name,alias in [('Paris Saint-Germain','paris sg'),('Internazionale','inter milan'),('Atlético Madrid','atletico'),('Tottenham Hotspur','spurs'),('Man United','man utd')]:
+            self.assertIn(alias,club_headline_aliases(name))
