@@ -512,7 +512,12 @@ def build(data, registry=None):
                 pid,identity=next(iter(identities.items()))
                 if identity.get('source')=='wikidata' and re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) and identity.get('player_id')==pid and not card.get('player_id'):
                     card.update(player_id=pid,player_identity_status='verified',player_identity_source=identity.get('source_url'))
-            if card.get('player_metadata_source')!='official_fpl':
+            official=[]
+            for pid,claim in identities.items():
+                observed=parse_date(claim.get('observed_at'))
+                if claim.get('source')=='official_fpl' and claim.get('player_id')==pid and observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('current_club')==card.get('player_current_club') and norm(name or '') in {norm(n) for n in [claim.get('name','')]+claim.get('aliases',[]) if isinstance(n,str)}:
+                    official.append(pid)
+            if card.get('player_metadata_source')!='official_fpl' or entry.get('identity_status')!='verified' or len(identities)!=1 or len(official)!=1:
                 fresh=[]
                 for member,claim in entry.get('wiki_memberships',{}).items():
                     observed=parse_date(claim.get('observed_at'))
