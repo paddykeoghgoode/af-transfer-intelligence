@@ -48,6 +48,7 @@ def classify(row):
         return 'unclassified','contract'
     arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)? to sign|ready to sign|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for)\b',title))
     arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
+    arrival = arrival or bool(re.search(c+r'\s+wants?\s+(?:[\w-]+\s+){0,3}(?:star|striker|winger|defender|midfielder|goalkeeper|forward|player|ace)\b',title))
     arrival = arrival or bool(re.search(r'\b(?:wants?|pushing)\s+'+c+r'\s+to\s+sign\b',title))
     arrival = arrival or bool(re.search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
     arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
