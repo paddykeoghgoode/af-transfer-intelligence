@@ -621,6 +621,13 @@ def update_registry(rows, path=Path('player-registry.json')):
                 entry=registry.setdefault(key,{'aliases':[name],'clubs_linked':[],'identity_status':'unverified','display_name':name,'candidate_key':key})
                 claims=entry.setdefault('wiki_memberships',{})
                 claims[squad['club']]=dict(source=squad['source'],observed_at=squad['observed_at'])
+                evidence=squad.get('player_sources',{}).get(name,{})
+                if isinstance(evidence,dict):
+                    url=evidence.get('source_url','')
+                    if isinstance(url,str) and url.startswith('https://en.wikipedia.org/wiki/') and '#' not in url:
+                        claims[squad['club']]['player_source_url']=url
+                        if evidence.get('position') in ('GK','DF','MF','FW'):
+                            claims[squad['club']]['position']=evidence['position']
                 if not entry.get('authoritative_identities'):
                     entry['current_club']=squad['club'] if len(claims)==1 else None
                     entry['membership_source']='wikipedia_squad'
