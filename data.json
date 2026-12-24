@@ -1,7 +1,52 @@
 {
   "demo": false,
-  "updated": "2026-12-24T02:27:18.394475+00:00",
+  "updated": "2026-12-24T02:34:52.007670+00:00",
   "items": [
+    {
+      "id": "f9a99e129b5e59c5e393",
+      "title": "Which Bayern Munich Champions League elimination hurt the most?",
+      "author": "Dasher!",
+      "club": "Bayern Munich",
+      "language": "English",
+      "source": "bavarianfootballworks.com",
+      "kind": "news",
+      "publisher_domain": "bavarianfootballworks.com",
+      "url": "https://www.bavarianfootballworks.com/bayern-munich-opinion/297496/which-bayern-munich-champions-league-elimination-hurt-the-most",
+      "date": "2026-12-24T02:30:00+00:00",
+      "country": "Unknown",
+      "league": "Bundesliga"
+    },
+    {
+      "id": "e75e06ced5c4c85a938e",
+      "title": "5部→3部→5大移籍の日本人が豪快ミドル弾　“J未経験”苦労人の初ゴールに「これが見たかったのよ」",
+      "author": "",
+      "club": "Other clubs",
+      "language": "Japanese",
+      "source": "football-zone.net",
+      "kind": "transfer",
+      "publisher_domain": "football-zone.net",
+      "url": "https://www.football-zone.net/archives/692253",
+      "date": "2026-12-24T02:30:00+00:00",
+      "title_en": "5 parts → 3 parts → 5 large transfers of Japanese people \"I wanted to see this\" in the first goal of a hard person \"J unexperience\"",
+      "country": "Unknown",
+      "league": "Other / unclassified",
+      "possible_players": []
+    },
+    {
+      "id": "8730c4315974982651af",
+      "title": "Presidente do Benfica na Câmara de Sintra: e foi para estes terrenos que se apontou",
+      "author": "",
+      "club": "Benfica",
+      "language": "Portuguese",
+      "source": "Maisfutebol",
+      "kind": "news",
+      "publisher_domain": "maisfutebol.iol.pt",
+      "url": "https://maisfutebol.iol.pt/benfica/sintra/presidente-do-benfica-na-camara-de-sintra-e-foi-para-estes-terrenos-que-se-apontou",
+      "date": "2026-12-24T02:21:00+00:00",
+      "title_en": "President of Benfica in the House of Sintra: and it was to these lands that was pointed out",
+      "country": "Portugal",
+      "league": "Primeira Liga"
+    },
     {
       "id": "1277986ef17c5ab5efc8",
       "title": "América vs. Bayern Múnich: Filtran posible partido amistoso en Estadio Azteca: ¿Cuándo se jugaría?",
@@ -3101,34 +3146,6 @@
       "country": "Unknown",
       "league": "Serie A",
       "title_en": "Here Bologna - Palladino offers six days of rest. From 28 is thought about Juve"
-    },
-    {
-      "id": "9d782471e908bd35a96f",
-      "title": "Michael Olise did not wear an official kit in Bayern Munich’s win over Werder Bremen",
-      "author": "R.I.P. London Teams",
-      "club": "Bayern Munich",
-      "language": "English",
-      "source": "bavarianfootballworks.com",
-      "kind": "news",
-      "publisher_domain": "bavarianfootballworks.com",
-      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/296989/michael-olise-did-not-wear-an-official-kit-in-bayern-munichs-win-over-werder-bremen",
-      "date": "2026-12-23T22:30:00+00:00",
-      "country": "Unknown",
-      "league": "Bundesliga"
-    },
-    {
-      "id": "1c9c7b649877b3a223ba",
-      "title": "Michael Olise did not wear an official kit in Bayern Munich’s win over Werder Bremen",
-      "author": "R.I.P. London Teams",
-      "club": "Werder Bremen",
-      "language": "English",
-      "source": "bavarianfootballworks.com",
-      "kind": "news",
-      "publisher_domain": "bavarianfootballworks.com",
-      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/296989/michael-olise-did-not-wear-an-official-kit-in-bayern-munichs-win-over-werder-bremen",
-      "date": "2026-12-23T22:30:00+00:00",
-      "country": "Unknown",
-      "league": "Bundesliga"
     },
     {
       "id": "acc9c3b11cd13e5270e6",
@@ -6902,20 +6919,6 @@
       "date": "2026-12-23T21:00:01+00:00",
       "country": "Unknown",
       "league": "Premier League"
-    },
-    {
-      "id": "f9a99e129b5e59c5e393",
-      "title": "Which Bayern Munich Champions League elimination hurt the most?",
-      "author": "Dasher!",
-      "club": "Bayern Munich",
-      "language": "English",
-      "source": "bavarianfootballworks.com",
-      "kind": "news",
-      "publisher_domain": "bavarianfootballworks.com",
-      "url": "https://www.bavarianfootballworks.com/bayern-munich-opinion/297496/which-bayern-munich-champions-league-elimination-hurt-the-most",
-      "date": "2026-12-23T21:00:00+00:00",
-      "country": "Unknown",
-      "league": "Bundesliga"
     },
     {
       "id": "8be793448bebf4c171bb",
@@ -13938,20 +13941,6 @@
       "country": "Italy",
       "league": "Serie A",
       "title_en": "Inter, Paganin: \"Mandas saved Lazio, the perception is that...\""
-    },
-    {
-      "id": "2d5aedfb0d4de375bb29",
-      "title": "Harry Kane’s Ballon d’Or trophy arrives at Bayern Munich museum",
-      "author": "Tom Adams",
-      "club": "Bayern Munich",
-      "language": "English",
-      "source": "bavarianfootballworks.com",
-      "kind": "news",
-      "publisher_domain": "bavarianfootballworks.com",
-      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/297690/harry-kanes-ballon-dor-trophy-arrives-at-bayern-munich-museum",
-      "date": "2026-12-23T18:45:00+00:00",
-      "country": "Unknown",
-      "league": "Bundesliga"
     },
     {
       "id": "cc53ce0aaaf7f9d25c33",
@@ -24777,6 +24766,20 @@
       "league": "Serie A"
     },
     {
+      "id": "2d5aedfb0d4de375bb29",
+      "title": "Harry Kane’s Ballon d’Or trophy arrives at Bayern Munich museum",
+      "author": "Tom Adams",
+      "club": "Bayern Munich",
+      "language": "English",
+      "source": "bavarianfootballworks.com",
+      "kind": "news",
+      "publisher_domain": "bavarianfootballworks.com",
+      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/297690/harry-kanes-ballon-dor-trophy-arrives-at-bayern-munich-museum",
+      "date": "2026-12-23T15:30:00+00:00",
+      "country": "Unknown",
+      "league": "Bundesliga"
+    },
+    {
       "id": "e3d1968e4b2dc75eaf99",
       "title": "Risparmiare sulla squadra per investire sul centro sportivo: il piano del Napoli su Qualiano in 48 mesi",
       "author": "",
@@ -25976,6 +25979,34 @@
       "title_en": "Naples, De Laurentiis split a dressing room already divided now touches Allegri",
       "country": "Unknown",
       "league": "Serie A"
+    },
+    {
+      "id": "9d782471e908bd35a96f",
+      "title": "Michael Olise did not wear an official kit in Bayern Munich’s win over Werder Bremen",
+      "author": "R.I.P. London Teams",
+      "club": "Bayern Munich",
+      "language": "English",
+      "source": "bavarianfootballworks.com",
+      "kind": "news",
+      "publisher_domain": "bavarianfootballworks.com",
+      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/296989/michael-olise-did-not-wear-an-official-kit-in-bayern-munichs-win-over-werder-bremen",
+      "date": "2026-12-23T15:15:00+00:00",
+      "country": "Unknown",
+      "league": "Bundesliga"
+    },
+    {
+      "id": "1c9c7b649877b3a223ba",
+      "title": "Michael Olise did not wear an official kit in Bayern Munich’s win over Werder Bremen",
+      "author": "R.I.P. London Teams",
+      "club": "Werder Bremen",
+      "language": "English",
+      "source": "bavarianfootballworks.com",
+      "kind": "news",
+      "publisher_domain": "bavarianfootballworks.com",
+      "url": "https://www.bavarianfootballworks.com/off-the-crossbar/296989/michael-olise-did-not-wear-an-official-kit-in-bayern-munichs-win-over-werder-bremen",
+      "date": "2026-12-23T15:15:00+00:00",
+      "country": "Unknown",
+      "league": "Bundesliga"
     },
     {
       "id": "da954f2ed22e353c73bb",
@@ -41125,7 +41156,7 @@
     },
     {
       "id": "c6cdaa2b96ffb401138b",
-      "title": "Liverpool hopeful of Rio Ngumoha stay despite Bayern Munich pursuit",
+      "title": "Liverpool confident Rio Ngumoha will sign new deal despite Bayern interest",
       "author": "",
       "club": "Liverpool",
       "language": "English",
@@ -41159,7 +41190,7 @@
     },
     {
       "id": "545f715078fe4e531e4e",
-      "title": "Liverpool hopeful of Rio Ngumoha stay despite Bayern Munich pursuit",
+      "title": "Liverpool confident Rio Ngumoha will sign new deal despite Bayern interest",
       "author": "",
       "club": "Bayern Munich",
       "language": "English",
@@ -60093,37 +60124,6 @@
       "date": "2026-12-23T07:30:20+00:00",
       "country": "Unknown",
       "league": "Premier League"
-    },
-    {
-      "id": "a246839156a0883f0427",
-      "title": "Lazio, Lotito premia la squadra. E l'incasso dalla Supercoppa può sbloccare il mercato",
-      "author": "",
-      "club": "Lazio",
-      "language": "Italian",
-      "source": "lalaziosiamonoi.it",
-      "kind": "transfer",
-      "publisher_domain": "lalaziosiamonoi.it",
-      "url": "https://www.lalaziosiamonoi.it/in-evidenza/lazio-lotito-premia-squadra-incasso-supercoppa-sbloccare-mercato-257914",
-      "date": "2026-12-23T07:30:15+00:00",
-      "country": "Italy",
-      "league": "Serie A",
-      "possible_players": [],
-      "title_en": "Lazio, Lotito rewards the team. And the uptake from the Supercoppa can unlock the market"
-    },
-    {
-      "id": "296014be189efb4bdaf4",
-      "title": "Lazio, Isaksen raggiante: \"La serata più bella che ho vissuto qui. Orgoglioso della squadra\"",
-      "author": "",
-      "club": "Lazio",
-      "language": "Italian",
-      "source": "TuttoMercatoWeb",
-      "kind": "news",
-      "publisher_domain": "tuttomercatoweb.com",
-      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-isaksen-raggiante-la-serata-bella-vissuto-qui-orgoglioso-squadra-2306556",
-      "date": "2026-12-23T07:30:00+00:00",
-      "country": "Unknown",
-      "league": "Serie A",
-      "title_en": "Lazio, Isaksen radiant: \"The most beautiful night I lived here. Horrible of the team\""
     }
   ],
   "sources": [
@@ -60730,9 +60730,9 @@
       "language": "Japanese",
       "url": "https://www.football-zone.net/feed",
       "status": "reachable",
-      "reports": 2,
-      "transfer_reports": 2,
-      "unique_reports": 2,
+      "reports": 3,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "Unknown"
     },
     {
@@ -62220,9 +62220,9 @@
       "language": "English",
       "url": "https://www.eyefootball.com/rss_news_transfers.xml",
       "status": "reachable",
-      "reports": 27,
-      "transfer_reports": 17,
-      "unique_reports": 17,
+      "reports": 26,
+      "transfer_reports": 16,
+      "unique_reports": 16,
       "country": "United Kingdom"
     },
     {
@@ -62239,7 +62239,7 @@
       "title": "Le Monde Football",
       "language": "English",
       "url": "https://www.lemonde.fr/en/football/rss_full.xml",
-      "status": "reachable",
+      "status": "failed",
       "reports": 0,
       "transfer_reports": 0,
       "unique_reports": 0,
@@ -63220,9 +63220,9 @@
       "language": "English",
       "url": "https://www.bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 7,
-      "transfer_reports": 3,
-      "unique_reports": 7,
+      "reports": 12,
+      "transfer_reports": 5,
+      "unique_reports": 9,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
     },
@@ -63527,9 +63527,9 @@
       "language": "English",
       "url": "https://bavarianfootballworks.com/rss/index.xml",
       "status": "reachable",
-      "reports": 7,
+      "reports": 8,
       "transfer_reports": 3,
-      "unique_reports": 7,
+      "unique_reports": 8,
       "country": "Unknown",
       "validated_at": 1797775911.6283448
     },
@@ -63707,7 +63707,7 @@
       "language": "English",
       "url": "https://football-italia.net/comments/feed/",
       "status": "reachable",
-      "reports": 26,
+      "reports": 27,
       "transfer_reports": 0,
       "unique_reports": 10,
       "country": "Unknown"
@@ -63761,9 +63761,9 @@
       "language": "Japanese",
       "url": "https://www.football-zone.net/rss",
       "status": "reachable",
-      "reports": 2,
-      "transfer_reports": 2,
-      "unique_reports": 2,
+      "reports": 3,
+      "transfer_reports": 3,
+      "unique_reports": 3,
       "country": "Unknown"
     },
     {
@@ -63877,12 +63877,12 @@
       "title": "voetbalnieuws.be",
       "language": "Dutch",
       "url": "https://www.voetbalnieuws.be/feed/rsslong.php",
-      "status": "failed",
-      "reports": 0,
-      "transfer_reports": 0,
-      "unique_reports": 0,
+      "status": "reachable",
+      "reports": 23,
+      "transfer_reports": 8,
+      "unique_reports": 22,
       "country": "Belgium",
-      "validated_at": 1797963446.4710214
+      "validated_at": 1798079691.899329
     },
     {
       "title": "walfoot.be",
@@ -64108,9 +64108,9 @@
       "language": "English",
       "url": "https://inews.co.uk/category/football/feed/",
       "status": "reachable",
-      "reports": 11,
+      "reports": 9,
       "transfer_reports": 3,
-      "unique_reports": 7,
+      "unique_reports": 6,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },
@@ -64538,9 +64538,9 @@
       "language": "English",
       "url": "https://cominghomenewcastle.sbnation.com/rss/index.xml",
       "status": "reachable",
-      "reports": 5,
-      "transfer_reports": 3,
-      "unique_reports": 3,
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Unknown",
       "validated_at": 1797801374.3397496
     },
@@ -64681,9 +64681,9 @@
       "language": "Portuguese",
       "url": "https://esporte.ig.com.br/rss",
       "status": "reachable",
-      "reports": 34,
+      "reports": 33,
       "transfer_reports": 4,
-      "unique_reports": 30,
+      "unique_reports": 29,
       "country": "Brazil",
       "validated_at": 1797995453.0965905
     },
@@ -65916,9 +65916,9 @@
       "language": "English",
       "url": "https://inews.co.uk/football/rss",
       "status": "reachable",
-      "reports": 11,
+      "reports": 9,
       "transfer_reports": 3,
-      "unique_reports": 7,
+      "unique_reports": 6,
       "country": "United Kingdom",
       "validated_at": 1797780871.4090595
     },

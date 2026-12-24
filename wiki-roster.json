@@ -879,7 +879,7 @@
     "league": "Bundesliga",
     "club": "SV Elversberg",
     "source": "https://en.wikipedia.org/wiki/SV_Elversberg",
-    "observed_at": "2026-12-23T14:34:51.899360+00:00",
+    "observed_at": "2026-12-24T02:36:46.965381+00:00",
     "players": [
       "Amara Condé",
       "Cole Campbell",
@@ -909,13 +909,14 @@
       "Tom Zimmerschied",
       "Łukasz Poręba"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Eintracht Frankfurt": {
     "league": "Bundesliga",
     "club": "Eintracht Frankfurt",
     "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
-    "observed_at": "2026-12-23T14:34:52.664208+00:00",
+    "observed_at": "2026-12-24T02:36:47.729740+00:00",
     "players": [
       "Amil Šiljević",
       "Ansgar Knauff",
@@ -945,13 +946,14 @@
       "Timothy Chandler",
       "Younes Ebnoutalib"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "SC Freiburg": {
     "league": "Bundesliga",
     "club": "SC Freiburg",
     "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
-    "observed_at": "2026-12-23T14:34:53.349000+00:00",
+    "observed_at": "2026-12-24T02:36:48.347110+00:00",
     "players": [
       "Anthony Jung",
       "Berkay Yılmaz",
@@ -981,13 +983,14 @@
       "Yannik Engelhardt",
       "Yuito Suzuki"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Borussia Mönchengladbach": {
     "league": "Bundesliga",
     "club": "Borussia Mönchengladbach",
     "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
-    "observed_at": "2026-12-23T14:34:54.097630+00:00",
+    "observed_at": "2026-12-24T02:36:49.047066+00:00",
     "players": [
       "Daiki Hashioka",
       "Daniel Batz",
@@ -1022,13 +1025,14 @@
       "Yukhym Konoplya",
       "Zento Uno"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Hamburger SV": {
     "league": "Bundesliga",
     "club": "Hamburger SV",
     "source": "https://en.wikipedia.org/wiki/Hamburger_SV",
-    "observed_at": "2026-12-23T14:34:54.849670+00:00",
+    "observed_at": "2026-12-24T02:36:49.786960+00:00",
     "players": [
       "Albert Grønbæk",
       "Albert Sambi Lokonga",
@@ -1060,13 +1064,14 @@
       "Yussuf Poulsen",
       "Zakaria El Ouahdi"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "TSG 1899 Hoffenheim": {
     "league": "Bundesliga",
     "club": "TSG 1899 Hoffenheim",
     "source": "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim",
-    "observed_at": "2026-12-23T14:34:55.698171+00:00",
+    "observed_at": "2026-12-24T02:36:50.479381+00:00",
     "players": [
       "Adam Daghim",
       "Adam Hložek",
@@ -1096,13 +1101,14 @@
       "Vladimír Coufal",
       "Wouter Burger"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "1. FC Köln": {
     "league": "Bundesliga",
     "club": "1. FC Köln",
     "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
-    "observed_at": "2026-12-23T14:34:56.391570+00:00",
+    "observed_at": "2026-12-24T02:36:51.102096+00:00",
     "players": [
       "Alessio Castro-Montes",
       "Borna Sosa",
@@ -1136,13 +1142,14 @@
       "Tom Krauß",
       "Ísak Jóhannesson"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "RB Leipzig": {
     "league": "Bundesliga",
     "club": "RB Leipzig",
     "source": "https://en.wikipedia.org/wiki/RB_Leipzig",
-    "observed_at": "2026-12-23T14:34:57.437111+00:00",
+    "observed_at": "2026-12-24T02:36:51.896390+00:00",
     "players": [
       "Abdoul Koné",
       "Andrija Maksimović",
@@ -1174,13 +1181,14 @@
       "Willi Orbán",
       "Ørjan Nyland"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Bayer 04 Leverkusen": {
     "league": "Bundesliga",
     "club": "Bayer 04 Leverkusen",
     "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
-    "observed_at": "2026-12-23T14:34:58.169485+00:00",
+    "observed_at": "2026-12-24T02:36:52.526151+00:00",
     "players": [
       "Afonso Moreira",
       "Aleix García",
@@ -1210,13 +1218,14 @@
       "Tim Oermann",
       "Victor Boniface"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "1. FSV Mainz 05": {
     "league": "Bundesliga",
     "club": "1. FSV Mainz 05",
     "source": "https://en.wikipedia.org/wiki/1._FSV_Mainz_05",
-    "observed_at": "2026-12-23T14:34:58.972522+00:00",
+    "observed_at": "2026-12-24T02:36:53.202857+00:00",
     "players": [
       "Alexander Schwolow",
       "Alynho Haïdara",
@@ -1245,13 +1254,14 @@
       "Stefan Posch",
       "Sōta Kawasaki"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "FC Bayern Munich": {
     "league": "Bundesliga",
     "club": "FC Bayern Munich",
     "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-    "observed_at": "2026-12-23T14:34:59.755941+00:00",
+    "observed_at": "2026-12-24T02:36:53.974684+00:00",
     "players": [
       "Aleksandar Pavlović",
       "Alphonso Davies",
@@ -1278,13 +1288,14 @@
       "Sven Ulreich",
       "Tom Bischof"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "SC Paderborn 07": {
     "league": "Bundesliga",
     "club": "SC Paderborn 07",
     "source": "https://en.wikipedia.org/wiki/SC_Paderborn_07",
-    "observed_at": "2026-12-23T14:35:00.424332+00:00",
+    "observed_at": "2026-12-24T02:36:54.644761+00:00",
     "players": [
       "Albert Millgramm",
       "Clemens Lippmann",
@@ -1319,13 +1330,14 @@
       "Tom Baack",
       "Tristan Zobel"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "FC Schalke 04": {
     "league": "Bundesliga",
     "club": "FC Schalke 04",
     "source": "https://en.wikipedia.org/wiki/FC_Schalke_04",
-    "observed_at": "2026-12-23T14:35:01.144673+00:00",
+    "observed_at": "2026-12-24T02:36:55.323105+00:00",
     "players": [
       "Adil Aouchiche",
       "Adrian Gantenbein",
@@ -1354,13 +1366,14 @@
       "Timo Becker",
       "Vitalie Becker"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "VfB Stuttgart": {
     "league": "Bundesliga",
     "club": "VfB Stuttgart",
     "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart",
-    "observed_at": "2026-12-23T14:35:01.997184+00:00",
+    "observed_at": "2026-12-24T02:36:55.977450+00:00",
     "players": [
       "Ameen Al-Dakhil",
       "Angelo Stiller",
@@ -1393,13 +1406,14 @@
       "Tiago Tomás",
       "Yanik Spalt"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Angers SCO": {
     "league": "Ligue 1",
     "club": "Angers SCO",
     "source": "https://en.wikipedia.org/wiki/Angers_SCO",
-    "observed_at": "2026-12-23T14:35:02.644798+00:00",
+    "observed_at": "2026-12-24T02:36:56.553682+00:00",
     "players": [
       "Amine El Ouazzani",
       "Amine Sbaï",
@@ -1426,13 +1440,14 @@
       "Usman Simbakoli",
       "Yassin Belkhdim"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "AJ Auxerre": {
     "league": "Ligue 1",
     "club": "AJ Auxerre",
     "source": "https://en.wikipedia.org/wiki/AJ_Auxerre",
-    "observed_at": "2026-12-23T14:35:03.480606+00:00",
+    "observed_at": "2026-12-24T02:36:57.428688+00:00",
     "players": [
       "Aristide Zossou",
       "Arthur Piedfort",
@@ -1465,13 +1480,14 @@
       "Tidiane Devernois",
       "Wei Xiangxin"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Stade Brestois 29": {
     "league": "Ligue 1",
     "club": "Stade Brestois 29",
     "source": "https://en.wikipedia.org/wiki/Stade_Brestois_29",
-    "observed_at": "2026-12-23T14:35:04.251498+00:00",
+    "observed_at": "2026-12-24T02:36:58.349394+00:00",
     "players": [
       "Bradley Locko",
       "Brendan Chardonnet",
@@ -1498,13 +1514,14 @@
       "Raphaël Le Guen",
       "Romain Cagnon"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Le Havre AC": {
     "league": "Ligue 1",
     "club": "Le Havre AC",
     "source": "https://en.wikipedia.org/wiki/Le_Havre_AC",
-    "observed_at": "2026-12-23T14:35:05.079751+00:00",
+    "observed_at": "2026-12-24T02:36:59.260495+00:00",
     "players": [
       "Ahmed Touba",
       "Amir Richardson",
@@ -1534,13 +1551,14 @@
       "Vincent Sasso",
       "Élysée Logbo"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Le Mans FC": {
     "league": "Ligue 1",
     "club": "Le Mans FC",
     "source": "https://en.wikipedia.org/wiki/Le_Mans_FC",
-    "observed_at": "2026-12-23T14:35:05.828364+00:00",
+    "observed_at": "2026-12-24T02:36:59.836646+00:00",
     "players": [
       "Adil Bourabaa",
       "Alexandre Lauray",
@@ -1572,13 +1590,14 @@
       "William Harhouz",
       "Yasser Larouci"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "RC Lens": {
     "league": "Ligue 1",
     "club": "RC Lens",
     "source": "https://en.wikipedia.org/wiki/RC_Lens",
-    "observed_at": "2026-12-23T14:35:06.527265+00:00",
+    "observed_at": "2026-12-24T02:37:00.730269+00:00",
     "players": [
       "Abdallah Sima",
       "Amadou Haidara",
@@ -1610,13 +1629,14 @@
       "Thorgan Hazard",
       "Yacine Titraoui"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Lille OSC": {
     "league": "Ligue 1",
     "club": "Lille OSC",
     "source": "https://en.wikipedia.org/wiki/Lille_OSC",
-    "observed_at": "2026-12-23T14:35:07.288695+00:00",
+    "observed_at": "2026-12-24T02:37:01.680693+00:00",
     "players": [
       "Alexsandro",
       "Ayase Ueda",
@@ -1644,13 +1664,14 @@
       "Tanguy Nianzou",
       "Tiago Santos"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "FC Lorient": {
     "league": "Ligue 1",
     "club": "FC Lorient",
     "source": "https://en.wikipedia.org/wiki/FC_Lorient",
-    "observed_at": "2026-12-23T14:35:08.093063+00:00",
+    "observed_at": "2026-12-24T02:37:02.725853+00:00",
     "players": [
       "Aiyegun Tosin",
       "Alec Georgen",
@@ -1680,13 +1701,14 @@
       "Théo Le Bris",
       "Yvon Mvogo"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Olympique Lyonnais": {
     "league": "Ligue 1",
     "club": "Olympique Lyonnais",
     "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais",
-    "observed_at": "2026-12-23T14:35:08.792034+00:00",
+    "observed_at": "2026-12-24T02:37:03.364023+00:00",
     "players": [
       "Abner",
       "Clinton Mata",
@@ -1715,13 +1737,14 @@
       "Tyler Morton",
       "Zachary Athekame"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "Olympique de Marseille": {
     "league": "Ligue 1",
     "club": "Olympique de Marseille",
     "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
-    "observed_at": "2026-12-23T14:35:09.515610+00:00",
+    "observed_at": "2026-12-24T02:37:04.371117+00:00",
     "players": [
       "Amine Gouiri",
       "Amine Harit",
@@ -1748,7 +1771,8 @@
       "Tochukwu Nnadi",
       "Ulisses Garcia"
     ],
-    "attempted": 1798036491.7217054
+    "player_sources": {},
+    "attempted": 1798079806.8806775
   },
   "AS Monaco FC": {
     "league": "Ligue 1",
