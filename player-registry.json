@@ -130,6 +130,43 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-24T01:54:34.557005+00:00"
   },
+  "robert lewandowski": {
+    "aliases": [
+      "Hincapie",
+      "Lewandowski",
+      "Piero Hincapié",
+      "Robert Lewandowski"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "robert lewandowski",
+    "display_name": "Robert Lewandowski",
+    "current_club": "Arsenal",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-24T01:08:19+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "authoritative_identities": {
+      "fpl:2026-27:9": {
+        "player_id": "fpl:2026-27:9",
+        "name": "Piero Hincapié",
+        "aliases": [
+          "Hincapie",
+          "Piero Hincapié"
+        ],
+        "current_club": "Arsenal",
+        "source": "official_fpl",
+        "observed_at": "2026-12-24T01:54:34.557005+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-24T01:54:34.557005+00:00"
+  },
   "harry amass": {
     "aliases": [
       "Amass",
@@ -751,43 +788,6 @@
       }
     },
     "membership_source": "wikipedia_squad"
-  },
-  "robert lewandowski": {
-    "aliases": [
-      "Hincapie",
-      "Lewandowski",
-      "Piero Hincapié",
-      "Robert Lewandowski"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "robert lewandowski",
-    "display_name": "Robert Lewandowski",
-    "current_club": "Arsenal",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T20:03:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "authoritative_identities": {
-      "fpl:2026-27:9": {
-        "player_id": "fpl:2026-27:9",
-        "name": "Piero Hincapié",
-        "aliases": [
-          "Hincapie",
-          "Piero Hincapié"
-        ],
-        "current_club": "Arsenal",
-        "source": "official_fpl",
-        "observed_at": "2026-12-23T21:27:49.826269+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-23T21:27:49.826269+00:00"
   },
   "roberto fernandez": {
     "aliases": [
@@ -2515,12 +2515,12 @@
         "player_id": "fpl:2026-27:449",
         "name": "Lewis Hall",
         "aliases": [
-          "Lewis Hall",
-          "Hall"
+          "Hall",
+          "Lewis Hall"
         ],
         "current_club": "Newcastle",
         "source": "official_fpl",
-        "observed_at": "2026-12-23T21:27:49.826269+00:00"
+        "observed_at": "2026-12-24T01:54:34.557005+00:00"
       }
     },
     "membership_source": "official_fpl",
@@ -23352,6 +23352,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T15:51:55+00:00"
+  },
+  "toffeeweb talk episode": {
+    "aliases": [
+      "ToffeeWeb Talk Episode"
+    ],
+    "clubs_linked": [
+      "Everton"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "toffeeweb talk episode",
+    "display_name": "ToffeeWeb Talk Episode",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T15:50:01+00:00"
   },
   "aboubakar nagida": {
     "aliases": [
