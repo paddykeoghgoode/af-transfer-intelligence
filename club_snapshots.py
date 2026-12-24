@@ -424,6 +424,16 @@ def build(data, registry=None):
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             candidates=[player_name(r)]
+            # Re-evaluate archived reports against the current authoritative registry.
+            # Exact, unambiguous names only; never promote quarantined candidates.
+            if candidates[0] and not r.get('player_identity') and not invalid_identity(candidates[0]):
+                entry=registry.get(norm(candidates[0]),{})
+                identities=entry.get('authoritative_identities',{})
+                if entry.get('identity_status')=='verified' and len(identities)==1:
+                    identity=next(iter(identities.values()))
+                    observed=parse_date(identity.get('observed_at'))
+                    if identity.get('source')=='official_fpl' and identity.get('player_id') and observed and timedelta(0)<=now-observed<=timedelta(days=7):
+                        r=dict(r,player_identity=identity,identity_evidence='official_roster_name_match')
             if candidates[0] and seed_player(r)==candidates[0] and not r.get('player_evidence'):
                 out[-1]['possible_players']=[candidates[0]]
                 out[-1]['identity_evidence']='curated_seed_match'
