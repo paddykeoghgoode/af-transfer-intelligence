@@ -19,15 +19,19 @@ LEAGUES = {
 }
 class SquadParser(HTMLParser):
     def __init__(self):
-        super().__init__(); self.active=False; self.heading=None; self.parts=[]; self.row=False; self.cell=False; self.player=False; self.names=[]; self.cells=[]; self.buf=[]
+        super().__init__(); self.active=False; self.heading=None; self.parts=[]; self.row=False; self.cell=False; self.player=False; self.names=[]; self.cells=[]; self.buf=[]; self.links=[]; self.player_links={}; self.cell_links=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag in ('h2','h3','h4','h5'):
             self.heading=tag; self.parts=[]
         if tag=='tr' and self.active:
-            self.row=True; self.cells=[]
+            self.row=True; self.cells=[]; self.links=[]
         if tag in ('td','th') and self.row:
-            self.cell=True; self.buf=[]
+            self.cell=True; self.buf=[]; self.cell_links=[]
+        if tag=='a' and self.cell:
+            href=a.get('href','')
+            if href.startswith('/wiki/') and ':' not in unquote(href[6:]) and '#' not in href:
+                self.cell_links.append(href)
     def handle_data(self,data):
         if self.heading: self.parts.append(data)
         if self.cell: self.buf.append(data)
@@ -37,13 +41,15 @@ class SquadParser(HTMLParser):
             self.active=bool(re.fullmatch(r'(?:current squad|first.team squad|first.team|senior squad|squad|players)',h))
             self.heading=None
         if tag in ('td','th') and self.cell:
-            self.cells.append(' '.join(''.join(self.buf).split())); self.cell=False
+            self.cells.append(' '.join(''.join(self.buf).split())); self.cell=False; self.links.append(self.cell_links)
         if tag=='tr' and self.row:
             self.row=False
             for i,c in enumerate(self.cells):
                 if c in ('GK','DF','MF','FW') and len(self.cells)>i+2:
                     name=re.sub(r'\s*\(.*','',self.cells[i+2]).strip()
                     if 1<=len(name.split())<=7 and len(name)>2 and not re.search(r'\d|\[',name): self.names.append(name)
+                    if name in self.names and len(set(self.links[i+2]))==1:
+                        self.player_links[name]={'source_url':'https://en.wikipedia.org'+self.links[i+2][0],'position':c}
                     break
 
 def main():
@@ -63,7 +69,7 @@ def main():
                 source=response.geturl()
             names=sorted(set(parser.names))
             if 12<=len(names)<=65:
-                cache[club]={'league':league,'club':club,'source':source,'observed_at':datetime.now(timezone.utc).isoformat(),'players':names,'attempted':now}
+                cache[club]={'league':league,'club':club,'source':source,'observed_at':datetime.now(timezone.utc).isoformat(),'players':names,'player_sources':{n:parser.player_links[n] for n in names if n in parser.player_links},'attempted':now}
             else: cache[club]=dict(old,attempted=now,error='unexpected squad size')
         except Exception as exc:
             cache[club]=dict(old,attempted=now,error=type(exc).__name__)
