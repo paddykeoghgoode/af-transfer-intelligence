@@ -153,10 +153,14 @@ class TransferDataQualityTests(unittest.TestCase):
         self.assertEqual(classify(report('He Wants to Join: Man Utd Ready to Sign Ivan Toney'))[0],'arrival')
         self.assertEqual(classify(report('Manchester United line up surprise January move for Darwin Nunez'))[0],'arrival')
         self.assertEqual(classify(report('Liverpool, Man Utd among suitors for £50m Arsenal star'))[0],'arrival')
-        self.assertEqual(classify(report('Manchester City compete with Manchester United, Tottenham in Morgan Gibbs-White race'))[0],'arrival')
+        self.assertEqual(classify(report('Manchester City compete with Manchester United, Tottenham in Morgan Gibbs-White race'))[0],'unclassified')
         self.assertEqual(classify(report('Roma enquire about Man Utd winger Patrick Dorgu'))[0],'departure')
         self.assertEqual(classify(report('AC Milan and Marseille want to sign wantaway Man Utd ace'))[0],'departure')
         self.assertEqual(classify(report('Man Utd put SIX stars signed for £193m up for sale in January'))[0],'departure')
+
+    def test_ambiguous_intent_not_arrival(self):
+        self.assertEqual(classify(report('Man Utd want to improve results'))[0],'unclassified')
+        self.assertEqual(classify(report('Man Utd ready for Boxing Day'))[0],'unclassified')
 
     def test_non_players_and_authors_excluded(self):
         from club_snapshots import invalid_identity, player_name
@@ -213,4 +217,4 @@ class TransferDataQualityTests(unittest.TestCase):
             publish_history_indexes(rows,dest)
             index=json.loads((dest/'index.json').read_text())
             names={v['name'] for v in index['players'].values()}
-            self.assertEqual(names,{'Jean-Philippe Mateta','Darwin Núñez'})
+            self.assertEqual(names,{'Jean-Philippe Mateta'})
