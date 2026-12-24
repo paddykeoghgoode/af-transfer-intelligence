@@ -8,6 +8,8 @@ AF Transfer Intelligence is a multilingual football news and transfer-reporting 
 
 [![Collect and publish](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml/badge.svg)](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml)
 
+[Coverage figures and development roadmap](COVERAGE.md) — dated baseline, outstanding work and source links.
+
 ## Features
 
 | Feature | What it does |
