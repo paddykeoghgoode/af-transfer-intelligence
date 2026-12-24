@@ -1,8 +1,8 @@
 """Import Wikipedia first-team squad tables, with dated source claims."""
-import json, time, re
+import json, time, re, unicodedata
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import quote, unquote
+from urllib.parse import quote, unquote, urlencode
 from html.parser import HTMLParser
 from datetime import datetime, timezone
 
@@ -52,6 +52,60 @@ class SquadParser(HTMLParser):
                         self.player_links[name]={'source_url':'https://en.wikipedia.org'+self.links[i+2][0],'position':c}
                     break
 
+def api(endpoint, params):
+    req=Request(endpoint+'?'+urlencode(dict(params,format='json')),headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
+    with urlopen(req,timeout=20) as response:
+        return json.load(response)
+
+def normalized(name):
+    return ''.join(c for c in unicodedata.normalize('NFKD',name.casefold()) if c.isalnum())
+
+def resolve_sources(cache):
+    # Cache positive evidence independently of club membership observations.
+    path=Path('wikidata-identities.json')
+    resolved=json.loads(path.read_text()) if path.exists() else {}
+    pending={}
+    for squad in cache.values():
+        for name,source in squad.get('player_sources',{}).items():
+            url=source.get('source_url','')
+            if url.startswith('https://en.wikipedia.org/wiki/'):
+                title=unquote(url.split('/wiki/',1)[1]).replace('_',' ')
+                if time.time()-resolved.get(title,{}).get('checked',0)>30*86400:
+                    pending.setdefault(title,set()).add(name)
+    titles=list(pending)[:500]
+    for offset in range(0,len(titles),40):
+        batch=titles[offset:offset+40]
+        try:
+            q=api('https://en.wikipedia.org/w/api.php',{'action':'query','prop':'pageprops','ppprop':'wikibase_item','redirects':1,'titles':'|'.join(batch)})['query']
+            redirects={x['from']:x['to'] for x in q.get('normalized',[])+q.get('redirects',[])}
+            pages={p['title']:p.get('pageprops',{}).get('wikibase_item') for p in q['pages'].values()}
+            mapping={}
+            for title in batch:
+                target=title
+                for _ in range(10):
+                    if target not in redirects: break
+                    target=redirects[target]
+                qid=pages.get(target)
+                if qid and re.fullmatch(r'Q[1-9][0-9]*',qid): mapping[title]=qid
+            if not mapping: continue
+            entities=api('https://www.wikidata.org/w/api.php',{'action':'wbgetentities','ids':'|'.join(sorted(set(mapping.values()))),'props':'labels|aliases|claims','languages':'en'})['entities']
+            for title,qid in mapping.items():
+                entity=entities.get(qid,{})
+                claims=entity.get('claims',{})
+                def values(prop):
+                    return [s.get('mainsnak',{}).get('datavalue',{}).get('value') for s in claims.get(prop,[]) if s.get('rank')!='deprecated']
+                def ids(prop):
+                    return {v.get('id') for v in values(prop) if isinstance(v,dict)}
+                label=entity.get('labels',{}).get('en',{}).get('value','')
+                aliases=[a['value'] for a in entity.get('aliases',{}).get('en',[])]
+                if 'Q5' not in ids('P31') or 'Q937857' not in ids('P106'): continue
+                if not any(normalized(n) in {normalized(x) for x in [label]+aliases} for n in pending[title]): continue
+                resolved[title]={'qid':qid,'name':label,'aliases':aliases,'source_url':'https://www.wikidata.org/wiki/'+qid,'checked':time.time(),'birth_dates':values('P569'),'nationality_ids':sorted(ids('P27')),'position_ids':sorted(ids('P413'))}
+            tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(resolved,ensure_ascii=False,indent=2)); tmp.replace(path)
+        except (OSError,ValueError,KeyError) as exc:
+            print('Wikidata batch deferred:',type(exc).__name__)
+        time.sleep(1)
+
 def main():
     path=Path('wiki-roster.json')
     cache=json.loads(path.read_text()) if path.exists() else {}
@@ -75,5 +129,6 @@ def main():
             cache[club]=dict(old,attempted=now,error=type(exc).__name__)
         time.sleep(0.5)
         tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(cache,ensure_ascii=False,indent=2)); tmp.replace(path)
+    resolve_sources(cache)
     print('Wikipedia squad coverage:',sum(len(x.get('players',[])) for x in cache.values()),'players across',sum(bool(x.get('players')) for x in cache.values()),'clubs')
 if __name__=='__main__': main()
