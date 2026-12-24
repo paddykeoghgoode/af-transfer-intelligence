@@ -67,6 +67,26 @@ def api(endpoint, params):
 def normalized(name):
     return ''.join(c for c in unicodedata.normalize('NFKD',name.casefold()) if c.isalnum())
 
+def resolve_photo(filename):
+    """Only accept explicitly reusable Commons files with attribution metadata."""
+    if not isinstance(filename,str) or not filename or len(filename)>512:return None
+    response=api('https://commons.wikimedia.org/w/api.php',{'action':'query','titles':'File:'+filename,'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':192})
+    for page in response.get('query',{}).get('pages',{}).values():
+        for info in page.get('imageinfo',[]):
+            meta=info.get('extmetadata',{})
+            def value(key):return meta.get(key,{}).get('value','')
+            license=value('LicenseShortName')
+            if not re.fullmatch(r'(?:CC BY(?:-SA)? [1-4]\.0|CC0|Public domain)',license,re.I):continue
+            if value('Restrictions').strip():continue
+            url=info.get('thumburl','')
+            source=info.get('descriptionurl','')
+            if not url.startswith('https://upload.wikimedia.org/') or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
+            if info.get('mime') not in ('image/jpeg','image/png','image/webp'):continue
+            author=value('Artist')
+            if not author or not value('LicenseUrl'):continue
+            return {'filename':filename,'thumbnail_url':url,'source_url':source,'license':license,'license_url':value('LicenseUrl'),'author_html':author,'attribution_required':value('AttributionRequired'),'checked':time.time()}
+    return None
+
 def resolve_sources(cache):
     # Cache positive evidence independently of club membership observations.
     path=Path('wikidata-identities.json')
@@ -107,11 +127,23 @@ def resolve_sources(cache):
                 aliases=[a['value'] for a in entity.get('aliases',{}).get('en',[])]
                 if 'Q5' not in ids('P31') or 'Q937857' not in ids('P106'): continue
                 if not any(normalized(n) in {normalized(x) for x in [label]+aliases} for n in pending[title]): continue
-                resolved[title]={'qid':qid,'name':label,'aliases':aliases,'source_url':'https://www.wikidata.org/wiki/'+qid,'checked':time.time(),'birth_dates':values('P569'),'nationality_ids':sorted(ids('P27')),'position_ids':sorted(ids('P413'))}
+                resolved[title]={'image_filename':next((v for v in values('P18') if isinstance(v,str)),None),'qid':qid,'name':label,'aliases':aliases,'source_url':'https://www.wikidata.org/wiki/'+qid,'checked':time.time(),'birth_dates':values('P569'),'nationality_ids':sorted(ids('P27')),'position_ids':sorted(ids('P413'))}
             tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(resolved,ensure_ascii=False,indent=2)); tmp.replace(path)
         except (OSError,ValueError,KeyError) as exc:
             print('Wikidata batch deferred:',type(exc).__name__)
         time.sleep(1)
+
+    # Bounded photo metadata enrichment, including previously verified identities.
+    for title,entry in list((k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400)[:20]:
+        try:
+            photo=resolve_photo(entry['image_filename'])
+            if photo:entry['photo']=photo
+            else:entry.pop('photo',None)
+            entry['photo_checked']=time.time()
+        except (OSError,ValueError,KeyError) as exc:
+            print('Commons metadata deferred:',type(exc).__name__)
+        time.sleep(0.5)
+    tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(resolved,ensure_ascii=False,indent=2)); tmp.replace(path)
 
 def main():
     path=Path('wiki-roster.json')
