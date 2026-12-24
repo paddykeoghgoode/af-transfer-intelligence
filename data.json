@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-24T02:22:48.953574+00:00",
+  "updated": "2026-12-24T02:27:18.394475+00:00",
   "items": [
     {
       "id": "1277986ef17c5ab5efc8",
@@ -63877,10 +63877,10 @@
       "title": "voetbalnieuws.be",
       "language": "Dutch",
       "url": "https://www.voetbalnieuws.be/feed/rsslong.php",
-      "status": "reachable",
-      "reports": 23,
-      "transfer_reports": 8,
-      "unique_reports": 22,
+      "status": "failed",
+      "reports": 0,
+      "transfer_reports": 0,
+      "unique_reports": 0,
       "country": "Belgium",
       "validated_at": 1797963446.4710214
     },

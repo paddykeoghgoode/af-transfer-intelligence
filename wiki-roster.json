@@ -3,7 +3,7 @@
     "league": "La Liga",
     "club": "Deportivo Alavés",
     "source": "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s",
-    "observed_at": "2026-12-23T14:22:31.222380+00:00",
+    "observed_at": "2026-12-24T02:29:05.065309+00:00",
     "players": [
       "Abde Rebbach",
       "Adrián Rodríguez",
@@ -33,13 +33,14 @@
       "Youssef Enríquez",
       "Ángel Pérez"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Athletic Bilbao": {
     "league": "La Liga",
     "club": "Athletic Bilbao",
     "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
-    "observed_at": "2026-12-23T14:22:31.955560+00:00",
+    "observed_at": "2026-12-24T02:29:05.904020+00:00",
     "players": [
       "Aitor Paredes",
       "Alejandro Rego",
@@ -72,13 +73,14 @@
       "Álex Padilla",
       "Álvaro Djaló"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Atlético Madrid": {
     "league": "La Liga",
     "club": "Atlético Madrid",
     "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
-    "observed_at": "2026-12-23T14:22:32.757134+00:00",
+    "observed_at": "2026-12-24T02:29:06.607350+00:00",
     "players": [
       "Ademola Lookman",
       "Alejandro Grimaldo",
@@ -105,13 +107,14 @@
       "Salvi Esquivel",
       "Álex Baena"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "FC Barcelona": {
     "league": "La Liga",
     "club": "FC Barcelona",
     "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
-    "observed_at": "2026-12-23T14:22:33.583885+00:00",
+    "observed_at": "2026-12-24T02:29:07.329522+00:00",
     "players": [
       "Alejandro Balde",
       "Andreas Christensen",
@@ -141,13 +144,14 @@
       "Wojciech Szczęsny",
       "Xavi Espart"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "RC Celta de Vigo": {
     "league": "La Liga",
     "club": "RC Celta de Vigo",
     "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
-    "observed_at": "2026-12-23T14:22:34.339378+00:00",
+    "observed_at": "2026-12-24T02:29:07.966596+00:00",
     "players": [
       "Abdoulaye Faye",
       "Aleix Febas",
@@ -175,13 +179,14 @@
       "Yoel Lago",
       "Álvaro Núñez"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Deportivo de La Coruña": {
     "league": "La Liga",
     "club": "Deportivo de La Coruña",
     "source": "https://en.wikipedia.org/wiki/Deportivo_de_La_Coru%C3%B1a",
-    "observed_at": "2026-12-23T14:22:35.103430+00:00",
+    "observed_at": "2026-12-24T02:29:08.610076+00:00",
     "players": [
       "Adama Traoré",
       "Adrià Altimira",
@@ -210,13 +215,14 @@
       "Zakaria Eddahchouri",
       "Álvaro Fernández"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Elche CF": {
     "league": "La Liga",
     "club": "Elche CF",
     "source": "https://en.wikipedia.org/wiki/Elche_CF",
-    "observed_at": "2026-12-23T14:22:35.946927+00:00",
+    "observed_at": "2026-12-24T02:29:09.205849+00:00",
     "players": [
       "Abiel Osorio",
       "Adam Boayar",
@@ -247,13 +253,14 @@
       "Víctor Chust",
       "Yago Santiago"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "RCD Espanyol": {
     "league": "La Liga",
     "club": "RCD Espanyol",
     "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
-    "observed_at": "2026-12-23T14:22:36.640851+00:00",
+    "observed_at": "2026-12-24T02:29:09.815088+00:00",
     "players": [
       "Andoni Gorosabel",
       "Bryan Zaragoza",
@@ -281,13 +288,14 @@
       "Álex Calatrava",
       "Ángel Fortuño"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Getafe CF": {
     "league": "La Liga",
     "club": "Getafe CF",
     "source": "https://en.wikipedia.org/wiki/Getafe_CF",
-    "observed_at": "2026-12-23T14:22:37.363321+00:00",
+    "observed_at": "2026-12-24T02:29:10.407158+00:00",
     "players": [
       "Abdel Abqar",
       "Andrés García",
@@ -314,13 +322,14 @@
       "Sebastián Boselli",
       "Zaid Romero"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Levante UD": {
     "league": "La Liga",
     "club": "Levante UD",
     "source": "https://en.wikipedia.org/wiki/Levante_UD",
-    "observed_at": "2026-12-23T14:22:38.057328+00:00",
+    "observed_at": "2026-12-24T02:29:11.006683+00:00",
     "players": [
       "Adrián Dela",
       "Axel Tape",
@@ -348,13 +357,14 @@
       "Yanis Musuayi",
       "Álex Primo"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Málaga CF": {
     "league": "La Liga",
     "club": "Málaga CF",
     "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF",
-    "observed_at": "2026-12-23T14:22:38.826133+00:00",
+    "observed_at": "2026-12-24T02:29:11.611425+00:00",
     "players": [
       "Aarón Ochoa",
       "Adam Aznou",
@@ -386,13 +396,14 @@
       "Álex Pastor",
       "Ángel Recio"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "CA Osasuna": {
     "league": "La Liga",
     "club": "CA Osasuna",
     "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
-    "observed_at": "2026-12-23T14:22:39.543242+00:00",
+    "observed_at": "2026-12-24T02:29:12.218904+00:00",
     "players": [
       "Abel Bretones",
       "Aimar Oroz",
@@ -419,13 +430,14 @@
       "Sergio Herrera",
       "Valentin Rosier"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Racing de Santander": {
     "league": "La Liga",
     "club": "Racing de Santander",
     "source": "https://en.wikipedia.org/wiki/Racing_de_Santander",
-    "observed_at": "2026-12-23T14:22:40.237932+00:00",
+    "observed_at": "2026-12-24T02:29:12.831112+00:00",
     "players": [
       "Aarón Martín",
       "André Almeida",
@@ -452,13 +464,14 @@
       "Álvaro Mantilla",
       "Íñigo Sainz-Maza"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Rayo Vallecano": {
     "league": "La Liga",
     "club": "Rayo Vallecano",
     "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano",
-    "observed_at": "2026-12-23T14:22:40.991328+00:00",
+    "observed_at": "2026-12-24T02:29:13.458550+00:00",
     "players": [
       "Adrià Pedrosa",
       "Alemão",
@@ -487,13 +500,14 @@
       "Álvaro García",
       "Óscar Valentín"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Real Betis": {
     "league": "La Liga",
     "club": "Real Betis",
     "source": "https://en.wikipedia.org/wiki/Real_Betis",
-    "observed_at": "2026-12-23T14:22:41.753607+00:00",
+    "observed_at": "2026-12-24T02:29:14.074014+00:00",
     "players": [
       "Abde Ezzalzouli",
       "Aitor Ruibal",
@@ -521,13 +535,14 @@
       "Álvaro Valles",
       "Ángel Ortiz"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Real Madrid CF": {
     "league": "La Liga",
     "club": "Real Madrid CF",
     "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
-    "observed_at": "2026-12-23T14:22:42.612625+00:00",
+    "observed_at": "2026-12-24T02:29:14.817007+00:00",
     "players": [
       "Andriy Lunin",
       "Antonio Rüdiger",
@@ -556,13 +571,14 @@
       "Álvaro Carreras",
       "Éder Militão"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Real Sociedad": {
     "league": "La Liga",
     "club": "Real Sociedad",
     "source": "https://en.wikipedia.org/wiki/Real_Sociedad",
-    "observed_at": "2026-12-23T14:22:43.539328+00:00",
+    "observed_at": "2026-12-24T02:29:15.434068+00:00",
     "players": [
       "Aihen Muñoz",
       "Ander Barrenetxea",
@@ -589,13 +605,14 @@
       "Álex Remiro",
       "Álvaro Odriozola"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Sevilla FC": {
     "league": "La Liga",
     "club": "Sevilla FC",
     "source": "https://en.wikipedia.org/wiki/Sevilla_FC",
-    "observed_at": "2026-12-23T14:22:44.317252+00:00",
+    "observed_at": "2026-12-24T02:29:16.254202+00:00",
     "players": [
       "Alfon González",
       "Andrés Castrín",
@@ -624,13 +641,14 @@
       "Rubén Vargas",
       "Youssouf Fofana"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Valencia CF": {
     "league": "La Liga",
     "club": "Valencia CF",
     "source": "https://en.wikipedia.org/wiki/Valencia_CF",
-    "observed_at": "2026-12-23T14:22:45.089408+00:00",
+    "observed_at": "2026-12-24T02:29:16.948343+00:00",
     "players": [
       "Aliou Dieng",
       "Arnau Martínez",
@@ -659,13 +677,14 @@
       "Stole Dimitrievski",
       "Umar Sadiq"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Villarreal CF": {
     "league": "La Liga",
     "club": "Villarreal CF",
     "source": "https://en.wikipedia.org/wiki/Villarreal_CF",
-    "observed_at": "2026-12-23T14:22:45.774509+00:00",
+    "observed_at": "2026-12-24T02:29:17.563879+00:00",
     "players": [
       "Alassane Diatta",
       "Alberto Moleiro",
@@ -692,13 +711,14 @@
       "Tajon Buchanan",
       "Tani Oluwaseyi"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "FC Augsburg": {
     "league": "Bundesliga",
     "club": "FC Augsburg",
     "source": "https://en.wikipedia.org/wiki/FC_Augsburg",
-    "observed_at": "2026-12-23T14:22:46.612950+00:00",
+    "observed_at": "2026-12-24T02:29:18.189275+00:00",
     "players": [
       "Alexis Claude-Maurice",
       "Anton Kade",
@@ -729,13 +749,14 @@
       "Uchenna Ogundu",
       "Yannik Keitel"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "1. FC Union Berlin": {
     "league": "Bundesliga",
     "club": "1. FC Union Berlin",
     "source": "https://en.wikipedia.org/wiki/1._FC_Union_Berlin",
-    "observed_at": "2026-12-23T14:22:47.398825+00:00",
+    "observed_at": "2026-12-24T02:29:18.846555+00:00",
     "players": [
       "Aljoscha Kemlein",
       "Andrej Ilić",
@@ -768,13 +789,14 @@
       "Tom Rothe",
       "Zeno Van Den Bosch"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "SV Werder Bremen": {
     "league": "Bundesliga",
     "club": "SV Werder Bremen",
     "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
-    "observed_at": "2026-12-23T14:22:48.096894+00:00",
+    "observed_at": "2026-12-24T02:29:19.460702+00:00",
     "players": [
       "Alexander Schlager",
       "Amos Pieper",
@@ -810,13 +832,14 @@
       "Stefan Smarkalev",
       "Youri Regeer"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "Borussia Dortmund": {
     "league": "Bundesliga",
     "club": "Borussia Dortmund",
     "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
-    "observed_at": "2026-12-23T14:22:48.867873+00:00",
+    "observed_at": "2026-12-24T02:29:20.133703+00:00",
     "players": [
       "Alexander Meyer",
       "Carney Chukwuemeka",
@@ -849,7 +872,8 @@
       "Serhou Guirassy",
       "Waldemar Anton"
     ],
-    "attempted": 1798035750.9923544
+    "player_sources": {},
+    "attempted": 1798079344.8789418
   },
   "SV Elversberg": {
     "league": "Bundesliga",
