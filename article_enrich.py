@@ -140,6 +140,7 @@ def main():
                 aliases.setdefault(key,{})[identity['player_id']]=identity
     # Resolve unique official full-name aliases directly from report text.
     import re
+    official_keys=set(aliases)
     wiki_path=Path('wiki-roster.json')
     if wiki_path.exists():
         for squad in json.loads(wiki_path.read_text()).values():
@@ -147,9 +148,15 @@ def main():
             if not observed or datetime.now(timezone.utc)-observed>timedelta(days=7): continue
             for name in squad.get('players',[]):
                 key=normalise(name)
-                if len(key.split())<2 or key in aliases: continue
-                identity=dict(player_id='wiki:'+key,name=name,aliases=[name],current_club=squad['club'],source='wikipedia_squad',source_url=squad['source'],observed_at=squad['observed_at'])
+                if len(key.split())<2 or key in official_keys: continue
+                identity=dict(player_id='wiki:'+key+'|'+normalise(squad['club']),name=name,aliases=[name],current_club=squad['club'],source='wikipedia_squad',source_url=squad['source'],observed_at=squad['observed_at'])
                 aliases.setdefault(key,{})[identity['player_id']]=identity
+    surnames={}
+    for key,identities in aliases.items():
+        last=key.split()[-1]
+        if len(last)>=5:
+            surnames.setdefault(last,{}).update(identities)
+    surname_patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), next(iter(ids.values()))) for key,ids in surnames.items() if len(ids)==1]
     patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), identities) for key,identities in aliases.items()]
     for row in rows:
         if row.get('kind')!='transfer': continue
@@ -164,6 +171,15 @@ def main():
                 if found:
                     matches=found
                     break
+        if not matches and not row.get('player_evidence'):
+            title=normalise(row.get('title','')).split(' instead of ',1)[0]
+            snippet=normalise(row.get('snippet',''))
+            found={}
+            for pattern,identity in surname_patterns:
+                club=normalise(identity.get('current_club') or '')
+                if club and pattern.search(title) and pattern.search(snippet) and re.search(r'(?<!\w)'+re.escape(club)+r'(?!\w)',snippet):
+                    found[identity['player_id']]=identity
+            matches=found
         if len(matches)==1:
             identity=next(iter(matches.values()))
             row['player_identity']=identity
