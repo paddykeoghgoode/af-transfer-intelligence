@@ -434,6 +434,16 @@ def build(data, registry=None):
                     observed=parse_date(identity.get('observed_at'))
                     if identity.get('source')=='official_fpl' and identity.get('player_id') and observed and timedelta(0)<=now-observed<=timedelta(days=7):
                         r=dict(r,player_identity=identity,identity_evidence='official_roster_name_match')
+                elif not identities and entry.get('identity_status') not in ('quarantined','ambiguous'):
+                    claims=[]
+                    for member_club,claim in entry.get('wiki_memberships',{}).items():
+                        observed=parse_date(claim.get('observed_at'))
+                        if observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('source'):
+                            claims.append((member_club,claim))
+                    if len(claims)==1:
+                        member_club,claim=claims[0]
+                        identity=dict(name=candidates[0],current_club=member_club,source='wikipedia_squad',source_url=claim['source'],observed_at=claim['observed_at'])
+                        r=dict(r,player_identity=identity,identity_evidence='wikipedia_squad_match')
             if candidates[0] and seed_player(r)==candidates[0] and not r.get('player_evidence'):
                 out[-1]['possible_players']=[candidates[0]]
                 out[-1]['identity_evidence']='curated_seed_match'
