@@ -4680,7 +4680,7 @@
     "status": "unverified"
   },
   "vesti.kz": {
-    "checked": 1797936453.8193567,
+    "checked": 1798077076.0025337,
     "feed": [
       "vesti.kz",
       "Russian",
@@ -5808,7 +5808,7 @@
     "status": "unverified"
   },
   "scotwomensfootball.com": {
-    "checked": 1797982455.1209233,
+    "checked": 1798077110.808767,
     "status": "unverified"
   },
   "thewomensgame.com": {
@@ -6363,7 +6363,7 @@
     "status": "checked"
   },
   "rss.maxifoot.com": {
-    "checked": 1797982422.8327262,
+    "checked": 1798077081.1949427,
     "status": "unverified"
   },
   "rr.pt": {
@@ -7142,7 +7142,7 @@
     "status": "unverified"
   },
   "futebolbaiano.com.br": {
-    "checked": 1797982421.4280255,
+    "checked": 1798077075.5127246,
     "feed": [
       "futebolbaiano.com.br",
       "Portuguese",
@@ -11604,5 +11604,18 @@
       "https://www.footballclubdemarseille.fr/feed/"
     ],
     "status": "validated"
+  },
+  "feed:https://gazzetta.gr/football/rss": {
+    "checked": 1798077112.7860043,
+    "feed": [
+      "gazzetta.gr",
+      "Greek",
+      "https://gazzetta.gr/football/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:gazzetta.gr": {
+    "checked": 1798077112.7861457,
+    "status": "checked"
   }
 }
