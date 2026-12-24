@@ -98,9 +98,20 @@ jobs:
               if [ "$attempt" = 3 ]; then exit 1; fi
             done
           fi
+      - name: Restore player photo cache
+        uses: actions/cache/restore@v4
+        with:
+          path: player-photos
+          key: player-photos-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: player-photos-
       - name: Download licensed player photos
         timeout-minutes: 5
         run: python3 player_photos.py
+      - name: Save player photo cache
+        uses: actions/cache/save@v4
+        with:
+          path: player-photos
+          key: player-photos-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Prepare public site
         run: |
           mkdir -p public
