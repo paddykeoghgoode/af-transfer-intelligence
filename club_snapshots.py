@@ -443,6 +443,10 @@ def build(data, registry=None):
                     if len(claims)==1:
                         member_club,claim=claims[0]
                         identity=dict(name=candidates[0],current_club=member_club,source='wikipedia_squad',source_url=claim['source'],observed_at=claim['observed_at'])
+                        if claim.get('position') in ('GK','DF','MF','FW'):
+                            identity['position']=claim['position']
+                        if claim.get('player_source_url'):
+                            identity['player_source_url']=claim['player_source_url']
                         r=dict(r,player_identity=identity,identity_evidence='wikipedia_squad_match')
             if candidates[0] and seed_player(r)==candidates[0] and not r.get('player_evidence'):
                 out[-1]['possible_players']=[candidates[0]]
@@ -497,6 +501,9 @@ def build(data, registry=None):
                 if learned['club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=learned['club']
                     out[-1]['from_club_evidence']='current_club_inferred'
+            if out[-1].get('player_name') and out[-1].get('current_club') and not out[-1].get('player_current_club'):
+                out[-1]['player_current_club']=out[-1]['current_club']
+                out[-1]['player_metadata_source']=out[-1].get('current_club_evidence','unknown')
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
