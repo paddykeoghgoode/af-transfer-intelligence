@@ -34,12 +34,36 @@ def normalize_publisher(row):
     row['source']=PUBLISHER_NAMES.get(host,row.get('source',''))
     return row
 
+# Explicit aliases only: preserve existing public feed slugs.
+CLUB_ALIASES = (
+    ('manchester united','man utd','man united','manchester utd'),
+    ('manchester city','man city'),
+    ('tottenham hotspur','tottenham','spurs'),
+    ('newcastle united','newcastle','newcastle utd'),
+    ('west ham united','west ham','west ham utd'),
+    ('nottingham forest',"nott'm forest",'nottm forest'),
+    ('paris saint-germain','paris saint germain','paris sg','psg','paris st-germain'),
+    ('inter milan','inter','internazionale','fc internazionale','inter milano'),
+    ('atletico madrid','atletico de madrid','atletico'),
+    ('bayern munich','bayern munchen','fc bayern munchen','bayern'),
+    ('borussia dortmund','dortmund','bvb'),
+    ('barcelona','fc barcelona','barca'),
+    ('juventus','juve','juventus fc'),
+    ('sporting cp','sporting lisbon','sporting clube de portugal'),
+    ('marseille','olympique marseille','olympique de marseille'),
+    ('lyon','olympique lyonnais'),
+    ('benfica','sl benfica'), ('porto','fc porto'),
+    ('ajax','afc ajax'), ('psv','psv eindhoven'),
+)
+def club_headline_aliases(name):
+    key=norm(clean_club_name(name))
+    return next((group for group in CLUB_ALIASES if key in group), (key,))
+
 def classify(row):
     """Classify explicit headline relationships relative to the associated club."""
     title=norm(html.unescape(row.get('title','')))
     club=norm(row.get('club',''))
-    aliases={'manchester united':['man utd','man united','manchester utd'],'manchester city':['man city'],'tottenham':['spurs','tottenham hotspur'],'newcastle united':['newcastle'],'west ham':['west ham united']}
-    names=[club]+aliases.get(club,[])
+    names=club_headline_aliases(club)
     if not club: return 'unclassified','unclassified'
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
     if re.search(r'\b(?:pundit|gary neville teases|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
