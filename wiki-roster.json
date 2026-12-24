@@ -15644,7 +15644,7 @@
     "league": "Italian additional clubs",
     "club": "Pisa SC",
     "source": "https://en.wikipedia.org/wiki/Pisa_SC",
-    "observed_at": "2026-12-24T07:52:04.781773+00:00",
+    "observed_at": "2026-12-24T10:22:08.926220+00:00",
     "players": [
       "Alessandro Confente",
       "Andrea Petagna",
@@ -15676,14 +15676,131 @@
       "Tomás Esteves",
       "İsak Vural"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alessandro Confente": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessandro_Confente",
+        "position": "GK"
+      },
+      "Andrea Petagna": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Petagna",
+        "position": "FW"
+      },
+      "Andrea Primasso": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Primasso?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Antonio Caracciolo": {
+        "source_url": "https://en.wikipedia.org/wiki/Antonio_Caracciolo",
+        "position": "DF"
+      },
+      "Arturo Calabresi": {
+        "source_url": "https://en.wikipedia.org/wiki/Arturo_Calabresi",
+        "position": "DF"
+      },
+      "Daniel Denoon": {
+        "source_url": "https://en.wikipedia.org/wiki/Daniel_Denoon",
+        "position": "DF"
+      },
+      "Elia Giani": {
+        "source_url": "https://en.wikipedia.org/wiki/Elia_Giani",
+        "position": "FW"
+      },
+      "Emanuele Rao": {
+        "source_url": "https://en.wikipedia.org/wiki/Emanuele_Rao",
+        "position": "MF"
+      },
+      "Felipe Loyola": {
+        "source_url": "https://en.wikipedia.org/wiki/Felipe_Loyola",
+        "position": "MF"
+      },
+      "Filippo Pittarello": {
+        "source_url": "https://en.wikipedia.org/wiki/Filippo_Pittarello",
+        "position": "FW"
+      },
+      "Francesco Coppola": {
+        "source_url": "https://en.wikipedia.org/wiki/Francesco_Coppola_(footballer)",
+        "position": "DF"
+      },
+      "Gabriele Piccinini": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabriele_Piccinini",
+        "position": "MF"
+      },
+      "Giuseppe Leone": {
+        "source_url": "https://en.wikipedia.org/wiki/Giuseppe_Leone",
+        "position": "MF"
+      },
+      "Ichem Ferrah": {
+        "source_url": "https://en.wikipedia.org/wiki/Ichem_Ferrah",
+        "position": "FW"
+      },
+      "Leonardo Loria": {
+        "source_url": "https://en.wikipedia.org/wiki/Leonardo_Loria",
+        "position": "GK"
+      },
+      "Louis Buffon": {
+        "source_url": "https://en.wikipedia.org/wiki/Louis_Buffon",
+        "position": "FW"
+      },
+      "Mateus Lusuardi": {
+        "source_url": "https://en.wikipedia.org/wiki/Mateus_Lusuardi",
+        "position": "DF"
+      },
+      "Mattéo Tramoni": {
+        "source_url": "https://en.wikipedia.org/wiki/Mattéo_Tramoni",
+        "position": "MF"
+      },
+      "Mehdi Léris": {
+        "source_url": "https://en.wikipedia.org/wiki/Mehdi_Léris",
+        "position": "MF"
+      },
+      "Omar Correia": {
+        "source_url": "https://en.wikipedia.org/wiki/Omar_Correia?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Rosen Bozhinov": {
+        "source_url": "https://en.wikipedia.org/wiki/Rosen_Bozhinov",
+        "position": "DF"
+      },
+      "Samuele Angori": {
+        "source_url": "https://en.wikipedia.org/wiki/Samuele_Angori",
+        "position": "DF"
+      },
+      "Simone Canestrelli": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Canestrelli",
+        "position": "DF"
+      },
+      "Simone Scuffet": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Scuffet",
+        "position": "GK"
+      },
+      "Simone Zanon": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Zanon_(footballer)?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Stefano Moreo": {
+        "source_url": "https://en.wikipedia.org/wiki/Stefano_Moreo",
+        "position": "FW"
+      },
+      "Tommaso Marras": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommaso_Marras?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Tomás Esteves": {
+        "source_url": "https://en.wikipedia.org/wiki/Tomás_Esteves",
+        "position": "MF"
+      },
+      "İsak Vural": {
+        "source_url": "https://en.wikipedia.org/wiki/İsak_Vural",
+        "position": "MF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "US Sassuolo Calcio": {
     "league": "Italian additional clubs",
     "club": "US Sassuolo Calcio",
     "source": "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio",
-    "observed_at": "2026-12-24T07:52:05.610522+00:00",
+    "observed_at": "2026-12-24T10:22:09.629874+00:00",
     "players": [
       "Andrea Ghion",
       "Arijanet Muric",
@@ -15719,14 +15836,139 @@
       "Vasilije Adžić",
       "Yeferson Paz"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Andrea Ghion": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Ghion",
+        "position": "MF"
+      },
+      "Arijanet Muric": {
+        "source_url": "https://en.wikipedia.org/wiki/Arijanet_Muric",
+        "position": "GK"
+      },
+      "Armand Laurienté": {
+        "source_url": "https://en.wikipedia.org/wiki/Armand_Laurienté",
+        "position": "FW"
+      },
+      "Cas Odenthal": {
+        "source_url": "https://en.wikipedia.org/wiki/Cas_Odenthal",
+        "position": "DF"
+      },
+      "Cristian Volpato": {
+        "source_url": "https://en.wikipedia.org/wiki/Cristian_Volpato",
+        "position": "FW"
+      },
+      "Daniel Boloca": {
+        "source_url": "https://en.wikipedia.org/wiki/Daniel_Boloca",
+        "position": "MF"
+      },
+      "Darryl Bakola": {
+        "source_url": "https://en.wikipedia.org/wiki/Darryl_Bakola",
+        "position": "MF"
+      },
+      "Domenico Berardi": {
+        "source_url": "https://en.wikipedia.org/wiki/Domenico_Berardi",
+        "position": "FW"
+      },
+      "Duje Ćaleta-Car": {
+        "source_url": "https://en.wikipedia.org/wiki/Duje_Ćaleta-Car",
+        "position": "DF"
+      },
+      "Fali Candé": {
+        "source_url": "https://en.wikipedia.org/wiki/Fali_Candé",
+        "position": "DF"
+      },
+      "Fedde Leysen": {
+        "source_url": "https://en.wikipedia.org/wiki/Fedde_Leysen",
+        "position": "DF"
+      },
+      "Giacomo Satalino": {
+        "source_url": "https://en.wikipedia.org/wiki/Giacomo_Satalino",
+        "position": "GK"
+      },
+      "Giorgio Vezzosi": {
+        "source_url": "https://en.wikipedia.org/wiki/Giorgio_Vezzosi?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Ibrahim Sulemana": {
+        "source_url": "https://en.wikipedia.org/wiki/Ibrahim_Sulemana_(footballer,_born_2003)",
+        "position": "MF"
+      },
+      "Ignace Van Der Brempt": {
+        "source_url": "https://en.wikipedia.org/wiki/Ignace_Van_Der_Brempt",
+        "position": "DF"
+      },
+      "Ismaël Koné": {
+        "source_url": "https://en.wikipedia.org/wiki/Ismaël_Koné",
+        "position": "MF"
+      },
+      "Jay Idzes": {
+        "source_url": "https://en.wikipedia.org/wiki/Jay_Idzes",
+        "position": "DF"
+      },
+      "Josh Doig": {
+        "source_url": "https://en.wikipedia.org/wiki/Josh_Doig",
+        "position": "DF"
+      },
+      "Kieron Bowie": {
+        "source_url": "https://en.wikipedia.org/wiki/Kieron_Bowie",
+        "position": "FW"
+      },
+      "Kristian Thorstvedt": {
+        "source_url": "https://en.wikipedia.org/wiki/Kristian_Thorstvedt",
+        "position": "MF"
+      },
+      "Laurs Skjellerup": {
+        "source_url": "https://en.wikipedia.org/wiki/Laurs_Skjellerup",
+        "position": "FW"
+      },
+      "Lorenzo Nyarko": {
+        "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Nyarko?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Luca Lipani": {
+        "source_url": "https://en.wikipedia.org/wiki/Luca_Lipani",
+        "position": "MF"
+      },
+      "Nemanja Matić": {
+        "source_url": "https://en.wikipedia.org/wiki/Nemanja_Matić",
+        "position": "MF"
+      },
+      "Nicholas Pierini": {
+        "source_url": "https://en.wikipedia.org/wiki/Nicholas_Pierini",
+        "position": "FW"
+      },
+      "Sebastian Walukiewicz": {
+        "source_url": "https://en.wikipedia.org/wiki/Sebastian_Walukiewicz",
+        "position": "DF"
+      },
+      "Sebastiano Esposito": {
+        "source_url": "https://en.wikipedia.org/wiki/Sebastiano_Esposito",
+        "position": "FW"
+      },
+      "Simone Cinquegrano": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Cinquegrano",
+        "position": "DF"
+      },
+      "Stefano Turati": {
+        "source_url": "https://en.wikipedia.org/wiki/Stefano_Turati",
+        "position": "GK"
+      },
+      "Vasilije Adžić": {
+        "source_url": "https://en.wikipedia.org/wiki/Vasilije_Adžić",
+        "position": "MF"
+      },
+      "Yeferson Paz": {
+        "source_url": "https://en.wikipedia.org/wiki/Yeferson_Paz",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Torino FC": {
     "league": "Italian additional clubs",
     "club": "Torino FC",
     "source": "https://en.wikipedia.org/wiki/Torino_FC",
-    "observed_at": "2026-12-24T07:52:06.338154+00:00",
+    "observed_at": "2026-12-24T10:22:10.264162+00:00",
     "players": [
       "Alessio Cacciamani",
       "Andrea Luongo",
@@ -15758,14 +16000,131 @@
       "Saúl Coco",
       "Zakaria Aboukhlal"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alessio Cacciamani": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessio_Cacciamani",
+        "position": "MF"
+      },
+      "Andrea Luongo": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Luongo?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Ardian Ismajli": {
+        "source_url": "https://en.wikipedia.org/wiki/Ardian_Ismajli",
+        "position": "DF"
+      },
+      "Cesare Casadei": {
+        "source_url": "https://en.wikipedia.org/wiki/Cesare_Casadei",
+        "position": "MF"
+      },
+      "Ché Adams": {
+        "source_url": "https://en.wikipedia.org/wiki/Ché_Adams",
+        "position": "FW"
+      },
+      "Cristiano Biraghi": {
+        "source_url": "https://en.wikipedia.org/wiki/Cristiano_Biraghi",
+        "position": "DF"
+      },
+      "Daniel Bragança": {
+        "source_url": "https://en.wikipedia.org/wiki/Daniel_Bragança",
+        "position": "MF"
+      },
+      "Diego Mascardi": {
+        "source_url": "https://en.wikipedia.org/wiki/Diego_Mascardi",
+        "position": "GK"
+      },
+      "Duván Zapata": {
+        "source_url": "https://en.wikipedia.org/wiki/Duván_Zapata",
+        "position": "FW"
+      },
+      "Emirhan İlkhan": {
+        "source_url": "https://en.wikipedia.org/wiki/Emirhan_İlkhan",
+        "position": "MF"
+      },
+      "Eray Cömert": {
+        "source_url": "https://en.wikipedia.org/wiki/Eray_Cömert",
+        "position": "DF"
+      },
+      "Franco Israel": {
+        "source_url": "https://en.wikipedia.org/wiki/Franco_Israel",
+        "position": "GK"
+      },
+      "Gaetano Oristanio": {
+        "source_url": "https://en.wikipedia.org/wiki/Gaetano_Oristanio",
+        "position": "FW"
+      },
+      "Giovanni Simeone": {
+        "source_url": "https://en.wikipedia.org/wiki/Giovanni_Simeone",
+        "position": "FW"
+      },
+      "Gvidas Gineitis": {
+        "source_url": "https://en.wikipedia.org/wiki/Gvidas_Gineitis",
+        "position": "MF"
+      },
+      "Kian Fitz-Jim": {
+        "source_url": "https://en.wikipedia.org/wiki/Kian_Fitz-Jim",
+        "position": "MF"
+      },
+      "Lapo Siviero": {
+        "source_url": "https://en.wikipedia.org/wiki/Lapo_Siviero?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Lucas Perri": {
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Perri",
+        "position": "GK"
+      },
+      "Nathan Patterson": {
+        "source_url": "https://en.wikipedia.org/wiki/Nathan_Patterson_(footballer)",
+        "position": "DF"
+      },
+      "Niccolò Fortini": {
+        "source_url": "https://en.wikipedia.org/wiki/Niccolò_Fortini",
+        "position": "DF"
+      },
+      "Nikola Vlašić": {
+        "source_url": "https://en.wikipedia.org/wiki/Nikola_Vlašić",
+        "position": "MF"
+      },
+      "Pietro Comuzzo": {
+        "source_url": "https://en.wikipedia.org/wiki/Pietro_Comuzzo",
+        "position": "DF"
+      },
+      "Pietro Pellegri": {
+        "source_url": "https://en.wikipedia.org/wiki/Pietro_Pellegri",
+        "position": "FW"
+      },
+      "Rafik Belghali": {
+        "source_url": "https://en.wikipedia.org/wiki/Rafik_Belghali",
+        "position": "DF"
+      },
+      "Ricardo Rodriguez": {
+        "source_url": "https://en.wikipedia.org/wiki/Ricardo_Rodriguez_(footballer)",
+        "position": "DF"
+      },
+      "Rolando Mandragora": {
+        "source_url": "https://en.wikipedia.org/wiki/Rolando_Mandragora",
+        "position": "MF"
+      },
+      "Sandro Kulenović": {
+        "source_url": "https://en.wikipedia.org/wiki/Sandro_Kulenović",
+        "position": "FW"
+      },
+      "Saúl Coco": {
+        "source_url": "https://en.wikipedia.org/wiki/Saúl_Coco",
+        "position": "DF"
+      },
+      "Zakaria Aboukhlal": {
+        "source_url": "https://en.wikipedia.org/wiki/Zakaria_Aboukhlal",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Udinese Calcio": {
     "league": "Italian additional clubs",
     "club": "Udinese Calcio",
     "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
-    "observed_at": "2026-12-24T07:52:07.195296+00:00",
+    "observed_at": "2026-12-24T10:22:10.871736+00:00",
     "players": [
       "Alessandro Zanoli",
       "Bartosz Mrozek",
@@ -15796,14 +16155,127 @@
       "Unai Gómez",
       "Vakoun Bayo"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alessandro Zanoli": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessandro_Zanoli",
+        "position": "DF"
+      },
+      "Bartosz Mrozek": {
+        "source_url": "https://en.wikipedia.org/wiki/Bartosz_Mrozek",
+        "position": "GK"
+      },
+      "Christian Kabasele": {
+        "source_url": "https://en.wikipedia.org/wiki/Christian_Kabasele",
+        "position": "DF"
+      },
+      "Daniele Padelli": {
+        "source_url": "https://en.wikipedia.org/wiki/Daniele_Padelli",
+        "position": "GK"
+      },
+      "David Alaba": {
+        "source_url": "https://en.wikipedia.org/wiki/David_Alaba",
+        "position": "DF"
+      },
+      "Enzo Ebosse": {
+        "source_url": "https://en.wikipedia.org/wiki/Enzo_Ebosse",
+        "position": "DF"
+      },
+      "Giorgi Chakvetadze": {
+        "source_url": "https://en.wikipedia.org/wiki/Giorgi_Chakvetadze",
+        "position": "MF"
+      },
+      "Giulio Vinciati": {
+        "source_url": "https://en.wikipedia.org/wiki/Giulio_Vinciati?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Hassane Kamara": {
+        "source_url": "https://en.wikipedia.org/wiki/Hassane_Kamara",
+        "position": "DF"
+      },
+      "Idrissa Gueye": {
+        "source_url": "https://en.wikipedia.org/wiki/Idrissa_Gueye_(footballer,_born_2006)",
+        "position": "FW"
+      },
+      "Jakub Piotrowski": {
+        "source_url": "https://en.wikipedia.org/wiki/Jakub_Piotrowski",
+        "position": "MF"
+      },
+      "James Abankwah": {
+        "source_url": "https://en.wikipedia.org/wiki/James_Abankwah",
+        "position": "DF"
+      },
+      "Jesper Karlström": {
+        "source_url": "https://en.wikipedia.org/wiki/Jesper_Karlström",
+        "position": "MF"
+      },
+      "Juan David Arizala": {
+        "source_url": "https://en.wikipedia.org/wiki/Juan_David_Arizala",
+        "position": "DF"
+      },
+      "Jurgen Ekkelenkamp": {
+        "source_url": "https://en.wikipedia.org/wiki/Jurgen_Ekkelenkamp",
+        "position": "MF"
+      },
+      "Keinan Davis": {
+        "source_url": "https://en.wikipedia.org/wiki/Keinan_Davis",
+        "position": "FW"
+      },
+      "Lazar Jovanović": {
+        "source_url": "https://en.wikipedia.org/wiki/Lazar_Jovanović_(footballer,_born_2006)",
+        "position": "FW"
+      },
+      "Lennon Miller": {
+        "source_url": "https://en.wikipedia.org/wiki/Lennon_Miller",
+        "position": "MF"
+      },
+      "Maduka Okoye": {
+        "source_url": "https://en.wikipedia.org/wiki/Maduka_Okoye",
+        "position": "GK"
+      },
+      "Matteo Palma": {
+        "source_url": "https://en.wikipedia.org/wiki/Matteo_Palma",
+        "position": "DF"
+      },
+      "Mërgim Vojvoda": {
+        "source_url": "https://en.wikipedia.org/wiki/Mërgim_Vojvoda",
+        "position": "DF"
+      },
+      "Nicolò Bertola": {
+        "source_url": "https://en.wikipedia.org/wiki/Nicolò_Bertola",
+        "position": "DF"
+      },
+      "Nicolò Zaniolo": {
+        "source_url": "https://en.wikipedia.org/wiki/Nicolò_Zaniolo",
+        "position": "FW"
+      },
+      "Oier Zarraga": {
+        "source_url": "https://en.wikipedia.org/wiki/Oier_Zarraga",
+        "position": "MF"
+      },
+      "Oumar Solet": {
+        "source_url": "https://en.wikipedia.org/wiki/Oumar_Solet",
+        "position": "DF"
+      },
+      "Sandi Lovrić": {
+        "source_url": "https://en.wikipedia.org/wiki/Sandi_Lovrić",
+        "position": "MF"
+      },
+      "Unai Gómez": {
+        "source_url": "https://en.wikipedia.org/wiki/Unai_Gómez",
+        "position": "MF"
+      },
+      "Vakoun Bayo": {
+        "source_url": "https://en.wikipedia.org/wiki/Vakoun_Issouf_Bayo",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "US Cremonese": {
     "league": "Italian additional clubs",
     "club": "US Cremonese",
     "source": "https://en.wikipedia.org/wiki/US_Cremonese",
-    "observed_at": "2026-12-24T07:52:08.025672+00:00",
+    "observed_at": "2026-12-24T10:22:11.668411+00:00",
     "players": [
       "Adin Ličina",
       "Adrian Lickūnas",
@@ -15834,14 +16306,127 @@
       "Tommaso Berti",
       "Yuri Rocchetti"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Adin Ličina": {
+        "source_url": "https://en.wikipedia.org/wiki/Adin_Ličina",
+        "position": "MF"
+      },
+      "Adrian Lickūnas": {
+        "source_url": "https://en.wikipedia.org/wiki/Adrian_Lickūnas?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Alberto Grassi": {
+        "source_url": "https://en.wikipedia.org/wiki/Alberto_Grassi",
+        "position": "MF"
+      },
+      "Alessandro Vogliacco": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessandro_Vogliacco",
+        "position": "DF"
+      },
+      "Andrea Fulignati": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Fulignati",
+        "position": "GK"
+      },
+      "Dachi Lordkipanidze": {
+        "source_url": "https://en.wikipedia.org/wiki/Dachi_Lordkipanidze",
+        "position": "MF"
+      },
+      "David Stückler": {
+        "source_url": "https://en.wikipedia.org/wiki/David_Stückler",
+        "position": "FW"
+      },
+      "Fabio Gerli": {
+        "source_url": "https://en.wikipedia.org/wiki/Fabio_Gerli",
+        "position": "DF"
+      },
+      "Federico Agazzi": {
+        "source_url": "https://en.wikipedia.org/wiki/Federico_Agazzi?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Federico Baschirotto": {
+        "source_url": "https://en.wikipedia.org/wiki/Federico_Baschirotto",
+        "position": "DF"
+      },
+      "Federico Bonazzoli": {
+        "source_url": "https://en.wikipedia.org/wiki/Federico_Bonazzoli",
+        "position": "FW"
+      },
+      "Fellipe Jack": {
+        "source_url": "https://en.wikipedia.org/wiki/Fellipe_Jack",
+        "position": "DF"
+      },
+      "Giuseppe Pezzella": {
+        "source_url": "https://en.wikipedia.org/wiki/Giuseppe_Pezzella",
+        "position": "DF"
+      },
+      "Jari Vandeputte": {
+        "source_url": "https://en.wikipedia.org/wiki/Jari_Vandeputte",
+        "position": "MF"
+      },
+      "Manuel De Luca": {
+        "source_url": "https://en.wikipedia.org/wiki/Manuel_De_Luca",
+        "position": "FW"
+      },
+      "Marco Festa": {
+        "source_url": "https://en.wikipedia.org/wiki/Marco_Festa",
+        "position": "GK"
+      },
+      "Marco Nasti": {
+        "source_url": "https://en.wikipedia.org/wiki/Marco_Nasti",
+        "position": "FW"
+      },
+      "Matteo Bianchetti": {
+        "source_url": "https://en.wikipedia.org/wiki/Matteo_Bianchetti",
+        "position": "DF"
+      },
+      "Michele Collocolo": {
+        "source_url": "https://en.wikipedia.org/wiki/Michele_Collocolo",
+        "position": "MF"
+      },
+      "Milan Đurić": {
+        "source_url": "https://en.wikipedia.org/wiki/Milan_Đurić_(footballer,_born_1990)",
+        "position": "FW"
+      },
+      "Morten Thorsby": {
+        "source_url": "https://en.wikipedia.org/wiki/Morten_Thorsby",
+        "position": "MF"
+      },
+      "Salvatore Elia": {
+        "source_url": "https://en.wikipedia.org/wiki/Salvatore_Elia",
+        "position": "MF"
+      },
+      "Sebastiano Luperto": {
+        "source_url": "https://en.wikipedia.org/wiki/Sebastiano_Luperto",
+        "position": "DF"
+      },
+      "Simone Lottici Tessadri": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Lottici_Tessadri?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Simone Pontisso": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Pontisso",
+        "position": "MF"
+      },
+      "Tommaso Barbieri": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommaso_Barbieri",
+        "position": "DF"
+      },
+      "Tommaso Berti": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommaso_Berti",
+        "position": "MF"
+      },
+      "Yuri Rocchetti": {
+        "source_url": "https://en.wikipedia.org/wiki/Yuri_Rocchetti?action=edit&redlink=1",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Venezia FC": {
     "league": "Italian additional clubs",
     "club": "Venezia FC",
     "source": "https://en.wikipedia.org/wiki/Venezia_FC",
-    "observed_at": "2026-12-24T07:52:08.845438+00:00",
+    "observed_at": "2026-12-24T10:22:12.275336+00:00",
     "players": [
       "Akor Adams",
       "Albion Rrahmani",
@@ -15879,14 +16464,155 @@
       "Toni Fernández",
       "Þórir Jóhann Helgason"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Akor Adams": {
+        "source_url": "https://en.wikipedia.org/wiki/Akor_Adams",
+        "position": "FW"
+      },
+      "Albion Rrahmani": {
+        "source_url": "https://en.wikipedia.org/wiki/Albion_Rrahmani",
+        "position": "FW"
+      },
+      "Ale Gomes": {
+        "source_url": "https://en.wikipedia.org/wiki/Ale_Gomes",
+        "position": "DF"
+      },
+      "Alessio Pozzi": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessio_Pozzi_(footballer)?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Alfred Duncan": {
+        "source_url": "https://en.wikipedia.org/wiki/Alfred_Duncan",
+        "position": "MF"
+      },
+      "Andrea Adorante": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Adorante",
+        "position": "FW"
+      },
+      "Antoine Hainaut": {
+        "source_url": "https://en.wikipedia.org/wiki/Antoine_Hainaut",
+        "position": "DF"
+      },
+      "Armel Bella-Kotchap": {
+        "source_url": "https://en.wikipedia.org/wiki/Armel_Bella-Kotchap",
+        "position": "DF"
+      },
+      "Bartol Franjić": {
+        "source_url": "https://en.wikipedia.org/wiki/Bartol_Franjić",
+        "position": "DF"
+      },
+      "Filip Stanković": {
+        "source_url": "https://en.wikipedia.org/wiki/Filip_Stanković_(footballer,_born_2002)",
+        "position": "GK"
+      },
+      "Gianluca Busio": {
+        "source_url": "https://en.wikipedia.org/wiki/Gianluca_Busio",
+        "position": "MF"
+      },
+      "John Yeboah": {
+        "source_url": "https://en.wikipedia.org/wiki/John_Yeboah",
+        "position": "FW"
+      },
+      "Joël Schingtienne": {
+        "source_url": "https://en.wikipedia.org/wiki/Joël_Schingtienne",
+        "position": "DF"
+      },
+      "Juan Jesus": {
+        "source_url": "https://en.wikipedia.org/wiki/Juan_Jesus",
+        "position": "DF"
+      },
+      "Kike Pérez": {
+        "source_url": "https://en.wikipedia.org/wiki/Kike_Pérez",
+        "position": "MF"
+      },
+      "Kornel Lisman": {
+        "source_url": "https://en.wikipedia.org/wiki/Kornel_Lisman",
+        "position": "MF"
+      },
+      "Lamine Fanne": {
+        "source_url": "https://en.wikipedia.org/wiki/Lamine_Fanne",
+        "position": "MF"
+      },
+      "Lion Lauberbach": {
+        "source_url": "https://en.wikipedia.org/wiki/Lion_Lauberbach",
+        "position": "FW"
+      },
+      "Lorenzo Berardi": {
+        "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Berardi?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Lorenzo Montipò": {
+        "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Montipò",
+        "position": "GK"
+      },
+      "Marin Šverko": {
+        "source_url": "https://en.wikipedia.org/wiki/Marin_Šverko",
+        "position": "DF"
+      },
+      "Matteo Dagasso": {
+        "source_url": "https://en.wikipedia.org/wiki/Matteo_Dagasso",
+        "position": "MF"
+      },
+      "Matteo Grandi": {
+        "source_url": "https://en.wikipedia.org/wiki/Matteo_Grandi",
+        "position": "GK"
+      },
+      "Matías Moreno": {
+        "source_url": "https://en.wikipedia.org/wiki/Matías_Moreno_(footballer)",
+        "position": "DF"
+      },
+      "Pasquale Mazzocchi": {
+        "source_url": "https://en.wikipedia.org/wiki/Pasquale_Mazzocchi",
+        "position": "DF"
+      },
+      "Redouane Halhal": {
+        "source_url": "https://en.wikipedia.org/wiki/Redouane_Halhal",
+        "position": "DF"
+      },
+      "Richie Sagrado": {
+        "source_url": "https://en.wikipedia.org/wiki/Richie_Sagrado",
+        "position": "DF"
+      },
+      "Ridgeciano Haps": {
+        "source_url": "https://en.wikipedia.org/wiki/Ridgeciano_Haps",
+        "position": "DF"
+      },
+      "Rufai Mohammed": {
+        "source_url": "https://en.wikipedia.org/wiki/Rufai_Mohammed",
+        "position": "DF"
+      },
+      "Simon Sohm": {
+        "source_url": "https://en.wikipedia.org/wiki/Simon_Sohm",
+        "position": "MF"
+      },
+      "Simone Panada": {
+        "source_url": "https://en.wikipedia.org/wiki/Simone_Panada",
+        "position": "MF"
+      },
+      "Thierry Correia": {
+        "source_url": "https://en.wikipedia.org/wiki/Thierry_Correia",
+        "position": "DF"
+      },
+      "Toma Bašić": {
+        "source_url": "https://en.wikipedia.org/wiki/Toma_Bašić",
+        "position": "MF"
+      },
+      "Toni Fernández": {
+        "source_url": "https://en.wikipedia.org/wiki/Toni_Fernández",
+        "position": "MF"
+      },
+      "Þórir Jóhann Helgason": {
+        "source_url": "https://en.wikipedia.org/wiki/Þórir_Jóhann_Helgason",
+        "position": "MF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Palermo FC": {
     "league": "Italian additional clubs",
     "club": "Palermo FC",
     "source": "https://en.wikipedia.org/wiki/Palermo_FC",
-    "observed_at": "2026-12-24T07:52:09.592656+00:00",
+    "observed_at": "2026-12-24T10:22:12.905120+00:00",
     "players": [
       "Alessandro Gabrielloni",
       "Andrea Bozzolan",
@@ -15915,14 +16641,115 @@
       "Tommaso Augello",
       "Tommaso Cassandro"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alessandro Gabrielloni": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessandro_Gabrielloni",
+        "position": "FW"
+      },
+      "Antonio Palumbo": {
+        "source_url": "https://en.wikipedia.org/wiki/Antonio_Palumbo",
+        "position": "MF"
+      },
+      "Claudio Gomes": {
+        "source_url": "https://en.wikipedia.org/wiki/Claudio_Gomes",
+        "position": "MF"
+      },
+      "Dennis Johnsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Dennis_Johnsen",
+        "position": "FW"
+      },
+      "Dominic Vavassori": {
+        "source_url": "https://en.wikipedia.org/wiki/Dominic_Vavassori",
+        "position": "FW"
+      },
+      "Emanuel Gyasi": {
+        "source_url": "https://en.wikipedia.org/wiki/Emanuel_Gyasi",
+        "position": "MF"
+      },
+      "Federico Barba": {
+        "source_url": "https://en.wikipedia.org/wiki/Federico_Barba",
+        "position": "DF"
+      },
+      "Filippo Ranocchia": {
+        "source_url": "https://en.wikipedia.org/wiki/Filippo_Ranocchia",
+        "position": "MF"
+      },
+      "Gabriel Strefezza": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Strefezza",
+        "position": "MF"
+      },
+      "Giangiacomo Magnani": {
+        "source_url": "https://en.wikipedia.org/wiki/Giangiacomo_Magnani",
+        "position": "DF"
+      },
+      "Hernani": {
+        "source_url": "https://en.wikipedia.org/wiki/Hernani_(footballer,_born_1994)",
+        "position": "MF"
+      },
+      "Jacopo Segre": {
+        "source_url": "https://en.wikipedia.org/wiki/Jacopo_Segre",
+        "position": "MF"
+      },
+      "Jesse Joronen": {
+        "source_url": "https://en.wikipedia.org/wiki/Jesse_Joronen",
+        "position": "GK"
+      },
+      "Joel Pohjanpalo": {
+        "source_url": "https://en.wikipedia.org/wiki/Joel_Pohjanpalo",
+        "position": "FW"
+      },
+      "Luca Mazzitelli": {
+        "source_url": "https://en.wikipedia.org/wiki/Luca_Mazzitelli",
+        "position": "MF"
+      },
+      "Manfredi Nespola": {
+        "source_url": "https://en.wikipedia.org/wiki/Manfredi_Nespola?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Mattia Bani": {
+        "source_url": "https://en.wikipedia.org/wiki/Mattia_Bani",
+        "position": "DF"
+      },
+      "Mattia Fortin": {
+        "source_url": "https://en.wikipedia.org/wiki/Mattia_Fortin",
+        "position": "GK"
+      },
+      "Mattia Perin": {
+        "source_url": "https://en.wikipedia.org/wiki/Mattia_Perin",
+        "position": "GK"
+      },
+      "Nahuel Estévez": {
+        "source_url": "https://en.wikipedia.org/wiki/Nahuel_Estévez",
+        "position": "MF"
+      },
+      "Niccolò Pierozzi": {
+        "source_url": "https://en.wikipedia.org/wiki/Niccolò_Pierozzi",
+        "position": "DF"
+      },
+      "Patryk Peda": {
+        "source_url": "https://en.wikipedia.org/wiki/Patryk_Peda",
+        "position": "DF"
+      },
+      "Pietro Ceccaroni": {
+        "source_url": "https://en.wikipedia.org/wiki/Pietro_Ceccaroni",
+        "position": "DF"
+      },
+      "Tommaso Augello": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommaso_Augello",
+        "position": "DF"
+      },
+      "Tommaso Cassandro": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommaso_Cassandro",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "AZ Alkmaar": {
     "league": "Dutch additional clubs",
     "club": "AZ Alkmaar",
     "source": "https://en.wikipedia.org/wiki/AZ_Alkmaar",
-    "observed_at": "2026-12-24T07:52:10.377049+00:00",
+    "observed_at": "2026-12-24T10:22:13.553234+00:00",
     "players": [
       "Andrea Natali",
       "Ayoub Oufkir",
@@ -15953,14 +16780,127 @@
       "Weslley Patati",
       "Wouter Goes"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Andrea Natali": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrea_Natali",
+        "position": "DF"
+      },
+      "Ayoub Oufkir": {
+        "source_url": "https://en.wikipedia.org/wiki/Ayoub_Oufkir",
+        "position": "FW"
+      },
+      "Bendegúz Kovács": {
+        "source_url": "https://en.wikipedia.org/wiki/Bendegúz_Kovács",
+        "position": "FW"
+      },
+      "Calvin Stengs": {
+        "source_url": "https://en.wikipedia.org/wiki/Calvin_Stengs",
+        "position": "FW"
+      },
+      "Dave Kwakman": {
+        "source_url": "https://en.wikipedia.org/wiki/Dave_Kwakman",
+        "position": "MF"
+      },
+      "Denso Kasius": {
+        "source_url": "https://en.wikipedia.org/wiki/Denso_Kasius",
+        "position": "DF"
+      },
+      "Elijah Dijkstra": {
+        "source_url": "https://en.wikipedia.org/wiki/Elijah_Dijkstra",
+        "position": "DF"
+      },
+      "Hobie Verhulst": {
+        "source_url": "https://en.wikipedia.org/wiki/Hobie_Verhulst",
+        "position": "GK"
+      },
+      "Jari De Busser": {
+        "source_url": "https://en.wikipedia.org/wiki/Jari_De_Busser",
+        "position": "GK"
+      },
+      "Jeroen Zoet": {
+        "source_url": "https://en.wikipedia.org/wiki/Jeroen_Zoet",
+        "position": "GK"
+      },
+      "Jizz Hornkamp": {
+        "source_url": "https://en.wikipedia.org/wiki/Jizz_Hornkamp",
+        "position": "FW"
+      },
+      "Jordy Clasie": {
+        "source_url": "https://en.wikipedia.org/wiki/Jordy_Clasie",
+        "position": "MF"
+      },
+      "Kees Smit": {
+        "source_url": "https://en.wikipedia.org/wiki/Kees_Smit",
+        "position": "MF"
+      },
+      "Lewis Schouten": {
+        "source_url": "https://en.wikipedia.org/wiki/Lewis_Schouten",
+        "position": "DF"
+      },
+      "Mateo Chávez": {
+        "source_url": "https://en.wikipedia.org/wiki/Mateo_Chávez",
+        "position": "DF"
+      },
+      "Mees de Wit": {
+        "source_url": "https://en.wikipedia.org/wiki/Mees_de_Wit",
+        "position": "DF"
+      },
+      "Mexx Meerdink": {
+        "source_url": "https://en.wikipedia.org/wiki/Mexx_Meerdink",
+        "position": "FW"
+      },
+      "Peer Koopmeiners": {
+        "source_url": "https://en.wikipedia.org/wiki/Peer_Koopmeiners",
+        "position": "MF"
+      },
+      "Rion Ichihara": {
+        "source_url": "https://en.wikipedia.org/wiki/Rion_Ichihara",
+        "position": "DF"
+      },
+      "Ro-Zangelo Daal": {
+        "source_url": "https://en.wikipedia.org/wiki/Ro-Zangelo_Daal",
+        "position": "FW"
+      },
+      "Rome-Jayden Owusu-Oduro": {
+        "source_url": "https://en.wikipedia.org/wiki/Rome-Jayden_Owusu-Oduro",
+        "position": "GK"
+      },
+      "Seiya Maikuma": {
+        "source_url": "https://en.wikipedia.org/wiki/Seiya_Maikuma",
+        "position": "DF"
+      },
+      "Stije Resink": {
+        "source_url": "https://en.wikipedia.org/wiki/Stije_Resink",
+        "position": "MF"
+      },
+      "Valdemar Byskov": {
+        "source_url": "https://en.wikipedia.org/wiki/Valdemar_Byskov",
+        "position": "MF"
+      },
+      "Wassim Bouziane": {
+        "source_url": "https://en.wikipedia.org/wiki/Wassim_Bouziane",
+        "position": "FW"
+      },
+      "Wesley Hoedt": {
+        "source_url": "https://en.wikipedia.org/wiki/Wesley_Hoedt",
+        "position": "DF"
+      },
+      "Weslley Patati": {
+        "source_url": "https://en.wikipedia.org/wiki/Weslley_Patati",
+        "position": "FW"
+      },
+      "Wouter Goes": {
+        "source_url": "https://en.wikipedia.org/wiki/Wouter_Goes",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "FC Utrecht": {
     "league": "Dutch additional clubs",
     "club": "FC Utrecht",
     "source": "https://en.wikipedia.org/wiki/FC_Utrecht",
-    "observed_at": "2026-12-24T07:52:11.271841+00:00",
+    "observed_at": "2026-12-24T10:22:14.173293+00:00",
     "players": [
       "Adrian Blake",
       "Alonzo Engwanda",
@@ -15991,14 +16931,127 @@
       "Yoann Cathline",
       "Ángel Alarcón"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Adrian Blake": {
+        "source_url": "https://en.wikipedia.org/wiki/Adrian_Blake",
+        "position": "FW"
+      },
+      "Alonzo Engwanda": {
+        "source_url": "https://en.wikipedia.org/wiki/Alonzo_Engwanda",
+        "position": "MF"
+      },
+      "Artem Stepanov": {
+        "source_url": "https://en.wikipedia.org/wiki/Artem_Stepanov",
+        "position": "FW"
+      },
+      "Arthur Zagré": {
+        "source_url": "https://en.wikipedia.org/wiki/Arthur_Zagré",
+        "position": "MF"
+      },
+      "Dani de Wit": {
+        "source_url": "https://en.wikipedia.org/wiki/Dani_de_Wit",
+        "position": "MF"
+      },
+      "Davy van den Berg": {
+        "source_url": "https://en.wikipedia.org/wiki/Davy_van_den_Berg",
+        "position": "MF"
+      },
+      "Emmanuel Chigozie Owen": {
+        "source_url": "https://en.wikipedia.org/wiki/Emmanuel_Chigozie_Owen?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Guus Offerhaus": {
+        "source_url": "https://en.wikipedia.org/wiki/Guus_Offerhaus",
+        "position": "MF"
+      },
+      "Jakov Medić": {
+        "source_url": "https://en.wikipedia.org/wiki/Jakov_Medić",
+        "position": "DF"
+      },
+      "Joris van Overeem": {
+        "source_url": "https://en.wikipedia.org/wiki/Joris_van_Overeem",
+        "position": "MF"
+      },
+      "Kevin Paredes": {
+        "source_url": "https://en.wikipedia.org/wiki/Kevin_Paredes",
+        "position": "MF"
+      },
+      "Marius Broholm": {
+        "source_url": "https://en.wikipedia.org/wiki/Marius_Broholm",
+        "position": "FW"
+      },
+      "Matisse Didden": {
+        "source_url": "https://en.wikipedia.org/wiki/Matisse_Didden",
+        "position": "DF"
+      },
+      "Miliano Jonathans": {
+        "source_url": "https://en.wikipedia.org/wiki/Miliano_Jonathans",
+        "position": "FW"
+      },
+      "Neville Ogidi Nwankwo": {
+        "source_url": "https://en.wikipedia.org/wiki/Neville_Ogidi_Nwankwo",
+        "position": "DF"
+      },
+      "Niklas Vesterlund": {
+        "source_url": "https://en.wikipedia.org/wiki/Niklas_Vesterlund",
+        "position": "MF"
+      },
+      "Nikolas Panayiotou": {
+        "source_url": "https://en.wikipedia.org/wiki/Nikolas_Panagiotou",
+        "position": "DF"
+      },
+      "Noah Ohio": {
+        "source_url": "https://en.wikipedia.org/wiki/Noah_Ohio",
+        "position": "FW"
+      },
+      "Nordin Amrabat": {
+        "source_url": "https://en.wikipedia.org/wiki/Nordin_Amrabat",
+        "position": "MF"
+      },
+      "Oualid Agougil": {
+        "source_url": "https://en.wikipedia.org/wiki/Oualid_Agougil",
+        "position": "MF"
+      },
+      "Per Kloosterboer": {
+        "source_url": "https://en.wikipedia.org/wiki/Per_Kloosterboer?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Sem van Duijn": {
+        "source_url": "https://en.wikipedia.org/wiki/Sem_van_Duijn",
+        "position": "FW"
+      },
+      "Sergio Padt": {
+        "source_url": "https://en.wikipedia.org/wiki/Sergio_Padt",
+        "position": "GK"
+      },
+      "Siebe Horemans": {
+        "source_url": "https://en.wikipedia.org/wiki/Siebe_Horemans",
+        "position": "DF"
+      },
+      "Vasilis Barkas": {
+        "source_url": "https://en.wikipedia.org/wiki/Vasilis_Barkas",
+        "position": "GK"
+      },
+      "Victor Jensen": {
+        "source_url": "https://en.wikipedia.org/wiki/Victor_Jensen",
+        "position": "FW"
+      },
+      "Yoann Cathline": {
+        "source_url": "https://en.wikipedia.org/wiki/Yoann_Cathline",
+        "position": "FW"
+      },
+      "Ángel Alarcón": {
+        "source_url": "https://en.wikipedia.org/wiki/Ángel_Alarcón",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "FC Twente": {
     "league": "Dutch additional clubs",
     "club": "FC Twente",
     "source": "https://en.wikipedia.org/wiki/FC_Twente",
-    "observed_at": "2026-12-24T07:52:12.134423+00:00",
+    "observed_at": "2026-12-24T10:22:14.796292+00:00",
     "players": [
       "Aske Adelgaard",
       "Bart van Rooij",
@@ -16027,14 +17080,119 @@
       "Yannick Gerritsen",
       "Younes Taha"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Aske Adelgaard": {
+        "source_url": "https://en.wikipedia.org/wiki/Aske_Adelgaard",
+        "position": "DF"
+      },
+      "Bart van Rooij": {
+        "source_url": "https://en.wikipedia.org/wiki/Bart_van_Rooij",
+        "position": "DF"
+      },
+      "Daan Rots": {
+        "source_url": "https://en.wikipedia.org/wiki/Daan_Rots",
+        "position": "FW"
+      },
+      "Daouda Weidmann": {
+        "source_url": "https://en.wikipedia.org/wiki/Daouda_Weidmann",
+        "position": "MF"
+      },
+      "Filip Thorvaldsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Filip_Thorvaldsen",
+        "position": "FW"
+      },
+      "Gijs Besselink": {
+        "source_url": "https://en.wikipedia.org/wiki/Gijs_Besselink",
+        "position": "MF"
+      },
+      "Joël Drommel": {
+        "source_url": "https://en.wikipedia.org/wiki/Joël_Drommel",
+        "position": "GK"
+      },
+      "Juliën Mesbahi": {
+        "source_url": "https://en.wikipedia.org/wiki/Juliën_Mesbahi",
+        "position": "MF"
+      },
+      "Kristian Hlynsson": {
+        "source_url": "https://en.wikipedia.org/wiki/Kristian_Hlynsson",
+        "position": "MF"
+      },
+      "Krzysztof Kurowski": {
+        "source_url": "https://en.wikipedia.org/wiki/Krzysztof_Kurowski",
+        "position": "DF"
+      },
+      "Lars Unnerstall": {
+        "source_url": "https://en.wikipedia.org/wiki/Lars_Unnerstall",
+        "position": "GK"
+      },
+      "Lucas Vennegoor of Hesselink": {
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Vennegoor_of_Hesselink",
+        "position": "FW"
+      },
+      "Marko Pjaca": {
+        "source_url": "https://en.wikipedia.org/wiki/Marko_Pjaca",
+        "position": "FW"
+      },
+      "Max Bruns": {
+        "source_url": "https://en.wikipedia.org/wiki/Max_Bruns",
+        "position": "DF"
+      },
+      "Michał Rosiak": {
+        "source_url": "https://en.wikipedia.org/wiki/Michał_Rosiak",
+        "position": "DF"
+      },
+      "Naci Ünüvar": {
+        "source_url": "https://en.wikipedia.org/wiki/Naci_Ünüvar",
+        "position": "FW"
+      },
+      "Ramiz Zerrouki": {
+        "source_url": "https://en.wikipedia.org/wiki/Ramiz_Zerrouki",
+        "position": "MF"
+      },
+      "Remko Pasveer": {
+        "source_url": "https://en.wikipedia.org/wiki/Remko_Pasveer",
+        "position": "GK"
+      },
+      "Robin Pröpper": {
+        "source_url": "https://en.wikipedia.org/wiki/Robin_Pröpper",
+        "position": "DF"
+      },
+      "Ruud Nijstad": {
+        "source_url": "https://en.wikipedia.org/wiki/Ruud_Nijstad",
+        "position": "DF"
+      },
+      "Sondre Ørjasæter": {
+        "source_url": "https://en.wikipedia.org/wiki/Sondre_Ørjasæter",
+        "position": "MF"
+      },
+      "Stav Lemkin": {
+        "source_url": "https://en.wikipedia.org/wiki/Stav_Lemkin",
+        "position": "DF"
+      },
+      "Thomas van den Belt": {
+        "source_url": "https://en.wikipedia.org/wiki/Thomas_van_den_Belt",
+        "position": "MF"
+      },
+      "Wout Weghorst": {
+        "source_url": "https://en.wikipedia.org/wiki/Wout_Weghorst",
+        "position": "FW"
+      },
+      "Yannick Gerritsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Yannick_Gerritsen?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Younes Taha": {
+        "source_url": "https://en.wikipedia.org/wiki/Younes_Taha",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "SC Heerenveen": {
     "league": "Dutch additional clubs",
     "club": "SC Heerenveen",
     "source": "https://en.wikipedia.org/wiki/SC_Heerenveen",
-    "observed_at": "2026-12-24T07:52:12.842732+00:00",
+    "observed_at": "2026-12-24T10:22:15.429436+00:00",
     "players": [
       "Anass Bouziane",
       "Andries Noppert",
@@ -16061,14 +17219,107 @@
       "Timo Schreuder",
       "Vasilios Zagaritis"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Anass Bouziane": {
+        "source_url": "https://en.wikipedia.org/wiki/Anass_Bouziane",
+        "position": "MF"
+      },
+      "Andries Noppert": {
+        "source_url": "https://en.wikipedia.org/wiki/Andries_Noppert",
+        "position": "GK"
+      },
+      "Bernt Klaverboer": {
+        "source_url": "https://en.wikipedia.org/wiki/Bernt_Klaverboer",
+        "position": "GK"
+      },
+      "Darling Bladi": {
+        "source_url": "https://en.wikipedia.org/wiki/Darling_Bladi",
+        "position": "DF"
+      },
+      "Dirk Proper": {
+        "source_url": "https://en.wikipedia.org/wiki/Dirk_Proper",
+        "position": "MF"
+      },
+      "Dylan Vente": {
+        "source_url": "https://en.wikipedia.org/wiki/Dylan_Vente",
+        "position": "FW"
+      },
+      "Hristiyan Petrov": {
+        "source_url": "https://en.wikipedia.org/wiki/Hristiyan_Petrov",
+        "position": "DF"
+      },
+      "Jacob Trenskow": {
+        "source_url": "https://en.wikipedia.org/wiki/Jacob_Trenskow",
+        "position": "FW"
+      },
+      "Lanroy Machine": {
+        "source_url": "https://en.wikipedia.org/wiki/Lanroy_Machine",
+        "position": "FW"
+      },
+      "Levi Smans": {
+        "source_url": "https://en.wikipedia.org/wiki/Levi_Smans",
+        "position": "MF"
+      },
+      "Luca Oyen": {
+        "source_url": "https://en.wikipedia.org/wiki/Luca_Oyen",
+        "position": "MF"
+      },
+      "Maas Willemsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Maas_Willemsen",
+        "position": "DF"
+      },
+      "Marcus Linday": {
+        "source_url": "https://en.wikipedia.org/wiki/Marcus_Linday",
+        "position": "MF"
+      },
+      "Marko Farji": {
+        "source_url": "https://en.wikipedia.org/wiki/Marko_Farji",
+        "position": "MF"
+      },
+      "Maxence Rivera": {
+        "source_url": "https://en.wikipedia.org/wiki/Maxence_Rivera",
+        "position": "FW"
+      },
+      "Mees Hilgers": {
+        "source_url": "https://en.wikipedia.org/wiki/Mees_Hilgers",
+        "position": "DF"
+      },
+      "Oliver Braude": {
+        "source_url": "https://en.wikipedia.org/wiki/Oliver_Braude",
+        "position": "DF"
+      },
+      "Ringo Meerveld": {
+        "source_url": "https://en.wikipedia.org/wiki/Ringo_Meerveld",
+        "position": "MF"
+      },
+      "Roberts Uldriķis": {
+        "source_url": "https://en.wikipedia.org/wiki/Roberts_Uldriķis",
+        "position": "FW"
+      },
+      "Sam Kersten": {
+        "source_url": "https://en.wikipedia.org/wiki/Sam_Kersten",
+        "position": "DF"
+      },
+      "Sten Kremers": {
+        "source_url": "https://en.wikipedia.org/wiki/Sten_Kremers",
+        "position": "GK"
+      },
+      "Timo Schreuder": {
+        "source_url": "https://en.wikipedia.org/wiki/Timo_Schreuder?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Vasilios Zagaritis": {
+        "source_url": "https://en.wikipedia.org/wiki/Vasilios_Zagaritis",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "FC Groningen": {
     "league": "Dutch additional clubs",
     "club": "FC Groningen",
     "source": "https://en.wikipedia.org/wiki/FC_Groningen",
-    "observed_at": "2026-12-24T07:52:13.537871+00:00",
+    "observed_at": "2026-12-24T10:22:16.036215+00:00",
     "players": [
       "Alvin Nordin",
       "Brynjólfur Willumsson",
@@ -16095,14 +17346,107 @@
       "Tyrique Mercera",
       "Wouter Prins"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alvin Nordin": {
+        "source_url": "https://en.wikipedia.org/wiki/Alvin_Nordin",
+        "position": "MF"
+      },
+      "Brynjólfur Willumsson": {
+        "source_url": "https://en.wikipedia.org/wiki/Brynjólfur_Willumsson",
+        "position": "FW"
+      },
+      "David van der Werff": {
+        "source_url": "https://en.wikipedia.org/wiki/David_van_der_Werff",
+        "position": "MF"
+      },
+      "Elvis van der Laan": {
+        "source_url": "https://en.wikipedia.org/wiki/Elvis_van_der_Laan",
+        "position": "DF"
+      },
+      "Etienne Vaessen": {
+        "source_url": "https://en.wikipedia.org/wiki/Etienne_Vaessen",
+        "position": "GK"
+      },
+      "Hans Hateboer": {
+        "source_url": "https://en.wikipedia.org/wiki/Hans_Hateboer",
+        "position": "DF"
+      },
+      "Jacob Ondrejka": {
+        "source_url": "https://en.wikipedia.org/wiki/Jacob_Ondrejka",
+        "position": "FW"
+      },
+      "Jorg Schreuders": {
+        "source_url": "https://en.wikipedia.org/wiki/Jorg_Schreuders",
+        "position": "MF"
+      },
+      "Malcolm Jeng": {
+        "source_url": "https://en.wikipedia.org/wiki/Malcolm_Jeng",
+        "position": "DF"
+      },
+      "Marco Rente": {
+        "source_url": "https://en.wikipedia.org/wiki/Marco_Rente",
+        "position": "DF"
+      },
+      "Márk Csinger": {
+        "source_url": "https://en.wikipedia.org/wiki/Márk_Csinger",
+        "position": "DF"
+      },
+      "Nikolas Brandis": {
+        "source_url": "https://en.wikipedia.org/wiki/Nikolas_Brandis",
+        "position": "DF"
+      },
+      "Oskar Zawada": {
+        "source_url": "https://en.wikipedia.org/wiki/Oskar_Zawada",
+        "position": "FW"
+      },
+      "Pelle Boevink": {
+        "source_url": "https://en.wikipedia.org/wiki/Pelle_Boevink",
+        "position": "GK"
+      },
+      "Pelle Clement": {
+        "source_url": "https://en.wikipedia.org/wiki/Pelle_Clement",
+        "position": "MF"
+      },
+      "Ryan Metu": {
+        "source_url": "https://en.wikipedia.org/wiki/Ryan_Metu?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Thijmen Blokzijl": {
+        "source_url": "https://en.wikipedia.org/wiki/Thijmen_Blokzijl",
+        "position": "DF"
+      },
+      "Thom van Bergen": {
+        "source_url": "https://en.wikipedia.org/wiki/Thom_van_Bergen",
+        "position": "FW"
+      },
+      "Tika de Jonge": {
+        "source_url": "https://en.wikipedia.org/wiki/Tika_de_Jonge",
+        "position": "MF"
+      },
+      "Travis Hernes": {
+        "source_url": "https://en.wikipedia.org/wiki/Travis_Hernes",
+        "position": "MF"
+      },
+      "Tygo Land": {
+        "source_url": "https://en.wikipedia.org/wiki/Tygo_Land",
+        "position": "MF"
+      },
+      "Tyrique Mercera": {
+        "source_url": "https://en.wikipedia.org/wiki/Tyrique_Mercera",
+        "position": "DF"
+      },
+      "Wouter Prins": {
+        "source_url": "https://en.wikipedia.org/wiki/Wouter_Prins",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "NEC Nijmegen": {
     "league": "Dutch additional clubs",
     "club": "NEC Nijmegen",
     "source": "https://en.wikipedia.org/wiki/NEC_Nijmegen",
-    "observed_at": "2026-12-24T07:52:14.411835+00:00",
+    "observed_at": "2026-12-24T10:22:16.657556+00:00",
     "players": [
       "Ahmetcan Kaplan",
       "Almugera Kabar",
@@ -16131,14 +17475,119 @@
       "Willum Þór Willumsson",
       "Yassin Moslih"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Ahmetcan Kaplan": {
+        "source_url": "https://en.wikipedia.org/wiki/Ahmetcan_Kaplan",
+        "position": "DF"
+      },
+      "Almugera Kabar": {
+        "source_url": "https://en.wikipedia.org/wiki/Almugera_Kabar",
+        "position": "DF"
+      },
+      "Ayodele Thomas": {
+        "source_url": "https://en.wikipedia.org/wiki/Ayodele_Thomas",
+        "position": "FW"
+      },
+      "Bram Nuytinck": {
+        "source_url": "https://en.wikipedia.org/wiki/Bram_Nuytinck",
+        "position": "DF"
+      },
+      "Bryan Linssen": {
+        "source_url": "https://en.wikipedia.org/wiki/Bryan_Linssen",
+        "position": "FW"
+      },
+      "Clement Bischoff": {
+        "source_url": "https://en.wikipedia.org/wiki/Clement_Bischoff",
+        "position": "FW"
+      },
+      "Darko Nejašmić": {
+        "source_url": "https://en.wikipedia.org/wiki/Darko_Nejašmić",
+        "position": "MF"
+      },
+      "Dennis Geiger": {
+        "source_url": "https://en.wikipedia.org/wiki/Dennis_Geiger_(footballer,_born_1998)",
+        "position": "MF"
+      },
+      "Deveron Fonville": {
+        "source_url": "https://en.wikipedia.org/wiki/Deveron_Fonville",
+        "position": "DF"
+      },
+      "Dušan Tadić": {
+        "source_url": "https://en.wikipedia.org/wiki/Dušan_Tadić",
+        "position": "FW"
+      },
+      "Freek Entius": {
+        "source_url": "https://en.wikipedia.org/wiki/Freek_Entius?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Gabriel Brás": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Brás",
+        "position": "DF"
+      },
+      "Gonzalo Crettaz": {
+        "source_url": "https://en.wikipedia.org/wiki/Gonzalo_Crettaz",
+        "position": "GK"
+      },
+      "Isak Hansen-Aarøen": {
+        "source_url": "https://en.wikipedia.org/wiki/Isak_Hansen-Aarøen",
+        "position": "MF"
+      },
+      "Jamiro Monteiro": {
+        "source_url": "https://en.wikipedia.org/wiki/Jamiro_Monteiro",
+        "position": "MF"
+      },
+      "Joep Geneste": {
+        "source_url": "https://en.wikipedia.org/wiki/Joep_Geneste?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Kaj Sierhuis": {
+        "source_url": "https://en.wikipedia.org/wiki/Kaj_Sierhuis",
+        "position": "FW"
+      },
+      "Mitchel Bakker": {
+        "source_url": "https://en.wikipedia.org/wiki/Mitchel_Bakker",
+        "position": "MF"
+      },
+      "Nikolas Polster": {
+        "source_url": "https://en.wikipedia.org/wiki/Nikolas_Polster",
+        "position": "GK"
+      },
+      "Noé Lebreton": {
+        "source_url": "https://en.wikipedia.org/wiki/Noé_Lebreton",
+        "position": "MF"
+      },
+      "Perr Schuurs": {
+        "source_url": "https://en.wikipedia.org/wiki/Perr_Schuurs",
+        "position": "DF"
+      },
+      "Philippe Sandler": {
+        "source_url": "https://en.wikipedia.org/wiki/Philippe_Sandler",
+        "position": "DF"
+      },
+      "Tjaronn Chery": {
+        "source_url": "https://en.wikipedia.org/wiki/Tjaronn_Chery",
+        "position": "MF"
+      },
+      "Tobias Storm": {
+        "source_url": "https://en.wikipedia.org/wiki/Tobias_Storm",
+        "position": "DF"
+      },
+      "Willum Þór Willumsson": {
+        "source_url": "https://en.wikipedia.org/wiki/Willum_Þór_Willumsson",
+        "position": "MF"
+      },
+      "Yassin Moslih": {
+        "source_url": "https://en.wikipedia.org/wiki/Yassin_Moslih?action=edit&redlink=1",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Sparta Rotterdam": {
     "league": "Dutch additional clubs",
     "club": "Sparta Rotterdam",
     "source": "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
-    "observed_at": "2026-12-24T07:52:15.273740+00:00",
+    "observed_at": "2026-12-24T10:22:17.261555+00:00",
     "players": [
       "Alwande Roaldsøy",
       "Andrej Kostić",
@@ -16162,14 +17611,99 @@
       "Shunsuke Mito",
       "Teo Quintero"
     ],
-    "player_sources": {},
-    "attempted": 1798098716.0352244
+    "player_sources": {
+      "Alwande Roaldsøy": {
+        "source_url": "https://en.wikipedia.org/wiki/Alwande_Roaldsøy",
+        "position": "MF"
+      },
+      "Andrej Kostić": {
+        "source_url": "https://en.wikipedia.org/wiki/Andrej_Kostić",
+        "position": "FW"
+      },
+      "Bas Kuipers": {
+        "source_url": "https://en.wikipedia.org/wiki/Bas_Kuipers",
+        "position": "DF"
+      },
+      "Boyd Reith": {
+        "source_url": "https://en.wikipedia.org/wiki/Boyd_Reith",
+        "position": "DF"
+      },
+      "Bruno Martins Indi": {
+        "source_url": "https://en.wikipedia.org/wiki/Bruno_Martins_Indi",
+        "position": "DF"
+      },
+      "Casper Terho": {
+        "source_url": "https://en.wikipedia.org/wiki/Casper_Terho",
+        "position": "FW"
+      },
+      "Cedric Hatenboer": {
+        "source_url": "https://en.wikipedia.org/wiki/Cedric_Hatenboer",
+        "position": "MF"
+      },
+      "Filip Bednarek": {
+        "source_url": "https://en.wikipedia.org/wiki/Filip_Bednarek",
+        "position": "GK"
+      },
+      "Isaac Babadi": {
+        "source_url": "https://en.wikipedia.org/wiki/Isaac_Babadi",
+        "position": "MF"
+      },
+      "Jens Toornstra": {
+        "source_url": "https://en.wikipedia.org/wiki/Jens_Toornstra",
+        "position": "MF"
+      },
+      "Joel Ideho": {
+        "source_url": "https://en.wikipedia.org/wiki/Joel_Ideho",
+        "position": "FW"
+      },
+      "Julian Baas": {
+        "source_url": "https://en.wikipedia.org/wiki/Julian_Baas",
+        "position": "MF"
+      },
+      "Lushendry Martes": {
+        "source_url": "https://en.wikipedia.org/wiki/Lushendry_Martes",
+        "position": "DF"
+      },
+      "Marvin Young": {
+        "source_url": "https://en.wikipedia.org/wiki/Marvin_Young_(footballer)",
+        "position": "DF"
+      },
+      "Max de Ligt": {
+        "source_url": "https://en.wikipedia.org/wiki/Max_de_Ligt",
+        "position": "DF"
+      },
+      "Michael Brouwer": {
+        "source_url": "https://en.wikipedia.org/wiki/Michael_Brouwer",
+        "position": "GK"
+      },
+      "Milan Zonneveld": {
+        "source_url": "https://en.wikipedia.org/wiki/Milan_Zonneveld",
+        "position": "FW"
+      },
+      "Mitchell van Bergen": {
+        "source_url": "https://en.wikipedia.org/wiki/Mitchell_van_Bergen",
+        "position": "FW"
+      },
+      "Robin van Cruijsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Robin_van_Cruijsen",
+        "position": "MF"
+      },
+      "Shunsuke Mito": {
+        "source_url": "https://en.wikipedia.org/wiki/Shunsuke_Mito",
+        "position": "MF"
+      },
+      "Teo Quintero": {
+        "source_url": "https://en.wikipedia.org/wiki/Teo_Quintero",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Go Ahead Eagles": {
     "league": "Dutch additional clubs",
     "club": "Go Ahead Eagles",
     "source": "https://en.wikipedia.org/wiki/Go_Ahead_Eagles",
-    "observed_at": "2026-12-24T07:59:46.935576+00:00",
+    "observed_at": "2026-12-24T10:22:17.865300+00:00",
     "players": [
       "Alfons Sampsted",
       "Dani Tijman",
@@ -16197,14 +17731,115 @@
       "Tomas Galvez",
       "Victor Edvardsen"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Alfons Sampsted": {
+        "source_url": "https://en.wikipedia.org/wiki/Alfons_Sampsted",
+        "position": "DF"
+      },
+      "Dani Tijman": {
+        "source_url": "https://en.wikipedia.org/wiki/Dani_Tijman?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Dean James": {
+        "source_url": "https://en.wikipedia.org/wiki/Dean_James_(footballer)",
+        "position": "DF"
+      },
+      "Erik Flataker": {
+        "source_url": "https://en.wikipedia.org/wiki/Erik_Flataker",
+        "position": "FW"
+      },
+      "Evert Linthorst": {
+        "source_url": "https://en.wikipedia.org/wiki/Evert_Linthorst",
+        "position": "MF"
+      },
+      "Gerrit Nauber": {
+        "source_url": "https://en.wikipedia.org/wiki/Gerrit_Nauber",
+        "position": "DF"
+      },
+      "Giovanni van Zwam": {
+        "source_url": "https://en.wikipedia.org/wiki/Giovanni_van_Zwam",
+        "position": "DF"
+      },
+      "Joris Kramer": {
+        "source_url": "https://en.wikipedia.org/wiki/Joris_Kramer",
+        "position": "DF"
+      },
+      "Julius Dirksen": {
+        "source_url": "https://en.wikipedia.org/wiki/Julius_Dirksen",
+        "position": "DF"
+      },
+      "Kjetil Haug": {
+        "source_url": "https://en.wikipedia.org/wiki/Kjetil_Haug",
+        "position": "GK"
+      },
+      "Mathis Suray": {
+        "source_url": "https://en.wikipedia.org/wiki/Mathis_Suray",
+        "position": "MF"
+      },
+      "Melle Meulensteen": {
+        "source_url": "https://en.wikipedia.org/wiki/Melle_Meulensteen",
+        "position": "MF"
+      },
+      "Nando Verdoni": {
+        "source_url": "https://en.wikipedia.org/wiki/Nando_Verdoni?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Nick Marsman": {
+        "source_url": "https://en.wikipedia.org/wiki/Nick_Marsman",
+        "position": "GK"
+      },
+      "Oskar Sivertsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Oskar_Sivertsen",
+        "position": "FW"
+      },
+      "Pim Saathof": {
+        "source_url": "https://en.wikipedia.org/wiki/Pim_Saathof",
+        "position": "DF"
+      },
+      "Richonell Margaret": {
+        "source_url": "https://en.wikipedia.org/wiki/Richonell_Margaret",
+        "position": "FW"
+      },
+      "Robbin Weijenberg": {
+        "source_url": "https://en.wikipedia.org/wiki/Robbin_Weijenberg",
+        "position": "MF"
+      },
+      "Stefán Ingi Sigurðarson": {
+        "source_url": "https://en.wikipedia.org/wiki/Stefán_Ingi_Sigurðarson",
+        "position": "FW"
+      },
+      "Søren Tengstedt": {
+        "source_url": "https://en.wikipedia.org/wiki/Søren_Tengstedt",
+        "position": "FW"
+      },
+      "Terence Lantveld": {
+        "source_url": "https://en.wikipedia.org/wiki/Terence_Lantveld?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Thibo Baeten": {
+        "source_url": "https://en.wikipedia.org/wiki/Thibo_Baeten",
+        "position": "FW"
+      },
+      "Thomas Hulleman": {
+        "source_url": "https://en.wikipedia.org/wiki/Thomas_Hulleman?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Tomas Galvez": {
+        "source_url": "https://en.wikipedia.org/wiki/Tomas_Galvez",
+        "position": "DF"
+      },
+      "Victor Edvardsen": {
+        "source_url": "https://en.wikipedia.org/wiki/Victor_Edvardsen",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "PEC Zwolle": {
     "league": "Dutch additional clubs",
     "club": "PEC Zwolle",
     "source": "https://en.wikipedia.org/wiki/PEC_Zwolle",
-    "observed_at": "2026-12-24T07:59:47.561548+00:00",
+    "observed_at": "2026-12-24T10:22:18.652791+00:00",
     "players": [
       "Dylan Mbayo",
       "Elias Sørensen",
@@ -16229,14 +17864,103 @@
       "Tom de Graaff",
       "Younes Namli"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Dylan Mbayo": {
+        "source_url": "https://en.wikipedia.org/wiki/Dylan_Mbayo",
+        "position": "FW"
+      },
+      "Elias Sørensen": {
+        "source_url": "https://en.wikipedia.org/wiki/Elias_Sørensen",
+        "position": "FW"
+      },
+      "Filip Krastev": {
+        "source_url": "https://en.wikipedia.org/wiki/Filip_Krastev",
+        "position": "MF"
+      },
+      "Gilles van der Wal": {
+        "source_url": "https://en.wikipedia.org/wiki/Gilles_van_der_Wal?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Ibrahim Cissoko": {
+        "source_url": "https://en.wikipedia.org/wiki/Ibrahim_Cissoko",
+        "position": "FW"
+      },
+      "Jadiel Pereira da Gama": {
+        "source_url": "https://en.wikipedia.org/wiki/Jadiel_Pereira_da_Gama",
+        "position": "MF"
+      },
+      "Jan Bürger": {
+        "source_url": "https://en.wikipedia.org/wiki/Jan_Bürger",
+        "position": "DF"
+      },
+      "Jasper Schendelaar": {
+        "source_url": "https://en.wikipedia.org/wiki/Jasper_Schendelaar",
+        "position": "GK"
+      },
+      "Koen Kostons": {
+        "source_url": "https://en.wikipedia.org/wiki/Koen_Kostons",
+        "position": "FW"
+      },
+      "Nick Fichtinger": {
+        "source_url": "https://en.wikipedia.org/wiki/Nick_Fichtinger",
+        "position": "MF"
+      },
+      "Nick Viergever": {
+        "source_url": "https://en.wikipedia.org/wiki/Nick_Viergever",
+        "position": "DF"
+      },
+      "Odysseus Velanas": {
+        "source_url": "https://en.wikipedia.org/wiki/Odysseus_Velanas",
+        "position": "FW"
+      },
+      "Olivier Aertssen": {
+        "source_url": "https://en.wikipedia.org/wiki/Olivier_Aertssen",
+        "position": "DF"
+      },
+      "Ryan Thomas": {
+        "source_url": "https://en.wikipedia.org/wiki/Ryan_Thomas_(footballer)",
+        "position": "MF"
+      },
+      "Sherel Floranus": {
+        "source_url": "https://en.wikipedia.org/wiki/Sherel_Floranus",
+        "position": "DF"
+      },
+      "Simon Graves": {
+        "source_url": "https://en.wikipedia.org/wiki/Simon_Graves_Jensen",
+        "position": "DF"
+      },
+      "Sydney van Hooijdonk": {
+        "source_url": "https://en.wikipedia.org/wiki/Sydney_van_Hooijdonk",
+        "position": "FW"
+      },
+      "Thijs Oosting": {
+        "source_url": "https://en.wikipedia.org/wiki/Thijs_Oosting",
+        "position": "MF"
+      },
+      "Tijs Velthuis": {
+        "source_url": "https://en.wikipedia.org/wiki/Tijs_Velthuis",
+        "position": "DF"
+      },
+      "Tobias Sommer": {
+        "source_url": "https://en.wikipedia.org/wiki/Tobias_Sommer",
+        "position": "MF"
+      },
+      "Tom de Graaff": {
+        "source_url": "https://en.wikipedia.org/wiki/Tom_de_Graaff",
+        "position": "GK"
+      },
+      "Younes Namli": {
+        "source_url": "https://en.wikipedia.org/wiki/Younes_Namli",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Fortuna Sittard": {
     "league": "Dutch additional clubs",
     "club": "Fortuna Sittard",
     "source": "https://en.wikipedia.org/wiki/Fortuna_Sittard",
-    "observed_at": "2026-12-24T07:59:48.197698+00:00",
+    "observed_at": "2026-12-24T10:22:19.248142+00:00",
     "players": [
       "Anthony Descotte",
       "Daley Sinkgraven",
@@ -16263,14 +17987,103 @@
       "Yassin Oukili",
       "Édouard Michut"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Anthony Descotte": {
+        "source_url": "https://en.wikipedia.org/wiki/Anthony_Descotte",
+        "position": "FW"
+      },
+      "Daley Sinkgraven": {
+        "source_url": "https://en.wikipedia.org/wiki/Daley_Sinkgraven",
+        "position": "DF"
+      },
+      "Ivo Pinto": {
+        "source_url": "https://en.wikipedia.org/wiki/Ivo_Pinto",
+        "position": "DF"
+      },
+      "Iván Márquez": {
+        "source_url": "https://en.wikipedia.org/wiki/Iván_Márquez_(footballer)",
+        "position": "DF"
+      },
+      "Jasper Dahlhaus": {
+        "source_url": "https://en.wikipedia.org/wiki/Jasper_Dahlhaus",
+        "position": "MF"
+      },
+      "Justin Hubner": {
+        "source_url": "https://en.wikipedia.org/wiki/Justin_Hubner",
+        "position": "DF"
+      },
+      "Kaylen Reitmaier": {
+        "source_url": "https://en.wikipedia.org/wiki/Kaylen_Reitmaier?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Kristoffer Peterson": {
+        "source_url": "https://en.wikipedia.org/wiki/Kristoffer_Peterson",
+        "position": "FW"
+      },
+      "Lequincio Zeefuik": {
+        "source_url": "https://en.wikipedia.org/wiki/Lequincio_Zeefuik",
+        "position": "FW"
+      },
+      "Luuk Koopmans": {
+        "source_url": "https://en.wikipedia.org/wiki/Luuk_Koopmans",
+        "position": "GK"
+      },
+      "Mattijs Branderhorst": {
+        "source_url": "https://en.wikipedia.org/wiki/Mattijs_Branderhorst",
+        "position": "GK"
+      },
+      "Mohamed Ihattaren": {
+        "source_url": "https://en.wikipedia.org/wiki/Mohamed_Ihattaren",
+        "position": "MF"
+      },
+      "Nick de Groot": {
+        "source_url": "https://en.wikipedia.org/wiki/Nick_de_Groot",
+        "position": "DF"
+      },
+      "Ole Romeny": {
+        "source_url": "https://en.wikipedia.org/wiki/Ole_Romeny",
+        "position": "FW"
+      },
+      "Philip Brittijn": {
+        "source_url": "https://en.wikipedia.org/wiki/Philip_Brittijn",
+        "position": "MF"
+      },
+      "Rodrigo Guth": {
+        "source_url": "https://en.wikipedia.org/wiki/Rodrigo_Guth",
+        "position": "DF"
+      },
+      "Shiloh 't Zand": {
+        "source_url": "https://en.wikipedia.org/wiki/Shiloh_'t_Zand",
+        "position": "FW"
+      },
+      "Siebe Wylin": {
+        "source_url": "https://en.wikipedia.org/wiki/Siebe_Wylin",
+        "position": "DF"
+      },
+      "Sven Simons": {
+        "source_url": "https://en.wikipedia.org/wiki/Sven_Simons",
+        "position": "MF"
+      },
+      "Syb van Ottele": {
+        "source_url": "https://en.wikipedia.org/wiki/Syb_van_Ottele",
+        "position": "DF"
+      },
+      "Yassin Oukili": {
+        "source_url": "https://en.wikipedia.org/wiki/Yassin_Oukili",
+        "position": "MF"
+      },
+      "Édouard Michut": {
+        "source_url": "https://en.wikipedia.org/wiki/Édouard_Michut",
+        "position": "MF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Heracles Almelo": {
     "league": "Dutch additional clubs",
     "club": "Heracles Almelo",
     "source": "https://en.wikipedia.org/wiki/Heracles_Almelo",
-    "observed_at": "2026-12-24T07:59:48.956372+00:00",
+    "observed_at": "2026-12-24T10:22:19.835547+00:00",
     "players": [
       "Chafik Abbas",
       "Damon Mirani",
@@ -16303,14 +18116,103 @@
       "Vincent Poppler",
       "Yvandro Borges Sanches"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Damon Mirani": {
+        "source_url": "https://en.wikipedia.org/wiki/Damon_Mirani",
+        "position": "DF"
+      },
+      "Daniël van Kaam": {
+        "source_url": "https://en.wikipedia.org/wiki/Daniël_van_Kaam",
+        "position": "MF"
+      },
+      "David Tomić": {
+        "source_url": "https://en.wikipedia.org/wiki/David_Tomić",
+        "position": "MF"
+      },
+      "David Vicente": {
+        "source_url": "https://en.wikipedia.org/wiki/David_Vicente",
+        "position": "DF"
+      },
+      "Diego van Oorschot": {
+        "source_url": "https://en.wikipedia.org/wiki/Diego_van_Oorschot",
+        "position": "FW"
+      },
+      "Djevencio van der Kust": {
+        "source_url": "https://en.wikipedia.org/wiki/Djevencio_van_der_Kust",
+        "position": "MF"
+      },
+      "Fabian de Keijzer": {
+        "source_url": "https://en.wikipedia.org/wiki/Fabian_de_Keijzer",
+        "position": "GK"
+      },
+      "Fodé Fofana": {
+        "source_url": "https://en.wikipedia.org/wiki/Fodé_Fofana",
+        "position": "FW"
+      },
+      "Giandro Sambo": {
+        "source_url": "https://en.wikipedia.org/wiki/Giandro_Sambo",
+        "position": "FW"
+      },
+      "Jean-Paul N'Djoli": {
+        "source_url": "https://en.wikipedia.org/wiki/Jean-Paul_N'Djoli",
+        "position": "FW"
+      },
+      "Jeff Reine-Adélaïde": {
+        "source_url": "https://en.wikipedia.org/wiki/Jeff_Reine-Adélaïde",
+        "position": "MF"
+      },
+      "Manny Rodríguez": {
+        "source_url": "https://en.wikipedia.org/wiki/Manny_Rodríguez_(footballer)",
+        "position": "DF"
+      },
+      "Mario Engels": {
+        "source_url": "https://en.wikipedia.org/wiki/Mario_Engels",
+        "position": "FW"
+      },
+      "Mike te Wierik": {
+        "source_url": "https://en.wikipedia.org/wiki/Mike_te_Wierik",
+        "position": "DF"
+      },
+      "Mimeirhel Benita": {
+        "source_url": "https://en.wikipedia.org/wiki/Mimeirhel_Benita",
+        "position": "DF"
+      },
+      "Rhys Bozinovski": {
+        "source_url": "https://en.wikipedia.org/wiki/Rhys_Bozinovski",
+        "position": "MF"
+      },
+      "Sem Scheperman": {
+        "source_url": "https://en.wikipedia.org/wiki/Sem_Scheperman",
+        "position": "MF"
+      },
+      "Stijn Bultman": {
+        "source_url": "https://en.wikipedia.org/wiki/Stijn_Bultman",
+        "position": "DF"
+      },
+      "Thomas Bruns": {
+        "source_url": "https://en.wikipedia.org/wiki/Thomas_Bruns",
+        "position": "MF"
+      },
+      "Timo Jansink": {
+        "source_url": "https://en.wikipedia.org/wiki/Timo_Jansink",
+        "position": "GK"
+      },
+      "Tristan van Gilst": {
+        "source_url": "https://en.wikipedia.org/wiki/Tristan_van_Gilst",
+        "position": "MF"
+      },
+      "Yvandro Borges Sanches": {
+        "source_url": "https://en.wikipedia.org/wiki/Yvandro_Borges_Sanches",
+        "position": "MF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "NAC Breda": {
     "league": "Dutch additional clubs",
     "club": "NAC Breda",
     "source": "https://en.wikipedia.org/wiki/NAC_Breda",
-    "observed_at": "2026-12-24T07:59:49.583058+00:00",
+    "observed_at": "2026-12-24T10:22:20.441986+00:00",
     "players": [
       "Boyd Lucassen",
       "Brahim Ghalidi",
@@ -16339,14 +18241,103 @@
       "Roy Kortsmit",
       "Thomas Goos"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Boyd Lucassen": {
+        "source_url": "https://en.wikipedia.org/wiki/Boyd_Lucassen",
+        "position": "DF"
+      },
+      "Brahim Ghalidi": {
+        "source_url": "https://en.wikipedia.org/wiki/Brahim_Ghalidi",
+        "position": "FW"
+      },
+      "Charles-Andreas Brym": {
+        "source_url": "https://en.wikipedia.org/wiki/Charles-Andreas_Brym",
+        "position": "FW"
+      },
+      "Fredrik Oldrup Jensen": {
+        "source_url": "https://en.wikipedia.org/wiki/Fredrik_Oldrup_Jensen",
+        "position": "MF"
+      },
+      "Gabriel Misehouy": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Misehouy",
+        "position": "MF"
+      },
+      "Imran Nazih": {
+        "source_url": "https://en.wikipedia.org/wiki/Imran_Nazih",
+        "position": "MF"
+      },
+      "Jan Van den Bergh": {
+        "source_url": "https://en.wikipedia.org/wiki/Jan_Van_den_Bergh",
+        "position": "DF"
+      },
+      "Jannes Van Hecke": {
+        "source_url": "https://en.wikipedia.org/wiki/Jannes_Van_Hecke",
+        "position": "MF"
+      },
+      "Jayden Candelaria": {
+        "source_url": "https://en.wikipedia.org/wiki/Jayden_Candelaria",
+        "position": "DF"
+      },
+      "Kamal Sowah": {
+        "source_url": "https://en.wikipedia.org/wiki/Kamal_Sowah",
+        "position": "FW"
+      },
+      "Kostas Lamprou": {
+        "source_url": "https://en.wikipedia.org/wiki/Kostas_Lamprou",
+        "position": "GK"
+      },
+      "Leo Greiml": {
+        "source_url": "https://en.wikipedia.org/wiki/Leo_Greiml",
+        "position": "DF"
+      },
+      "Mats Seuntjens": {
+        "source_url": "https://en.wikipedia.org/wiki/Mats_Seuntjens",
+        "position": "MF"
+      },
+      "Max Balard": {
+        "source_url": "https://en.wikipedia.org/wiki/Max_Balard",
+        "position": "MF"
+      },
+      "Michael Verrips": {
+        "source_url": "https://en.wikipedia.org/wiki/Michael_Verrips",
+        "position": "GK"
+      },
+      "Mohamed Bouchouari": {
+        "source_url": "https://en.wikipedia.org/wiki/Mohamed_Bouchouari",
+        "position": "DF"
+      },
+      "Mohamed Nassoh": {
+        "source_url": "https://en.wikipedia.org/wiki/Mohamed_Nassoh",
+        "position": "MF"
+      },
+      "Moussa Soumano": {
+        "source_url": "https://en.wikipedia.org/wiki/Moussa_Soumano",
+        "position": "FW"
+      },
+      "Paul Gladon": {
+        "source_url": "https://en.wikipedia.org/wiki/Paul_Gladon",
+        "position": "FW"
+      },
+      "Pepijn Reulen": {
+        "source_url": "https://en.wikipedia.org/wiki/Pepijn_Reulen",
+        "position": "FW"
+      },
+      "Rio Hillen": {
+        "source_url": "https://en.wikipedia.org/wiki/Rio_Hillen",
+        "position": "DF"
+      },
+      "Roy Kortsmit": {
+        "source_url": "https://en.wikipedia.org/wiki/Roy_Kortsmit",
+        "position": "GK"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Excelsior Rotterdam": {
     "league": "Dutch additional clubs",
     "club": "Excelsior Rotterdam",
     "source": "https://en.wikipedia.org/wiki/Excelsior_Rotterdam",
-    "observed_at": "2026-12-24T07:59:50.240870+00:00",
+    "observed_at": "2026-12-24T10:22:21.065812+00:00",
     "players": [
       "Alireza Jahanbakhsh",
       "Aymen Sliti",
@@ -16369,14 +18360,95 @@
       "Yacqub Finey",
       "Ágúst Orri Þorsteinsson"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Alireza Jahanbakhsh": {
+        "source_url": "https://en.wikipedia.org/wiki/Alireza_Jahanbakhsh",
+        "position": "MF"
+      },
+      "Aymen Sliti": {
+        "source_url": "https://en.wikipedia.org/wiki/Aymen_Sliti",
+        "position": "FW"
+      },
+      "Casper Widell": {
+        "source_url": "https://en.wikipedia.org/wiki/Casper_Widell",
+        "position": "DF"
+      },
+      "Celton Biai": {
+        "source_url": "https://en.wikipedia.org/wiki/Celton_Biai",
+        "position": "GK"
+      },
+      "Eric da Silva Moreira": {
+        "source_url": "https://en.wikipedia.org/wiki/Eric_da_Silva_Moreira",
+        "position": "DF"
+      },
+      "Guilliano Cairo": {
+        "source_url": "https://en.wikipedia.org/wiki/Guilliano_Cairo?action=edit&redlink=1",
+        "position": "DF"
+      },
+      "Ilano Silva Timas": {
+        "source_url": "https://en.wikipedia.org/wiki/Ilano_Silva_Timas",
+        "position": "FW"
+      },
+      "Irakli Yegoian": {
+        "source_url": "https://en.wikipedia.org/wiki/Irakli_Yegoian",
+        "position": "MF"
+      },
+      "Jan Plug": {
+        "source_url": "https://en.wikipedia.org/wiki/Jan_Plug",
+        "position": "DF"
+      },
+      "Kasey Bos": {
+        "source_url": "https://en.wikipedia.org/wiki/Kasey_Bos",
+        "position": "DF"
+      },
+      "Lennard Hartjes": {
+        "source_url": "https://en.wikipedia.org/wiki/Lennard_Hartjes",
+        "position": "MF"
+      },
+      "Mario Domínguez": {
+        "source_url": "https://en.wikipedia.org/wiki/Mario_Domínguez_(footballer,_born_2004)",
+        "position": "FW"
+      },
+      "Marlon van de Wetering": {
+        "source_url": "https://en.wikipedia.org/wiki/Marlon_van_de_Wetering",
+        "position": "DF"
+      },
+      "Noah Naujoks": {
+        "source_url": "https://en.wikipedia.org/wiki/Noah_Naujoks",
+        "position": "MF"
+      },
+      "Rick Meissen": {
+        "source_url": "https://en.wikipedia.org/wiki/Rick_Meissen",
+        "position": "DF"
+      },
+      "Simon Janssen": {
+        "source_url": "https://en.wikipedia.org/wiki/Simon_Janssen",
+        "position": "DF"
+      },
+      "Stijn van Gassel": {
+        "source_url": "https://en.wikipedia.org/wiki/Stijn_van_Gassel",
+        "position": "GK"
+      },
+      "Valentin Sulzbacher": {
+        "source_url": "https://en.wikipedia.org/wiki/Valentin_Sulzbacher",
+        "position": "MF"
+      },
+      "Yacqub Finey": {
+        "source_url": "https://en.wikipedia.org/wiki/Yacqub_Finey",
+        "position": "FW"
+      },
+      "Ágúst Orri Þorsteinsson": {
+        "source_url": "https://en.wikipedia.org/wiki/Ágúst_Orri_Þorsteinsson",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "FC Volendam": {
     "league": "Dutch additional clubs",
     "club": "FC Volendam",
     "source": "https://en.wikipedia.org/wiki/FC_Volendam",
-    "observed_at": "2026-12-24T07:59:50.867887+00:00",
+    "observed_at": "2026-12-24T10:22:21.676485+00:00",
     "players": [
       "Alex Plat",
       "Daan Bisschops",
@@ -16403,14 +18475,83 @@
       "Serigne Deme",
       "Younes Jaber el Meftahi"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Alex Plat": {
+        "source_url": "https://en.wikipedia.org/wiki/Alex_Plat",
+        "position": "MF"
+      },
+      "Daan Huisman": {
+        "source_url": "https://en.wikipedia.org/wiki/Daan_Huisman",
+        "position": "MF"
+      },
+      "Dion Vlak": {
+        "source_url": "https://en.wikipedia.org/wiki/Dion_Vlak",
+        "position": "GK"
+      },
+      "Déron Payne": {
+        "source_url": "https://en.wikipedia.org/wiki/Déron_Payne",
+        "position": "DF"
+      },
+      "Erik Schouten": {
+        "source_url": "https://en.wikipedia.org/wiki/Erik_Schouten",
+        "position": "DF"
+      },
+      "Frederik Ihler": {
+        "source_url": "https://en.wikipedia.org/wiki/Frederik_Ihler",
+        "position": "FW"
+      },
+      "Henk Veerman": {
+        "source_url": "https://en.wikipedia.org/wiki/Henk_Veerman",
+        "position": "FW"
+      },
+      "Hidde Jurjus": {
+        "source_url": "https://en.wikipedia.org/wiki/Hidde_Jurjus",
+        "position": "GK"
+      },
+      "Luca Blondeau": {
+        "source_url": "https://en.wikipedia.org/wiki/Luca_Blondeau",
+        "position": "DF"
+      },
+      "Mawouna Amevor": {
+        "source_url": "https://en.wikipedia.org/wiki/Mawouna_Amevor",
+        "position": "DF"
+      },
+      "Mike Kleijn": {
+        "source_url": "https://en.wikipedia.org/wiki/Mike_Kleijn",
+        "position": "DF"
+      },
+      "Nick Doodeman": {
+        "source_url": "https://en.wikipedia.org/wiki/Nick_Doodeman",
+        "position": "FW"
+      },
+      "Precious Ugwu": {
+        "source_url": "https://en.wikipedia.org/wiki/Precious_Ugwu",
+        "position": "DF"
+      },
+      "Reuven Niemeijer": {
+        "source_url": "https://en.wikipedia.org/wiki/Reuven_Niemeijer",
+        "position": "MF"
+      },
+      "Roy Steur": {
+        "source_url": "https://en.wikipedia.org/wiki/Roy_Steur",
+        "position": "GK"
+      },
+      "Serigne Deme": {
+        "source_url": "https://en.wikipedia.org/wiki/Serigne_Abdou_Lahat_Deme?action=edit&redlink=1",
+        "position": "FW"
+      },
+      "Younes Jaber el Meftahi": {
+        "source_url": "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
+        "position": "MF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Willem II (football club)": {
     "league": "Dutch additional clubs",
     "club": "Willem II (football club)",
     "source": "https://en.wikipedia.org/wiki/Willem_II_%28football_club%29",
-    "observed_at": "2026-12-24T07:59:51.669416+00:00",
+    "observed_at": "2026-12-24T10:22:22.432441+00:00",
     "players": [
       "Alessandro Ciranni",
       "Amine Et-Taïbi",
@@ -16436,14 +18577,107 @@
       "Vito van Crooij",
       "Wouter van der Steen"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Alessandro Ciranni": {
+        "source_url": "https://en.wikipedia.org/wiki/Alessandro_Ciranni",
+        "position": "DF"
+      },
+      "Amine Et-Taïbi": {
+        "source_url": "https://en.wikipedia.org/wiki/Amine_Et-Taïbi",
+        "position": "DF"
+      },
+      "Armin Ćulum": {
+        "source_url": "https://en.wikipedia.org/wiki/Armin_Ćulum",
+        "position": "FW"
+      },
+      "Calvin Twigt": {
+        "source_url": "https://en.wikipedia.org/wiki/Calvin_Twigt",
+        "position": "MF"
+      },
+      "Chido Obi": {
+        "source_url": "https://en.wikipedia.org/wiki/Chido_Obi",
+        "position": "FW"
+      },
+      "Devin Haen": {
+        "source_url": "https://en.wikipedia.org/wiki/Devin_Haen",
+        "position": "FW"
+      },
+      "Eser Gürbüz": {
+        "source_url": "https://en.wikipedia.org/wiki/Eser_Gürbüz",
+        "position": "FW"
+      },
+      "Finn Stam": {
+        "source_url": "https://en.wikipedia.org/wiki/Finn_Stam",
+        "position": "DF"
+      },
+      "Hidde ter Avest": {
+        "source_url": "https://en.wikipedia.org/wiki/Hidde_ter_Avest",
+        "position": "DF"
+      },
+      "Jaden Slory": {
+        "source_url": "https://en.wikipedia.org/wiki/Jaden_Slory",
+        "position": "FW"
+      },
+      "Jari Schuurman": {
+        "source_url": "https://en.wikipedia.org/wiki/Jari_Schuurman",
+        "position": "MF"
+      },
+      "Justin Hoogma": {
+        "source_url": "https://en.wikipedia.org/wiki/Justin_Hoogma",
+        "position": "DF"
+      },
+      "Karst de Leeuw": {
+        "source_url": "https://en.wikipedia.org/wiki/Karst_de_Leeuw?action=edit&redlink=1",
+        "position": "GK"
+      },
+      "Kasper Boogaard": {
+        "source_url": "https://en.wikipedia.org/wiki/Kasper_Boogaard",
+        "position": "MF"
+      },
+      "Maxim Dekker": {
+        "source_url": "https://en.wikipedia.org/wiki/Maxim_Dekker",
+        "position": "DF"
+      },
+      "Maxime Delanghe": {
+        "source_url": "https://en.wikipedia.org/wiki/Maxime_Delanghe",
+        "position": "GK"
+      },
+      "Nathan Tjoe-A-On": {
+        "source_url": "https://en.wikipedia.org/wiki/Nathan_Tjoe-A-On",
+        "position": "DF"
+      },
+      "Thijs Muller": {
+        "source_url": "https://en.wikipedia.org/wiki/Thijs_Muller?action=edit&redlink=1",
+        "position": "MF"
+      },
+      "Thomas Didillon-Hödl": {
+        "source_url": "https://en.wikipedia.org/wiki/Thomas_Didillon-Hödl",
+        "position": "GK"
+      },
+      "Thomas Verheydt": {
+        "source_url": "https://en.wikipedia.org/wiki/Thomas_Verheydt",
+        "position": "FW"
+      },
+      "Tonny Vilhena": {
+        "source_url": "https://en.wikipedia.org/wiki/Tonny_Vilhena",
+        "position": "MF"
+      },
+      "Vito van Crooij": {
+        "source_url": "https://en.wikipedia.org/wiki/Vito_van_Crooij",
+        "position": "MF"
+      },
+      "Wouter van der Steen": {
+        "source_url": "https://en.wikipedia.org/wiki/Wouter_van_der_Steen",
+        "position": "GK"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "S.C. Braga": {
     "league": "Portuguese additional clubs",
     "club": "S.C. Braga",
     "source": "https://en.wikipedia.org/wiki/S.C._Braga",
-    "observed_at": "2026-12-24T07:59:52.282455+00:00",
+    "observed_at": "2026-12-24T10:22:23.016379+00:00",
     "players": [
       "Adrian Bajrami",
       "Adrian-Leon Barišić",
@@ -16473,14 +18707,123 @@
       "Vitor Carvalho",
       "Víctor Gómez"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Adrian Bajrami": {
+        "source_url": "https://en.wikipedia.org/wiki/Adrian_Bajrami",
+        "position": "DF"
+      },
+      "Adrian-Leon Barišić": {
+        "source_url": "https://en.wikipedia.org/wiki/Adrian-Leon_Barišić",
+        "position": "DF"
+      },
+      "Bernardo": {
+        "source_url": "https://en.wikipedia.org/wiki/Bernardo_Fontes",
+        "position": "GK"
+      },
+      "Bright Arrey-Mbi": {
+        "source_url": "https://en.wikipedia.org/wiki/Bright_Arrey-Mbi",
+        "position": "DF"
+      },
+      "Demir Ege Tıknaz": {
+        "source_url": "https://en.wikipedia.org/wiki/Demir_Ege_Tıknaz",
+        "position": "MF"
+      },
+      "Denis Huseinbašić": {
+        "source_url": "https://en.wikipedia.org/wiki/Denis_Huseinbašić",
+        "position": "MF"
+      },
+      "Diego Rodrigues": {
+        "source_url": "https://en.wikipedia.org/wiki/Diego_Rodrigues",
+        "position": "MF"
+      },
+      "Diogo Travassos": {
+        "source_url": "https://en.wikipedia.org/wiki/Diogo_Travassos",
+        "position": "DF"
+      },
+      "Fran Navarro": {
+        "source_url": "https://en.wikipedia.org/wiki/Fran_Navarro",
+        "position": "FW"
+      },
+      "Gabri Martínez": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabri_Martínez",
+        "position": "FW"
+      },
+      "Gabriel Silva": {
+        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Silva_(footballer,_born_March_2002)",
+        "position": "FW"
+      },
+      "Gustaf Lagerbielke": {
+        "source_url": "https://en.wikipedia.org/wiki/Gustaf_Lagerbielke_(footballer)",
+        "position": "DF"
+      },
+      "Jean-Baptiste Gorby": {
+        "source_url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Gorby",
+        "position": "MF"
+      },
+      "Jonas Wind": {
+        "source_url": "https://en.wikipedia.org/wiki/Jonas_Wind",
+        "position": "FW"
+      },
+      "Jovan Milošević": {
+        "source_url": "https://en.wikipedia.org/wiki/Jovan_Milošević",
+        "position": "FW"
+      },
+      "João Aragão": {
+        "source_url": "https://en.wikipedia.org/wiki/João_Aragão",
+        "position": "FW"
+      },
+      "João Carvalho": {
+        "source_url": "https://en.wikipedia.org/wiki/João_Carvalho_(footballer,_born_2004)",
+        "position": "GK"
+      },
+      "João Moutinho": {
+        "source_url": "https://en.wikipedia.org/wiki/João_Moutinho",
+        "position": "MF"
+      },
+      "Mario Dorgeles": {
+        "source_url": "https://en.wikipedia.org/wiki/Mario_Dorgeles",
+        "position": "MF"
+      },
+      "Pau Víctor": {
+        "source_url": "https://en.wikipedia.org/wiki/Pau_Víctor",
+        "position": "FW"
+      },
+      "Ricardo Horta": {
+        "source_url": "https://en.wikipedia.org/wiki/Ricardo_Horta",
+        "position": "MF"
+      },
+      "Sergio Barcia": {
+        "source_url": "https://en.wikipedia.org/wiki/Sergio_Barcia",
+        "position": "DF"
+      },
+      "Sikou Niakaté": {
+        "source_url": "https://en.wikipedia.org/wiki/Sikou_Niakaté",
+        "position": "DF"
+      },
+      "Tiago Sá": {
+        "source_url": "https://en.wikipedia.org/wiki/Tiago_Sá",
+        "position": "GK"
+      },
+      "Tommy Marqués": {
+        "source_url": "https://en.wikipedia.org/wiki/Tommy_Marqués",
+        "position": "MF"
+      },
+      "Vitor Carvalho": {
+        "source_url": "https://en.wikipedia.org/wiki/Vitor_Carvalho",
+        "position": "MF"
+      },
+      "Víctor Gómez": {
+        "source_url": "https://en.wikipedia.org/wiki/Víctor_Gómez_(footballer)",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "Vitória S.C.": {
     "league": "Portuguese additional clubs",
     "club": "Vitória S.C.",
     "source": "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C.",
-    "observed_at": "2026-12-24T07:59:52.936951+00:00",
+    "observed_at": "2026-12-24T10:22:23.649774+00:00",
     "players": [
       "Ahmed Sidibé",
       "Alan",
@@ -16513,8 +18856,121 @@
       "Yeimar Mosquera",
       "Óscar Rivas"
     ],
-    "player_sources": {},
-    "attempted": 1798099186.807732
+    "player_sources": {
+      "Ahmed Sidibé": {
+        "source_url": "https://en.wikipedia.org/wiki/Ahmed_Sidibé_(footballer,_born_2002)",
+        "position": "DF"
+      },
+      "Alan": {
+        "source_url": "https://en.wikipedia.org/wiki/Alan_(footballer,_born_2000)",
+        "position": "MF"
+      },
+      "Alioune Ndoye": {
+        "source_url": "https://en.wikipedia.org/wiki/Alioune_Ndoye",
+        "position": "FW"
+      },
+      "Arnel Jakupović": {
+        "source_url": "https://en.wikipedia.org/wiki/Arnel_Jakupović",
+        "position": "FW"
+      },
+      "Beni Mukendi": {
+        "source_url": "https://en.wikipedia.org/wiki/Beni_Mukendi",
+        "position": "MF"
+      },
+      "Fabio Blanco": {
+        "source_url": "https://en.wikipedia.org/wiki/Fabio_Blanco",
+        "position": "MF"
+      },
+      "Gonçalo Nogueira": {
+        "source_url": "https://en.wikipedia.org/wiki/Gonçalo_Nogueira",
+        "position": "MF"
+      },
+      "Gustavo Silva": {
+        "source_url": "https://en.wikipedia.org/wiki/Gustavo_Silva_(footballer,_born_1999)",
+        "position": "FW"
+      },
+      "João Mendes": {
+        "source_url": "https://en.wikipedia.org/wiki/João_Mendes_(footballer,_born_2000)",
+        "position": "DF"
+      },
+      "Juan Castillo": {
+        "source_url": "https://en.wikipedia.org/wiki/Juan_Diego_Castillo",
+        "position": "GK"
+      },
+      "Lohann Doucet": {
+        "source_url": "https://en.wikipedia.org/wiki/Lohann_Doucet",
+        "position": "MF"
+      },
+      "Lucas Furtado": {
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Furtado",
+        "position": "GK"
+      },
+      "Marco Cruz": {
+        "source_url": "https://en.wikipedia.org/wiki/Marco_Cruz",
+        "position": "MF"
+      },
+      "Matija Mitrović": {
+        "source_url": "https://en.wikipedia.org/wiki/Matija_Mitrović",
+        "position": "MF"
+      },
+      "Miguel Maga": {
+        "source_url": "https://en.wikipedia.org/wiki/Miguel_Maga_(footballer,_born_2002)",
+        "position": "DF"
+      },
+      "Miguel Nogueira": {
+        "source_url": "https://en.wikipedia.org/wiki/Miguel_Nogueira",
+        "position": "MF"
+      },
+      "Oliwier Zych": {
+        "source_url": "https://en.wikipedia.org/wiki/Oliwier_Zych",
+        "position": "GK"
+      },
+      "Oumar Camara": {
+        "source_url": "https://en.wikipedia.org/wiki/Oumar_Camara_(footballer,_born_2007)",
+        "position": "FW"
+      },
+      "Patrick Ouotro": {
+        "source_url": "https://en.wikipedia.org/wiki/Patrick_Ouotro",
+        "position": "FW"
+      },
+      "Samu": {
+        "source_url": "https://en.wikipedia.org/wiki/Samu_(footballer,_born_1996)",
+        "position": "MF"
+      },
+      "Santiago Verdi": {
+        "source_url": "https://en.wikipedia.org/wiki/Santiago_Verdi",
+        "position": "MF"
+      },
+      "Telmo Arcanjo": {
+        "source_url": "https://en.wikipedia.org/wiki/Telmo_Arcanjo",
+        "position": "FW"
+      },
+      "Thiago Balieiro": {
+        "source_url": "https://en.wikipedia.org/wiki/Thiago_Balieiro",
+        "position": "DF"
+      },
+      "Toni Borevković": {
+        "source_url": "https://en.wikipedia.org/wiki/Toni_Borevković",
+        "position": "DF"
+      },
+      "Tony Strata": {
+        "source_url": "https://en.wikipedia.org/wiki/Tony_Strata",
+        "position": "DF"
+      },
+      "Victor Andersson": {
+        "source_url": "https://en.wikipedia.org/wiki/Victor_Andersson",
+        "position": "MF"
+      },
+      "Yeimar Mosquera": {
+        "source_url": "https://en.wikipedia.org/wiki/Yeimar_Mosquera",
+        "position": "DF"
+      },
+      "Óscar Rivas": {
+        "source_url": "https://en.wikipedia.org/wiki/Óscar_Rivas_(footballer)",
+        "position": "DF"
+      }
+    },
+    "attempted": 1798107728.7690558
   },
   "FC Famalicão": {
     "league": "Portuguese additional clubs",
