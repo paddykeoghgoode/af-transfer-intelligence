@@ -49,8 +49,12 @@ class SquadParser(HTMLParser):
                 if c in ('GK','DF','MF','FW') and len(self.cells)>i+2:
                     name=re.sub(r'\s*\(.*','',self.cells[i+2]).strip()
                     if 1<=len(name.split())<=7 and len(name)>2 and not re.search(r'\d|\[',name): self.names.append(name)
-                    if name in self.names and len(set(self.links[i+2]))==1:
-                        self.player_links[name]={'source_url':'https://en.wikipedia.org'+self.links[i+2][0],'position':c}
+                    if name in self.names:
+                        links=set(self.links[i+2])
+                        matching=[href for href in links if normalized(re.sub(r'\s*\(.*','',unquote(href[6:]).replace('_',' ')))==normalized(name)]
+                        chosen=matching[0] if len(matching)==1 else next(iter(links)) if len(links)==1 else None
+                        if chosen:
+                            self.player_links[name]={'source_url':'https://en.wikipedia.org'+chosen,'position':c}
                     break
 
 def api(endpoint, params):
