@@ -484,6 +484,20 @@ def build(data, registry=None):
             elif r.get('evidence_type') in ('original','corroborated','speculation'): out[-1]['evidence_type']=r['evidence_type']
             elif re.search(r'\b(?:could|might|may|rumou?red)\b',norm(r['title'])): out[-1]['evidence_type']='speculation'
             else: out[-1]['evidence_type']='unverified'
+        # Prefer established identities over spelling-dependent story keys.
+        known_ids={}
+        for item in out:
+            if item.get('player_id') and item.get('player_candidate'):
+                known_ids.setdefault(norm(item['player_candidate']),set()).add(item['player_id'])
+        for item in out:
+            name=item.get('player_candidate')
+            if not name: continue
+            ids=known_ids.get(norm(name),set())
+            pid=item.get('player_id')
+            if pid:
+                item['story_key']=club+'|id:'+str(pid)
+            elif len(ids)==1:
+                item['story_key']=club+'|id:'+str(next(iter(ids)))
         timelines={}
         for item in out:
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
