@@ -665,6 +665,8 @@ def publish_history_indexes(rows, dest=Path('archive-index')):
         info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
         if kind=='players':
             info.update(name=items[0]['possible_players'][0],identity_status='unverified')
+            info['linked_clubs']=sorted({slug(item.get('club','')) for item in items if slug(item.get('club','')) not in ('','other-clubs')})
+            info['publishers']=len({item.get('publisher_domain') or item.get('source') for item in items if item.get('publisher_domain') or item.get('source')})
         atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())
         indexes[kind][key]=info
     dest.mkdir(parents=True,exist_ok=True)
