@@ -424,6 +424,26 @@ def build(data, registry=None):
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             candidates=[player_name(r)]
+            # Re-evaluate archived reports against the current authoritative registry.
+            # Exact, unambiguous names only; never promote quarantined candidates.
+            if candidates[0] and not r.get('player_identity') and not invalid_identity(candidates[0]):
+                entry=registry.get(norm(candidates[0]),{})
+                identities=entry.get('authoritative_identities',{})
+                if entry.get('identity_status')=='verified' and len(identities)==1:
+                    identity=next(iter(identities.values()))
+                    observed=parse_date(identity.get('observed_at'))
+                    if identity.get('source')=='official_fpl' and identity.get('player_id') and observed and timedelta(0)<=now-observed<=timedelta(days=7):
+                        r=dict(r,player_identity=identity,identity_evidence='official_roster_name_match')
+                elif not identities and entry.get('identity_status') not in ('quarantined','ambiguous'):
+                    claims=[]
+                    for member_club,claim in entry.get('wiki_memberships',{}).items():
+                        observed=parse_date(claim.get('observed_at'))
+                        if observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('source'):
+                            claims.append((member_club,claim))
+                    if len(claims)==1:
+                        member_club,claim=claims[0]
+                        identity=dict(name=candidates[0],current_club=member_club,source='wikipedia_squad',source_url=claim['source'],observed_at=claim['observed_at'])
+                        r=dict(r,player_identity=identity,identity_evidence='wikipedia_squad_match')
             if candidates[0] and seed_player(r)==candidates[0] and not r.get('player_evidence'):
                 out[-1]['possible_players']=[candidates[0]]
                 out[-1]['identity_evidence']='curated_seed_match'
@@ -447,6 +467,14 @@ def build(data, registry=None):
                 if not out[-1]['from_club'] and out[-1]['current_club']!=r.get('club') and (out[-1]['direction']=='arrival' or out[-1]['report_type']=='pundit_suggestion'):
                     out[-1]['from_club']=out[-1]['current_club']
                     out[-1]['from_club_evidence']='current_club_inferred'
+            if r.get('identity_evidence')=='wikipedia_squad_match' and r.get('player_identity'):
+                identity=r['player_identity']
+                if identity.get('player_id'):
+                    out[-1].update(player_id=identity['player_id'],player_identity=identity)
+                if identity.get('current_club') and not out[-1].get('player_current_club'):
+                    out[-1].update(player_current_club=identity['current_club'],player_metadata_source='wikipedia_squad')
+                if identity.get('position') and not out[-1].get('player_position'):
+                    out[-1]['player_position']=identity['position']
             if r.get('identity_evidence')=='wikipedia_squad_match' and r.get('player_identity') and not out[-1].get('current_club'):
                 identity=r['player_identity']
                 out[-1].update(current_club=identity.get('current_club'),current_club_evidence='wikipedia_squad',current_club_sources=[identity.get('source_url')])
@@ -476,6 +504,20 @@ def build(data, registry=None):
             elif r.get('evidence_type') in ('original','corroborated','speculation'): out[-1]['evidence_type']=r['evidence_type']
             elif re.search(r'\b(?:could|might|may|rumou?red)\b',norm(r['title'])): out[-1]['evidence_type']='speculation'
             else: out[-1]['evidence_type']='unverified'
+        # Prefer established identities over spelling-dependent story keys.
+        known_ids={}
+        for item in out:
+            if item.get('player_id') and item.get('player_candidate'):
+                known_ids.setdefault(norm(item['player_candidate']),set()).add(item['player_id'])
+        for item in out:
+            name=item.get('player_candidate')
+            if not name: continue
+            ids=known_ids.get(norm(name),set())
+            pid=item.get('player_id')
+            if pid:
+                item['story_key']=club+'|id:'+str(pid)
+            elif len(ids)==1:
+                item['story_key']=club+'|id:'+str(next(iter(ids)))
         timelines={}
         for item in out:
             if item.get('story_key'): timelines.setdefault(item['story_key'],[]).append(item)
