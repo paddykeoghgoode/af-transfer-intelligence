@@ -638,13 +638,39 @@ def update_registry(rows, path=Path('player-registry.json')):
                 if not entry.get('authoritative_identities'):
                     entry['current_club']=squad['club'] if len(claims)==1 else None
                     entry['membership_source']='wikipedia_squad'
+    if path == Path('player-registry.json') and Path('wikidata-identities.json').exists():
+        from urllib.parse import unquote
+        resolved=json.loads(Path('wikidata-identities.json').read_text())
+        for key,entry in registry.items():
+            if entry.get('identity_status') in ('quarantined','ambiguous') or invalid_identity(entry.get('display_name','')): continue
+            if entry.get('authoritative_identities'): continue
+            matches={}
+            for club,claim in entry.get('wiki_memberships',{}).items():
+                observed=parse_date(claim.get('observed_at'))
+                if not observed or not timedelta(0)<=datetime.now(timezone.utc)-observed<=timedelta(days=7): continue
+                url=claim.get('player_source_url','')
+                if not url.startswith('https://en.wikipedia.org/wiki/'): continue
+                title=unquote(url.split('/wiki/',1)[1]).replace('_',' ')
+                identity=resolved.get(title,{})
+                qid=identity.get('qid','')
+                if not re.fullmatch(r'Q[1-9][0-9]*',qid): continue
+                if key not in {norm(n) for n in [identity.get('name','')]+identity.get('aliases',[]) if isinstance(n,str)}: continue
+                matches.setdefault(qid,[]).append((club,claim,identity))
+            if len(matches)!=1: continue
+            qid,claims=next(iter(matches.items()))
+            club,claim,identity=claims[0]
+            pid='wikidata:'+qid
+            entry['authoritative_identities']={pid:dict(identity,player_id=pid,source='wikidata',observed_at=claim['observed_at'])}
+            entry['identity_status']='verified'
+            entry['current_club']=club if len({x[0] for x in claims})==1 else None
+            entry['membership_source']='wikipedia_squad'
     for entry in registry.values():
         # Reject article-derived identities whose names do not match the registry key.
         identities=entry.get('authoritative_identities',{})
         if identities:
             key=entry.get('candidate_key') or norm(entry.get('display_name',''))
             valid={pid: identity for pid,identity in identities.items()
-                   if identity.get('source')=='official_fpl' and pid==identity.get('player_id')
+                   if (identity.get('source')=='official_fpl' or (identity.get('source')=='wikidata' and re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) and identity.get('qid')==pid.split(':',1)[1])) and pid==identity.get('player_id')
                    and key in {norm(n) for n in [identity.get('name','')]+identity.get('aliases',[]) if isinstance(n,str)}}
             if valid != identities:
                 entry['authoritative_identities']=valid
