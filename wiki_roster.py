@@ -31,6 +31,8 @@ class SquadParser(HTMLParser):
         if tag=='a' and self.cell:
             href=a.get('href','')
             if href.startswith('./'): href='/wiki/'+href[2:]
+            if href.startswith('https://en.wikipedia.org/wiki/'): href=href[len('https://en.wikipedia.org'):]
+            if href.startswith('//en.wikipedia.org/wiki/'): href=href[len('//en.wikipedia.org'):]
             if href.startswith('/wiki/') and ':' not in unquote(href[6:]) and '#' not in href:
                 self.cell_links.append(href)
     def handle_data(self,data):
@@ -117,9 +119,13 @@ def main():
     clubs=[(league,club) for league,items in LEAGUES.items() for club in items.split('|')]
     now=time.time()
     pending=sorted(clubs,key=lambda x:(bool(cache.get(x[1],{}).get('player_sources')),cache.get(x[1],{}).get('attempted',0)))
-    for league,club in pending[:24]:
+    eligible=[]
+    for league,club in pending:
         old=cache.get(club,{})
         if now-old.get('attempted',0)<86400 and (old.get('player_sources') or now-old.get('attempted',0)<3600): continue
+        eligible.append((league,club))
+    for league,club in eligible[:24]:
+        old=cache.get(club,{})
         url='https://en.wikipedia.org/wiki/'+quote(club.replace(' ','_'))
         try:
             req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
@@ -134,6 +140,7 @@ def main():
             cache[club]=dict(old,attempted=now,error=type(exc).__name__)
         time.sleep(0.5)
         tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(cache,ensure_ascii=False,indent=2)); tmp.replace(path)
+    print('Squad player source links:',sum(len(x.get('player_sources',{})) for x in cache.values()),'eligible clubs:',len(eligible))
     resolve_sources(cache)
     print('Wikipedia squad coverage:',sum(len(x.get('players',[])) for x in cache.values()),'players across',sum(bool(x.get('players')) for x in cache.values()),'clubs')
 if __name__=='__main__': main()
