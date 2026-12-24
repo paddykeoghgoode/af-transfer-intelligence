@@ -52,3 +52,9 @@ class ArticleExtractionTests(unittest.TestCase):
         self.assertEqual(extract(html,learned=learned)['player'],'João Pedro Silva')
         learned.append({'display_name':'João Pedro Santos','aliases':['João Pedro'],'candidate_key':'b'})
         self.assertIsNone(extract(html,learned=learned)['player'])
+
+    def test_author_byline_and_extra_authors_excluded(self):
+        html='<article><h1>Jules Sessiwèdé report on Stade Rennais</h1><div class="author"><a href="/profile/jules/"><span itemprop="name">Jules Sessiwèdé</span></a></div></article>'
+        self.assertIsNone(extract(html)['player'])
+        html_plain='<h1>Jules Sessiwèdé report</h1><a href="/profile/jules/">Jules Sessiwèdé</a>'
+        self.assertIsNone(extract(html_plain,extra_authors=['Jules Sessiwèdé'])['player'])

@@ -88,7 +88,8 @@ def main():
                     robots[origin]=rp
                 if robots[origin].can_fetch(AGENT,url):
                     time.sleep(1)
-                    result=extract(fetch(url,1000000),roster,learned)
+                    author=row.get('author') or ''
+                    result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else ())
                     entry['snippet']=result.get('snippet','')
                     entry['extraction_status']='player_found' if result.get('player') else 'no_player'
                     entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
@@ -102,7 +103,8 @@ def main():
             except (OSError,ValueError) as exc:
                 entry['extraction_status']='error_'+type(exc).__name__
             cache[url]=entry
-        if entry.get('player'):
+        author_key=normalise(row.get('author') or '')
+        if entry.get('player') and (not author_key or normalise(entry['player'])!=author_key):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
             if entry.get('identity'): row['player_identity']=entry['identity']
@@ -113,14 +115,20 @@ def main():
     # Apply cached evidence to all copies, including those skipped by the request budget.
     for row in rows:
         entry=cache.get(row.get('url',''),{})
+        author=row.get('author') or ''
+        author_key=normalise(author)
+        if entry.get('player') and author_key and normalise(entry['player'])==author_key:
+            for field in ('player','evidence','identity'):
+                entry.pop(field,None)
+            entry['extraction_status']='no_player'
         if entry.get('snippet') and (not entry.get('player') or invalid_identity(entry['player'])):
-            result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',roster,learned)
+            result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',roster,learned,extra_authors=[author] if author else ())
             if result.get('player') and not invalid_identity(result['player']):
                 entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'],identity=result.get('identity'))
         if entry.get('snippet'):
             row['snippet']=entry['snippet']
             row['snippet_type']='publisher_description'
-        if entry.get('player'):
+        if entry.get('player') and (not author_key or normalise(entry['player'])!=author_key):
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
             if entry.get('identity'): row['player_identity']=entry['identity']

@@ -1,11 +1,15 @@
 """Publish bounded, attributed club feeds from enriched data.json."""
-import json, re, unicodedata
+import html, json, re, unicodedata
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key, parse_date
 from enrich import norm
 from collect import CLUBS
 from urllib.parse import urlsplit
+
+def clean_club_name(name):
+    if not isinstance(name,str): return name
+    return re.sub(r'\s*\((?:football(?: club)?|soccer)\)\s*$','',name).strip()
 
 def slug(name):
     s=re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower()).strip('-')
@@ -32,7 +36,7 @@ def normalize_publisher(row):
 
 def classify(row):
     """Classify explicit headline relationships relative to the associated club."""
-    title=norm(row.get('title',''))
+    title=norm(html.unescape(row.get('title','')))
     club=norm(row.get('club',''))
     aliases={'manchester united':['man utd','man united','manchester utd'],'manchester city':['man city'],'tottenham':['spurs','tottenham hotspur'],'newcastle united':['newcastle'],'west ham':['west ham united']}
     names=[club]+aliases.get(club,[])
@@ -42,9 +46,17 @@ def classify(row):
         return 'unclassified','pundit_suggestion'
     if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now)\s+){0,3}(?:interested in signing|keen to sign|want to sign|wants to sign|weighing up a move for|monitoring|tracking|targeting|eyeing|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|set to sign|close to signing|in talks to sign|make a move for|plotting a move for|pursuing|chasing|linked with)\b',title))
+    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)?(?: to sign)?|ready(?: to sign|\s+(?:a\s+)?move)|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for|target\b|signing\b)\b',title))
     arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
+    arrival = arrival or bool(re.search(r'\b(?:wants?|pushing)\s+'+c+r'\s+to\s+sign\b',title))
+    arrival = arrival or bool(re.search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
+    arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
+    arrival = arrival or bool(re.search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
+    arrival = arrival or bool(re.search(r'\bcompete\s+with\s+'+c+r'.{0,40}\brace\b',title))
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
+    departure = departure or bool(re.search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
+    departure = departure or bool(re.search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
+    departure = departure or bool(re.search(c+r'\s+put\b.{0,45}\bup\s+for\s+sale\b',title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -67,9 +79,9 @@ def invalid_identity(name):
     key=norm(name)
     if any(re.fullmatch(pattern,key,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'):
         return 'club_name'
-    if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino'}:
+    if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino','sir jim ratcliffe','jim ratcliffe','ian wright','david beckham','sir alex ferguson','alex ferguson','roy keane','rio ferdinand','alan shearer','micah richards','mark goldbridge','jorge mendes','mikel arteta','ruben amorim','erik ten hag','luis enrique','jose mourinho','potential starting','starting xi','starting eleven','january transfers','transfer news','breaking news','glazer family','joel glazer','avram glazer'}:
         return 'non_player'
-    if re.search(r'^(?:addio|mercato|calciomercato|ultime|whispers|make contact)\b',key):
+    if re.search(r'^(?:addio|mercato|calciomercato|ultime|whispers|make contact|sir|potential)\b|\b(?:starting|ratcliffe|glazers?)\b',key):
         return 'headline_fragment'
     return None
 
@@ -305,8 +317,9 @@ def seed_player(row):
     return next(iter(matches)) if len(matches)==1 else ''
 
 def player_name(row):
+    author_key=norm(row.get('author') or '')
     seeded=seed_player(row)
-    if seeded and not row.get('player_evidence'): return seeded
+    if seeded and not row.get('player_evidence') and (not author_key or norm(seeded)!=author_key): return seeded
     # Reject verbs, clubs and commentators before forming a story key.
     candidates={}
     for raw in row.get('possible_players') or []:
@@ -314,8 +327,9 @@ def player_name(row):
         name=re.sub(r"^(?:USMNT|United|City|Chelsea|Arsenal|Liverpool)['’]s\s+",'',raw.strip(),flags=re.I)
         name=re.sub(r"['’]s$",'',name)
         key=norm(' '.join(name.split()))
+        if author_key and key==author_key: continue
         if not (2<=len(key.split())<=5 or (key in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'} and row.get('player_evidence')==['structured_article'])) or key==norm(row.get('club','')): continue
-        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|gary neville|mauricio pochettino)\b',key): continue
+        if re.search(r'\b(?:urges?|says?|wants?|backs?|claims?|tells?|calls?|signs?|reveals?|targets?|transfers?|news|exclusive|united|manchester|arsenal|chelsea|liverpool|spurs|city|premier|league|legend|pundit|reports?|offers?|joins?|eyes?|latest|deal|old trafford|make|contact|must|seal|swap|whispers|index|red devils|la liga|instead|teammate|paul scholes|gary neville|mauricio pochettino|potential|starting|ratcliffe|glazers?)\b',key): continue
         if invalid_identity(name): continue
         candidates[key]=name
     if len(candidates)==1: return next(iter(candidates.values()))
@@ -423,6 +437,9 @@ def build(data, registry=None):
             if key in seen: continue
             seen.add(key)
             out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
+            for text_field in ('title','snippet'):
+                if isinstance(out[-1].get(text_field),str):
+                    out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
             candidates=[player_name(r)]
             # Re-evaluate archived reports against the current authoritative registry.
             # Exact, unambiguous names only; never promote quarantined candidates.
@@ -515,21 +532,30 @@ def build(data, registry=None):
             official=[]
             for pid,claim in identities.items():
                 observed=parse_date(claim.get('observed_at'))
-                if claim.get('source')=='official_fpl' and claim.get('player_id')==pid and observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('current_club')==card.get('player_current_club') and norm(name or '') in {norm(n) for n in [claim.get('name','')]+claim.get('aliases',[]) if isinstance(n,str)}:
-                    official.append(pid)
-            if card.get('player_metadata_source')!='official_fpl' or entry.get('identity_status')!='verified' or len(identities)!=1 or len(official)!=1:
-                fresh=[]
-                for member,claim in entry.get('wiki_memberships',{}).items():
-                    observed=parse_date(claim.get('observed_at'))
-                    if observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('source'):
-                        fresh.append((member,claim))
+                if claim.get('source')=='official_fpl' and claim.get('player_id')==pid and observed and timedelta(0)<=now-observed<=timedelta(days=7) and norm(name or '') in {norm(n) for n in [claim.get('name','')]+claim.get('aliases',[]) if isinstance(n,str)}:
+                    official.append((pid,claim))
+            if card.get('player_metadata_source')!='official_fpl' or entry.get('identity_status')!='verified' or len(identities)!=1 or len(official)!=1 or official[0][1].get('current_club')!=card.get('player_current_club'):
                 for field in ('player_current_club','player_crest_url','player_position','player_metadata_source'):
                     card.pop(field,None)
-                if len(fresh)==1 and entry.get('identity_status') not in ('quarantined','ambiguous'):
-                    member,claim=fresh[0]
-                    card.update(player_current_club=member,player_metadata_source='wikipedia_squad')
-                    if claim.get('position') in ('GK','DF','MF','FW'):
-                        card['player_position']=claim['position']
+                if len(identities)==1 and len(official)==1 and entry.get('identity_status')=='verified' and official[0][1].get('current_club'):
+                    card.update(player_current_club=official[0][1]['current_club'],player_metadata_source='official_fpl')
+                else:
+                    fresh=[]
+                    for member,claim in entry.get('wiki_memberships',{}).items():
+                        observed=parse_date(claim.get('observed_at'))
+                        if observed and timedelta(0)<=now-observed<=timedelta(days=7) and claim.get('source'):
+                            fresh.append((member,claim))
+                    if len(fresh)==1 and entry.get('identity_status') not in ('quarantined','ambiguous'):
+                        member,claim=fresh[0]
+                        card.update(player_current_club=clean_club_name(member),player_metadata_source='wikipedia_squad')
+                        if claim.get('position') in ('GK','DF','MF','FW'):
+                            card['player_position']=claim['position']
+            if card.get('player_current_club'):
+                card['player_current_club']=clean_club_name(card['player_current_club'])
+            if card.get('current_club'):
+                card['current_club']=clean_club_name(card['current_club'])
+            if card.get('from_club'):
+                card['from_club']=clean_club_name(card['from_club'])
             if r.get('player_evidence'):
                 out[-1]['player_evidence']=r['player_evidence']
                 if out[-1].get('player'): out[-1]['player_confidence']='article_inferred'
@@ -730,6 +756,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     import hashlib
     from history import atomic_write
     groups={}
+    group_names={}
     seen=set()
     for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
         if row.get('kind')!='transfer': continue
@@ -738,13 +765,24 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         club=slug(row.get('club',''))
         if not key or not club or (club,key) in seen: continue
         seen.add((club,key))
+        row=dict(row)
+        for text_field in ('title','title_en','snippet','author'):
+            if isinstance(row.get(text_field),str):
+                row[text_field]=' '.join(html.unescape(row[text_field]).split())
         groups.setdefault(('clubs',club),[]).append(row)
         names=row.get('possible_players') or []
-        if row.get('player_evidence')==['structured_article'] and len(names)==1 and isinstance(names[0],str):
-            name=norm(names[0])
-            if name:
+        ev=tuple(row.get('player_evidence') or ())
+        iev=row.get('identity_evidence')
+        trusted_ev=ev in {('structured_article',),('official_roster_article',),('article_role',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
+        identity_name=(row.get('player_identity') or {}).get('name') if iev in ('official_roster_name_match','wikipedia_squad_match') else None
+        candidate=identity_name.strip() if isinstance(identity_name,str) and identity_name.strip() else (names[0].strip() if len(names)==1 and isinstance(names[0],str) else '')
+        if trusted_ev and candidate:
+            name=norm(candidate)
+            author_key=norm(row.get('author') or '')
+            if name and (not author_key or name!=author_key) and not invalid_identity(candidate):
                 pid=hashlib.sha256(name.encode()).hexdigest()[:24]
                 groups.setdefault(('players',pid),[]).append(row)
+                group_names.setdefault(pid,candidate)
     indexes={'clubs':{},'players':{}}
     for (kind,key),items in groups.items():
         folder=dest/kind/key
@@ -756,7 +794,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
             pages.append(filename)
         info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
         if kind=='players':
-            info.update(name=items[0]['possible_players'][0],identity_status='unverified')
+            info.update(name=group_names[key],identity_status='unverified')
             info['linked_clubs']=sorted({slug(item.get('club','')) for item in items if slug(item.get('club','')) not in ('','other-clubs')})
             info['publishers']=len({item.get('publisher_domain') or item.get('source') for item in items if item.get('publisher_domain') or item.get('source')})
         atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())

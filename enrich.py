@@ -41,7 +41,7 @@ def report_league(row):
 def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower().replace("’","'")) if not unicodedata.combining(c))
 # Capitalized-word runs with optional surname particles; still a heuristic, not entity verification.
 NAME_PARTICLES={"de","da","do","dos","das","del","di","van","von","der","den","al","bin","la","le","du"}
-NAME_BLOCK=set("""transfer transfers mercato news report reports latest exclusive united city football club clubs premier league serie real madrid milan sport sports summer winter january december according former coach manager deal deals star target update manchester arsenal chelsea liverpool england france italy spain germany brazil portugal argentina scotland ireland wales world cup champions europa athletic afc fc cf sc international national daily evening morning today breaking official confirmed signing signs signed sign loan move agreement offers player players goalkeeper defender midfielder striker winger forward new york north south footballer rumours rumor rumour rumors transfermarkt sky man utd says sets set wants wants linked link liverpool joins join contract fee latest good bad new shock interest watch clear message first second third last next canadian american british french spanish german italian brazilian portuguese irish dutch belgian turkish african kenyan indian japanese in on at for from with to the of by as an a is are has have after before through into over plus says said sees makes made wants will can could may might reportedly""".split())
+NAME_BLOCK=set("""transfer transfers mercato news report reports latest exclusive united city football club clubs premier league serie real madrid milan sport sports summer winter january december according former coach manager deal deals star target update manchester arsenal chelsea liverpool england france italy spain germany brazil portugal argentina scotland ireland wales world cup champions europa athletic afc fc cf sc international national daily evening morning today breaking official confirmed signing signs signed sign loan move agreement offers player players goalkeeper defender midfielder striker winger forward new york north south footballer rumours rumor rumour rumors transfermarkt sky man utd says sets set wants wants linked link liverpool joins join contract fee latest good bad new shock interest watch clear message first second third last next canadian american british french spanish german italian brazilian portuguese irish dutch belgian turkish african kenyan indian japanese in on at for from with to the of by as an a is are has have after before through into over plus says said sees makes made wants will can could may might reportedly potential starting lineup ratcliffe glazer glazers sir urges urge tipped relegation survival verdict shortlist replacement enquiry enquiries inquiry negotiations opportunity terminated unimpressed christmas eve promise failed dismal grim realities""".split())
 NAME_TOKEN=re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*",re.UNICODE)
 def names(s):
     out=[]
@@ -83,8 +83,11 @@ def main():
         x["league"]=report_league(x)
         if x["kind"]!="transfer": continue
         # Keep candidates from both original and translated headlines, deduplicated by spelling.
-        candidates=names(x["title"])+names(x.get("title_en") or "")
-        if not (x.get("player_evidence")==["structured_article"] and len(x.get("possible_players") or [])==1):
+        author_key=norm(x.get("author") or "")
+        candidates=[n for n in names(x["title"])+names(x.get("title_en") or "") if not author_key or norm(n)!=author_key]
+        existing=x.get("possible_players") or []
+        existing_is_author=bool(author_key and len(existing)==1 and isinstance(existing[0],str) and norm(existing[0])==author_key)
+        if existing_is_author or not (x.get("player_evidence")==["structured_article"] and len(existing)==1):
             x["possible_players"]=list({norm(n):n for n in candidates}.values())[:8]
             for field in ("player_evidence","article_direction","article_report_type"):
                 x.pop(field,None)
