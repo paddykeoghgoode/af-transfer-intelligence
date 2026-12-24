@@ -42,5 +42,19 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(report_league({"club":"Dundalk","title":"Dundalk sign player"}), "League of Ireland")
         self.assertEqual(report_league({"club":"Manchester United","title":"United Women sign player","source":"She Kicks"}), "Women's football / unclassified")
 
+    def test_html_entities_unescaped_and_non_players_blocked(self):
+        timestamp = format_datetime(NOW - timedelta(hours=1))
+        xml = f"""<rss><channel><item><title>Man Utd &#8216;green light&#8217; &#8211; Exclusive</title>
+            <author>Jules Sessiw&#232;d&#233;</author>
+            <link>https://example.com/transfers/entities</link><pubDate>{timestamp}</pubDate>
+            </item></channel></rss>""".encode()
+        with patch("collect.urllib.request.urlopen", return_value=BytesIO(xml)):
+            rows, source = fetch(("Example Football", "English", "https://example.com/feed"))
+        self.assertEqual(source["status"], "reachable")
+        self.assertEqual(rows[0]["title"], "Man Utd ‘green light’ – Exclusive")
+        self.assertEqual(rows[0]["author"], "Jules Sessiwèdé")
+        self.assertNotIn("Potential Starting", names("Man Utd Potential Starting 11 if £229m January Transfers Are Approved"))
+        self.assertNotIn("Sir Jim Ratcliffe", names("Sir Jim Ratcliffe has FAILED with the Manchester United promise"))
+
 if __name__ == "__main__":
     unittest.main()

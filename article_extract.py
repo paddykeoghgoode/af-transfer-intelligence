@@ -26,8 +26,10 @@ class ArticleParser(HTMLParser):
         if tag in ('meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track','col'):
             return
         person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
-        capture='person' if person and a.get('itemprop')=='name' else 'profile' if tag=='a' and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' for x in self.stack) else ''
-        self.stack.append([tag,person,capture,[]])
+        cls=a.get('class','').lower()
+        is_author=(a.get('itemprop')=='author' or a.get('rel')=='author' or bool(re.search(r'\b(?:author|byline)\b',cls)) or any(len(x)>4 and x[4] for x in self.stack))
+        capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' for x in self.stack) else ''
+        self.stack.append([tag,person,capture,[],is_author])
     def handle_data(self,data):
         for frame in self.stack:
             if frame[2]: frame[3].append(data)
@@ -36,15 +38,16 @@ class ArticleParser(HTMLParser):
             if self.stack[i][0]==tag:
                 frames=self.stack[i:]
                 del self.stack[i:]
-                for _,_,kind,parts in frames:
+                for _,_,kind,parts,*_ in frames:
                     value=' '.join(''.join(parts).split())
                     if kind=='paragraph' and len(value.split())>=8: self.paragraphs.append(value[:1500])
                     if kind=='heading' and value: self.headings.append(value[:500])
+                    if kind=='author_name' and value: self.authors.append(value[:160])
                     if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){0,4}",value):
                         self.names.append((value,kind))
                 break
 
-def extract(html, roster=(), learned=()):
+def extract(html, roster=(), learned=(), extra_authors=()):
     parser=ArticleParser()
     parser.feed(html[:1000000])
     candidates={}
@@ -53,7 +56,7 @@ def extract(html, roster=(), learned=()):
         entry=candidates.setdefault(normalise(name),{'name':name,'evidence':[]})
         if kind not in entry['evidence']: entry['evidence'].append(kind)
     context=' '.join(parser.headings[:2]+parser.metadata)
-    authors={normalise(a) for a in parser.authors}
+    authors={normalise(a) for a in list(parser.authors)+list(extra_authors) if isinstance(a,str) and a.strip()}
     candidates={k:v for k,v in candidates.items() if k not in authors}
     snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
     snippet=' '.join(snippet.split()[:25])

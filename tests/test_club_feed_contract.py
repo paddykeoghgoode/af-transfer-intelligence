@@ -143,3 +143,78 @@ class SeedIdentityTests(unittest.TestCase):
         self.assertEqual(seed_player({'title':'Man Utd receive transfer response','url':'https://example.com/eder-militao'}),'Éder Militão')
         self.assertEqual(seed_player({'title':'Dutch striker responds','snippet':'Thom van Bergen intends to stay at Groningen'}),'Thom van Bergen')
         self.assertEqual(seed_player({'title':'Ivan Toney and Ollie Watkins'}),'')
+
+
+class TransferDataQualityTests(unittest.TestCase):
+    def test_expanded_classification(self):
+        self.assertEqual(classify(report('Liverpool, Man Utd want Arsenal star as Arteta reaches verdict'))[0],'arrival')
+        self.assertEqual(classify(report('Pochettino wants Man United to sign Darwin Núñez'))[0],'arrival')
+        self.assertEqual(classify(report('Man Utd eye move to sign £33m defender'))[0],'arrival')
+        self.assertEqual(classify(report('He Wants to Join: Man Utd Ready to Sign Ivan Toney'))[0],'arrival')
+        self.assertEqual(classify(report('Manchester United line up surprise January move for Darwin Nunez'))[0],'arrival')
+        self.assertEqual(classify(report('Liverpool, Man Utd among suitors for £50m Arsenal star'))[0],'arrival')
+        self.assertEqual(classify(report('Manchester City compete with Manchester United, Tottenham in Morgan Gibbs-White race'))[0],'unclassified')
+        self.assertEqual(classify(report('Roma enquire about Man Utd winger Patrick Dorgu'))[0],'departure')
+        self.assertEqual(classify(report('AC Milan and Marseille want to sign wantaway Man Utd ace'))[0],'departure')
+        self.assertEqual(classify(report('Man Utd put SIX stars signed for £193m up for sale in January'))[0],'departure')
+
+    def test_ambiguous_intent_not_arrival(self):
+        self.assertEqual(classify(report('Man Utd want to improve results'))[0],'unclassified')
+        self.assertEqual(classify(report('Man Utd ready for Boxing Day'))[0],'unclassified')
+
+    def test_non_players_and_authors_excluded(self):
+        from club_snapshots import invalid_identity, player_name
+        self.assertTrue(invalid_identity('Potential Starting'))
+        self.assertTrue(invalid_identity('Sir Jim Ratcliffe'))
+        self.assertTrue(invalid_identity('Ian Wright'))
+        row=report('Mercato Stade Rennais',author='Jules Sessiwèdé',possible_players=['Jules Sessiwèdé'],player_evidence=['structured_article'])
+        self.assertEqual(player_name(row),'')
+
+    def test_html_unescaped_and_official_fpl_precedes_wiki(self):
+        now=datetime.now(timezone.utc).isoformat()
+        row=report('Chido Obi &#8211; &#8216;Exclusive&#8217;',possible_players=['Chido Obi'])
+        registry={
+            'chido obi':{
+                'identity_status':'verified',
+                'display_name':'Chido Obi',
+                'candidate_key':'chido obi',
+                'authoritative_identities':{
+                    'fpl:2026-27:441':{
+                        'player_id':'fpl:2026-27:441',
+                        'name':'Chido Obi',
+                        'aliases':['Chido Obi','Obi'],
+                        'current_club':'Man Utd',
+                        'source':'official_fpl',
+                        'observed_at':now,
+                    }
+                },
+                'wiki_memberships':{
+                    'Willem II (football club)':{
+                        'source':'https://en.wikipedia.org/wiki/Willem_II_%28football_club%29',
+                        'observed_at':now,
+                        'position':'FW',
+                    }
+                },
+            }
+        }
+        item=build({'items':[row]},registry)['manchester-united']['items'][0]
+        self.assertEqual(item['title'],'Chido Obi – ‘Exclusive’')
+        self.assertEqual(item['player_current_club'],'Man Utd')
+        self.assertEqual(item['player_metadata_source'],'official_fpl')
+
+    def test_archive_player_index_includes_official_and_excludes_author(self):
+        from club_snapshots import publish_history_indexes
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        import json
+        rows=[
+            report('Author row','https://example.com/1',author='Jules Sessiwèdé',possible_players=['Jules Sessiwèdé'],player_evidence=['structured_article']),
+            report('Official row','https://example.com/2',possible_players=['Jean-Philippe Mateta'],player_evidence=['official_roster_article']),
+            report('Role row','https://example.com/3',possible_players=['Darwin Núñez'],player_evidence=['article_role']),
+        ]
+        with TemporaryDirectory() as tmp:
+            dest=Path(tmp)
+            publish_history_indexes(rows,dest)
+            index=json.loads((dest/'index.json').read_text())
+            names={v['name'] for v in index['players'].values()}
+            self.assertEqual(names,{'Jean-Philippe Mateta'})

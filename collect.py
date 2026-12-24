@@ -2,6 +2,7 @@ import concurrent.futures as cf
 import datetime as dt
 import email.utils
 import hashlib
+import html
 import json
 import re
 import urllib.request
@@ -101,8 +102,8 @@ def fetch(feed):
         for e in root.iter(): e.tag=e.tag.split("}")[-1]
         rows=[]
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
-            title=(e.findtext("title") or "").strip()
-            author=(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").strip()[:160]
+            title=" ".join(html.unescape(e.findtext("title") or "").split())
+            author=" ".join(html.unescape(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").split())[:160]
             if "@" in author or "<" in author: author=""
             link=e.findtext("link") or next((x.get("href","") for x in e.findall("link") if x.get("rel","alternate")=="alternate"),"")
             d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
@@ -167,6 +168,9 @@ def main():
     for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
         key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
         if key not in seen: items.append(x);seen.add(key)
-    path.write_text(json.dumps(dict(demo=False,updated=NOW.isoformat(),items=items[:3500],sources=sources),ensure_ascii=False,indent=2))
+    snapshot=dict(demo=False,updated=NOW.isoformat(),items=items[:3500],sources=sources)
+    for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
+        if meta_key in old: snapshot[meta_key]=old[meta_key]
+    path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
     print(len(items),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
 if __name__=="__main__": main()
