@@ -87,7 +87,8 @@ jobs:
           test -f translation-cache.json || echo '{}' > translation-cache.json
           test -f article-cache.json || echo '{}' > article-cache.json
           test -f wiki-roster.json || echo '{}' > wiki-roster.json
-          git add -A -- wiki-roster.json player-registry.json article-cache.json data.json discovery-state.json translation-cache.json history
+          test -f wikidata-identities.json || echo '{}' > wikidata-identities.json
+          git add -A -- wikidata-identities.json wiki-roster.json player-registry.json article-cache.json data.json discovery-state.json translation-cache.json history
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football reports"
             for attempt in 1 2 3; do
