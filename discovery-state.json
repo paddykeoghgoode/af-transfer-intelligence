@@ -4128,7 +4128,7 @@
     "status": "validated"
   },
   "bournemouthecho.co.uk": {
-    "checked": 1797997178.856273,
+    "checked": 1798083790.6220806,
     "status": "unverified"
   },
   "grimsbytelegraph.co.uk": {
@@ -5470,7 +5470,7 @@
     "status": "unverified"
   },
   "hammyend.com": {
-    "checked": 1797996035.9723516,
+    "checked": 1798083797.0155451,
     "status": "unverified"
   },
   "beesotted.com": {
@@ -5518,7 +5518,7 @@
     "status": "unverified"
   },
   "twtd.co.uk": {
-    "checked": 1797995464.6553972,
+    "checked": 1798083784.2035944,
     "status": "unverified"
   },
   "sunderlandnation.com": {
@@ -10038,11 +10038,11 @@
     "status": "unverified"
   },
   "extra:feanonline.nl": {
-    "checked": 1797910609.6055908,
+    "checked": 1798083808.9767654,
     "status": "checked"
   },
   "extra:webaslan.com": {
-    "checked": 1797910609.6056004,
+    "checked": 1798083808.9767754,
     "status": "checked"
   },
   "feed:https://61saat.com/rss/football": {
@@ -10055,11 +10055,11 @@
     "status": "validated"
   },
   "extra:61saat.com": {
-    "checked": 1797910609.6056056,
+    "checked": 1798083808.9767826,
     "status": "checked"
   },
   "extra:vamosciclon.com": {
-    "checked": 1797910609.6056092,
+    "checked": 1798083808.976786,
     "status": "checked"
   },
   "coquimbounido.cl": {
@@ -11053,7 +11053,7 @@
     "status": "validated"
   },
   "dailypost.co.uk": {
-    "checked": 1797996028.283331,
+    "checked": 1798083797.0257552,
     "status": "unverified"
   },
   "extra:rokerreport.sbnation.com": {
@@ -11676,5 +11676,14 @@
   "lemonde.fr": {
     "checked": 1798080023.373743,
     "status": "unverified"
+  },
+  "feed:https://www.61saat.com/rss/football": {
+    "checked": 1798083800.1601276,
+    "feed": [
+      "61saat.com",
+      "Turkish",
+      "https://www.61saat.com/rss/football"
+    ],
+    "status": "validated"
   }
 }
