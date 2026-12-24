@@ -1,4 +1,127 @@
 {
+  "alejandro balde": {
+    "aliases": [
+      "Alejandro Balde",
+      "Balde"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Barcelona",
+      "Juventus",
+      "Liverpool",
+      "Manchester United",
+      "Napoli",
+      "Other clubs",
+      "Roma",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "alejandro balde",
+    "display_name": "Alejandro Balde",
+    "current_club": "FC Barcelona",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-24T22:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "FC Barcelona": {
+        "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "observed_at": "2026-12-24T09:53:59.172285+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Balde",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q105681392": {
+        "qid": "Q105681392",
+        "name": "Alejandro Balde",
+        "aliases": [
+          "Alejandro Baldé Martínez",
+          "Álex Baldé"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q105681392",
+        "checked": 1798106046.8400707,
+        "birth_dates": [
+          {
+            "time": "+2003-10-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29",
+          "Q786"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q105681392",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T09:53:59.172285+00:00"
+      }
+    }
+  },
+  "sebastiano esposito": {
+    "aliases": [
+      "Sebastiano Esposito"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Lazio",
+      "Napoli",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "sebastiano esposito",
+    "display_name": "Sebastiano Esposito",
+    "current_club": "US Sassuolo Calcio",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-24T21:50:29+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "US Sassuolo Calcio": {
+        "source": "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio",
+        "observed_at": "2026-12-24T10:22:09.629874+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Sebastiano_Esposito",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q62076054": {
+        "qid": "Q62076054",
+        "name": "Sebastiano Esposito",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q62076054",
+        "checked": 1798108399.3621237,
+        "birth_dates": [
+          {
+            "time": "+2002-07-02T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q38"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q62076054",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:22:09.629874+00:00"
+      }
+    }
+  },
   "richarlison": {
     "aliases": [
       "Chiesa",
@@ -1780,72 +1903,6 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-24T20:45:40.719744+00:00",
     "curated_seed": true
-  },
-  "alejandro balde": {
-    "aliases": [
-      "Alejandro Balde",
-      "Balde"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Barcelona",
-      "Juventus",
-      "Liverpool",
-      "Manchester United",
-      "Napoli",
-      "Other clubs",
-      "Roma"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "alejandro balde",
-    "display_name": "Alejandro Balde",
-    "current_club": "FC Barcelona",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-24T18:03:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "FC Barcelona": {
-        "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
-        "observed_at": "2026-12-24T09:53:59.172285+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Balde",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q105681392": {
-        "qid": "Q105681392",
-        "name": "Alejandro Balde",
-        "aliases": [
-          "Alejandro Baldé Martínez",
-          "Álex Baldé"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q105681392",
-        "checked": 1798106046.8400707,
-        "birth_dates": [
-          {
-            "time": "+2003-10-18T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29",
-          "Q786"
-        ],
-        "position_ids": [
-          "Q90173132"
-        ],
-        "player_id": "wikidata:Q105681392",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T09:53:59.172285+00:00"
-      }
-    }
   },
   "sepp van den berg": {
     "aliases": [
@@ -4529,60 +4586,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-24T11:35:53+00:00"
-  },
-  "sebastiano esposito": {
-    "aliases": [
-      "Sebastiano Esposito"
-    ],
-    "clubs_linked": [
-      "Napoli",
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "sebastiano esposito",
-    "display_name": "Sebastiano Esposito",
-    "current_club": "US Sassuolo Calcio",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-24T11:30:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "US Sassuolo Calcio": {
-        "source": "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio",
-        "observed_at": "2026-12-24T10:22:09.629874+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Sebastiano_Esposito",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q62076054": {
-        "qid": "Q62076054",
-        "name": "Sebastiano Esposito",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q62076054",
-        "checked": 1798108399.3621237,
-        "birth_dates": [
-          {
-            "time": "+2002-07-02T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q38"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q62076054",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:22:09.629874+00:00"
-      }
-    }
   },
   "james trafford": {
     "aliases": [
@@ -195945,6 +195948,38 @@
       }
     }
   },
+  "van dijk": {
+    "aliases": [
+      "Van Dijk"
+    ],
+    "clubs_linked": [
+      "AC Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "van dijk",
+    "display_name": "Van Dijk",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-24T22:00:55+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "super lig'den": {
+    "aliases": [
+      "Süper Lig'den"
+    ],
+    "clubs_linked": [
+      "Galatasaray"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "super lig'den",
+    "display_name": "Süper Lig'den",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-24T21:58:00+00:00"
+  },
   "luis campos": {
     "aliases": [
       "Luis Campos"
@@ -198086,6 +198121,7 @@
   },
   "denis dragus": {
     "aliases": [
+      "Denis Draguș",
       "Denis Drăguș"
     ],
     "clubs_linked": [
@@ -198115,6 +198151,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-24T11:32:16+00:00"
+  },
+  "and camarda": {
+    "aliases": [
+      "And Camarda"
+    ],
+    "clubs_linked": [
+      "AC Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "and camarda",
+    "display_name": "And Camarda",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-24T11:15:17+00:00"
   },
   "viniciusa juniora": {
     "aliases": [
@@ -207936,22 +207988,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T14:35:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "van dijk": {
-    "aliases": [
-      "Van Dijk"
-    ],
-    "clubs_linked": [
-      "AC Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "van dijk",
-    "display_name": "Van Dijk",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T14:33:21+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
