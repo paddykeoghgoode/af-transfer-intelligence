@@ -29,14 +29,9 @@
       "date": "2026-12-25T00:40:32+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Kaio Jorge"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United have opened talks over a move for Cruzeiro striker Kaio Jorge as manager Mauricio Pochettino looks to strengthen his attack this winter.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "59988cce5aa2d7690291",
@@ -125,12 +120,7 @@
       "date": "2026-12-25T00:24:11+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Mike Penders"
-      ],
-      "player_evidence": [
-        "article_role"
-      ],
+      "possible_players": [],
       "snippet": "Chelsea have officially announced a contract extension for goalkeeper Mike Penders, tying him to the club until June 2033.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -609,7 +599,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Rio Ngumoha"
+        "Andoni Iraola"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:369",
@@ -643,7 +633,7 @@
       "country": "Unknown",
       "league": "Bundesliga",
       "possible_players": [
-        "Rio Ngumoha"
+        "Andoni Iraola"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:369",
@@ -721,7 +711,8 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Jonathan David"
+        "Jonathan David",
+        "Jonathan David's"
       ],
       "player_identity": {
         "player_id": "wiki:jonathan david|atletico madrid",
@@ -780,14 +771,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Nicolò Cambiaghi"
+        "Calciomercato Naples"
       ],
       "title_en": "Calciomercato Naples, eyes on Cambiaghi: the position of Bologna and the player",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "Tutto Napoli",
-      "english_match_detected": false,
-      "story_key": "Napoli|calciomercato naples",
       "snippet": "Il Napoli segue Nicolò Cambiaghi del Bologna in vista del mercato estivo. Giocatore e rossoblù non vorrebbero separarsi a gennaio.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -801,7 +787,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Bologna_FC_1909",
         "observed_at": "2026-12-24T10:12:26.393347+00:00"
       },
-      "identity_evidence": "wikipedia_squad_match"
+      "identity_evidence": "wikipedia_squad_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Tutto Napoli",
+      "english_match_detected": false,
+      "story_key": "Napoli|calciomercato naples"
     },
     {
       "id": "366bf97d5f1034e28c53",
@@ -817,14 +808,9 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Nicolò Cambiaghi"
+        "Calciomercato Naples"
       ],
       "title_en": "Calciomercato Naples, eyes on Cambiaghi: the position of Bologna and the player",
-      "related_reports": 1,
-      "related_publishers": 1,
-      "earliest_detected_source": "Tutto Napoli",
-      "english_match_detected": false,
-      "story_key": "Bologna|calciomercato naples",
       "snippet": "Il Napoli segue Nicolò Cambiaghi del Bologna in vista del mercato estivo. Giocatore e rossoblù non vorrebbero separarsi a gennaio.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -838,7 +824,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Bologna_FC_1909",
         "observed_at": "2026-12-24T10:12:26.393347+00:00"
       },
-      "identity_evidence": "wikipedia_squad_match"
+      "identity_evidence": "wikipedia_squad_match",
+      "related_reports": 1,
+      "related_publishers": 1,
+      "earliest_detected_source": "Tutto Napoli",
+      "english_match_detected": false,
+      "story_key": "Bologna|calciomercato naples"
     },
     {
       "id": "6b776eaf6c3faf7c6f8f",
@@ -1318,9 +1309,7 @@
       "date": "2026-12-24T22:45:09+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Alejandro Balde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
         "name": "Alejandro Balde",
@@ -1348,9 +1337,7 @@
       "date": "2026-12-24T22:45:09+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Alejandro Balde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
         "name": "Alejandro Balde",
@@ -1506,6 +1493,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
+        "Il Sassuolo",
         "Sebastiano Esposito"
       ],
       "player_identity": {
@@ -1825,9 +1813,7 @@
       "date": "2026-12-24T22:21:01+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Ronald Araujo"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:579",
         "name": "Ronald Araujo",
@@ -1840,9 +1826,6 @@
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
       "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ],
       "snippet": "Matteo Moretto reveals Liverpool are seriously considering triggering Ronald Araujo's €55m purchase option, with a final decision expected in April or May.",
       "snippet_type": "publisher_description"
     },
@@ -2258,7 +2241,8 @@
       "country": "Romania",
       "league": "Other / unclassified",
       "possible_players": [
-        "Radu Drăgușin"
+        "Radu Drăgușin",
+        "Radu Dragushin"
       ],
       "player_identity": {
         "player_id": "wiki:radu dragusin|acf fiorentina",
@@ -2797,7 +2781,8 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Sebastiano Esposito"
+        "Sebastiano Esposito",
+        "And Deket"
       ],
       "player_identity": {
         "player_id": "wiki:sebastiano esposito|us sassuolo calcio",
@@ -2827,7 +2812,8 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Sebastiano Esposito"
+        "Sebastiano Esposito",
+        "And Deket"
       ],
       "player_identity": {
         "player_id": "wiki:sebastiano esposito|us sassuolo calcio",
@@ -2966,7 +2952,8 @@
       "country": "Romania",
       "league": "La Liga",
       "possible_players": [
-        "Kylian Mbappé"
+        "Kylian Mbappe",
+        "Killian Mbappe"
       ],
       "player_identity": {
         "player_id": "wiki:kylian mbappe|real madrid cf",
@@ -3069,9 +3056,7 @@
       "date": "2026-12-24T21:45:00+00:00",
       "country": "Unknown",
       "league": "Bundesliga",
-      "possible_players": [
-        "Harry Kane"
-      ],
+      "possible_players": [],
       "snippet": "FC Bayern has a gem in Harry Kane.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -3490,7 +3475,7 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [
-        "Julián Alvarez"
+        "Julián Álvarez"
       ],
       "player_identity": {
         "player_id": "wiki:julian alvarez|atletico madrid",
@@ -3887,9 +3872,7 @@
       "title_en": "Back to Serie A? Where you can go in January",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Federico Chiesa"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:370",
         "name": "Federico Chiesa",
@@ -3903,10 +3886,7 @@
       },
       "snippet": "Chiesa torna in Serie A? Le possibili destinazioni dell'esterno ex Fiorentina e Juventus Il Federico Chiesa trascinatore dell’Europeo vinto dall’Ita",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "423e39ff5c6ad6f3f452",
@@ -3922,9 +3902,7 @@
       "title_en": "Italian reinforcement lions for Juventus? Liverpool made this decision on its future",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Giovanni Leoni"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:363",
         "name": "Giovanni Leoni",
@@ -3938,10 +3916,7 @@
       },
       "snippet": "Leoni a gennaio alla Juventus? Il Liverpool ha preso questa decisione sul futuro del giovane difensore",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "56020fe380c607e6a42b",
@@ -3957,9 +3932,7 @@
       "title_en": "Italian reinforcement lions for Juventus? Liverpool made this decision on its future",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Giovanni Leoni"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:363",
         "name": "Giovanni Leoni",
@@ -3973,10 +3946,7 @@
       },
       "snippet": "Leoni a gennaio alla Juventus? Il Liverpool ha preso questa decisione sul futuro del giovane difensore",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "377a6d6481845d5fe4e4",
@@ -4044,7 +4014,8 @@
       "country": "United Kingdom",
       "league": "Other / unclassified",
       "possible_players": [
-        "Thelo Aasgaard"
+        "Nathan Brown",
+        "Thelo Aasgaard’s Ibrox"
       ],
       "player_identity": {
         "player_id": "wiki:thelo aasgaard|r.s.c. anderlecht",
@@ -4132,7 +4103,8 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Ivan Toney"
+        "Ivan Toney",
+        "David Beckham"
       ],
       "player_identity": {
         "player_id": "wiki:ivan toney|al ahli saudi fc",
@@ -5011,7 +4983,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Alexis Mac Allister"
+        "Mac Allister's Anfield"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:372",
@@ -5045,7 +5017,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Bukayo Saka"
+        "Vini Jr"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:12",
@@ -5138,9 +5110,7 @@
       "title_en": "NAC transfer is not excluded: 'Does play a bit or we promote'",
       "country": "Netherlands",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Leo Greiml"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:leo greiml|nac breda",
         "name": "Leo Greiml",
@@ -5444,9 +5414,7 @@
       "date": "2026-12-24T20:32:24+00:00",
       "country": "Unknown",
       "league": "Eredivisie",
-      "possible_players": [
-        "Abdellah Ouazane"
-      ],
+      "possible_players": [],
       "snippet": "L’avenir d’Abdellah Ouazane pourrait prendre un nouveau tournant dans les prochaines semaines. Selon le média néerlandais Ajax Showtime, le 15 janvier…",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -5608,9 +5576,7 @@
       "date": "2026-12-24T20:30:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Rayan Aït-Nouri"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:392",
         "name": "Rayan Aït-Nouri",
@@ -5625,10 +5591,7 @@
       "snippet": "Mercato Milan, gli agenti di Rayan Ait-Nouri hanno proposto il terzino del Manchester City alla società rossonera: la situazione",
       "snippet_type": "publisher_description",
       "identity_evidence": "official_roster_name_match",
-      "title_en": "Milan Market, proposed Ait-Nouri of Manchester City: the answer of the redner leadership",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "title_en": "Milan Market, proposed Ait-Nouri of Manchester City: the answer of the redner leadership"
     },
     {
       "id": "1147c7baccdadfa460c5",
@@ -5643,9 +5606,7 @@
       "date": "2026-12-24T20:30:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Rayan Aït-Nouri"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:392",
         "name": "Rayan Aït-Nouri",
@@ -5660,10 +5621,7 @@
       "snippet": "Mercato Milan, gli agenti di Rayan Ait-Nouri hanno proposto il terzino del Manchester City alla società rossonera: la situazione",
       "snippet_type": "publisher_description",
       "identity_evidence": "official_roster_name_match",
-      "title_en": "Milan Market, proposed Ait-Nouri of Manchester City: the answer of the redner leadership",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "title_en": "Milan Market, proposed Ait-Nouri of Manchester City: the answer of the redner leadership"
     },
     {
       "id": "5b08740b4c53d580a261",
@@ -5973,9 +5931,7 @@
       "date": "2026-12-24T20:20:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Federico Chiesa"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:370",
         "name": "Federico Chiesa",
@@ -5990,10 +5946,7 @@
       "snippet": "Chiesa lascerà il Liverpool a gennaio: tutte le squadre dove può finire l'ex Juventus",
       "snippet_type": "publisher_description",
       "identity_evidence": "official_roster_name_match",
-      "title_en": "Church to the farewell to Liverpool: all teams where former Juventus can finish",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "title_en": "Church to the farewell to Liverpool: all teams where former Juventus can finish"
     },
     {
       "id": "f8ccb38963fdc739c392",
@@ -6008,9 +5961,7 @@
       "date": "2026-12-24T20:20:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Federico Chiesa"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:370",
         "name": "Federico Chiesa",
@@ -6025,10 +5976,7 @@
       "snippet": "Chiesa lascerà il Liverpool a gennaio: tutte le squadre dove può finire l'ex Juventus",
       "snippet_type": "publisher_description",
       "identity_evidence": "official_roster_name_match",
-      "title_en": "Church to the farewell to Liverpool: all teams where former Juventus can finish",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "title_en": "Church to the farewell to Liverpool: all teams where former Juventus can finish"
     },
     {
       "id": "69ac2da2036cbe3601f9",
@@ -6117,7 +6065,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Rafa Marín"
+        "Lang-Rafa Marin"
       ],
       "player_identity": {
         "player_id": "wiki:rafa marin|ssc napoli",
@@ -6274,9 +6222,7 @@
       "date": "2026-12-24T20:12:25+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Martin Baturina"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United and Chelsea have made enquiries about a deal to sign Como attacking midfielder Martin Baturina, according to La Gazzetta dello Sport. While head",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -6290,10 +6236,7 @@
         "source_url": "https://en.wikipedia.org/wiki/Como_1907",
         "observed_at": "2026-12-24T10:12:27.144420+00:00"
       },
-      "identity_evidence": "wikipedia_squad_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "010cc352f9d2511eece7",
@@ -6308,9 +6251,7 @@
       "date": "2026-12-24T20:12:25+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Martin Baturina"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United and Chelsea have made enquiries about a deal to sign Como attacking midfielder Martin Baturina, according to La Gazzetta dello Sport. While head",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -6324,10 +6265,7 @@
         "source_url": "https://en.wikipedia.org/wiki/Como_1907",
         "observed_at": "2026-12-24T10:12:27.144420+00:00"
       },
-      "identity_evidence": "wikipedia_squad_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "wikipedia_squad_match"
     },
     {
       "id": "994a316aadda0ec1078a",
@@ -6566,9 +6504,7 @@
       "date": "2026-12-24T20:00:32+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Nicolò Cambiaghi"
-      ],
+      "possible_players": [],
       "title_en": "Naples on Cambiaghi, the position of Bologna emerges: the price is already fixed",
       "snippet": "Nicolò Cambiaghi è un obiettivo del Napoli per rinforzare le corsie offensive: il Bologna valuta l'esterno almeno 25 milioni di euro.",
       "snippet_type": "publisher_description",
@@ -6598,9 +6534,7 @@
       "date": "2026-12-24T20:00:32+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Nicolò Cambiaghi"
-      ],
+      "possible_players": [],
       "title_en": "Naples on Cambiaghi, the position of Bologna emerges: the price is already fixed",
       "snippet": "Nicolò Cambiaghi è un obiettivo del Napoli per rinforzare le corsie offensive: il Bologna valuta l'esterno almeno 25 milioni di euro.",
       "snippet_type": "publisher_description",
@@ -6747,7 +6681,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Sadio Mané"
+        "Sadio Mane"
       ],
       "player_identity": {
         "player_id": "wiki:sadio mane|al nassr fc",
@@ -7033,9 +6967,7 @@
       "date": "2026-12-24T19:52:00+00:00",
       "country": "Netherlands",
       "league": "Premier League",
-      "possible_players": [
-        "Lamine Camara"
-      ],
+      "possible_players": [],
       "title_en": "'Liverpool sees opportunity after failed Chelsea transfer and reports to Monaco'",
       "snippet": "Liverpool heeft de eerste stappen gezet om Lamine Camara naar Anfield te halen. De Engelse topclub heeft contact opgenomen met AS Monaco en het kamp",
       "snippet_type": "publisher_description",
@@ -7065,9 +6997,7 @@
       "date": "2026-12-24T19:52:00+00:00",
       "country": "Netherlands",
       "league": "Premier League",
-      "possible_players": [
-        "Lamine Camara"
-      ],
+      "possible_players": [],
       "title_en": "'Liverpool sees opportunity after failed Chelsea transfer and reports to Monaco'",
       "snippet": "Liverpool heeft de eerste stappen gezet om Lamine Camara naar Anfield te halen. De Engelse topclub heeft contact opgenomen met AS Monaco en het kamp",
       "snippet_type": "publisher_description",
@@ -7097,9 +7027,7 @@
       "date": "2026-12-24T19:52:00+00:00",
       "country": "Netherlands",
       "league": "Ligue 1",
-      "possible_players": [
-        "Lamine Camara"
-      ],
+      "possible_players": [],
       "title_en": "'Liverpool sees opportunity after failed Chelsea transfer and reports to Monaco'",
       "snippet": "Liverpool heeft de eerste stappen gezet om Lamine Camara naar Anfield te halen. De Engelse topclub heeft contact opgenomen met AS Monaco en het kamp",
       "snippet_type": "publisher_description",
@@ -7314,14 +7242,9 @@
       "date": "2026-12-24T19:43:13+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Ben White"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United and Liverpool are reportedly keeping tabs on Arsenal defender Ben White, as per TEAMtalk. After moving to the Emirates Stadium from Brighton and",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "8379cf78c4cf335c8867",
@@ -7336,14 +7259,9 @@
       "date": "2026-12-24T19:43:13+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Ben White"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United and Liverpool are reportedly keeping tabs on Arsenal defender Ben White, as per TEAMtalk. After moving to the Emirates Stadium from Brighton and",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "8a47120f075980df76e7",
@@ -7808,9 +7726,7 @@
       "date": "2026-12-24T19:30:54+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Jean-Philippe Mateta"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:223",
         "name": "Jean-Philippe Mateta",
@@ -9906,9 +9822,7 @@
       "date": "2026-12-24T18:30:03+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Nathan Ngoy"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:nathan ngoy|lille osc",
         "name": "Nathan Ngoy",
@@ -10262,7 +10176,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Vinícius Júnior"
+        "Reignite Vinicius Junior"
       ],
       "player_identity": {
         "player_id": "wiki:vinicius junior|real madrid cf",
@@ -10326,9 +10240,7 @@
       "date": "2026-12-24T18:20:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Luis Suárez"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
         "name": "Luis Suárez",
@@ -10488,9 +10400,7 @@
       "date": "2026-12-24T18:19:10+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Ollie Watkins"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:55",
         "name": "Ollie Watkins",
@@ -10608,7 +10518,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Jacobo Ramón"
+        "Decide Jacobo Ramon"
       ],
       "player_identity": {
         "player_id": "wiki:jacobo ramon|como 1907",
@@ -11035,9 +10945,7 @@
       "title_en": "From England, Rome would have presented an offer for Dorgu. The details of the proposal",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -11051,10 +10959,7 @@
       },
       "snippet": "Patrick Dorgu nel mirino della Roma: segui tutte le news live, trattativa, cifre e aggiornamenti sull'esterno del Manchester United",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "de1076115cc212dc8ba9",
@@ -11234,9 +11139,7 @@
       "date": "2026-12-24T18:03:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Alejandro Balde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
         "name": "Alejandro Balde",
@@ -11279,9 +11182,7 @@
       "date": "2026-12-24T18:01:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Sepp van den Berg"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:85",
         "name": "Sepp van den Berg",
@@ -11560,9 +11461,7 @@
       "date": "2026-12-24T18:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Luis Suárez"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
         "name": "Luis Suárez",
@@ -12218,6 +12117,7 @@
       "country": "Unknown",
       "league": "Super Lig",
       "possible_players": [
+        "Serhou Guirassy'i",
         "Serhou Guirassy"
       ],
       "player_identity": {
@@ -12409,9 +12309,7 @@
       "date": "2026-12-24T17:40:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Rubén Vargas"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:ruben vargas|sevilla fc",
         "name": "Rubén Vargas",
@@ -12600,9 +12498,7 @@
       "date": "2026-12-24T17:30:49+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Christos Mandas"
-      ],
+      "possible_players": [],
       "title_en": "Inter, Mandas enchants in Supercoppa and attracts half Europe",
       "snippet": "La finale di Supercoppa italiana ha acceso i riflettori su Christos Mandas.",
       "snippet_type": "publisher_description",
@@ -13122,9 +13018,7 @@
       "date": "2026-12-24T17:15:14+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Junior Kroupi"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
         "name": "Junior Kroupi",
@@ -13165,9 +13059,7 @@
       "date": "2026-12-24T17:15:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Junior Kroupi"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
         "name": "Junior Kroupi",
@@ -13253,7 +13145,7 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [
-        "Rafa Marín"
+        "Rafa Marin"
       ],
       "player_identity": {
         "player_id": "wiki:rafa marin|ssc napoli",
@@ -13841,7 +13733,8 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Harrison Reed"
+        "Harrison Reed",
+        "Josh Cullen"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:270",
@@ -13930,6 +13823,7 @@
       "country": "Germany",
       "league": "Bundesliga",
       "possible_players": [
+        "DFB-Star Kevin Schade",
         "Kevin Schade"
       ],
       "player_identity": {
@@ -14278,9 +14172,7 @@
       "date": "2026-12-24T17:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Lamare Bogarde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:35",
         "name": "Lamare Bogarde",
@@ -14307,9 +14199,7 @@
       "date": "2026-12-24T17:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Lamare Bogarde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:35",
         "name": "Lamare Bogarde",
@@ -14501,7 +14391,8 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Michael Olise"
+        "Michael Olise",
+        "Michael Olise's"
       ],
       "player_identity": {
         "player_id": "wiki:michael olise|fc bayern munich",
@@ -14806,9 +14697,7 @@
       "title_en": "Stones can return to Premier League: the move of agents who can change the 2027 of Inter",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "John Stones"
-      ],
+      "possible_players": [],
       "snippet": "Acquistato per rappresentare il leader difensivo - tecnico e mentale - dell&#39;Inter di Cristian Chivu, John Stones non &egrave; riuscito finora a costruirsi quella centralit&agrave;",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -17040,9 +16929,7 @@
       "date": "2026-12-24T16:00:00+00:00",
       "country": "Netherlands",
       "league": "Eredivisie",
-      "possible_players": [
-        "Anis Hadj Moussa"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:anis hadj moussa|feyenoord",
         "name": "Anis Hadj Moussa",
@@ -17348,7 +17235,8 @@
       "country": "France",
       "league": "Other / unclassified",
       "possible_players": [
-        "Quentin Ndjantou"
+        "Quentin Ndjantou",
+        "Quentin Ndjantou's"
       ],
       "player_identity": {
         "player_id": "wiki:quentin ndjantou|paris saint-germain fc",
@@ -17592,7 +17480,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Raúl Asencio"
+        "Raul Asencio"
       ],
       "player_identity": {
         "player_id": "wiki:raul asencio|real madrid cf",
@@ -18857,9 +18745,7 @@
       "date": "2026-12-24T15:22:53+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -19045,6 +18931,8 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
+        "Affaire Arthur Zagré",
+        "John William Somda",
         "Arthur Zagré"
       ],
       "player_identity": {
@@ -19590,9 +19478,7 @@
       "date": "2026-12-24T15:00:48+00:00",
       "country": "Unknown",
       "league": "Super Lig",
-      "possible_players": [
-        "Amir Rrahmani"
-      ],
+      "possible_players": [],
       "snippet": "Il Besiktas cambia strategia per Amir Rrahmani: approfittando della rottura tra il difensore kosovaro e il Napoli, punta ad acquistarlo gratuitamente.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -19622,9 +19508,7 @@
       "date": "2026-12-24T15:00:48+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Amir Rrahmani"
-      ],
+      "possible_players": [],
       "snippet": "Il Besiktas cambia strategia per Amir Rrahmani: approfittando della rottura tra il difensore kosovaro e il Napoli, punta ad acquistarlo gratuitamente.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -19868,14 +19752,9 @@
       "date": "2026-12-24T15:00:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Mauro Tassotti"
-      ],
+      "possible_players": [],
       "snippet": "Former Milan defender Mauro Tassotti feels it will be hard for the Rossoneri to replace Mario Gila in January and believes that any new signing",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "09f83410eb5f5b827b64",
@@ -20215,9 +20094,7 @@
       "date": "2026-12-24T15:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Braiden Graham"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:654",
         "name": "Braiden Graham",
@@ -20372,7 +20249,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Junior Kroupi"
+        "Eli Junior Kroupi"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
@@ -20406,7 +20283,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Junior Kroupi"
+        "Eli Junior Kroupi"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
@@ -20440,7 +20317,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Junior Kroupi"
+        "Eli Junior Kroupi"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
@@ -20519,7 +20396,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Vinícius Júnior"
+        "Vinicius Junior"
       ],
       "player_identity": {
         "player_id": "wiki:vinicius junior|real madrid cf",
@@ -21173,7 +21050,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Luis Suárez"
+        "Luis Suarez"
       ],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
@@ -21851,9 +21728,7 @@
       "date": "2026-12-24T14:30:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Niclas Füllkrug"
-      ],
+      "possible_players": [],
       "snippet": "Niclas Füllkrug had finally hit a goal drought at Werder Bremen. The big German has gone three matches without a goal after scoring 11 in",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -21897,9 +21772,7 @@
       "date": "2026-12-24T14:30:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Mohamed Simakan"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:mohamed simakan|al nassr fc",
         "name": "Mohamed Simakan",
@@ -22311,9 +22184,7 @@
       "date": "2026-12-24T14:20:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Simon Ebonog"
-      ],
+      "possible_players": [],
       "title_en": "OM Mercato: rain of good news in the Ebonog folder",
       "snippet": "Ciblé par l’OM pour renforcer son milieu de terrain au mercato, Simon Ebonog (Le Havre, 22 ans) coche plusieurs cases pour rentrer dans le moule",
       "snippet_type": "publisher_description",
@@ -22486,9 +22357,7 @@
       "date": "2026-12-24T14:15:23+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Alejandro Balde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
         "name": "Alejandro Balde",
@@ -22772,6 +22641,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
+        "Noticias de Chivas",
+        "Stéphano Carrillo",
+        "Brandon Vázquez",
         "Obed Vargas"
       ],
       "player_identity": {
@@ -23064,9 +22936,7 @@
       "date": "2026-12-24T14:05:29+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Lloyd Kelly"
-      ],
+      "possible_players": [],
       "title_en": "Requests from Premier for Kelly: Carnevali evaluates the proposals",
       "snippet": "Juventus, sirene dalla Premier League per Lloyd Kelly. Sunderland e Crystal Palace tra le società interessate, possibile cessione a gennaio.",
       "snippet_type": "publisher_description",
@@ -23521,9 +23391,7 @@
       "date": "2026-12-24T14:00:13+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Donyell Malen"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:donyell malen|as roma",
         "name": "Donyell Malen",
@@ -23709,7 +23577,7 @@
       "country": "Italy",
       "league": "Other / unclassified",
       "possible_players": [
-        "Mohamed Simakan"
+        "Le Normand"
       ],
       "player_identity": {
         "player_id": "wiki:mohamed simakan|al nassr fc",
@@ -24176,7 +24044,7 @@
       "country": "Germany",
       "league": "Other / unclassified",
       "possible_players": [
-        "Vinícius Júnior"
+        "Vinicius Junior"
       ],
       "player_identity": {
         "player_id": "wiki:vinicius junior|real madrid cf",
@@ -24650,9 +24518,7 @@
       "date": "2026-12-24T13:45:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Christian Kofane"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:christian kofane|bayer 04 leverkusen",
         "name": "Christian Kofane",
@@ -25590,9 +25456,7 @@
       "date": "2026-12-24T13:30:00+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -25858,6 +25722,7 @@
       "country": "Unknown",
       "league": "Super Lig",
       "possible_players": [
+        "Edon Zhegrova'nın",
         "Edon Zhegrova"
       ],
       "player_identity": {
@@ -26191,9 +26056,7 @@
       "date": "2026-12-24T13:19:09+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -26221,9 +26084,7 @@
       "date": "2026-12-24T13:19:09+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -26374,9 +26235,7 @@
       "date": "2026-12-24T13:15:00+00:00",
       "country": "Unknown",
       "league": "Bundesliga",
-      "possible_players": [
-        "David Santos Daiber"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:david santos daiber|fc bayern munich",
         "name": "David Santos Daiber",
@@ -26502,6 +26361,7 @@
       "country": "United Kingdom",
       "league": "Other / unclassified",
       "possible_players": [
+        "Chris Jack",
         "Thelo Aasgaard"
       ],
       "player_identity": {
@@ -26714,7 +26574,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Luis Suárez"
+        "Luis Suarez"
       ],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
@@ -26813,9 +26673,7 @@
       "date": "2026-12-24T13:09:27+00:00",
       "country": "Turkey",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Renato Nhaga"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:renato nhaga|galatasaray s.k. (football)",
         "name": "Renato Nhaga",
@@ -26995,7 +26853,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Kevin De Bruyne"
+        "Kevin de Bruyne"
       ],
       "title_en": "PSV and Napoli agreed on the terms of the transfer of Kevin de Bruyne",
       "player_identity": {
@@ -27133,9 +26991,7 @@
       "date": "2026-12-24T13:01:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Wesley Fofana"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:145",
         "name": "Wesley Fofana",
@@ -27224,6 +27080,7 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [
+        "L'avviso di Tassotti",
         "Tiago Gabriel"
       ],
       "player_identity": {
@@ -27520,6 +27377,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
+        "Xabi Alonso",
         "Mike Penders"
       ],
       "player_identity": {
@@ -27548,9 +27406,7 @@
       "date": "2026-12-24T13:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Folarin Balogun"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
         "name": "Folarin Balogun",
@@ -27737,7 +27593,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Nico González"
+        "Nico Gonzalez"
       ],
       "player_identity": {
         "player_id": "wiki:nico gonzalez|juventus fc",
@@ -27899,9 +27755,7 @@
       "title_en": "Calciomercato Roma, Vaz returns from the Hull City but will not stay in Trigoria: a Serie A club asks for information",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Robinio Vaz"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:637",
         "name": "Robinio Vaz",
@@ -27929,9 +27783,7 @@
       "title_en": "Calciomercato Roma, Vaz returns from the Hull City but will not stay in Trigoria: a Serie A club asks for information",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Robinio Vaz"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:637",
         "name": "Robinio Vaz",
@@ -28020,7 +27872,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Jean-Philippe Mateta"
+        "Jean Philippe-Mateta"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:223",
@@ -28243,7 +28095,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Jean-Philippe Mateta"
+        "Skurriler Wechsel"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:223",
@@ -28466,9 +28318,7 @@
       "date": "2026-12-24T12:48:41+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Louis Page"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:louis page|leicester city f.c.",
         "name": "Louis Page",
@@ -29010,7 +28860,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Folarin Balogun"
+        "Jorge Mendes"
       ],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
@@ -29502,7 +29352,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "João Mário"
+        "Joao Mario"
       ],
       "player_identity": {
         "player_id": "wiki:joao mario|acf fiorentina",
@@ -29857,7 +29707,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Rio Ngumoha"
+        "Rio Ngomoha"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:369",
@@ -29891,7 +29741,7 @@
       "country": "Unknown",
       "league": "Bundesliga",
       "possible_players": [
-        "Rio Ngumoha"
+        "Rio Ngomoha"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:369",
@@ -30275,7 +30125,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Thelo Aasgaard"
+        "Chris Jack"
       ],
       "player_identity": {
         "player_id": "wiki:thelo aasgaard|r.s.c. anderlecht",
@@ -30503,7 +30353,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Antonio Rüdiger"
+        "Antonio Rudiger",
+        "Fix Major Pochettino Issue"
       ],
       "player_identity": {
         "player_id": "wiki:antonio rudiger|real madrid cf",
@@ -30693,7 +30544,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Luis Suárez"
+        "Ideal Destination",
+        "Luis Suarez Alternative"
       ],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
@@ -31139,7 +30991,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Roberto Fernández"
+        "Roberto Fernandez"
       ],
       "player_identity": {
         "player_id": "wiki:roberto fernandez|rcd espanyol",
@@ -31381,9 +31233,7 @@
       "date": "2026-12-24T12:06:14+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Jean-Philippe Mateta"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:223",
         "name": "Jean-Philippe Mateta",
@@ -31410,9 +31260,7 @@
       "date": "2026-12-24T12:06:14+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Jean-Philippe Mateta"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:223",
         "name": "Jean-Philippe Mateta",
@@ -31687,9 +31535,7 @@
       "date": "2026-12-24T12:01:01+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Louis Page"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:louis page|leicester city f.c.",
         "name": "Louis Page",
@@ -32524,7 +32370,7 @@
       "country": "Netherlands",
       "league": "Bundesliga",
       "possible_players": [
-        "David Santos Daiber"
+        "Bayern München"
       ],
       "player_identity": {
         "player_id": "wiki:david santos daiber|fc bayern munich",
@@ -32780,7 +32626,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Vedat Muriqi"
+        "Vedat Muriqi",
+        "Javier Aguirre",
+        "Javier Aguirre's"
       ],
       "player_identity": {
         "player_id": "wiki:vedat muriqi|fenerbahce s.k. (football)",
@@ -32870,7 +32718,7 @@
       "country": "France",
       "league": "Other / unclassified",
       "possible_players": [
-        "Luis Suárez"
+        "Luis Suarez"
       ],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
@@ -32943,9 +32791,7 @@
       "date": "2026-12-24T11:47:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Lassine Sinayoko"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:lassine sinayoko|paris fc",
         "name": "Lassine Sinayoko",
@@ -33201,9 +33047,7 @@
       "date": "2026-12-24T11:40:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Conor Gallagher"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:519",
         "name": "Conor Gallagher",
@@ -33230,9 +33074,7 @@
       "date": "2026-12-24T11:40:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Conor Gallagher"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:519",
         "name": "Conor Gallagher",
@@ -33682,6 +33524,7 @@
       "country": "Unknown",
       "league": "Bundesliga",
       "possible_players": [
+        "Andoni Iraola",
         "Rio Ngumoha"
       ],
       "player_identity": {
@@ -35413,6 +35256,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
+        "Vinicius Jr",
         "Antonio Nusa"
       ],
       "player_identity": {
@@ -35442,6 +35286,7 @@
       "country": "United Kingdom",
       "league": "La Liga",
       "possible_players": [
+        "Vinicius Jr",
         "Antonio Nusa"
       ],
       "player_identity": {
@@ -35574,9 +35419,7 @@
       "date": "2026-12-24T11:03:12+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Jarell Quansah"
-      ],
+      "possible_players": [],
       "snippet": "Bayer Leverkusen sporting director Simon Rolfes says his side would be helpless to stop Liverpool signing Jarell Quansah next year. The centre-back came up through",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -35673,9 +35516,7 @@
       "date": "2026-12-24T11:01:40+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Rio Ngumoha"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool manager Andoni Iraola has said he is not involved in contract talks for Rio Ngumoha but hopes the winger signs a new deal.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -35689,10 +35530,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "5c5e13e961db3fedf609",
@@ -36170,9 +36008,7 @@
       "title_en": "FC Barcelona Mercato: the PSG offers €300 million for Yamal, Mbappé in the coup!",
       "country": "France",
       "league": "Ligue 1",
-      "possible_players": [
-        "Lamine Yamal"
-      ],
+      "possible_players": [],
       "snippet": "Si l’opération n’a qu’une infime chance d’aboutir, le PSG aurait relancé la piste menant à Lamine Yamal (19 ans) au FC Barcelone.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -36959,7 +36795,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Emirhan İlkhan"
+        "Transferde Emirhan İlkhan"
       ],
       "player_identity": {
         "player_id": "wiki:emirhan ilkhan|torino fc",
@@ -37069,7 +36905,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Michael Keane"
+        "David Moyes"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:231",
@@ -38066,9 +37902,7 @@
       "date": "2026-12-24T10:30:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Wesley Fofana"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:145",
         "name": "Wesley Fofana",
@@ -38082,10 +37916,7 @@
       },
       "snippet": "In the last few hours, Wesley Fofana has been linked to AC Milan as an option for the defence. It did not take long for",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "200a348ee9e175b77fba",
@@ -38100,9 +37931,7 @@
       "date": "2026-12-24T10:30:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Wesley Fofana"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:145",
         "name": "Wesley Fofana",
@@ -38116,10 +37945,7 @@
       },
       "snippet": "In the last few hours, Wesley Fofana has been linked to AC Milan as an option for the defence. It did not take long for",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "feb7e68d7c3b4ffa6bc8",
@@ -38636,7 +38462,7 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [
-        "Tiago Gabriel"
+        "Tiago Gabriel-Milan"
       ],
       "player_identity": {
         "player_id": "wiki:tiago gabriel|us lecce",
@@ -38933,9 +38759,7 @@
       "title_en": "Good news for Naples? A big European gives up Zirkzee",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Joshua Zirkzee"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:440",
         "name": "Joshua Zirkzee",
@@ -38949,10 +38773,7 @@
       },
       "identity_evidence": "official_roster_name_match",
       "snippet": "Calciomercato Napoli, Joshua Zirkzee resta un obiettivo per gennaio tra l'interesse dei club italiani e le strategie del Manchester United",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "0145dea277413da789ff",
@@ -39046,6 +38867,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
+        "Matthias Jaissle",
         "Sven Botman"
       ],
       "player_identity": {
@@ -39102,9 +38924,7 @@
       "date": "2026-12-24T10:18:24+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Junior Kroupi"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:78",
         "name": "Junior Kroupi",
@@ -39118,10 +38938,7 @@
       },
       "snippet": "It is an open secret that Tottenham Hotspur are prioritising signing a number nine during the January window.",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "9d942a3df7ec9622da13",
@@ -39392,9 +39209,7 @@
       "date": "2026-12-24T10:15:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Roberto Fernández"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:roberto fernandez|rcd espanyol",
         "name": "Roberto Fernández",
@@ -39452,9 +39267,7 @@
       "title_en": "'Everton catches bone for first winter top transfer: 45 million bid rejected'",
       "country": "Belgium",
       "league": "Premier League",
-      "possible_players": [
-        "Luis Suárez"
-      ],
+      "possible_players": [],
       "snippet": "Everton heeft naar verluidt een bod van 45 miljoen euro uitgebracht op Luis Suárez. Sporting wil zijn Colombiaanse doelpuntenmaker deze winter niet kwijt.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -39650,6 +39463,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
+        "Calciomercato Torino",
         "Sebastiano Esposito"
       ],
       "player_identity": {
@@ -39738,9 +39552,7 @@
       "title_en": "Back to fashion Zhegrova: little space at Juventus, Fabiani smells the occasion for January",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Edon Zhegrova"
-      ],
+      "possible_players": [],
       "snippet": "Calciomercato Lazio, il direttore sportivo Angelo Fabiani torna a pensare a Edon Zhegrova: le difficoltà alla Juventus potrebbero favorire il trasferimento nella Capitale",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -39770,9 +39582,7 @@
       "title_en": "Back to fashion Zhegrova: little space at Juventus, Fabiani smells the occasion for January",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Edon Zhegrova"
-      ],
+      "possible_players": [],
       "snippet": "Calciomercato Lazio, il direttore sportivo Angelo Fabiani torna a pensare a Edon Zhegrova: le difficoltà alla Juventus potrebbero favorire il trasferimento nella Capitale",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -40027,7 +39837,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Alexander Isak"
+        "Alexander Isak Newcastle"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:379",
@@ -40199,9 +40009,7 @@
       "title_en": "Mercato OM: Team confirms, a Genesio executive wants to leave this winter!",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Emerson Palmieri"
-      ],
+      "possible_players": [],
       "snippet": "Après plusieurs semaines de spéculations dans la presse brésilienne, L’Équipe confirme ce jeudi la volonté d’Emerson Palmieri de quitter",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -40260,9 +40068,7 @@
       "date": "2026-12-24T10:03:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Folarin Balogun"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
         "name": "Folarin Balogun",
@@ -40289,9 +40095,7 @@
       "date": "2026-12-24T10:03:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Folarin Balogun"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
         "name": "Folarin Balogun",
@@ -40393,9 +40197,7 @@
       "title_en": "Calciomercato Milan, Kovačić already in January? Modrić's call and the low cost disaster",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Mateo Kovačić"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:406",
         "name": "Mateo Kovačić",
@@ -40409,10 +40211,7 @@
       },
       "snippet": "Il Milan pensa a Mateo Kovačić come erede di Luka Modrić: non solo a zero in estate, ma spunta l'ipotesi low cost già a gennaio",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "64d3e92c2d02b593b5f1",
@@ -40443,9 +40242,7 @@
       "title_en": "Borrow in January: Bavaria offers Santos Daiber in Barcelona!",
       "country": "Germany",
       "league": "La Liga",
-      "possible_players": [
-        "David Santos Daiber"
-      ],
+      "possible_players": [],
       "snippet": "Der FC Bayern hat David Santos Daiber bei Espanyol Barcelona angeboten. Eine Leihe im Januar ist im Gespräch.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -40475,9 +40272,7 @@
       "title_en": "Borrow in January: Bavaria offers Santos Daiber in Barcelona!",
       "country": "Germany",
       "league": "Bundesliga",
-      "possible_players": [
-        "David Santos Daiber"
-      ],
+      "possible_players": [],
       "snippet": "Der FC Bayern hat David Santos Daiber bei Espanyol Barcelona angeboten. Eine Leihe im Januar ist im Gespräch.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -40947,9 +40742,7 @@
       "title_en": "The Almería plans for the January market",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "João Gonçalves"
-      ],
+      "possible_players": [],
       "snippet": "Joao Gonçalves, director deportivo del Almería, ya trabaja en la incorporación de tres refuerzos para García Pimienta: un central, un extremo y un delantero centro,",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -40978,9 +40771,7 @@
       "date": "2026-12-24T09:59:15+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Franco Mastantuono"
-      ],
+      "possible_players": [],
       "snippet": "Multiple sources claim that Fiorentina and Real Madrid are considering ending Franco Mastantuono's loan mid-season as the Argentine has grown frustrated at",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -41740,14 +41531,9 @@
       "date": "2026-12-24T09:45:16+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Ben White"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool and Man Utd are reportedly interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "6f8edf12353490b135a4",
@@ -41762,14 +41548,9 @@
       "date": "2026-12-24T09:45:16+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Ben White"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool and Man Utd are reportedly interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "e33ee938fccbc7467542",
@@ -41784,14 +41565,9 @@
       "date": "2026-12-24T09:45:16+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Ben White"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool and Man Utd are reportedly interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "2d5aedfb0d4de375bb29",
@@ -41944,6 +41720,7 @@
       "country": "Italy",
       "league": "Serie A",
       "possible_players": [
+        "Il Corriere",
         "Luis Henrique"
       ],
       "player_identity": {
@@ -42186,9 +41963,7 @@
       "title_en": "Any chance for January? Naples also looks for a tip and thinks about it",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Gianluca Scamacca"
-      ],
+      "possible_players": [],
       "snippet": "Calciomercato Napoli, Gianluca Scamacca potrebbe lasciare l'Atalanta e diventare un'opportunità per gli azzurri nella corsa al nuovo centravanti",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -42315,7 +42090,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Alejandro Balde"
+        "Il Barcellona"
       ],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
@@ -42635,9 +42410,7 @@
       "date": "2026-12-24T09:30:31+00:00",
       "country": "Unknown",
       "league": "La Liga",
-      "possible_players": [
-        "Franco Mastantuono"
-      ],
+      "possible_players": [],
       "snippet": "Multiple sources claim that Fiorentina and Real Madrid are considering ending Franco Mastantuono's loan mid-season as the Argentine has grown frustrated at",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -42666,9 +42439,7 @@
       "date": "2026-12-24T09:30:31+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Franco Mastantuono"
-      ],
+      "possible_players": [],
       "snippet": "Multiple sources claim that Fiorentina and Real Madrid are considering ending Franco Mastantuono's loan mid-season as the Argentine has grown frustrated at",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -42792,9 +42563,7 @@
       "title_en": "Raum can become a market opportunity: January or June? The crossroads that change the plans of Juve",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "David Raum"
-      ],
+      "possible_players": [],
       "snippet": "Juventus su David Raum. Per i bianconeri determinante capire se puntarci da gennaio oppure aspettare giugno e cambiare strategia di mercato",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -43598,7 +43367,8 @@
       "country": "Turkey",
       "league": "Super Lig",
       "possible_players": [
-        "Matteo Politano"
+        "Matteo Politano",
+        "Eagle Matteo Politano"
       ],
       "player_identity": {
         "player_id": "wiki:matteo politano|ssc napoli",
@@ -43702,7 +43472,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Luis Suárez"
+        "Immediately Replies"
       ],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
@@ -44290,7 +44060,7 @@
       "country": "France",
       "league": "Ligue 1",
       "possible_players": [
-        "Guéla Doué"
+        "Guela Doué"
       ],
       "player_identity": {
         "player_id": "wiki:guela doue|bayer 04 leverkusen",
@@ -44368,14 +44138,9 @@
       "date": "2026-12-24T09:04:07+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Paul Scholes"
-      ],
+      "possible_players": [],
       "snippet": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "09cef85a7cc43706e127",
@@ -44390,9 +44155,7 @@
       "date": "2026-12-24T09:04:07+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Piero Hincapié"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:9",
         "name": "Piero Hincapié",
@@ -44625,9 +44388,7 @@
       "date": "2026-12-24T09:02:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Donyell Malen"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:donyell malen|as roma",
         "name": "Donyell Malen",
@@ -44654,9 +44415,7 @@
       "date": "2026-12-24T09:02:00+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Donyell Malen"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:donyell malen|as roma",
         "name": "Donyell Malen",
@@ -45490,9 +45249,7 @@
       "title_en": "Roma, Oosterwolde returns to the field: Gasperini follows it on TV. The last",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Jayden Oosterwolde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:jayden oosterwolde|fenerbahce s.k. (football)",
         "name": "Jayden Oosterwolde",
@@ -45550,7 +45307,9 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
-        "Ibrahim Maza"
+        "Ibrahim Maza",
+        "Lionel Messi",
+        "Lionel Messi's"
       ],
       "player_identity": {
         "player_id": "wiki:ibrahim maza|bayer 04 leverkusen",
@@ -45651,9 +45410,7 @@
       "date": "2026-12-24T08:50:39+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Éder Militão"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:eder militao|real madrid cf",
         "name": "Éder Militão",
@@ -45680,9 +45437,7 @@
       "date": "2026-12-24T08:50:39+00:00",
       "country": "Unknown",
       "league": "La Liga",
-      "possible_players": [
-        "Éder Militão"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:eder militao|real madrid cf",
         "name": "Éder Militão",
@@ -46583,9 +46338,7 @@
       "date": "2026-12-24T08:32:38+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Luis Suárez"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:luis suarez|sporting cp",
         "name": "Luis Suárez",
@@ -46975,7 +46728,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Patrick Dorgu"
+        "All-round Rome"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
@@ -47867,9 +47620,7 @@
       "title_en": "TUTTOSPORT | Calciomercato Roma, Milan seeks the replacement of Gila: among the candidates is Ghilardi",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Daniele Ghilardi"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:daniele ghilardi|as roma",
         "name": "Daniele Ghilardi",
@@ -47897,9 +47648,7 @@
       "title_en": "TUTTOSPORT | Calciomercato Roma, Milan seeks the replacement of Gila: among the candidates is Ghilardi",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Daniele Ghilardi"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:daniele ghilardi|as roma",
         "name": "Daniele Ghilardi",
@@ -48150,7 +47899,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Harry Amass"
+        "Forget Scarles"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:424",
@@ -48520,9 +48269,7 @@
       "date": "2026-12-24T08:02:39+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Folarin Balogun"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
         "name": "Folarin Balogun",
@@ -48810,9 +48557,7 @@
       "date": "2026-12-24T08:00:11+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Nathan Ngoy"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:nathan ngoy|lille osc",
         "name": "Nathan Ngoy",
@@ -49527,6 +49272,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
+        "Andoni Iraola",
         "Rio Ngumoha"
       ],
       "player_identity": {
@@ -49678,9 +49424,7 @@
       "date": "2026-12-24T07:49:58+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Joe Willock"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool are very much considering a shock raid on Newcastle United for midfielder Joe Willock, with the player branded as a perfect cut-price option for",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -49694,10 +49438,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "610d7127a62edf403a20",
@@ -49712,9 +49453,7 @@
       "date": "2026-12-24T07:49:58+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Joe Willock"
-      ],
+      "possible_players": [],
       "snippet": "Liverpool are very much considering a shock raid on Newcastle United for midfielder Joe Willock, with the player branded as a perfect cut-price option for",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -49728,10 +49467,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "309a03b3efcdba692d2b",
@@ -49809,9 +49545,7 @@
       "date": "2026-12-24T07:47:36+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Destiny Udogie"
-      ],
+      "possible_players": [],
       "snippet": "Tottenham defender Destiny Udogie could move back to Serie A as he edges closer to exit from the Premier League side.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -49825,10 +49559,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "7a7a73cb468df185102e",
@@ -50295,9 +50026,7 @@
       "date": "2026-12-24T07:40:00+00:00",
       "country": "France",
       "league": "Other / unclassified",
-      "possible_players": [
-        "David Mokwa"
-      ],
+      "possible_players": [],
       "snippet": "L’OM a bel et bien pris récemment des informations sur David Mokwa (Elversberg, 24 ans).",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -50479,9 +50208,7 @@
       "date": "2026-12-24T07:36:38+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Joe Willock"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:460",
         "name": "Joe Willock",
@@ -50495,10 +50222,7 @@
       },
       "snippet": "Joe Willock leaving Newcastle United for Liverpool would be the \"right move for all parties\" in January, according to a former Everton CEO.",
       "snippet_type": "publisher_description",
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "381f9866ced391960c8c",
@@ -50829,6 +50553,7 @@
       "country": "United Kingdom",
       "league": "Other / unclassified",
       "possible_players": [
+        "West Brom",
         "Felix Horn Myhre"
       ],
       "player_identity": {
@@ -51123,9 +50848,7 @@
       "date": "2026-12-24T07:30:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Benjamin Fredrick"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:660",
         "name": "Benjamin Fredrick",
@@ -51139,10 +50862,7 @@
       },
       "identity_evidence": "official_roster_name_match",
       "snippet": "West Ham emerges as a serious contender for Benjamin Fredrick's signature, with a convincing offer needed for the Brentford man.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "f4d412e5d143b446e413",
@@ -51203,9 +50923,7 @@
       "date": "2026-12-24T07:29:53+00:00",
       "country": "Unknown",
       "league": "Serie A",
-      "possible_players": [
-        "Patrick Dorgu"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:415",
         "name": "Patrick Dorgu",
@@ -51220,10 +50938,7 @@
       "identity_evidence": "official_roster_name_match",
       "title_en": "Rome calls Dorgu",
       "snippet": "La pista Patrick Dorgu prende quota. Il Corriere dello Sport dedica oggi l’apertura della sua prima pagina all’interesse della Roma per il laterale mancino del",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "official_roster_article"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "1b6dfe328c129271fcad",
@@ -51443,14 +51158,9 @@
       "date": "2026-12-24T07:25:15+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Darwin Nunez"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United manager Mauricio Pochettino is pushing to sign former Liverpool and current Al Hilal striker Darwin Nunez in January.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "9da7b56f2d4cc9ac337f",
@@ -51465,14 +51175,9 @@
       "date": "2026-12-24T07:25:15+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Darwin Nunez"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United manager Mauricio Pochettino is pushing to sign former Liverpool and current Al Hilal striker Darwin Nunez in January.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "c544c30b5617d751227c",
@@ -51731,6 +51436,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
+        "Get Green Light",
         "Kevin Schade"
       ],
       "player_identity": {
@@ -51760,6 +51466,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
+        "Levels Above Murphy",
+        "Newcastle Eyeing",
         "Gianluca Prestianni"
       ],
       "player_identity": {
@@ -51789,7 +51497,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Ivan Toney"
+        "Ivan Toney",
+        "Watkins Blow"
       ],
       "player_identity": {
         "player_id": "wiki:ivan toney|al ahli saudi fc",
@@ -51832,14 +51541,9 @@
       "date": "2026-12-24T07:15:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Adebayo Akinfenwa"
-      ],
+      "possible_players": [],
       "snippet": "Everton are interested in a deal to sign a star who could be their next version of Kiernan Dewsbury-Hall.",
-      "snippet_type": "publisher_description",
-      "player_evidence": [
-        "article_role"
-      ]
+      "snippet_type": "publisher_description"
     },
     {
       "id": "82339570b385fb020986",
@@ -52150,7 +51854,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Enzo Fernández"
+        "Enzo Fernandez"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:155",
@@ -52236,7 +51940,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Folarin Balogun"
+        "Jorge Mendes"
       ],
       "player_identity": {
         "player_id": "wiki:folarin balogun|as monaco fc",
@@ -52475,9 +52179,7 @@
       "date": "2026-12-24T07:04:32+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Mohamed Simakan"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:mohamed simakan|al nassr fc",
         "name": "Mohamed Simakan",
@@ -52751,9 +52453,7 @@
       "date": "2026-12-24T07:00:33+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Éder Militão"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:eder militao|real madrid cf",
         "name": "Éder Militão",
@@ -53069,6 +52769,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
+        "On-fire Strasbourg",
         "Jacobo Ortega"
       ],
       "player_identity": {
@@ -53405,9 +53106,7 @@
       "date": "2026-12-24T07:00:00+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Niclas Füllkrug"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:niclas fullkrug|sv werder bremen",
         "name": "Niclas Füllkrug",
@@ -53434,9 +53133,7 @@
       "date": "2026-12-24T07:00:00+00:00",
       "country": "Unknown",
       "league": "Other / unclassified",
-      "possible_players": [
-        "Mateo Joseph Fernández-Regatillo"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:349",
         "name": "Mateo Joseph Fernández-Regatillo",
@@ -53522,7 +53219,7 @@
       "country": "Unknown",
       "league": "Bundesliga",
       "possible_players": [
-        "Ramy Bensebaini"
+        "Ramy Bensebaïni"
       ],
       "player_identity": {
         "player_id": "wiki:ramy bensebaini|borussia dortmund",
@@ -53751,6 +53448,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
+        "Mauricio Pochettino",
         "Ivan Toney"
       ],
       "player_identity": {
@@ -54054,6 +53752,7 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
+        "Il Marsiglia",
         "Emerson Palmieri"
       ],
       "player_identity": {
@@ -54537,9 +54236,7 @@
       "date": "2026-12-24T06:38:37+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Joshua Zirkzee"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:440",
         "name": "Joshua Zirkzee",
@@ -54774,9 +54471,7 @@
       "date": "2026-12-24T06:30:37+00:00",
       "country": "Italy",
       "league": "Serie A",
-      "possible_players": [
-        "Alejandro Balde"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "wiki:alejandro balde|fc barcelona",
         "name": "Alejandro Balde",
@@ -55428,9 +55123,7 @@
       "date": "2026-12-24T06:15:12+00:00",
       "country": "Unknown",
       "league": "Premier League",
-      "possible_players": [
-        "Kevin Schade"
-      ],
+      "possible_players": [],
       "player_identity": {
         "player_id": "fpl:2026-27:94",
         "name": "Kevin Schade",
@@ -56312,7 +56005,7 @@
       "country": "United Kingdom",
       "league": "Premier League",
       "possible_players": [
-        "Matias Fernandez-Pardo"
+        "Matias Fernandez-Pardo's"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:634",
@@ -57423,6 +57116,7 @@
       "country": "Unknown",
       "league": "Other / unclassified",
       "possible_players": [
+        "Frank Lampard",
         "Tatsuhiro Sakamoto"
       ],
       "player_identity": {
@@ -58660,9 +58354,7 @@
       "date": "2026-12-24T01:17:44+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Alex Scott"
-      ],
+      "possible_players": [],
       "snippet": "Chelsea are expected to prioritise summer deals over heavy winter spending, though Bournemouth midfielder Alex Scott remains firmly on their radar.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -58676,10 +58368,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "ff2c7fedd49592b5cf60",
@@ -58887,7 +58576,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Manu Koné"
+        "Manu Koné",
+        "Jamie Gittens"
       ],
       "player_identity": {
         "player_id": "wiki:manu kone|as roma",
@@ -58916,7 +58606,8 @@
       "country": "Unknown",
       "league": "Serie A",
       "possible_players": [
-        "Manu Koné"
+        "Manu Koné",
+        "Jamie Gittens"
       ],
       "player_identity": {
         "player_id": "wiki:manu kone|as roma",
@@ -59106,9 +58797,7 @@
       "date": "2026-12-24T00:56:28+00:00",
       "country": "United Kingdom",
       "league": "Premier League",
-      "possible_players": [
-        "Harry Amass"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United defender Harry Amass is reportedly poised to leave Old Trafford during the upcoming transfer window, with several clubs interested in his services.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -59122,10 +58811,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "fd28d0dfe9b26aa47a23",
@@ -59140,9 +58826,7 @@
       "date": "2026-12-24T00:56:28+00:00",
       "country": "United Kingdom",
       "league": "Serie A",
-      "possible_players": [
-        "Harry Amass"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United defender Harry Amass is reportedly poised to leave Old Trafford during the upcoming transfer window, with several clubs interested in his services.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -59156,10 +58840,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "240976034cf93eae93b6",
@@ -59174,9 +58855,7 @@
       "date": "2026-12-24T00:56:28+00:00",
       "country": "United Kingdom",
       "league": "Ligue 1",
-      "possible_players": [
-        "Harry Amass"
-      ],
+      "possible_players": [],
       "snippet": "Manchester United defender Harry Amass is reportedly poised to leave Old Trafford during the upcoming transfer window, with several clubs interested in his services.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -59190,10 +58869,7 @@
         "source": "official_fpl",
         "observed_at": "2026-12-25T00:48:06.236158+00:00"
       },
-      "identity_evidence": "official_roster_name_match",
-      "player_evidence": [
-        "article_role"
-      ]
+      "identity_evidence": "official_roster_name_match"
     },
     {
       "id": "b1f14fe9d839ed72c602",
@@ -59402,9 +59078,7 @@
       "date": "2026-12-24T00:18:00+00:00",
       "country": "France",
       "league": "Ligue 1",
-      "possible_players": [
-        "David Mokwa"
-      ],
+      "possible_players": [],
       "snippet": "David Mokwa finira-t-il à l'OM cet hiver ? C'est l'une des rumeurs de ces dernières heures sur la Canebière à l'approche du mercato de janvier.",
       "snippet_type": "publisher_description",
       "player_identity": {
@@ -59866,7 +59540,8 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Lamine Camara"
+        "Reds Step Up",
+        "Monaco’s Lamine Camara"
       ],
       "player_identity": {
         "player_id": "wiki:lamine camara|as monaco fc",
@@ -59895,7 +59570,8 @@
       "country": "Unknown",
       "league": "Ligue 1",
       "possible_players": [
-        "Lamine Camara"
+        "Reds Step Up",
+        "Monaco’s Lamine Camara"
       ],
       "player_identity": {
         "player_id": "wiki:lamine camara|as monaco fc",
@@ -59924,7 +59600,7 @@
       "country": "Unknown",
       "league": "Premier League",
       "possible_players": [
-        "Ronald Araujo"
+        "Ronald Araujo Opens Door"
       ],
       "player_identity": {
         "player_id": "fpl:2026-27:579",
@@ -60126,9 +59802,7 @@
       "date": "2026-12-23T23:18:00+00:00",
       "country": "France",
       "league": "Ligue 1",
-      "possible_players": [
-        "Gianluca Prestianni"
-      ],
+      "possible_players": [],
       "title_en": "Mercato PSG : Announced in Paris, he signed until June 2031",
       "snippet": "Le PSG surveille Gianluca Prestianni, ailier argentin cité dans la liste des pistes offensives du club parisien. Sauf que le joueur de 20 ans vient",
       "snippet_type": "publisher_description",
@@ -65552,7 +65226,7 @@
       "transfer_reports": 0,
       "unique_reports": 0,
       "country": "Brazil",
-      "validated_at": 1798077075.5127246
+      "validated_at": 1798168997.477094
     },
     {
       "title": "oliberal.com",
@@ -72395,7 +72069,7 @@
     }
   },
   "discovery_summary": {
-    "tested": 2559,
-    "validated": 303
+    "tested": 2562,
+    "validated": 306
   }
 }
