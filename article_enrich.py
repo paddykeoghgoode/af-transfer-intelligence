@@ -1,5 +1,5 @@
 """Fetch a bounded batch of publisher articles, respecting robots.txt."""
-import json, time, socket, ipaddress
+import json, time, socket, ipaddress, re
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
@@ -26,7 +26,24 @@ def fetch(url,limit):
     if not safe(url): raise ValueError('Unsafe URL')
     with opener.open(Request(url,headers={'User-Agent':AGENT}),timeout=5) as r:
         return r.read(limit).decode('utf-8','replace')
+def name_index(keys):
+    """Shortlist aliases by first word while keeping exact punctuation and boundaries."""
+    index={}
+    for key in keys:
+        match=re.search(r'\w+',key)
+        if match:
+            pattern=re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)')
+            index.setdefault(match[0],[]).append((key,pattern))
+    return index
+
+def matching_names(index,text):
+    for word in set(re.findall(r'\w+',text)):
+        for key,pattern in index.get(word,()):
+            if pattern.search(text):
+                yield key
+
 def main():
+    started=time.monotonic()
     p=Path('data.json')
     data=json.loads(p.read_text())
     cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
@@ -77,7 +94,7 @@ def main():
         url=row.get('url','')
         entry=cache.get(url)
         if not entry or ((not entry.get('player') or 'headings' not in entry or 'snippet' not in entry) and now-entry['checked']>86400):
-            if attempted>=12: continue
+            if attempted>=12 or time.monotonic()-started>=85: continue
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
             hosts.add(host); attempted+=1
@@ -118,6 +135,21 @@ def main():
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
+    print('Article requests:',attempted,'elapsed seconds:',round(time.monotonic()-started),flush=True)
+    # Avoid scanning every roster alias for each cached excerpt.
+    def indexed(records):
+        labels={}
+        for i,record in enumerate(records):
+            for alias in record.get('aliases',[])+[record.get('display_name','')]:
+                key=normalise(alias)
+                if len(key.split())>=2:labels.setdefault(key,set()).add(i)
+        index=name_index(labels)
+        def select(text):
+            ids={i for key in matching_names(index,text) for i in labels[key]}
+            return [records[i] for i in sorted(ids)]
+        return select
+    official_excerpt=indexed(roster)
+    learned_excerpt=indexed(learned)
     # Apply cached evidence to all copies, including those skipped by the request budget.
     for row in rows:
         entry=cache.get(row.get('url',''),{})
@@ -128,7 +160,8 @@ def main():
                 entry.pop(field,None)
             entry['extraction_status']='no_player'
         if entry.get('snippet') and (not entry.get('player') or invalid_identity(entry['player'])):
-            result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',roster,learned,extra_authors=[author] if author else ())
+            excerpt=normalise(entry['snippet'])
+            result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',official_excerpt(excerpt),learned_excerpt(excerpt),extra_authors=[author] if author else ())
             if result.get('player') and not invalid_identity(result['player']):
                 entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'],identity=result.get('identity'))
         if entry.get('snippet'):
@@ -153,7 +186,6 @@ def main():
             if len(key.split())>=2:
                 aliases.setdefault(key,{})[identity['player_id']]=identity
     # Resolve unique official full-name aliases directly from report text.
-    import re
     official_keys=set(aliases)
     wiki_path=Path('wiki-roster.json')
     if wiki_path.exists():
@@ -170,8 +202,8 @@ def main():
         last=key.split()[-1]
         if len(last)>=5:
             surnames.setdefault(last,{}).update(identities)
-    surname_patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), next(iter(ids.values()))) for key,ids in surnames.items() if len(ids)==1]
-    patterns=[(re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'), identities) for key,identities in aliases.items()]
+    surname_index=name_index(k for k,ids in surnames.items() if len(ids)==1)
+    full_index=name_index(aliases)
     for row in rows:
         if row.get('kind')!='transfer': continue
         name=player_name(row)
@@ -180,8 +212,8 @@ def main():
             title=normalise(row.get('title','')).split(' instead of ',1)[0]
             for context in (title,normalise(row.get('snippet','')),normalise(urlsplit(row.get('url','')).path.replace('-',' '))):
                 found={}
-                for pattern,identities in patterns:
-                    if pattern.search(context): found.update(identities)
+                for key in matching_names(full_index,context):
+                    found.update(aliases[key])
                 if found:
                     matches=found
                     break
@@ -189,9 +221,10 @@ def main():
             title=normalise(row.get('title','')).split(' instead of ',1)[0]
             snippet=normalise(row.get('snippet',''))
             found={}
-            for pattern,identity in surname_patterns:
+            for key in matching_names(surname_index,title):
+                identity=next(iter(surnames[key].values()))
                 club=normalise(identity.get('current_club') or '')
-                if club and pattern.search(title) and pattern.search(snippet) and re.search(r'(?<!\w)'+re.escape(club)+r'(?!\w)',snippet):
+                if club and re.search(r'(?<!\w)'+re.escape(key)+r'(?!\w)',snippet) and re.search(r'(?<!\w)'+re.escape(club)+r'(?!\w)',snippet):
                     found[identity['player_id']]=identity
             matches=found
         if len(matches)==1:
@@ -207,4 +240,5 @@ def main():
     tmp=p.with_suffix('.tmp')
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2))
     tmp.replace(p)
+    print('Article enrichment saved:',len(rows),'rows in',round(time.monotonic()-started),'seconds',flush=True)
 if __name__=='__main__': main()

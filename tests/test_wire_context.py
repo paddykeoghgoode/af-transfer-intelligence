@@ -113,3 +113,12 @@ class FeedQuality(unittest.TestCase):
         from article_extract import extract
         page='<meta name="description" content><article class itemtype><a href>More</a><h1>Sven Botman considering exit</h1><a href="/profile/botman">Sven Botman</a></article>'
         self.assertEqual(extract(page)['player'],'Sven Botman')
+
+    def test_index_preserves_all_exact_aliases(self):
+        import re
+        from article_enrich import name_index, matching_names
+        names=["joao pedro","pedro neto","gibbs-white","o'neill","joao","o'neil","net","van de ven"]
+        index=name_index(names)
+        for text in ["joao pedro neto and gibbs-white","o'neill to join van de ven","gibbs-whitehall joaox","joao pedro and joao pedro"]:
+            expected={k for k in names if re.search(r'(?<!\w)'+re.escape(k)+r'(?!\w)',text)}
+            self.assertEqual(set(matching_names(index,text)),expected)
