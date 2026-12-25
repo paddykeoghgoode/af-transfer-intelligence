@@ -961,6 +961,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Alex_Scott_(footballer,_born_2003)",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q106778648",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "sandro tonali": {
@@ -3214,7 +3219,12 @@
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
-    "last_report": "2026-12-25T17:20:00+00:00"
+    "last_report": "2026-12-25T17:20:00+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q42317168",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
+    }
   },
   "emanuele rao": {
     "aliases": [
@@ -4127,6 +4137,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Jules_Ahoka",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q140986989",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "givairo read": {
@@ -7673,6 +7688,63 @@
       "id": "wikidata:Q60621615",
       "club": "AC Milan",
       "date": "2026-12-25T14:29:38.984435+00:00"
+    }
+  },
+  "nasser djiga": {
+    "aliases": [
+      "Nasser Djiga"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "nasser djiga",
+    "display_name": "Nasser Djiga",
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-25T09:57:51+00:00",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nasser_Djiga",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108419463": {
+        "image_filename": "Nasser Djiga.jpg",
+        "qid": "Q108419463",
+        "name": "Nasser Djiga",
+        "aliases": [
+          "Yacouba Nasser Djiga"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q108419463",
+        "checked": 1798239191.4164724,
+        "birth_dates": [
+          {
+            "time": "+2002-11-15T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q965"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "photo_checked": 1798239211.1965764,
+        "player_id": "wikidata:Q108419463",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
     }
   },
   "eder militao": {
@@ -11595,6 +11667,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Sean_Neave",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q132177951",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "samuel lino": {
@@ -11987,6 +12064,68 @@
     },
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-25T22:10:17.307180+00:00"
+  },
+  "eli junior kroupi": {
+    "aliases": [
+      "Eli Junior Kroupi",
+      "Junior Kroupi",
+      "Kroupi.Jr"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bournemouth",
+      "Manchester City",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "eli junior kroupi",
+    "display_name": "Eli Junior Kroupi",
+    "current_club": "AFC Bournemouth",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-24T14:57:06+00:00",
+    "authoritative_identities": {
+      "wikidata:Q117774884": {
+        "image_filename": "Eli Kroupi Jr.png",
+        "qid": "Q117774884",
+        "name": "Eli Junior Kroupi",
+        "aliases": [
+          "Eli Junior Éric Anatole Rainha Kroupi",
+          "Eli Junior Eric Anatole Rainha Kroupi"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q117774884",
+        "checked": 1798239193.1209157,
+        "birth_dates": [
+          {
+            "time": "+2006-06-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q117774884",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    },
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Eli_Junior_Kroupi",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad"
   },
   "niclas fullkrug": {
     "aliases": [
@@ -18528,6 +18667,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Noah_Sadiki",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q112112992",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "edmond tapsoba": {
@@ -18923,6 +19067,63 @@
       "id": "wikidata:Q123349034",
       "club": "FC Porto",
       "date": "2026-12-25T14:42:10.861424+00:00"
+    }
+  },
+  "julian araujo": {
+    "aliases": [
+      "Julian Araujo",
+      "Julián Araujo"
+    ],
+    "clubs_linked": [
+      "Celtic",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "julian araujo",
+    "display_name": "Julián Araujo",
+    "current_club": "AFC Bournemouth",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-23T08:37:34+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Julián_Araujo",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q57242266": {
+        "image_filename": "D'esquerra a dreta, Julián Araujo i Marc Casadó, jugadors del FCBarcelona durant la gira de pretemporada a EUA. (05-08-2024) (cropped2).jpg",
+        "qid": "Q57242266",
+        "name": "Julián Araujo",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q57242266",
+        "checked": 1798239193.1209834,
+        "birth_dates": [
+          {
+            "time": "+2001-08-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q30",
+          "Q96"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q57242266",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
     }
   },
   "jack rudoni": {
@@ -20891,6 +21092,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q107782171",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "adama boiro": {
@@ -22895,6 +23101,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Dayann_Methalie",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q135855436",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "santiago castro": {
@@ -23392,7 +23603,7 @@
       "Arsenal",
       "Manchester United"
     ],
-    "identity_status": "unverified",
+    "identity_status": "verified",
     "candidate_key": "evanilson",
     "display_name": "Evanilson",
     "current_club": "AFC Bournemouth",
@@ -23409,7 +23620,38 @@
         "position": "FW"
       }
     },
-    "membership_source": "wikipedia_squad"
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q69975567": {
+        "image_filename": "Evanilson 2024.jpg",
+        "qid": "Q69975567",
+        "name": "Evanilson",
+        "aliases": [
+          "Francisco Evanilson de Lima Barbosa"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q69975567",
+        "checked": 1798239193.1209273,
+        "birth_dates": [
+          {
+            "time": "+1999-10-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q155"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q69975567",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    }
   },
   "josh acheampong": {
     "aliases": [
@@ -25326,6 +25568,58 @@
       "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
+  "juan riquelme angulo": {
+    "aliases": [
+      "Juan Riquelme Angulo"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "juan riquelme angulo",
+    "display_name": "Juan Riquelme Angulo",
+    "current_club": "Sunderland A.F.C.",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-20T06:00:00+00:00",
+    "wiki_memberships": {
+      "Sunderland A.F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Juan_Riquelme_Angulo",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q136525746": {
+        "image_filename": null,
+        "qid": "Q136525746",
+        "name": "Juan Riquelme Angulo",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q136525746",
+        "checked": 1798239194.5021913,
+        "birth_dates": [
+          {
+            "time": "+2008-01-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q736"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q136525746",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00"
+      }
+    }
+  },
   "christian pulisic": {
     "aliases": [
       "Christian Pulisic"
@@ -25945,6 +26239,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Adrien_Truffert",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q98198106",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "ichem ferrah": {
@@ -27862,6 +28161,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Đorđe_Petrović_(footballer)",
         "position": "GK"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q98431212",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "fraser forster": {
@@ -27897,6 +28201,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Fraser_Forster",
         "position": "GK"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q348813",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "will dennis": {
@@ -27959,6 +28268,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/James_Hill_(footballer,_born_2002)",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q60734582",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "bafode diakite": {
@@ -27994,6 +28308,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Bafodé_Diakité",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q59528545",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "veljko milosavljevic": {
@@ -28029,6 +28348,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Veljko_Milosavljević",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q123150301",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "adam smith": {
@@ -28064,6 +28388,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Adam_Smith_(footballer,_born_1991)",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q59065",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "julian araujo zuniga": {
@@ -28182,6 +28511,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Tavernier",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q37996874",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "justin kluivert": {
@@ -28217,6 +28551,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Justin_Kluivert",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26934107",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "lewis cook": {
@@ -28252,6 +28591,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Lewis_Cook_(footballer,_born_1997)",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q17496370",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "ben gannon-doak": {
@@ -28287,6 +28631,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Ben_Gannon-Doak",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q110739094",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "tyler adams": {
@@ -28322,6 +28671,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Tyler_Adams",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q19871581",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "david brooks": {
@@ -28357,6 +28711,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/David_Brooks_(footballer)",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q27909737",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "ryan christie": {
@@ -28392,6 +28751,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Ryan_Christie",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16236700",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "alex toth": {
@@ -28427,6 +28791,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Alex_Tóth",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q125570083",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "amine adli": {
@@ -28462,6 +28831,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Amine_Adli",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q66586702",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "francisco evanilson de lima barbosa": {
@@ -28562,6 +28936,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Álvaro_Rodríguez_(footballer,_born_2004)",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q114901851",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "antonio joao pereira de albuquerque tavares da silva": {
@@ -28626,6 +29005,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Juanlu_Sánchez",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q110164175",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "daniel jebbison": {
@@ -28661,6 +29045,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Daniel_Jebbison",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q106766809",
+      "club": "AFC Bournemouth",
+      "date": "2026-12-25T16:14:28.097898+00:00"
     }
   },
   "caoimhin kelleher": {
@@ -45224,6 +45613,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Robin_Roefs",
         "position": "GK"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q122789696",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "anthony patterson": {
@@ -45294,6 +45688,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Melker_Ellborg",
         "position": "GK"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q74222613",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "daniel ballard": {
@@ -45356,6 +45755,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Nordi_Mukiele",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q20745071",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "trai hume": {
@@ -45426,6 +45830,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Omar_Alderete",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q41800131",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "reinildo mandava": {
@@ -45557,6 +45966,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Luke_O'Nien",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16236417",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "arthur masuaku": {
@@ -45619,6 +46033,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Thomas_Meunier",
         "position": "DF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q2036160",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "enzo le fee": {
@@ -45654,6 +46073,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Enzo_Le_Fée",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q64009974",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "habib diarra": {
@@ -45689,6 +46113,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Habib_Diarra",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q108924143",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "granit xhaka": {
@@ -45724,6 +46153,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Granit_Xhaka",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q514427",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "simon adingra": {
@@ -45799,6 +46233,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Romaine_Mundle",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q121032499",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "chris rigg": {
@@ -45834,6 +46273,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Chris_Rigg",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q116077683",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "chemsdine talbi": {
@@ -45869,6 +46313,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Chemsdine_Talbi",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113510254",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "djiamgone jocelin ta bi": {
@@ -45931,6 +46380,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Nilson_Angulo",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q109301509",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "brian brobbey": {
@@ -45966,6 +46420,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Brian_Brobbey",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q57456997",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "wilson isidor": {
@@ -46036,6 +46495,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Malick_Fofana",
         "position": "FW"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113133054",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "juan angulo": {
@@ -46125,6 +46589,11 @@
         "player_source_url": "https://en.wikipedia.org/wiki/Alan_Browne_(footballer)",
         "position": "MF"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16229852",
+      "club": "Sunderland A.F.C.",
+      "date": "2026-12-25T16:14:28.894551+00:00"
     }
   },
   "tom proctor": {
@@ -249953,6 +250422,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:25.770429+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q127932393",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
   "costinha": {
@@ -250004,6 +250478,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:25.770429+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q85038325",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
   "diego gomez": {
@@ -250055,6 +250534,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:25.770429+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115978703",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
   "kaoru mitoma": {
@@ -250105,6 +250589,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:25.770429+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q44395063",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
   "tom mcgill": {
@@ -250154,6 +250643,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:25.770429+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q98925668",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-25T16:14:25.770429+00:00"
     }
   },
   "ao tanaka": {
@@ -250204,6 +250698,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:26.550995+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q27920148",
+      "club": "Leeds United F.C.",
+      "date": "2026-12-25T16:14:26.550995+00:00"
     }
   },
   "adam armstrong": {
@@ -250254,6 +250753,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16023869",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "bertrand traore": {
@@ -250304,6 +250808,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q828627",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "boubacar traore": {
@@ -250355,6 +250864,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q99732733",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "enso gonzalez": {
@@ -250403,6 +250917,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q122075105",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "fer lopez": {
@@ -250449,6 +250968,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q127962282",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "ghislain konan": {
@@ -250498,6 +251022,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q29158696",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "hugo bueno": {
@@ -250546,6 +251075,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113578056",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "jean-ricner bellegarde": {
@@ -250597,6 +251131,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26251607",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "john ruddy": {
@@ -250645,6 +251184,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q247312",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "jordan james": {
@@ -250693,6 +251237,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q109638024",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "jose sa": {
@@ -250745,6 +251294,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6294052",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
     }
   },
   "joao virginia": {
@@ -250794,6 +251348,906 @@
         "player_id": "wikidata:Q57315493",
         "source": "wikidata",
         "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q57315493",
+      "club": "Wolverhampton Wanderers F.C.",
+      "date": "2026-12-25T16:14:27.330068+00:00"
+    }
+  },
+  "kieran trippier": {
+    "aliases": [
+      "Kieran Trippier"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kieran Trippier",
+    "candidate_key": "kieran trippier",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kieran_Trippier",
+        "position": "DF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q1083432": {
+        "image_filename": "Kieran Trippier 2018-07-14 1.jpg",
+        "qid": "Q1083432",
+        "name": "Kieran Trippier",
+        "aliases": [
+          "Kieran John Trippier"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q1083432",
+        "checked": 1798239191.4164145,
+        "birth_dates": [
+          {
+            "time": "+1990-09-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q1083432",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "ladislav krejci": {
+    "aliases": [
+      "Ladislav Krejčí"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ladislav Krejčí",
+    "candidate_key": "ladislav krejci",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ladislav_Krejčí_(footballer,_born_1999)",
+        "position": "DF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q27919903": {
+        "image_filename": "Ladislav Krejčí 01112025 (3).jpg",
+        "qid": "Q27919903",
+        "name": "Ladislav Krejčí",
+        "aliases": [
+          "Ladislav Krejci"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q27919903",
+        "checked": 1798239191.4164357,
+        "birth_dates": [
+          {
+            "time": "+1999-04-20T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q213"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q27919903",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "marshall munetsi": {
+    "aliases": [
+      "Marshall Munetsi"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Marshall Munetsi",
+    "candidate_key": "marshall munetsi",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marshall_Munetsi",
+        "position": "MF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q24007041": {
+        "image_filename": "Munetsi asse sr 2425.png",
+        "qid": "Q24007041",
+        "name": "Marshall Munetsi",
+        "aliases": [
+          "Marshall Nyasha Munetsi"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q24007041",
+        "checked": 1798239191.416449,
+        "birth_dates": [
+          {
+            "time": "+1996-06-22T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q954"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q24007041",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "mateus mane": {
+    "aliases": [
+      "Mateus Mané"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Mateus Mané",
+    "candidate_key": "mateus mane",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Mateus_Mané",
+        "position": "FW"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q134444138": {
+        "image_filename": null,
+        "qid": "Q134444138",
+        "name": "Mateus Mané",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q134444138",
+        "checked": 1798239191.4164603,
+        "birth_dates": [
+          {
+            "time": "+2007-09-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145",
+          "Q45"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q134444138",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "rafiki said": {
+    "aliases": [
+      "Rafiki Saïd"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Rafiki Saïd",
+    "candidate_key": "rafiki said",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rafiki_Saïd",
+        "position": "FW"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q97346288": {
+        "image_filename": "Rafiki Said.jpg",
+        "qid": "Q97346288",
+        "name": "Rafiki Saïd",
+        "aliases": [
+          "Rafiki Saïd Ahamada"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q97346288",
+        "checked": 1798239191.4164844,
+        "birth_dates": [
+          {
+            "time": "+2000-03-15T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q97346288",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "raul jimenez": {
+    "aliases": [
+      "Raúl Jiménez"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Raúl Jiménez",
+    "candidate_key": "raul jimenez",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Raúl_Jiménez",
+        "position": "FW"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q1925465": {
+        "image_filename": "Raúl Jiménez.jpg",
+        "qid": "Q1925465",
+        "name": "Raúl Jiménez",
+        "aliases": [
+          "Raúl Alonso Jiménez Rodríguez"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q1925465",
+        "checked": 1798239191.4164975,
+        "birth_dates": [
+          {
+            "time": "+1991-05-05T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q96"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q1925465",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "rodrigo gomes": {
+    "aliases": [
+      "Rodrigo Gomes"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Rodrigo Gomes",
+    "candidate_key": "rodrigo gomes",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rodrigo_Gomes",
+        "position": "FW"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q100716088": {
+        "image_filename": null,
+        "qid": "Q100716088",
+        "name": "Rodrigo Gomes",
+        "aliases": [
+          "Rodrigo Martins Gomes"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q100716088",
+        "checked": 1798239193.1206856,
+        "birth_dates": [
+          {
+            "time": "+2003-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 9,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2003-07-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q45"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q100716088",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "tawanda chirewa": {
+    "aliases": [
+      "Tawanda Chirewa"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Tawanda Chirewa",
+    "candidate_key": "tawanda chirewa",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Tawanda_Chirewa",
+        "position": "FW"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q75178807": {
+        "image_filename": "Tawanda Chirewa 29032025 (cropped).jpg",
+        "qid": "Q75178807",
+        "name": "Tawanda Chirewa",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q75178807",
+        "checked": 1798239193.1207163,
+        "birth_dates": [
+          {
+            "time": "+2003-10-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q75178807",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "tom edozie": {
+    "aliases": [
+      "Tom Edozie"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Tom Edozie",
+    "candidate_key": "tom edozie",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Tom_Edozie",
+        "position": "MF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q138510273": {
+        "image_filename": null,
+        "qid": "Q138510273",
+        "name": "Tom Edozie",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q138510273",
+        "checked": 1798239193.1207259,
+        "birth_dates": [
+          {
+            "time": "+2006-05-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q21"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q138510273",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "tommy doyle": {
+    "aliases": [
+      "Tommy Doyle"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Tommy Doyle",
+    "candidate_key": "tommy doyle",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Tommy_Doyle_(footballer,_born_2001)",
+        "position": "MF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q72922239": {
+        "image_filename": "Tommy Doyle.png",
+        "qid": "Q72922239",
+        "name": "Tommy Doyle",
+        "aliases": [
+          "Thomas Glyn Doyle"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q72922239",
+        "checked": 1798239193.120735,
+        "birth_dates": [
+          {
+            "time": "+2001-10-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q72922239",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "toti gomes": {
+    "aliases": [
+      "Toti Gomes"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Toti Gomes",
+    "candidate_key": "toti gomes",
+    "wiki_memberships": {
+      "Wolverhampton Wanderers F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Toti_Gomes",
+        "position": "DF"
+      }
+    },
+    "current_club": "Wolverhampton Wanderers F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q64747505": {
+        "image_filename": "Tote Gomes (cropped) Wolves vs West Ham United Full Time.jpg",
+        "qid": "Q64747505",
+        "name": "Toti Gomes",
+        "aliases": [
+          "Tote António Gomes",
+          "Tote Gomes",
+          "Toti"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q64747505",
+        "checked": 1798239193.1207535,
+        "birth_dates": [
+          {
+            "time": "+1999-01-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1007",
+          "Q45"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q64747505",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:27.330068+00:00"
+      }
+    }
+  },
+  "antonio silva": {
+    "aliases": [
+      "António Silva"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "António Silva",
+    "candidate_key": "antonio silva",
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/António_Silva_(footballer)",
+        "position": "DF"
+      }
+    },
+    "current_club": "AFC Bournemouth",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q111962649": {
+        "image_filename": "António Silva USMNT v Portugal Mar 31 2026-19 (cropped).jpg",
+        "qid": "Q111962649",
+        "name": "António Silva",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q111962649",
+        "checked": 1798239193.1208456,
+        "birth_dates": [
+          {
+            "time": "+2003-10-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2003-10-31T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q45"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q111962649",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    }
+  },
+  "julio soler": {
+    "aliases": [
+      "Julio Soler"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Julio Soler",
+    "candidate_key": "julio soler",
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Julio_Soler",
+        "position": "DF"
+      }
+    },
+    "current_club": "AFC Bournemouth",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q121142176": {
+        "image_filename": "Julio Soler 2025.jpg",
+        "qid": "Q121142176",
+        "name": "Julio Soler",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q121142176",
+        "checked": 1798239193.1209702,
+        "birth_dates": [
+          {
+            "time": "+2005-02-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q414",
+          "Q733"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q121142176",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    }
+  },
+  "max aarons": {
+    "aliases": [
+      "Max Aarons"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Max Aarons",
+    "candidate_key": "max aarons",
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Max_Aarons",
+        "position": "DF"
+      }
+    },
+    "current_club": "AFC Bournemouth",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q56641599": {
+        "image_filename": "Max Aarons 2021-08-07 1.jpg",
+        "qid": "Q56641599",
+        "name": "Max Aarons",
+        "aliases": [
+          "Maximillian James Aarons"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q56641599",
+        "checked": 1798239193.1210313,
+        "birth_dates": [
+          {
+            "time": "+2000-01-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q56641599",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    }
+  },
+  "rayan": {
+    "aliases": [
+      "Rayan"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Rayan",
+    "candidate_key": "rayan",
+    "wiki_memberships": {
+      "AFC Bournemouth": {
+        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rayan_(footballer,_born_2006)",
+        "position": "FW"
+      }
+    },
+    "current_club": "AFC Bournemouth",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q115937989": {
+        "image_filename": "Rayan Brazil V Morocco 13 June 2026-142.jpg",
+        "qid": "Q115937989",
+        "name": "Rayan",
+        "aliases": [
+          "Rayan Vitor Simplício Rocha"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q115937989",
+        "checked": 1798239193.121056,
+        "birth_dates": [
+          {
+            "time": "+2006-08-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q155"
+        ],
+        "position_ids": [
+          "Q11681748",
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q115937989",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.097898+00:00"
+      }
+    }
+  },
+  "abdoullah ba": {
+    "aliases": [
+      "Abdoullah Ba"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Abdoullah Ba",
+    "candidate_key": "abdoullah ba",
+    "wiki_memberships": {
+      "Sunderland A.F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Abdoullah_Ba",
+        "position": "MF"
+      }
+    },
+    "current_club": "Sunderland A.F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q106860208": {
+        "image_filename": "Abdoullah Ba.jpg",
+        "qid": "Q106860208",
+        "name": "Abdoullah Ba",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q106860208",
+        "checked": 1798239193.1211307,
+        "birth_dates": [
+          {
+            "time": "+2003-07-31T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1025",
+          "Q142"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q106860208",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00"
+      }
+    }
+  },
+  "jocelin ta bi": {
+    "aliases": [
+      "Jocelin Ta Bi"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jocelin Ta Bi",
+    "candidate_key": "jocelin ta bi",
+    "wiki_memberships": {
+      "Sunderland A.F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jocelin_Ta_Bi",
+        "position": "FW"
+      }
+    },
+    "current_club": "Sunderland A.F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q137796970": {
+        "image_filename": "Jocelin Ta Bi 05092026 (2).jpg",
+        "qid": "Q137796970",
+        "name": "Jocelin Ta Bi",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q137796970",
+        "checked": 1798239194.502182,
+        "birth_dates": [
+          {
+            "time": "+2005-02-09T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q137796970",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00"
+      }
+    }
+  },
+  "simon moore": {
+    "aliases": [
+      "Simon Moore"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Simon Moore",
+    "candidate_key": "simon moore",
+    "wiki_memberships": {
+      "Sunderland A.F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Simon_Moore_(footballer)",
+        "position": "GK"
+      }
+    },
+    "current_club": "Sunderland A.F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q7519380": {
+        "image_filename": "Simon Moore 2014.jpg",
+        "qid": "Q7519380",
+        "name": "Simon Moore",
+        "aliases": [
+          "Simon William Moore"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q7519380",
+        "checked": 1798239194.5023613,
+        "birth_dates": [
+          {
+            "time": "+1990-05-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q7519380",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:28.894551+00:00"
       }
     }
   },
@@ -252752,31 +254206,6 @@
         "observed_at": "2026-12-25T18:27:18.925806+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Camilo_Durán",
         "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
-  },
-  "nasser djiga": {
-    "aliases": [
-      "Nasser Djiga"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "nasser djiga",
-    "display_name": "Nasser Djiga",
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-25T09:57:51+00:00",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nasser_Djiga",
-        "position": "DF"
       }
     },
     "membership_source": "wikipedia_squad"
@@ -254800,37 +256229,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-24T14:57:45+00:00"
-  },
-  "eli junior kroupi": {
-    "aliases": [
-      "Eli Junior Kroupi",
-      "Junior Kroupi",
-      "Kroupi.Jr"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bournemouth",
-      "Manchester City",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "eli junior kroupi",
-    "display_name": "Eli Junior Kroupi",
-    "current_club": "AFC Bournemouth",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-24T14:57:06+00:00",
-    "authoritative_identities": {},
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Eli_Junior_Kroupi",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "market lecce": {
     "aliases": [
@@ -260375,33 +261773,6 @@
     "last_report": "2026-12-23T08:49:01+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "julian araujo": {
-    "aliases": [
-      "Julian Araujo",
-      "Julián Araujo"
-    ],
-    "clubs_linked": [
-      "Celtic",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "julian araujo",
-    "display_name": "Julián Araujo",
-    "current_club": "AFC Bournemouth",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-23T08:37:34+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Julián_Araujo",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "cosi amorim": {
     "aliases": [
@@ -267504,31 +268875,6 @@
     "last_report": "2026-12-20T06:14:33+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "juan riquelme angulo": {
-    "aliases": [
-      "Juan Riquelme Angulo"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "juan riquelme angulo",
-    "display_name": "Juan Riquelme Angulo",
-    "current_club": "Sunderland A.F.C.",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-20T06:00:00+00:00",
-    "wiki_memberships": {
-      "Sunderland A.F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-        "observed_at": "2026-12-25T16:14:28.894551+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Juan_Riquelme_Angulo",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "david boly": {
     "aliases": [
@@ -281262,215 +282608,6 @@
     "current_club": "Nottingham Forest F.C.",
     "membership_source": "wikipedia_squad"
   },
-  "kieran trippier": {
-    "aliases": [
-      "Kieran Trippier"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kieran Trippier",
-    "candidate_key": "kieran trippier",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kieran_Trippier",
-        "position": "DF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "ladislav krejci": {
-    "aliases": [
-      "Ladislav Krejčí"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ladislav Krejčí",
-    "candidate_key": "ladislav krejci",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ladislav_Krejčí_(footballer,_born_1999)",
-        "position": "DF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "marshall munetsi": {
-    "aliases": [
-      "Marshall Munetsi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Marshall Munetsi",
-    "candidate_key": "marshall munetsi",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marshall_Munetsi",
-        "position": "MF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "mateus mane": {
-    "aliases": [
-      "Mateus Mané"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Mateus Mané",
-    "candidate_key": "mateus mane",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Mateus_Mané",
-        "position": "FW"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "rafiki said": {
-    "aliases": [
-      "Rafiki Saïd"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Rafiki Saïd",
-    "candidate_key": "rafiki said",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rafiki_Saïd",
-        "position": "FW"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "raul jimenez": {
-    "aliases": [
-      "Raúl Jiménez"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Raúl Jiménez",
-    "candidate_key": "raul jimenez",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Raúl_Jiménez",
-        "position": "FW"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "rodrigo gomes": {
-    "aliases": [
-      "Rodrigo Gomes"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Rodrigo Gomes",
-    "candidate_key": "rodrigo gomes",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rodrigo_Gomes",
-        "position": "FW"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "tawanda chirewa": {
-    "aliases": [
-      "Tawanda Chirewa"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Tawanda Chirewa",
-    "candidate_key": "tawanda chirewa",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Tawanda_Chirewa",
-        "position": "FW"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "tom edozie": {
-    "aliases": [
-      "Tom Edozie"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Tom Edozie",
-    "candidate_key": "tom edozie",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Tom_Edozie",
-        "position": "MF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "tommy doyle": {
-    "aliases": [
-      "Tommy Doyle"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Tommy Doyle",
-    "candidate_key": "tommy doyle",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Tommy_Doyle_(footballer,_born_2001)",
-        "position": "MF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "toti gomes": {
-    "aliases": [
-      "Toti Gomes"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Toti Gomes",
-    "candidate_key": "toti gomes",
-    "wiki_memberships": {
-      "Wolverhampton Wanderers F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-        "observed_at": "2026-12-25T16:14:27.330068+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Toti_Gomes",
-        "position": "DF"
-      }
-    },
-    "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
   "yerson mosquera": {
     "aliases": [
       "Yerson Mosquera"
@@ -281488,101 +282625,6 @@
       }
     },
     "current_club": "Wolverhampton Wanderers F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "antonio silva": {
-    "aliases": [
-      "António Silva"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "António Silva",
-    "candidate_key": "antonio silva",
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/António_Silva_(footballer)",
-        "position": "DF"
-      }
-    },
-    "current_club": "AFC Bournemouth",
-    "membership_source": "wikipedia_squad"
-  },
-  "julio soler": {
-    "aliases": [
-      "Julio Soler"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Julio Soler",
-    "candidate_key": "julio soler",
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Julio_Soler",
-        "position": "DF"
-      }
-    },
-    "current_club": "AFC Bournemouth",
-    "membership_source": "wikipedia_squad"
-  },
-  "max aarons": {
-    "aliases": [
-      "Max Aarons"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Max Aarons",
-    "candidate_key": "max aarons",
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Max_Aarons",
-        "position": "DF"
-      }
-    },
-    "current_club": "AFC Bournemouth",
-    "membership_source": "wikipedia_squad"
-  },
-  "rayan": {
-    "aliases": [
-      "Rayan"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Rayan",
-    "candidate_key": "rayan",
-    "wiki_memberships": {
-      "AFC Bournemouth": {
-        "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-        "observed_at": "2026-12-25T16:14:28.097898+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rayan_(footballer,_born_2006)",
-        "position": "FW"
-      }
-    },
-    "current_club": "AFC Bournemouth",
-    "membership_source": "wikipedia_squad"
-  },
-  "abdoullah ba": {
-    "aliases": [
-      "Abdoullah Ba"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Abdoullah Ba",
-    "candidate_key": "abdoullah ba",
-    "wiki_memberships": {
-      "Sunderland A.F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-        "observed_at": "2026-12-25T16:14:28.894551+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Abdoullah_Ba",
-        "position": "MF"
-      }
-    },
-    "current_club": "Sunderland A.F.C.",
     "membership_source": "wikipedia_squad"
   },
   "dan ballard": {
@@ -281604,25 +282646,6 @@
     "current_club": "Sunderland A.F.C.",
     "membership_source": "wikipedia_squad"
   },
-  "jocelin ta bi": {
-    "aliases": [
-      "Jocelin Ta Bi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jocelin Ta Bi",
-    "candidate_key": "jocelin ta bi",
-    "wiki_memberships": {
-      "Sunderland A.F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-        "observed_at": "2026-12-25T16:14:28.894551+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jocelin_Ta_Bi",
-        "position": "FW"
-      }
-    },
-    "current_club": "Sunderland A.F.C.",
-    "membership_source": "wikipedia_squad"
-  },
   "reinildo": {
     "aliases": [
       "Reinildo"
@@ -281637,25 +282660,6 @@
         "observed_at": "2026-12-25T16:14:28.894551+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Reinildo_Mandava",
         "position": "DF"
-      }
-    },
-    "current_club": "Sunderland A.F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "simon moore": {
-    "aliases": [
-      "Simon Moore"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Simon Moore",
-    "candidate_key": "simon moore",
-    "wiki_memberships": {
-      "Sunderland A.F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-        "observed_at": "2026-12-25T16:14:28.894551+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Simon_Moore_(footballer)",
-        "position": "GK"
       }
     },
     "current_club": "Sunderland A.F.C.",
