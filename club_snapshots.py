@@ -5,7 +5,7 @@ from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key, parse_date
 from enrich import norm
 from collect import CLUBS
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 
 def clean_club_name(name):
     if not isinstance(name,str): return name
@@ -438,7 +438,19 @@ def build(data, registry=None):
     # Some FPL first or second names include additional given names and surnames.
     # Only use a unique, fresh two-part alias from the official roster.
     roster_aliases={}
-    for entry in registry.values():
+    linked_squads={}
+    for short,entry in registry.items():
+        if entry.get('identity_status') in ('quarantined','ambiguous'): continue
+        # A squad may show only "Bremer" but link to the full name Gleison Bremer.
+        # Never infer a club by surname alone or treat a red link as evidence.
+        if len(short.split())==1 and len(short)>=4:
+            for club,claim in entry.get('wiki_memberships',{}).items():
+                url=claim.get('player_source_url','')
+                if not isinstance(url,str) or not re.fullmatch(r'https://en[.]wikipedia[.]org/wiki/[^?#/:]+',url): continue
+                full=unquote(url.split('/wiki/',1)[1]).replace('_',' ').split(' (')[0]
+                key=norm(full)
+                if len(key.split())>=2 and short in key.split() and claim.get('source'):
+                    linked_squads.setdefault(key,{})[club]=claim
         if entry.get('identity_status')!='verified': continue
         for pid,identity in entry.get('authoritative_identities',{}).items():
             if identity.get('source')!='official_fpl' or identity.get('player_id')!=pid: continue
@@ -598,6 +610,15 @@ def build(data, registry=None):
                         and claim.get('current_club') and card.get('player_id',pid)==pid):
                     card.update(player_current_club=claim['current_club'],player_metadata_source='official_fpl')
                     if claim.get('position'): card['player_position']=claim['position']
+            links=linked_squads.get(norm(name or ''),{})
+            if (not card.get('player_current_club') and not card.get('player_id') and not aliases
+                    and not identities and not entry.get('wiki_memberships') and len(links)==1
+                    and entry.get('identity_status') not in ('ambiguous','quarantined')):
+                member,claim=next(iter(links.items()))
+                observed=parse_date(claim.get('observed_at'))
+                if observed and timedelta(0)<=now-observed<=timedelta(days=7):
+                    card.update(player_current_club=member,player_metadata_source='wikipedia_squad')
+                    if claim.get('position') in ('GK','DF','MF','FW'): card['player_position']=claim['position']
             if card.get('player_current_club'):
                 card['player_current_club']=clean_club_name(card['player_current_club'])
             if card.get('current_club'):
