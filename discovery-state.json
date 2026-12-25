@@ -5025,7 +5025,7 @@
     "status": "checked"
   },
   "extra:lalaziosiamonoi.it": {
-    "checked": 1797996049.0272133,
+    "checked": 1798223073.035888,
     "status": "checked"
   },
   "feed:https://internews24.com/calciomercato/feed/": {
@@ -5038,7 +5038,7 @@
     "status": "validated"
   },
   "extra:internews24.com": {
-    "checked": 1797996050.9752815,
+    "checked": 1798223073.0358942,
     "status": "checked"
   },
   "feed:https://juventusnews24.com/calciomercato/feed/": {
@@ -5051,7 +5051,7 @@
     "status": "validated"
   },
   "extra:juventusnews24.com": {
-    "checked": 1797996051.9006338,
+    "checked": 1798223073.0358982,
     "status": "checked"
   },
   "feed:https://milannews24.com/calciomercato/feed/": {
@@ -5064,7 +5064,7 @@
     "status": "validated"
   },
   "extra:milannews24.com": {
-    "checked": 1797996052.4167972,
+    "checked": 1798223073.0359025,
     "status": "checked"
   },
   "feed:https://lazionews24.com/calciomercato/feed/": {
@@ -5077,7 +5077,7 @@
     "status": "validated"
   },
   "extra:lazionews24.com": {
-    "checked": 1797996056.8026004,
+    "checked": 1798223073.0359063,
     "status": "checked"
   },
   "feed:https://sampnews24.com/calciomercato/feed/": {
@@ -5090,7 +5090,7 @@
     "status": "validated"
   },
   "extra:sampnews24.com": {
-    "checked": 1797996056.8233235,
+    "checked": 1798223073.03591,
     "status": "checked"
   },
   "feed:https://prosport.ro/rss/football": {
@@ -5103,19 +5103,19 @@
     "status": "validated"
   },
   "extra:prosport.ro": {
-    "checked": 1797996058.6689363,
+    "checked": 1798223073.035914,
     "status": "checked"
   },
   "extra:kawowo.com": {
-    "checked": 1797996058.668943,
+    "checked": 1798223080.015842,
     "status": "checked"
   },
   "extra:khelnow.com": {
-    "checked": 1797996059.358476,
+    "checked": 1798223084.3726006,
     "status": "checked"
   },
   "extra:kleagueunited.com": {
-    "checked": 1797996059.358484,
+    "checked": 1798223084.3726094,
     "status": "checked"
   },
   "feed:https://insidefutbol.com/rss": {
@@ -5128,7 +5128,7 @@
     "status": "validated"
   },
   "extra:insidefutbol.com": {
-    "checked": 1797996075.775102,
+    "checked": 1798223084.3726127,
     "status": "checked"
   },
   "planetnogomet.si": {
@@ -5662,35 +5662,35 @@
     "status": "unverified"
   },
   "extra:thehardtackle.com": {
-    "checked": 1797996075.7751086,
+    "checked": 1798223084.3726184,
     "status": "checked"
   },
   "extra:thisisanfield.com": {
-    "checked": 1797996075.775112,
+    "checked": 1798223084.372621,
     "status": "checked"
   },
   "extra:spurs-web.com": {
-    "checked": 1797996075.7751145,
+    "checked": 1798223084.3726232,
     "status": "checked"
   },
   "extra:themag.co.uk": {
-    "checked": 1797996075.775118,
+    "checked": 1798223084.3726246,
     "status": "checked"
   },
   "extra:sempremilan.com": {
-    "checked": 1797996075.775121,
+    "checked": 1798223091.54976,
     "status": "checked"
   },
   "extra:sempreinter.com": {
-    "checked": 1797997188.3314588,
+    "checked": 1798223091.5497816,
     "status": "checked"
   },
   "extra:rousingthekop.com": {
-    "checked": 1797997188.3314676,
+    "checked": 1798223091.5497835,
     "status": "checked"
   },
   "extra:thechelseachronicle.com": {
-    "checked": 1797997188.331472,
+    "checked": 1798223091.549786,
     "status": "checked"
   },
   "extra:thewesthamway.com": {
@@ -11095,7 +11095,7 @@
     "status": "checked"
   },
   "extra:nottinghampost.com": {
-    "checked": 1797996048.5611486,
+    "checked": 1798223073.035874,
     "status": "checked"
   },
   "feed:https://www.internews24.com/calciomercato/feed/": {
@@ -11171,19 +11171,19 @@
     "status": "validated"
   },
   "extra:beesotted.com": {
-    "checked": 1797997182.2040663,
+    "checked": 1798223091.5497684,
     "status": "checked"
   },
   "extra:beesunited.org.uk": {
-    "checked": 1797997185.5207827,
+    "checked": 1798223091.5497725,
     "status": "checked"
   },
   "extra:rte.ie": {
-    "checked": 1797997185.5207906,
+    "checked": 1798223091.5497758,
     "status": "checked"
   },
   "extra:nytimes.com": {
-    "checked": 1797997185.520794,
+    "checked": 1798223091.5497787,
     "status": "checked"
   },
   "feed:https://www.sportsworldghana.com/category/transfers/feed/": {
@@ -11963,6 +11963,15 @@
       "wiwsport.com",
       "French",
       "https://www.wiwsport.com/category/football/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.thehardtackle.com/category/transfers/feed/": {
+    "checked": 1798223077.5305216,
+    "feed": [
+      "thehardtackle.com",
+      "English",
+      "https://www.thehardtackle.com/category/transfers/feed/"
     ],
     "status": "validated"
   }
