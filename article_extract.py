@@ -17,7 +17,7 @@ class ArticleParser(HTMLParser):
         self.authors=[]
         self.paragraphs=[]
     def handle_starttag(self, tag, attrs):
-        a=dict(attrs)
+        a={key: value or '' for key,value in attrs}  # Bare HTML attributes have a None value.
         if tag=='meta':
             if a.get('name')=='author' or a.get('property')=='article:author': self.authors.append(a.get('content',''))
             if a.get('property')=='og:description' or a.get('name')=='description': self.descriptions.append(a.get('content',''))

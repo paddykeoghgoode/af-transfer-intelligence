@@ -108,3 +108,8 @@ class FeedQuality(unittest.TestCase):
         cards=build(dict(items=rows),registry)['chelsea']['items']
         self.assertEqual(len(cards),2)
         self.assertFalse(cards[0].get('player_candidate'))
+
+    def test_bare_html_attributes(self):
+        from article_extract import extract
+        page='<meta name="description" content><article class itemtype><a href>More</a><h1>Sven Botman considering exit</h1><a href="/profile/botman">Sven Botman</a></article>'
+        self.assertEqual(extract(page)['player'],'Sven Botman')
