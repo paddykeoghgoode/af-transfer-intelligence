@@ -2992,15 +2992,15 @@
     "status": "validated"
   },
   "extra:footballleagueworld.co.uk": {
-    "checked": 1797995159.8140132,
+    "checked": 1798214394.0933995,
     "status": "checked"
   },
   "extra:footballpakistan.com": {
-    "checked": 1797995179.5097487,
+    "checked": 1798214413.19387,
     "status": "checked"
   },
   "extra:footballscotland.co.uk": {
-    "checked": 1797995179.5097625,
+    "checked": 1798214413.1938784,
     "status": "checked"
   },
   "feed:https://footballtoday.com/rss": {
@@ -3013,7 +3013,7 @@
     "status": "validated"
   },
   "extra:footballtoday.com": {
-    "checked": 1797995179.5097668,
+    "checked": 1798214413.1938825,
     "status": "checked"
   },
   "feed:https://footballtransfertavern.com/feed/": {
@@ -3026,23 +3026,23 @@
     "status": "validated"
   },
   "extra:footballtransfertavern.com": {
-    "checked": 1797995179.509776,
+    "checked": 1798214413.193888,
     "status": "checked"
   },
   "extra:footmercato.net": {
-    "checked": 1797995179.5097797,
+    "checked": 1798214413.1938915,
     "status": "checked"
   },
   "extra:forzaroma.info": {
-    "checked": 1797995179.5097837,
+    "checked": 1798214413.1938946,
     "status": "checked"
   },
   "extra:fotbolldirekt.se": {
-    "checked": 1797995179.509787,
+    "checked": 1798214413.1938975,
     "status": "checked"
   },
   "extra:fotomac.com.tr": {
-    "checked": 1797995179.5097907,
+    "checked": 1798214413.1939008,
     "status": "checked"
   },
   "sportsworldghana.com": {
@@ -3646,43 +3646,43 @@
     "status": "unverified"
   },
   "extra:theguardian.com": {
-    "checked": 1797995179.5097966,
+    "checked": 1798214413.193904,
     "status": "checked"
   },
   "extra:thepeoplesperson.com": {
-    "checked": 1797995179.5098,
+    "checked": 1798214413.193907,
     "status": "checked"
   },
   "extra:unitedinfocus.com": {
-    "checked": 1797995179.5098243,
+    "checked": 1798214413.1939096,
     "status": "checked"
   },
   "extra:strettynews.com": {
-    "checked": 1797995179.50983,
+    "checked": 1798214413.1939125,
     "status": "checked"
   },
   "extra:getfootballnewsfrance.com": {
-    "checked": 1797995179.5098338,
+    "checked": 1798214413.1939151,
     "status": "checked"
   },
   "extra:fichajes.net": {
-    "checked": 1797995179.5098372,
+    "checked": 1798214413.1939187,
     "status": "checked"
   },
   "extra:sportwitness.co.uk": {
-    "checked": 1797995179.5098407,
+    "checked": 1798214413.1939213,
     "status": "checked"
   },
   "extra:getfootballnewsgermany.com": {
-    "checked": 1797995183.636782,
+    "checked": 1798214417.0447612,
     "status": "checked"
   },
   "extra:getfootballnewsitaly.com": {
-    "checked": 1797995183.6367974,
+    "checked": 1798214418.2245607,
     "status": "checked"
   },
   "extra:tuttosport.com": {
-    "checked": 1797995183.6368282,
+    "checked": 1798214418.224567,
     "status": "checked"
   },
   "feed:https://www.tuttomercatoweb.com/rss/?s=esclusiva": {
@@ -3695,23 +3695,23 @@
     "status": "validated"
   },
   "extra:tuttomercatoweb.com": {
-    "checked": 1797995183.6368356,
+    "checked": 1798214418.2245715,
     "status": "checked"
   },
   "extra:manchestereveningnews.co.uk": {
-    "checked": 1797995183.6368392,
+    "checked": 1798214418.7516565,
     "status": "checked"
   },
   "extra:liverpoolecho.co.uk": {
-    "checked": 1797995184.2105184,
+    "checked": 1798214424.8971071,
     "status": "checked"
   },
   "extra:voetbalprimeur.nl": {
-    "checked": 1797995184.2105272,
+    "checked": 1798214425.9796886,
     "status": "checked"
   },
   "extra:vi.nl": {
-    "checked": 1797995184.2105322,
+    "checked": 1798214426.520971,
     "status": "checked"
   },
   "extra:ge.globo.com": {
@@ -11814,6 +11814,42 @@
       "footballinsider247.com",
       "English",
       "https://footballinsider247.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.footballtransfertavern.com/rss": {
+    "checked": 1798214391.467162,
+    "feed": [
+      "footballtransfertavern.com",
+      "English",
+      "https://www.footballtransfertavern.com/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://fichajes.net/rss.xml": {
+    "checked": 1798214397.8229878,
+    "feed": [
+      "fichajes.net",
+      "Spanish",
+      "https://fichajes.net/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.tuttomercatoweb.com/rss/?s=pp": {
+    "checked": 1798214415.0076199,
+    "feed": [
+      "tuttomercatoweb.com",
+      "Italian",
+      "https://www.tuttomercatoweb.com/rss/?s=pp"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.vi.nl/rss/football": {
+    "checked": 1798214426.5208697,
+    "feed": [
+      "vi.nl",
+      "Dutch",
+      "https://www.vi.nl/rss/football"
     ],
     "status": "validated"
   }
