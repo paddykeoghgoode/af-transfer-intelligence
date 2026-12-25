@@ -64,3 +64,20 @@ class WireContext(unittest.TestCase):
                 self.assertEqual(card()['player_current_club'],'Man Utd')
             else:
                 self.assertNotIn('player_current_club',card())
+
+    def test_squad_label_requires_exact_full_link(self):
+        row = dict(kind='transfer',title='Man Utd interested in Gleison Bremer',source='Example',
+                   language='English',url='https://example.org/transfer',club='Manchester United',
+                   date=collect.NOW.isoformat(),possible_players=['Gleison Bremer'])
+        claim = dict(source='https://en.wikipedia.org/wiki/Juventus_FC',observed_at=collect.NOW.isoformat(),
+                     position='DF',player_source_url='https://en.wikipedia.org/wiki/Gleison_Bremer')
+        memberships={'Juventus FC':claim}
+        def card():
+            registry={'bremer':{'wiki_memberships':memberships}}
+            return build({'items':[row]},registry)['manchester-united']['items'][0]
+        self.assertEqual(card()['player_current_club'],'Juventus FC')
+        memberships['Other']=claim
+        self.assertNotIn('player_current_club',card())
+        del memberships['Other']
+        claim['player_source_url']+='?redlink=1'
+        self.assertNotIn('player_current_club',card())
