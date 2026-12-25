@@ -12918,7 +12918,7 @@
     "league": "English additional clubs",
     "club": "Millwall F.C.",
     "source": "https://en.wikipedia.org/wiki/Millwall_F.C.",
-    "observed_at": "2026-12-24T10:16:53.953103+00:00",
+    "observed_at": "2026-12-25T16:24:38.973972+00:00",
     "players": [
       "Alfie Doughty",
       "Caleb Taylor",
@@ -13078,13 +13078,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Norwich City F.C.": {
     "league": "English additional clubs",
     "club": "Norwich City F.C.",
     "source": "https://en.wikipedia.org/wiki/Norwich_City_F.C.",
-    "observed_at": "2026-12-24T10:16:54.711941+00:00",
+    "observed_at": "2026-12-25T16:24:39.620111+00:00",
     "players": [
       "Ali Ahmed",
       "Andre Brooks",
@@ -13245,13 +13245,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Oxford United F.C.": {
     "league": "English additional clubs",
     "club": "Oxford United F.C.",
     "source": "https://en.wikipedia.org/wiki/Oxford_United_F.C.",
-    "observed_at": "2026-12-24T10:16:55.593476+00:00",
+    "observed_at": "2026-12-25T16:24:40.258303+00:00",
     "players": [
       "Aidan Elliott-Wheeler",
       "Aidomo Emakhu",
@@ -13376,13 +13376,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Portsmouth F.C.": {
     "league": "English additional clubs",
     "club": "Portsmouth F.C.",
     "source": "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
-    "observed_at": "2026-12-24T10:16:56.304345+00:00",
+    "observed_at": "2026-12-25T16:24:40.917721+00:00",
     "players": [
       "Abu Kamara",
       "Adrian Segečić",
@@ -13542,13 +13542,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Preston North End F.C.": {
     "league": "English additional clubs",
     "club": "Preston North End F.C.",
     "source": "https://en.wikipedia.org/wiki/Preston_North_End_F.C.",
-    "observed_at": "2026-12-24T10:16:56.971013+00:00",
+    "observed_at": "2026-12-25T16:24:41.505983+00:00",
     "players": [
       "Alfie Devine",
       "Ali McCann",
@@ -13685,13 +13685,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Queens Park Rangers F.C.": {
     "league": "English additional clubs",
     "club": "Queens Park Rangers F.C.",
     "source": "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
-    "observed_at": "2026-12-24T10:16:57.718685+00:00",
+    "observed_at": "2026-12-25T16:24:42.315135+00:00",
     "players": [
       "Alfie Lloyd",
       "Amadou Mbengue",
@@ -13822,13 +13822,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Sheffield United F.C.": {
     "league": "English additional clubs",
     "club": "Sheffield United F.C.",
     "source": "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
-    "observed_at": "2026-12-24T10:16:58.434250+00:00",
+    "observed_at": "2026-12-25T16:24:42.953551+00:00",
     "players": [
       "Adam Davies",
       "Ben Brereton Díaz",
@@ -13975,13 +13975,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Sheffield Wednesday F.C.": {
     "league": "English additional clubs",
     "club": "Sheffield Wednesday F.C.",
     "source": "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
-    "observed_at": "2026-12-24T10:16:59.140502+00:00",
+    "observed_at": "2026-12-25T16:24:43.581183+00:00",
     "players": [
       "Ali Al-Hamadi",
       "Ashley Maynard-Brewer",
@@ -13996,6 +13996,7 @@
       "George Brown",
       "Harry Gray",
       "Jack Phillips",
+      "Jadel Katongo",
       "Jaden Heskey",
       "Jamal Lowe",
       "Jarvis Thornton",
@@ -14063,6 +14064,10 @@
       "Harry Gray": {
         "source_url": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer,_born_2008)",
         "position": "FW"
+      },
+      "Jadel Katongo": {
+        "source_url": "https://en.wikipedia.org/wiki/Jadel_Katongo",
+        "position": "DF"
       },
       "Jaden Heskey": {
         "source_url": "https://en.wikipedia.org/wiki/Jaden_Heskey",
@@ -14137,13 +14142,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Southampton F.C.": {
     "league": "English additional clubs",
     "club": "Southampton F.C.",
     "source": "https://en.wikipedia.org/wiki/Southampton_F.C.",
-    "observed_at": "2026-12-24T10:16:59.853640+00:00",
+    "observed_at": "2026-12-25T16:24:44.208732+00:00",
     "players": [
       "Aaron Ramsdale",
       "Cam Bragg",
@@ -14273,13 +14278,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Stoke City F.C.": {
     "league": "English additional clubs",
     "club": "Stoke City F.C.",
     "source": "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
-    "observed_at": "2026-12-24T10:17:00.774483+00:00",
+    "observed_at": "2026-12-25T16:24:44.840071+00:00",
     "players": [
       "Aaron Cresswell",
       "Ato Ampah",
@@ -14419,13 +14424,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Swansea City A.F.C.": {
     "league": "English additional clubs",
     "club": "Swansea City A.F.C.",
     "source": "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
-    "observed_at": "2026-12-24T10:17:01.541919+00:00",
+    "observed_at": "2026-12-25T16:24:45.469831+00:00",
     "players": [
       "Adam Idah",
       "Andy Fisher",
@@ -14560,13 +14565,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Watford F.C.": {
     "league": "English additional clubs",
     "club": "Watford F.C.",
     "source": "https://en.wikipedia.org/wiki/Watford_F.C.",
-    "observed_at": "2026-12-24T10:17:02.263065+00:00",
+    "observed_at": "2026-12-25T16:24:46.089612+00:00",
     "players": [
       "Amin Nabizada",
       "Branimir Mlačić",
@@ -14711,13 +14716,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "West Bromwich Albion F.C.": {
     "league": "English additional clubs",
     "club": "West Bromwich Albion F.C.",
     "source": "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C.",
-    "observed_at": "2026-12-24T10:17:02.978241+00:00",
+    "observed_at": "2026-12-25T16:24:46.744369+00:00",
     "players": [
       "Aune Heggebø",
       "Barney Stewart",
@@ -14832,13 +14837,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Cagliari Calcio": {
     "league": "Italian additional clubs",
     "club": "Cagliari Calcio",
     "source": "https://en.wikipedia.org/wiki/Cagliari_Calcio",
-    "observed_at": "2026-12-24T10:17:03.682171+00:00",
+    "observed_at": "2026-12-25T16:24:47.357427+00:00",
     "players": [
       "Adam Obert",
       "Alen Sherri",
@@ -14994,13 +14999,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Genoa CFC": {
     "league": "Italian additional clubs",
     "club": "Genoa CFC",
     "source": "https://en.wikipedia.org/wiki/Genoa_CFC",
-    "observed_at": "2026-12-24T10:17:04.390450+00:00",
+    "observed_at": "2026-12-25T16:24:48.011518+00:00",
     "players": [
       "Alessandro Marcandalli",
       "Alex Amorim",
@@ -15145,13 +15150,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Hellas Verona FC": {
     "league": "Italian additional clubs",
     "club": "Hellas Verona FC",
     "source": "https://en.wikipedia.org/wiki/Hellas_Verona_FC",
-    "observed_at": "2026-12-24T10:17:05.098338+00:00",
+    "observed_at": "2026-12-25T16:24:48.647817+00:00",
     "players": [
       "Abdou Harroui",
       "Amin Sarr",
@@ -15316,13 +15321,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "US Lecce": {
     "league": "Italian additional clubs",
     "club": "US Lecce",
     "source": "https://en.wikipedia.org/wiki/US_Lecce",
-    "observed_at": "2026-12-24T10:17:06.005232+00:00",
+    "observed_at": "2026-12-25T16:24:49.329712+00:00",
     "players": [
       "Alexandru Borbei",
       "Ali Dembélé",
@@ -15487,13 +15492,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Parma Calcio 1913": {
     "league": "Italian additional clubs",
     "club": "Parma Calcio 1913",
     "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
-    "observed_at": "2026-12-24T10:17:06.728150+00:00",
+    "observed_at": "2026-12-25T16:24:49.980177+00:00",
     "players": [
       "Abdou-Salam Konate",
       "Abdoulaye Ndiaye",
@@ -15638,13 +15643,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107409.1732934
+    "attempted": 1798215878.46097
   },
   "Pisa SC": {
     "league": "Italian additional clubs",
     "club": "Pisa SC",
     "source": "https://en.wikipedia.org/wiki/Pisa_SC",
-    "observed_at": "2026-12-24T10:22:08.926220+00:00",
+    "observed_at": "2026-12-25T16:24:50.577510+00:00",
     "players": [
       "Alessandro Confente",
       "Andrea Petagna",
@@ -15794,13 +15799,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "US Sassuolo Calcio": {
     "league": "Italian additional clubs",
     "club": "US Sassuolo Calcio",
     "source": "https://en.wikipedia.org/wiki/US_Sassuolo_Calcio",
-    "observed_at": "2026-12-24T10:22:09.629874+00:00",
+    "observed_at": "2026-12-25T16:24:51.165870+00:00",
     "players": [
       "Andrea Ghion",
       "Arijanet Muric",
@@ -15962,13 +15967,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "Torino FC": {
     "league": "Italian additional clubs",
     "club": "Torino FC",
     "source": "https://en.wikipedia.org/wiki/Torino_FC",
-    "observed_at": "2026-12-24T10:22:10.264162+00:00",
+    "observed_at": "2026-12-25T16:24:51.786491+00:00",
     "players": [
       "Alessio Cacciamani",
       "Andrea Luongo",
@@ -16118,13 +16123,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "Udinese Calcio": {
     "league": "Italian additional clubs",
     "club": "Udinese Calcio",
     "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
-    "observed_at": "2026-12-24T10:22:10.871736+00:00",
+    "observed_at": "2026-12-25T16:24:52.399259+00:00",
     "players": [
       "Alessandro Zanoli",
       "Bartosz Mrozek",
@@ -16269,13 +16274,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "US Cremonese": {
     "league": "Italian additional clubs",
     "club": "US Cremonese",
     "source": "https://en.wikipedia.org/wiki/US_Cremonese",
-    "observed_at": "2026-12-24T10:22:11.668411+00:00",
+    "observed_at": "2026-12-25T16:24:52.979714+00:00",
     "players": [
       "Adin Ličina",
       "Adrian Lickūnas",
@@ -16420,13 +16425,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "Venezia FC": {
     "league": "Italian additional clubs",
     "club": "Venezia FC",
     "source": "https://en.wikipedia.org/wiki/Venezia_FC",
-    "observed_at": "2026-12-24T10:22:12.275336+00:00",
+    "observed_at": "2026-12-25T16:24:53.592237+00:00",
     "players": [
       "Akor Adams",
       "Albion Rrahmani",
@@ -16606,7 +16611,7 @@
         "position": "MF"
       }
     },
-    "attempted": 1798107728.7690558
+    "attempted": 1798215878.46097
   },
   "Palermo FC": {
     "league": "Italian additional clubs",
