@@ -40,17 +40,3 @@ class WireContext(unittest.TestCase):
         self.assertLessEqual(len(excerpt('word ' * 80)), 200)
         self.assertFalse(excerpt('Follow this external link to see the full story https://example.org'))
 
-    def test_live_feed_audit(self):
-        # Pre-merge diagnostic. Keep live requests out of the final unit suite.
-        feeds = collect.FEEDS[-35:]
-        with collect.cf.ThreadPoolExecutor(max_workers=8) as pool:
-            batches = list(pool.map(collect.fetch, feeds))
-        for rows, meta in batches:
-            urls = {row['url'] for row in rows}
-            moves = {row['url'] for row in rows if row['kind']=='transfer'}
-            united = {row['url'] for row in rows if row['club']=='Manchester United' and row['kind']=='transfer'}
-            print('FeedAudit',meta['status'],len(urls),len(moves),len(united),meta['url'])
-        self.assertTrue(any(rows for rows, _ in batches))
-        print('FeedAudit totals',len({r['url'] for rows,_ in batches for r in rows}),
-              len({r['url'] for rows,_ in batches for r in rows if r['kind']=='transfer'}),
-              len({r['url'] for rows,_ in batches for r in rows if r['kind']=='transfer' and r['club']=='Manchester United'}))
