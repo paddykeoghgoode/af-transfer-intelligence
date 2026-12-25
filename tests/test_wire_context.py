@@ -81,3 +81,30 @@ class WireContext(unittest.TestCase):
         del memberships['Other']
         claim['player_source_url']+='?redlink=1'
         self.assertNotIn('player_current_club',card())
+
+class FeedQuality(unittest.TestCase):
+    def test_quality(self):
+        from club_snapshots import player_name, incidental_club, classify, transfer_relationship
+        for bad in ['Under His','Ex-Aston Villa','He Already','Roberto De Zerbi','Most Likely']:
+            self.assertFalse(player_name({'title':bad,'possible_players':[bad]}))
+        self.assertTrue(incidental_club({'title':'Ranking Arsenal’s 10 best January transfer deals'}))
+        self.assertEqual(classify({'title':'Sven Botman considering Newcastle exit','club':'Newcastle United'})[0],'departure')
+        route=transfer_relationship({'title':'Arsenal in talks to sign John Smith from Everton','club':'Arsenal'},{'player_name':'John Smith','direction':'unclassified'})
+        self.assertEqual((route['from_club'],route['to_club']),('Everton','Arsenal'))
+
+    def test_names_and_copies(self):
+        from datetime import datetime,timezone
+        now=datetime.now(timezone.utc).isoformat()
+        registry={'jose dias':{'display_name':'José Dias','wiki_memberships':{'Arsenal':{'source':'wiki','observed_at':now}}}}
+        base=dict(club='Chelsea',kind='transfer',language='English',date=now,title='Chelsea in talks to sign Jose Dias from Arsenal this summer',
+                  snippet_type='publisher_description',snippet='This is an example of a long matching publisher excerpt. '*3)
+        rows=[dict(base,source=s,url='https://'+s+'/test') for s in ['a.test','b.test']]
+        cards=build(dict(items=rows),registry)['chelsea']['items']
+        self.assertEqual(len(cards),1)
+        self.assertEqual(cards[0]['player_candidate'],'José Dias')
+        self.assertEqual(len(cards[0]['matching_copies']),1)
+        registry['jose dias']['identity_status']='ambiguous'
+        rows[1]['snippet']+='A separate update.'
+        cards=build(dict(items=rows),registry)['chelsea']['items']
+        self.assertEqual(len(cards),2)
+        self.assertFalse(cards[0].get('player_candidate'))

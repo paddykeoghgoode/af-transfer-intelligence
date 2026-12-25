@@ -84,6 +84,10 @@ def classify(row):
     departure = departure or bool(re.search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
     departure = departure or bool(re.search(c+r'\s+put\b.{0,45}\bup\s+for\s+sale\b',title))
     departure = departure or bool(re.search(c+r'\s+(?:(?:are|is|now|reportedly)\s+){0,2}(?:ready to sell|agree(?:s|d)? to sell|willing to sell|open to selling|looking to sell|set to sell)\b',title))
+    departure = departure or bool(re.search(r'\b(?:considering|eyes|weighs up|wants|seeks) '+c+r' (?:exit|departure)\b',title))
+    arrival = arrival or bool(re.search(c+r' (?:opens? talks for|establish(?:es)? contact for|close in on)\b',title))
+    if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):
+        return 'unclassified','unclassified'
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -93,6 +97,8 @@ def incidental_club(row):
     title=norm(row.get('title',''))
     club=row.get('club','')
     pattern=CLUBS.get(club)
+    if re.search(r"\b(?:year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
+        return True
     if not pattern or classify(row)!=('unclassified','unclassified'):
         return False
     if row.get('article_direction') in ('arrival','departure'):
@@ -104,6 +110,10 @@ def incidental_club(row):
 
 def invalid_identity(name):
     key=norm(name)
+    if key in {'he already','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
+        return 'non_player'
+    if re.search(r"^(?:ex[- ]|former |under |from |with |after |the |before |as |over |on |in |to |things )|\b(?:his|their|signature|striker|manager|coach|defender|midfielder|winger|already|considering|exit|christmas|verdict|close|move|review)\b",key):
+        return 'headline_fragment'
     if re.search(r'\b(?:talks|negotiations|approach|agreement|rumours?|gossip|signing|bid|breaking)\b',key):
         return 'headline_fragment'
     if any(re.fullmatch(pattern,key,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'):
@@ -116,6 +126,8 @@ def invalid_identity(name):
 
 # Curated identity seeds; membership is not assumed from a name.
 SEED_PLAYERS = [
+    ['Sven Botman'], ['Manuel Neuer'], ['Luis Díaz'], ['Hamza Abdelkarim'],
+    ['Anis Hadj Moussa'], ['Ilyes Hamache'], ['Akor Adams'], ['Martin Baturina'],
   [
     "Robert Lewandowski",
     "Lewandowski"
@@ -380,6 +392,7 @@ def transfer_relationship(row, item):
         if re.search(r'\b(?:sign|move for)\s+'+player,title):
             result['to_clubs']=[row['club']]
         return result
+    if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):return result
     for origin,pattern in CLUBS.items():
         if origin==row.get('club') or origin=='Other clubs': continue
         if item['direction']=='arrival' and re.search(player+r'\s+from\s+(?:'+pattern+r')\b',title,re.I):
@@ -389,6 +402,14 @@ def transfer_relationship(row, item):
             if destination==row.get('club') or destination=='Other clubs': continue
             if re.search(player+r'.{0,80}\b(?:leave|leaving|depart|departing)\s+(?:'+CLUBS.get(row['club'],re.escape(row['club']))+r')\s+for\s+(?:'+pattern+r')\b',title,re.I):
                 result.update(from_club=row['club'],to_club=destination,relationship_evidence='headline_explicit')
+    # Both endpoints must be explicitly tied to the same named player.
+    named={club for club,pattern in CLUBS.items() if club!='Other clubs' and re.search(pattern,title,re.I)}
+    for origin in sorted(named):
+        for destination in sorted(named-{origin}):
+            src=r'\b(?:'+CLUBS[origin]+r')\b'
+            dst=r'\b(?:'+CLUBS[destination]+r')\b'
+            if re.search(player+r' (?:move |transfer )?from '+src+' to '+dst,title,re.I) or re.search(dst+r' (?:agree deal to sign|in talks to sign|sign|set to sign) '+player+' from '+src,title,re.I):
+                result.update(from_club=origin,to_club=destination,relationship_evidence='headline_explicit')
     if result['from_club']: result['current_club']=result['from_club']
     # Match explicit interest clauses, including coordinated club lists.
     clubs=[(club,pattern) for club,pattern in CLUBS.items() if club!='Other clubs']
@@ -433,6 +454,43 @@ def learned_membership(entry, as_of):
     if len(claims)<2 or len({c['club'] for _,c in claims})!=1: return None
     return {'club':claims[0][1]['club'],'sources':sorted({c['url'] for _,c in claims}), 'status':'corroborated_publisher_claim'}
 
+def roster_key(value):
+    return ' '.join(re.findall(r"[^\W_]+", norm(value)))
+
+def roster_lookup(registry, now):
+    """Build a bounded full-name index. A surname by itself never establishes identity."""
+    index={}
+    for key,entry in registry.items():
+        if entry.get('identity_status') in ('ambiguous','quarantined'): continue
+        claims=entry.get('authoritative_identities',{})
+        memberships=entry.get('wiki_memberships',{})
+        if len(claims)>1: continue
+        fresh=lambda stamp: stamp and timedelta(0)<=now-stamp<=timedelta(days=7)
+        clubs=[c for c,m in memberships.items() if m.get('source') and fresh(parse_date(m.get('observed_at')))]
+        identity=next(iter(claims.values()),{})
+        official=identity.get('source')=='official_fpl' and entry.get('identity_status')=='verified' and fresh(parse_date(identity.get('observed_at')))
+        if len(clubs)!=1 and not official: continue
+        name=entry.get('display_name') or key
+        if norm(name)!=key or len(name.split())<2 or invalid_identity(name): continue
+        aliases=[name]
+        if entry.get('identity_status')=='verified': aliases+=identity.get('aliases',[])
+        for alias in aliases:
+            if not isinstance(alias,str): continue
+            alias=roster_key(alias)
+            if 2<=len(alias.split())<=6:index.setdefault(alias,set()).add(name)
+    return index
+
+def roster_match(row,index):
+    if not index or row.get('player_identity') or row.get('player_evidence'): return ''
+    words=roster_key(row['title']).split()[:90]
+    matches=set()
+    for i in range(len(words)):
+        for end in range(i+2,min(len(words),i+6)+1):
+            matches.update(index.get(' '.join(words[i:end]),()))
+    if len(matches)!=1:return ''
+    name=matches.pop()
+    return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
+
 def build(data, registry=None):
     registry=registry or {}
     # Some FPL first or second names include additional given names and surnames.
@@ -464,6 +522,7 @@ def build(data, registry=None):
             player_profiles[norm(name)]=profile
     groups={}
     now=datetime.now(timezone.utc)
+    index=roster_lookup(registry,now)
     for r in data['items']:
         r=normalize_publisher(r)
         if r.get('kind') != 'transfer': continue
@@ -482,16 +541,33 @@ def build(data, registry=None):
     for club in ["southampton","arsenal","liverpool","manchester-united","manchester-city","chelsea","real-madrid","barcelona","england","ireland","tottenham-hotspur","newcastle-united","aston-villa","everton","leeds-united","leicester-city","wrexham","birmingham-city","celtic","rangers","bayern-munich","psg","juventus","ac-milan","inter-milan","bournemouth","brentford","brighton","burnley","crystal-palace","fulham","nottingham-forest","sunderland","west-ham-united","wolves","hull-city","coventry-city","ipswich-town"]: groups.setdefault(club,[])
     result={}
     for club,rows in groups.items():
-        seen=set(); out=[]
+        seen=set(); copies={}; out=[]
         for date,r in sorted(rows,key=lambda x:x[0],reverse=True):
             key=article_key(r['url']) or r['url']
             if key in seen: continue
             seen.add(key)
+            # Do not collapse short generic headlines or materially different updates.
+            title=' '.join(html.unescape(r['title']).casefold().split())
+            excerpt=' '.join(html.unescape(r.get('snippet') or '').casefold().split())
+            if len(title)>=45 and len(excerpt)>=90 and r.get('snippet_type')=='publisher_description':
+                fingerprint=(title,excerpt)
+                original=copies.get(fingerprint)
+                if original and original[0]-date<=timedelta(hours=36):
+                    original[1].setdefault('matching_copies',[]).append({'source':r['source'],'url':r['url']})
+                    continue
+
             out.append({k:r[k] for k in ('id','title','url','source','author','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             for text_field in ('title','snippet','author'):
                 if isinstance(out[-1].get(text_field),str):
                     out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
-            candidates=[player_name(r)]
+            if len(title)>=45 and len(excerpt)>=90 and r.get('snippet_type')=='publisher_description':
+                copies[fingerprint]=(date,out[-1])
+            candidate=player_name(r)
+            match=roster_match(r,index)
+            if match and (not candidate or roster_key(candidate)==roster_key(match)):
+                candidate=match
+                r=dict(r,player_evidence=['squad_headline'])
+            candidates=[candidate]
             # Re-evaluate archived reports against the current authoritative registry.
             # Exact, unambiguous names only; never promote quarantined candidates.
             if candidates[0] and not r.get('player_identity') and not invalid_identity(candidates[0]):
