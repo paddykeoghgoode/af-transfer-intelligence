@@ -182,11 +182,11 @@ for team, bbc, guardian in [
     FEED_CLUB_CONTEXT[url] = team
 
 for publisher, domain in [
-    ("UtdDistrict", "utddistrict.co.uk"), ("Stretford Paddock", "stretfordpaddock.com"),
+    ("UtdDistrict", "utddistrict.co.uk"), ("The Republik of Mancunia", "therepublikofmancunia.com"),
     ("Man Utd News", "manutdnews.com"),
-    ("The United Stand", "www.theunitedstand.com"),
+    ("Manchester United Latest News", "manchesterunitedlatestnews.com"),
     ("The Busby Babe", "thebusbybabe.sbnation.com"),
-    ("We All Follow United", "weallfollowunited.com"),
+    ("Red Devil Armada", "reddevilarmada.com"),
 ]:
     host = domain.removeprefix("www.")
     if host not in CLUB_SOURCES["Manchester United"]:
@@ -197,13 +197,20 @@ for publisher, domain in [
 for publisher, domain in [
     ("The Football Faithful", "thefootballfaithful.com"), ("Football Talk", "football-talk.co.uk"),
     ("EPL Index", "eplindex.com"),
-    ("Just Arsenal", "www.justarsenal.com"), ("The Kop Times", "thekoptimes.com"),
+    ("Just Arsenal", "www.justarsenal.com"), ("Anfield Index", "anfieldindex.com"),
     ("Chelsea News", "chelsea.news"), ("The Boy Hotspur", "theboyhotspur.com"),
-    ("Barça Blaugranes", "www.barcablaugranes.com"), ("PSG Talk", "psgtalk.com"),
+    ("The Pride of London", "theprideoflondon.com"), ("PSG Talk", "psgtalk.com"),
     ("The Real Champs", "therealchamps.com"), ("JuveFC", "www.juvefc.com"),
-    ("Football Express", "footballexpress.co.uk"),
+    ("Football Whispers", "footballwhispers.com"), ("Football Transfer News", "www.footballtransfernews.net"),
+    ("101 Great Goals", "www.101greatgoals.com"), ("The 4th Official", "the4thofficial.net"),
 ]:
     FEEDS.append((publisher, "English", "https://" + domain + "/feed/"))
+
+
+FEEDS.extend([
+    ("Barça Blaugranes", "English", "https://www.barcablaugranes.com/rss/index.xml"),
+    ("talkSPORT", "English", "https://talksport.com/football/feed/"),
+])
 
 
 def main():

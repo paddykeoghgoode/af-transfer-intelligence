@@ -42,18 +42,7 @@ class WireContext(unittest.TestCase):
 
     def test_live_feed_audit(self):
         # Pre-merge diagnostic. Keep live requests out of the final unit suite.
-        feeds = [('Candidate', 'English','https://'+domain+'/feed/') for domain in [
-            'therepublikofmancunia.com','redmancunian.com','manchesterunitedlatestnews.com',
-            'thefaithfulmufc.com','theprideoflondon.com','thepeoplesperson.com','thetratalk.com',
-            'footballwhispers.com','www.footballtransfertavern.com','anfieldindex.com',
-            'www.empireofthekop.com','www.footballfancast.com','talksport.com/football',
-            'www.football-espana.net','www.football365.com/news','www.football.london',
-            'www.footballtransfernews.net','www.footballblog.co.uk','theuniteddevils.co.uk',
-            'thetopflight.com','reddevilarmada.com','playingfor90.com','www.101greatgoals.com',
-            'the4thofficial.net','www.football-news-views.co.uk','www.sportingnews.com'
-        ] if domain not in {'thetratalk.com','www.football-news-views.co.uk'}]
-        feeds.extend([('Barça Blaugranes','English','https://www.barcablaugranes.com/rss/index.xml'),
-                      ('The Busby Babe','English','https://thebusbybabe.sbnation.com/feed/')])
+        feeds = collect.FEEDS[-35:]
         with collect.cf.ThreadPoolExecutor(max_workers=8) as pool:
             batches = list(pool.map(collect.fetch, feeds))
         for rows, meta in batches:
@@ -62,3 +51,6 @@ class WireContext(unittest.TestCase):
             united = {row['url'] for row in rows if row['club']=='Manchester United' and row['kind']=='transfer'}
             print('FeedAudit',meta['status'],len(urls),len(moves),len(united),meta['url'])
         self.assertTrue(any(rows for rows, _ in batches))
+        print('FeedAudit totals',len({r['url'] for rows,_ in batches for r in rows}),
+              len({r['url'] for rows,_ in batches for r in rows if r['kind']=='transfer'}),
+              len({r['url'] for rows,_ in batches for r in rows if r['kind']=='transfer' and r['club']=='Manchester United'}))
