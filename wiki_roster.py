@@ -7,6 +7,11 @@ from html.parser import HTMLParser
 from datetime import datetime, timezone
 
 LEAGUES = {
+'Scottish clubs': 'Celtic F.C.|Rangers F.C.|Heart of Midlothian F.C.|Hibernian F.C.|Aberdeen F.C.|Dundee United F.C.',
+'Austrian clubs': 'FC Red Bull Salzburg|SK Sturm Graz|SK Rapid Wien|LASK|FK Austria Wien',
+'Swiss clubs': 'FC Basel|BSC Young Boys|FC Zürich|FC Lugano|Servette FC',
+'Nordic clubs': 'FC Copenhagen|FC Midtjylland|Brøndby IF|Malmö FF|AIK Fotboll|FK Bodø/Glimt|Rosenborg BK|Molde FK|FC Nordsjælland',
+'Additional squads': 'Wrexham A.F.C.|Burnley F.C.|VfL Wolfsburg|SV Darmstadt 98|Girona FC|Olympiacos F.C.|PAOK FC|AEK Athens F.C.|Panathinaikos F.C.|GNK Dinamo Zagreb|Red Star Belgrade|FC Shakhtar Donetsk|FC Dynamo Kyiv',
 'Additional first teams': 'Manchester United F.C.|Arsenal F.C.|Fulham F.C.|Chelsea F.C.|Manchester City F.C.|Liverpool F.C.|Crystal Palace F.C.|Tottenham Hotspur F.C.|Newcastle United F.C.|Aston Villa F.C.|Nottingham Forest F.C.|West Ham United F.C.|Brentford F.C.|Everton F.C.|Brighton & Hove Albion F.C.|Leeds United F.C.|Wolverhampton Wanderers F.C.|AFC Bournemouth|Sunderland A.F.C.|Al-Ittihad Club (Jeddah)|Al Qadsiah FC',
 'Brazilian clubs': 'Cruzeiro Esporte Clube|Clube de Regatas do Flamengo|Sociedade Esportiva Palmeiras|Santos FC|Sport Club Corinthians Paulista|São Paulo FC|Botafogo de Futebol e Regatas|Fluminense FC|CR Vasco da Gama|Grêmio FBPA|Sport Club Internacional|Esporte Clube Bahia|Clube Atlético Mineiro',
 'Argentine clubs': 'Club Atlético River Plate|Boca Juniors|Racing Club de Avellaneda|Club Atlético Independiente|Club Atlético Vélez Sarsfield',
@@ -155,7 +160,9 @@ def resolve_sources(cache):
         time.sleep(1)
 
     # Bounded photo metadata enrichment, including previously verified identities.
-    for title,entry in list((k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400)[:40]:
+    # Unchecked portraits first, so repeated refreshes do not starve new squads.
+    queue=[(k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400]
+    for title,entry in sorted(queue,key=lambda item:item[1].get('photo_checked',0))[:60]:
         try:
             photo=resolve_photo(entry['image_filename'])
             if photo:entry['photo']=photo
