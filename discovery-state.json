@@ -3715,23 +3715,23 @@
     "status": "checked"
   },
   "extra:ge.globo.com": {
-    "checked": 1797995495.957861,
+    "checked": 1798215076.019889,
     "status": "checked"
   },
   "extra:gazetaesportiva.com": {
-    "checked": 1797995495.9578667,
+    "checked": 1798215076.0199032,
     "status": "checked"
   },
   "extra:futebolinterior.com.br": {
-    "checked": 1797995495.9578705,
+    "checked": 1798215083.850175,
     "status": "checked"
   },
   "extra:futbolargentino.com": {
-    "checked": 1797995495.9578736,
+    "checked": 1798215083.8501935,
     "status": "checked"
   },
   "extra:turkish-football.com": {
-    "checked": 1797995498.6442673,
+    "checked": 1798215084.4475317,
     "status": "checked"
   },
   "extra:voetbalprimeur.be": {
@@ -11010,11 +11010,11 @@
     "status": "validated"
   },
   "extra:paristeam.fr": {
-    "checked": 1797995488.7033165,
+    "checked": 1798215075.483899,
     "status": "checked"
   },
   "extra:feeds.leparisien.fr": {
-    "checked": 1797995488.7033231,
+    "checked": 1798215075.483904,
     "status": "checked"
   },
   "feed:https://voetbalprimeur.be/feed/news.xml?tagPath=%2Fclubs%2Ftransfernieuws-tag": {
@@ -11545,7 +11545,7 @@
     "status": "validated"
   },
   "balls.ie": {
-    "checked": 1798027382.6987236,
+    "checked": 1798215045.1275115,
     "feed": [
       "balls.ie",
       "English",
@@ -11850,6 +11850,92 @@
       "vi.nl",
       "Dutch",
       "https://www.vi.nl/rss/football"
+    ],
+    "status": "validated"
+  },
+  "extra:utddistrict.co.uk": {
+    "checked": 1798215049.8011496,
+    "status": "checked"
+  },
+  "extra:therepublikofmancunia.com": {
+    "checked": 1798215056.2928467,
+    "status": "checked"
+  },
+  "extra:manutdnews.com": {
+    "checked": 1798215062.499809,
+    "status": "checked"
+  },
+  "extra:manchesterunitedlatestnews.com": {
+    "checked": 1798215075.16429,
+    "status": "checked"
+  },
+  "extra:thebusbybabe.sbnation.com": {
+    "checked": 1798215075.164303,
+    "status": "checked"
+  },
+  "extra:reddevilarmada.com": {
+    "checked": 1798215075.1643069,
+    "status": "checked"
+  },
+  "extra:chelsea.news": {
+    "checked": 1798215075.1643105,
+    "status": "checked"
+  },
+  "extra:theboyhotspur.com": {
+    "checked": 1798215075.1643138,
+    "status": "checked"
+  },
+  "extra:theprideoflondon.com": {
+    "checked": 1798215075.1643171,
+    "status": "checked"
+  },
+  "extra:psgtalk.com": {
+    "checked": 1798215075.1643198,
+    "status": "checked"
+  },
+  "extra:therealchamps.com": {
+    "checked": 1798215075.164322,
+    "status": "checked"
+  },
+  "extra:juvefc.com": {
+    "checked": 1798215075.1643233,
+    "status": "checked"
+  },
+  "feed:https://footballtransfernews.net/feed/": {
+    "checked": 1798215053.8688757,
+    "feed": [
+      "footballtransfernews.net",
+      "Korean",
+      "https://footballtransfernews.net/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:footballtransfernews.net": {
+    "checked": 1798215075.164329,
+    "status": "checked"
+  },
+  "extra:101greatgoals.com": {
+    "checked": 1798215075.4838705,
+    "status": "checked"
+  },
+  "extra:the4thofficial.net": {
+    "checked": 1798215075.483885,
+    "status": "checked"
+  },
+  "extra:barcablaugranes.com": {
+    "checked": 1798215075.4838903,
+    "status": "checked"
+  },
+  "extra:talksport.com": {
+    "checked": 1798215075.483895,
+    "status": "checked"
+  },
+  "feed:https://futbolargentino.com/rss/": {
+    "checked": 1798215072.2477486,
+    "feed": [
+      "futbolargentino.com",
+      "Spanish",
+      "https://futbolargentino.com/rss/"
     ],
     "status": "validated"
   }
