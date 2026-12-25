@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 from datetime import datetime, timezone
 
 LEAGUES = {
+'Additional first teams': 'Manchester United F.C.|Arsenal F.C.|Fulham F.C.|Chelsea F.C.|Manchester City F.C.|Liverpool F.C.|Crystal Palace F.C.|Tottenham Hotspur F.C.|Newcastle United F.C.|Aston Villa F.C.|Nottingham Forest F.C.|West Ham United F.C.|Brentford F.C.|Everton F.C.|Brighton & Hove Albion F.C.|Leeds United F.C.|Wolverhampton Wanderers F.C.|AFC Bournemouth|Sunderland A.F.C.|Al-Ittihad Club (Jeddah)|Al Qadsiah FC',
 'Brazilian clubs': 'Cruzeiro Esporte Clube|Clube de Regatas do Flamengo|Sociedade Esportiva Palmeiras|Santos FC|Sport Club Corinthians Paulista|São Paulo FC|Botafogo de Futebol e Regatas|Fluminense FC|CR Vasco da Gama|Grêmio FBPA|Sport Club Internacional|Esporte Clube Bahia|Clube Atlético Mineiro',
 'Argentine clubs': 'Club Atlético River Plate|Boca Juniors|Racing Club de Avellaneda|Club Atlético Independiente|Club Atlético Vélez Sarsfield',
 'Turkish clubs': 'Beşiktaş J.K. (football)|Trabzonspor|İstanbul Başakşehir F.K.',

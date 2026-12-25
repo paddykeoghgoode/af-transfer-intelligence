@@ -40,3 +40,27 @@ class WireContext(unittest.TestCase):
         self.assertLessEqual(len(excerpt('word ' * 80)), 200)
         self.assertFalse(excerpt('Follow this external link to see the full story https://example.org'))
 
+    def test_fragment_and_directions(self):
+        from club_snapshots import player_name, classify
+        self.assertFalse(player_name({'title':'Man Utd Open Talks','possible_players':['Open Talks']}))
+        for title, expected in [('Man Utd open talks to sign a striker','arrival'),
+                                ('Manchester United willing to sell striker','departure'),
+                                ('Arsenal open talks to sign Man Utd target','unclassified')]:
+            self.assertEqual(classify({'club':'Manchester United','title':title})[0],expected)
+
+    def test_unique_official_alias(self):
+        row = dict(kind='transfer',title='Man Utd interested in Bruno Fernandes',source='Example',
+                   language='English',url='https://example.org/transfer',club='Manchester United',
+                   date=collect.NOW.isoformat(),possible_players=['Bruno Fernandes'])
+        registry={}
+        def card():
+            return build({'items':[row]},registry)['manchester-united']['items'][0]
+        for i in [1,2]:
+            pid=f'fpl:2026-27:{i}'
+            identity=dict(source='official_fpl',player_id=pid,aliases=['Bruno Fernandes'],
+                          observed_at=collect.NOW.isoformat(),current_club='Man Utd',position='Midfielder')
+            registry[str(i)]={'authoritative_identities':{pid:identity},'identity_status':'verified'}
+            if i==1:
+                self.assertEqual(card()['player_current_club'],'Man Utd')
+            else:
+                self.assertNotIn('player_current_club',card())

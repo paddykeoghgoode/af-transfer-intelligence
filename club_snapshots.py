@@ -77,11 +77,13 @@ def classify(row):
     arrival = arrival or bool(re.search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
     arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
     arrival = arrival or bool(re.search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
+    arrival = arrival or bool(re.search(c+r'\s+(?:(?:have|has|now|reportedly)\s+){0,2}(?:open(?:s|ed)? talks to sign|submit(?:s|ted)? (?:a |an )?(?:bid|offer) for|make(?:s)? (?:an )?approach to sign|agree(?:s|d)? (?:a )?deal to sign)\b',title))
     # A rival mentioned in a race does not establish an arrival direction.
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     departure = departure or bool(re.search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
     departure = departure or bool(re.search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
     departure = departure or bool(re.search(c+r'\s+put\b.{0,45}\bup\s+for\s+sale\b',title))
+    departure = departure or bool(re.search(c+r'\s+(?:(?:are|is|now|reportedly)\s+){0,2}(?:ready to sell|agree(?:s|d)? to sell|willing to sell|open to selling|looking to sell|set to sell)\b',title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -102,6 +104,8 @@ def incidental_club(row):
 
 def invalid_identity(name):
     key=norm(name)
+    if re.search(r'\b(?:talks|negotiations|approach|agreement|rumours?|gossip|signing|bid|breaking)\b',key):
+        return 'headline_fragment'
     if any(re.fullmatch(pattern,key,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'):
         return 'club_name'
     if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino','sir jim ratcliffe','jim ratcliffe','ian wright','david beckham','sir alex ferguson','alex ferguson','roy keane','rio ferdinand','alan shearer','micah richards','mark goldbridge','jorge mendes','mikel arteta','ruben amorim','erik ten hag','luis enrique','jose mourinho','potential starting','starting xi','starting eleven','january transfers','transfer news','breaking news','glazer family','joel glazer','avram glazer'}:
@@ -431,6 +435,16 @@ def learned_membership(entry, as_of):
 
 def build(data, registry=None):
     registry=registry or {}
+    # Some FPL first or second names include additional given names and surnames.
+    # Only use a unique, fresh two-part alias from the official roster.
+    roster_aliases={}
+    for entry in registry.values():
+        if entry.get('identity_status')!='verified': continue
+        for pid,identity in entry.get('authoritative_identities',{}).items():
+            if identity.get('source')!='official_fpl' or identity.get('player_id')!=pid: continue
+            for alias in identity.get('aliases',[]):
+                if isinstance(alias,str) and len(norm(alias).split())>=2:
+                    roster_aliases.setdefault(norm(alias),{})[pid]=identity
     player_profiles={}
     for profile in (data.get('player_metadata') or {}).get('players',[]):
         name=profile.get('name')
@@ -575,6 +589,15 @@ def build(data, registry=None):
                         card.update(player_current_club=clean_club_name(member),player_metadata_source='wikipedia_squad')
                         if claim.get('position') in ('GK','DF','MF','FW'):
                             card['player_position']=claim['position']
+            aliases=roster_aliases.get(norm(name or ''),{})
+            if (not card.get('player_current_club') and not identities and not entry.get('wiki_memberships')
+                    and entry.get('identity_status') not in ('ambiguous','quarantined') and len(aliases)==1):
+                pid,claim=next(iter(aliases.items()))
+                observed=parse_date(claim.get('observed_at'))
+                if (observed and timedelta(0)<=now-observed<=timedelta(days=7)
+                        and claim.get('current_club') and card.get('player_id',pid)==pid):
+                    card.update(player_current_club=claim['current_club'],player_metadata_source='official_fpl')
+                    if claim.get('position'): card['player_position']=claim['position']
             if card.get('player_current_club'):
                 card['player_current_club']=clean_club_name(card['player_current_club'])
             if card.get('current_club'):

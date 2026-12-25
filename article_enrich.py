@@ -43,7 +43,13 @@ def main():
             name=' '.join((player['first_name']+' '+player['second_name']).split())
             team=teams.get(player['team'],{})
             club=team.get('name')
-            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=list({name,player['web_name']}),current_club=club,source='official_fpl',observed_at=observed_at))
+            aliases={name,player['web_name']}
+            given=player['first_name'].split()
+            if given and player['web_name'] in player['second_name'].split():
+                aliases.add(given[0]+' '+player['web_name'])
+            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=sorted(aliases),
+                              current_club=club,position=positions.get(player.get('element_type')),
+                              source='official_fpl',observed_at=observed_at))
             if club and positions.get(player.get('element_type')):
                 profile_metadata.append(dict(name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(player['team'])+'.png',source='official_fpl',observed_at=observed_at))
         if fresh:
