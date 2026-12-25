@@ -6943,39 +6943,39 @@
     "status": "checked"
   },
   "extra:pianetamilan.it": {
-    "checked": 1797998201.6336935,
+    "checked": 1798236426.4401145,
     "status": "checked"
   },
   "extra:spaziomilan.it": {
-    "checked": 1797998213.6098886,
+    "checked": 1798236454.032477,
     "status": "checked"
   },
   "extra:passioneinter.com": {
-    "checked": 1797998213.6098998,
+    "checked": 1798236454.0324843,
     "status": "checked"
   },
   "extra:spazioj.it": {
-    "checked": 1797998213.6099043,
+    "checked": 1798236454.032489,
     "status": "checked"
   },
   "extra:futbolecuador.com": {
-    "checked": 1797998213.6099093,
+    "checked": 1798236454.0324929,
     "status": "checked"
   },
   "extra:geissblog.koeln": {
-    "checked": 1797998213.609913,
+    "checked": 1798236454.032497,
     "status": "checked"
   },
   "extra:heraldo.es": {
-    "checked": 1797998213.6099164,
+    "checked": 1798236454.0324998,
     "status": "checked"
   },
   "extra:igol.pl": {
-    "checked": 1797998213.6099188,
+    "checked": 1798236454.0325031,
     "status": "checked"
   },
   "extra:infocielo.com": {
-    "checked": 1797998213.6099215,
+    "checked": 1798236454.0325053,
     "status": "checked"
   },
   "feed:https://isport.blesk.cz/rss/football": {
@@ -6988,31 +6988,31 @@
     "status": "validated"
   },
   "extra:isport.blesk.cz": {
-    "checked": 1797998213.6099272,
+    "checked": 1798236454.032508,
     "status": "checked"
   },
   "extra:muchodeporte.com": {
-    "checked": 1797998213.6099298,
+    "checked": 1798236454.0325112,
     "status": "checked"
   },
   "extra:orgullobiri.com": {
-    "checked": 1797998213.609933,
+    "checked": 1798236454.0325139,
     "status": "checked"
   },
   "extra:pianetalecce.it": {
-    "checked": 1797998213.6099348,
+    "checked": 1798236454.032516,
     "status": "checked"
   },
   "extra:pianetaserieb.it": {
-    "checked": 1797998213.6099386,
+    "checked": 1798236454.0325446,
     "status": "checked"
   },
   "extra:record.com.mx": {
-    "checked": 1797998213.6099412,
+    "checked": 1798236454.032548,
     "status": "checked"
   },
   "extra:sportnet.hr": {
-    "checked": 1797998213.6099446,
+    "checked": 1798236454.032552,
     "status": "checked"
   },
   "parana-online.com.br": {
@@ -7551,35 +7551,35 @@
     "status": "unverified"
   },
   "extra:takvim.com.tr": {
-    "checked": 1797998214.3365839,
+    "checked": 1798236454.0325553,
     "status": "checked"
   },
   "extra:teletica.com": {
-    "checked": 1797998468.8584318,
+    "checked": 1798236454.0325587,
     "status": "checked"
   },
   "extra:torinogranata.it": {
-    "checked": 1797998477.358223,
+    "checked": 1798236454.6653938,
     "status": "checked"
   },
   "extra:trome.com": {
-    "checked": 1797998477.3582304,
+    "checked": 1798236454.6654017,
     "status": "checked"
   },
   "extra:tuttobolognaweb.it": {
-    "checked": 1797998477.3582351,
+    "checked": 1798236454.6654053,
     "status": "checked"
   },
   "extra:twentefans.nl": {
-    "checked": 1797998477.3582394,
+    "checked": 1798236456.519965,
     "status": "checked"
   },
   "extra:ultimahora.es": {
-    "checked": 1797998477.3582435,
+    "checked": 1798236457.8019147,
     "status": "checked"
   },
   "extra:voetbalbelgie.be": {
-    "checked": 1797998483.0768182,
+    "checked": 1798236462.2311978,
     "status": "checked"
   },
   "extra:voetbalnieuws.be": {
@@ -11558,11 +11558,11 @@
     "status": "unverified"
   },
   "championat.com": {
-    "checked": 1798028848.4377646,
+    "checked": 1798236424.3078752,
     "status": "unverified"
   },
   "wiwsport.com": {
-    "checked": 1798028813.672631,
+    "checked": 1798236388.9719899,
     "feed": [
       "wiwsport.com",
       "French",
@@ -11990,6 +11990,15 @@
       "fawslfulltime.co.uk",
       "English",
       "https://www.fawslfulltime.co.uk/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://sportnet.hr/rss/football": {
+    "checked": 1798236444.5617416,
+    "feed": [
+      "sportnet.hr",
+      "Croatian",
+      "https://sportnet.hr/rss/football"
     ],
     "status": "validated"
   }
