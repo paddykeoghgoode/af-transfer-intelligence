@@ -6300,63 +6300,63 @@
     "status": "checked"
   },
   "extra:giallorossi.net": {
-    "checked": 1797997966.0612504,
+    "checked": 1798232646.2126436,
     "status": "checked"
   },
   "extra:romanews.eu": {
-    "checked": 1797997966.0612545,
+    "checked": 1798232646.2126675,
     "status": "checked"
   },
   "extra:teleradiostereo.it": {
-    "checked": 1797997986.5654001,
+    "checked": 1798232646.5415545,
     "status": "checked"
   },
   "extra:transfermarkt.de": {
-    "checked": 1797997986.5654085,
+    "checked": 1798232646.5415626,
     "status": "checked"
   },
   "extra:transfermarkt.at": {
-    "checked": 1797997986.5654125,
+    "checked": 1798232646.541567,
     "status": "checked"
   },
   "extra:transfermarkt.ch": {
-    "checked": 1797997986.5654159,
+    "checked": 1798232646.5415707,
     "status": "checked"
   },
   "extra:transfermarkt.com.tr": {
-    "checked": 1797997986.5654197,
+    "checked": 1798232646.541574,
     "status": "checked"
   },
   "extra:transfermarkt.it": {
-    "checked": 1797997986.565423,
+    "checked": 1798232646.5415769,
     "status": "checked"
   },
   "extra:transfermarkt.pl": {
-    "checked": 1797997986.5654256,
+    "checked": 1798232646.5415797,
     "status": "checked"
   },
   "extra:transfermarkt.co.uk": {
-    "checked": 1797997986.565429,
+    "checked": 1798232646.5415833,
     "status": "checked"
   },
   "extra:transfermarkt.es": {
-    "checked": 1797997986.5654323,
+    "checked": 1798232646.5415862,
     "status": "checked"
   },
   "extra:transfermarkt.nl": {
-    "checked": 1797997986.5654356,
+    "checked": 1798232646.5415885,
     "status": "checked"
   },
   "extra:transfermarkt.pt": {
-    "checked": 1797997986.5654385,
+    "checked": 1798232646.5415914,
     "status": "checked"
   },
   "extra:fussballtransfers.com": {
-    "checked": 1797997986.5654414,
+    "checked": 1798232646.541596,
     "status": "checked"
   },
   "extra:manutd.one": {
-    "checked": 1797998001.0939674,
+    "checked": 1798232646.5415983,
     "status": "checked"
   },
   "feed:https://utdreport.co.uk/category/transfers/feed/": {
@@ -6369,7 +6369,7 @@
     "status": "validated"
   },
   "extra:utdreport.co.uk": {
-    "checked": 1797998001.093978,
+    "checked": 1798232646.5416007,
     "status": "checked"
   },
   "rss.maxifoot.com": {
@@ -6902,31 +6902,31 @@
     "status": "validated"
   },
   "extra:eyefootball.com": {
-    "checked": 1797998001.093982,
+    "checked": 1798232651.0297961,
     "status": "checked"
   },
   "extra:lemonde.fr": {
-    "checked": 1797998186.751835,
+    "checked": 1798232651.0298047,
     "status": "checked"
   },
   "extra:mykhel.com": {
-    "checked": 1797998187.4234247,
+    "checked": 1798232651.029809,
     "status": "checked"
   },
   "extra:thehindu.com": {
-    "checked": 1797998187.4234352,
+    "checked": 1798232651.0298116,
     "status": "checked"
   },
   "extra:shekicks.net": {
-    "checked": 1797998201.6336648,
+    "checked": 1798232651.0298142,
     "status": "checked"
   },
   "extra:fawslfulltime.co.uk": {
-    "checked": 1797998201.6336796,
+    "checked": 1798232651.0298195,
     "status": "checked"
   },
   "extra:ourgamemag.com": {
-    "checked": 1797998201.633684,
+    "checked": 1798232651.0298223,
     "status": "checked"
   },
   "feed:https://habersarikirmizi.com/rss/football": {
@@ -6939,7 +6939,7 @@
     "status": "validated"
   },
   "extra:habersarikirmizi.com": {
-    "checked": 1797998201.6336896,
+    "checked": 1798232651.0298252,
     "status": "checked"
   },
   "extra:pianetamilan.it": {
@@ -11972,6 +11972,24 @@
       "thehardtackle.com",
       "English",
       "https://www.thehardtackle.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://fussballtransfers.com/rss-feed": {
+    "checked": 1798232621.0863495,
+    "feed": [
+      "fussballtransfers.com",
+      "German",
+      "https://fussballtransfers.com/rss-feed"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.fawslfulltime.co.uk/category/transfers/feed/": {
+    "checked": 1798232635.6295977,
+    "feed": [
+      "fawslfulltime.co.uk",
+      "English",
+      "https://www.fawslfulltime.co.uk/category/transfers/feed/"
     ],
     "status": "validated"
   }
