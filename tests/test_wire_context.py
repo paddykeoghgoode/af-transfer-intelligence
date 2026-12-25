@@ -122,3 +122,24 @@ class FeedQuality(unittest.TestCase):
         for text in ["joao pedro neto and gibbs-white","o'neill to join van de ven","gibbs-whitehall joaox","joao pedro and joao pedro"]:
             expected={k for k in names if re.search(r'(?<!\w)'+re.escape(k)+r'(?!\w)',text)}
             self.assertEqual(set(matching_names(index,text)),expected)
+
+class PortraitTests(unittest.TestCase):
+    def test_squad_checks(self):
+        from club_snapshots import verified_portrait
+        from datetime import datetime,timezone,timedelta
+        now=datetime.now(timezone.utc)
+        entry=dict(identity_status='verified',authoritative_identities={'official:1':{}},
+                   portrait_claim=dict(id='wikidata:Q777',club='Chelsea',date=now.isoformat()))
+        row=dict(player_id='official:1',player_metadata_source='official_fpl',player_current_club='Chelsea')
+        self.assertEqual(verified_portrait(row,entry,now),'wikidata:Q777')
+        self.assertIsNone(verified_portrait(dict(row,player_current_club='Arsenal'),entry,now))
+        self.assertIsNone(verified_portrait(dict(row,player_id='official:2'),entry,now))
+        self.assertIsNone(verified_portrait(row,entry,now+timedelta(days=8)))
+
+    def test_priority(self):
+        from player_photos import priorities
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        with TemporaryDirectory(dir='.') as folder:
+            Path(folder,'club.json').write_text('{"items":[{"portrait_id":"wikidata:Q4","player_id":"official:2"},{"player_id":"wikidata:Q5"},{}]}')
+            self.assertEqual(priorities(Path(folder)),{'Q4','Q5'})

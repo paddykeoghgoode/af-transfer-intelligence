@@ -7,6 +7,14 @@ from enrich import norm
 from collect import CLUBS
 from urllib.parse import urlsplit, unquote
 
+def verified_portrait(card,entry,now):
+    claim=entry.get('portrait_claim') or {}
+    observed=parse_date(claim.get('date'))
+    if not observed or not timedelta(0)<=now-observed<=timedelta(days=7):return
+    if entry.get('identity_status')!='verified' or card.get('player_metadata_source')!='official_fpl':return
+    if list(entry.get('authoritative_identities',{}))!=[card.get('player_id')]:return
+    if norm(card['player_current_club']) in club_headline_aliases(claim['club']):return claim['id']
+
 def clean_club_name(name):
     if not isinstance(name,str): return name
     return re.sub(r'\s*\((?:football(?: club)?|soccer)\)\s*$','',name).strip()
@@ -697,6 +705,8 @@ def build(data, registry=None):
                     if claim.get('position') in ('GK','DF','MF','FW'): card['player_position']=claim['position']
             if card.get('player_current_club'):
                 card['player_current_club']=clean_club_name(card['player_current_club'])
+                portrait=verified_portrait(card,entry,now)
+                if portrait:card['portrait_id']=portrait
             if card.get('current_club'):
                 card['current_club']=clean_club_name(card['current_club'])
             if card.get('from_club'):
@@ -839,8 +849,8 @@ def update_registry(rows, path=Path('player-registry.json')):
         from urllib.parse import unquote
         resolved=json.loads(Path('wikidata-identities.json').read_text())
         for key,entry in registry.items():
+            entry.pop('portrait_claim',None)
             if entry.get('identity_status') in ('quarantined','ambiguous') or invalid_identity(entry.get('display_name','')): continue
-            if entry.get('authoritative_identities'): continue
             matches={}
             for club,claim in entry.get('wiki_memberships',{}).items():
                 observed=parse_date(claim.get('observed_at'))
@@ -857,6 +867,10 @@ def update_registry(rows, path=Path('player-registry.json')):
             qid,claims=next(iter(matches.items()))
             club,claim,identity=claims[0]
             pid='wikidata:'+qid
+            if entry.get('authoritative_identities'):
+                if len(entry['authoritative_identities'])==1 and len(claims)==1 and len(entry['wiki_memberships'])==1:
+                    entry['portrait_claim']={'id':pid,'club':club,'date':claim['observed_at']}
+                continue
             entry['authoritative_identities']={pid:dict(identity,player_id=pid,source='wikidata',observed_at=claim['observed_at'])}
             entry['identity_status']='verified'
             entry['current_club']=club if len({x[0] for x in claims})==1 else None

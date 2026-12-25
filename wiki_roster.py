@@ -96,6 +96,12 @@ def resolve_photo(filename):
             return {'filename':filename,'thumbnail_url':url,'source_url':source,'license':license,'license_url':value('LicenseUrl'),'author_html':author,'attribution_required':value('AttributionRequired'),'checked':time.time()}
     return None
 
+def active_names(path=Path('data.json')):
+    """Prioritisation only. Never assign an identity from a headline."""
+    if not path.exists():return set()
+    return {normalized(name) for row in json.loads(path.read_text()).get('items',[])
+            for name in row.get('possible_players') or [] if isinstance(name,str) and len(name.split())>=2}
+
 def resolve_sources(cache):
     # Cache positive evidence independently of club membership observations.
     path=Path('wikidata-identities.json')
@@ -162,13 +168,18 @@ def resolve_sources(cache):
     # Bounded photo metadata enrichment, including previously verified identities.
     # Unchecked portraits first, so repeated refreshes do not starve new squads.
     queue=[(k,v) for k,v in resolved.items() if v.get('image_filename') and time.time()-v.get('photo_checked',0)>30*86400]
-    for title,entry in sorted(queue,key=lambda item:item[1].get('photo_checked',0))[:60]:
+    active=active_names()
+    def priority(item):
+        title,entry=item
+        return (normalized(entry.get('name') or title) not in active,entry.get('photo_checked',0))
+    for title,entry in sorted(queue,key=priority)[:60]:
         try:
             photo=resolve_photo(entry['image_filename'])
             if photo:entry['photo']=photo
             else:entry.pop('photo',None)
             entry['photo_checked']=time.time()
         except (OSError,ValueError,KeyError) as exc:
+            entry['photo_checked']=time.time()-29*86400
             print('Commons metadata deferred:',type(exc).__name__)
         time.sleep(0.5)
     tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(resolved,ensure_ascii=False,indent=2)); tmp.replace(path)
