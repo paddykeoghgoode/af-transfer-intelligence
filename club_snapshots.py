@@ -461,8 +461,8 @@ def build(data, registry=None):
             key=article_key(r['url']) or r['url']
             if key in seen: continue
             seen.add(key)
-            out.append({k:r[k] for k in ('id','title','url','source','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
-            for text_field in ('title','snippet'):
+            out.append({k:r[k] for k in ('id','title','url','source','author','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
+            for text_field in ('title','snippet','author'):
                 if isinstance(out[-1].get(text_field),str):
                     out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
             candidates=[player_name(r)]

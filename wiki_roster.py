@@ -7,6 +7,9 @@ from html.parser import HTMLParser
 from datetime import datetime, timezone
 
 LEAGUES = {
+'Brazilian clubs': 'Cruzeiro Esporte Clube|Clube de Regatas do Flamengo|Sociedade Esportiva Palmeiras|Santos FC|Sport Club Corinthians Paulista|São Paulo FC|Botafogo de Futebol e Regatas|Fluminense FC|CR Vasco da Gama|Grêmio FBPA|Sport Club Internacional|Esporte Clube Bahia|Clube Atlético Mineiro',
+'Argentine clubs': 'Club Atlético River Plate|Boca Juniors|Racing Club de Avellaneda|Club Atlético Independiente|Club Atlético Vélez Sarsfield',
+'Turkish clubs': 'Beşiktaş J.K. (football)|Trabzonspor|İstanbul Başakşehir F.K.',
 'La Liga': 'Deportivo Alavés|Athletic Bilbao|Atlético Madrid|FC Barcelona|RC Celta de Vigo|Deportivo de La Coruña|Elche CF|RCD Espanyol|Getafe CF|Levante UD|Málaga CF|CA Osasuna|Racing de Santander|Rayo Vallecano|Real Betis|Real Madrid CF|Real Sociedad|Sevilla FC|Valencia CF|Villarreal CF',
 'Bundesliga': 'FC Augsburg|1. FC Union Berlin|SV Werder Bremen|Borussia Dortmund|SV Elversberg|Eintracht Frankfurt|SC Freiburg|Borussia Mönchengladbach|Hamburger SV|TSG 1899 Hoffenheim|1. FC Köln|RB Leipzig|Bayer 04 Leverkusen|1. FSV Mainz 05|FC Bayern Munich|SC Paderborn 07|FC Schalke 04|VfB Stuttgart',
 'Ligue 1': 'Angers SCO|AJ Auxerre|Stade Brestois 29|Le Havre AC|Le Mans FC|RC Lens|Lille OSC|FC Lorient|Olympique Lyonnais|Olympique de Marseille|AS Monaco FC|OGC Nice|Paris FC|Paris Saint-Germain FC|Stade Rennais FC|RC Strasbourg Alsace|Toulouse FC|ES Troyes AC',
