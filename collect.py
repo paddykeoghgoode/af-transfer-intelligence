@@ -91,6 +91,20 @@ def date(s):
         if d.tzinfo is None: return None
         return d.astimezone(dt.timezone.utc)
     except Exception: return None
+def feed_excerpt(item, title):
+    """Use only the publisher's short summary, never the full content element."""
+    raw = item.findtext("description") or item.findtext("summary") or ""
+    body = html.unescape(raw[:4096])
+    body = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", body, flags=re.I | re.S)
+    body = " ".join(re.sub(r"<[^>]*>", " ", body).split())
+    body = re.split(r"(?i)\b(?:the post .+? appeared first on|continue reading|read more\b)", body)[0].strip()
+    if body.casefold().startswith(title.casefold()):
+        body = body[len(title):].lstrip(" .–—-:")
+    if len(body) < 35 or re.search(r"https?://|[<>]", body):
+        return ""
+    return body if len(body) <= 200 else body[:199].rsplit(" ", 1)[0].rstrip(".,") + "…"
+
+
 def fetch(feed):
     name,lang,url=feed
     try:
@@ -122,8 +136,11 @@ def fetch(feed):
             u=urllib.parse.urlsplit(link)
             query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(u.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')])
             canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,query,""))
+            excerpt = feed_excerpt(e, title) if transfer else ""
             for club in clubs:
                 rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if transfer else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
+                if excerpt:
+                    rows[-1].update(snippet=excerpt, snippet_type="publisher_description")
         return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
@@ -145,6 +162,49 @@ FEED_CLUB_CONTEXT.update({"https://feeds.bbci.co.uk/sport/football/teams/aston-v
 # Independent club publications; feed health is checked by the collector.
 FEEDS.extend([["West Ham World","English","https://westhamworld.co.uk/feed"],["Geordie Boot Boys","English","https://geordiebootboys.com/feed"],["ToffeeWeb","English","https://toffeeweb.com/feed"],["AVillaFan","English","https://avillafan.com/feed"],["Filbertway","English","https://filbertway.com/feed"],["Arsenal News","English","https://arsenalnews.co.uk/feed"],["Man City News","English","https://mancitynews.com/feed"]])
 FEED_CLUB_CONTEXT.update({"https://westhamworld.co.uk/feed":"West Ham United","https://geordiebootboys.com/feed":"Newcastle United","https://toffeeweb.com/feed":"Everton","https://avillafan.com/feed":"Aston Villa","https://filbertway.com/feed":"Leicester City","https://arsenalnews.co.uk/feed":"Arsenal","https://mancitynews.com/feed":"Manchester City"})
+
+# Club feeds can carry headlines which refer to the team only by nickname.
+# General publications must still match a club through the usual rules.
+for team, bbc, guardian in [
+    ("Manchester United", "manchester-united", "manchesterunited"),
+    ("Arsenal", None, "arsenal"), ("Liverpool", None, "liverpool"),
+    ("Chelsea", None, "chelsea"), ("Manchester City", None, "manchestercity"),
+    ("Tottenham", None, "tottenham-hotspur"), ("Newcastle United", None, "newcastleunited"),
+    ("Everton", None, "everton"), ("Aston Villa", None, "aston-villa"),
+    ("West Ham", None, "westhamunited"), ("Wolves", None, "wolves"),
+]:
+    if bbc:
+        url = f"https://feeds.bbci.co.uk/sport/football/teams/{bbc}/rss.xml"
+        FEEDS.append(("BBC Sport", "English", url))
+        FEED_CLUB_CONTEXT[url] = team
+    url = f"https://www.theguardian.com/football/{guardian}/rss"
+    FEEDS.append(("The Guardian", "English", url))
+    FEED_CLUB_CONTEXT[url] = team
+
+for publisher, domain in [
+    ("UtdDistrict", "utddistrict.co.uk"), ("Stretford Paddock", "stretfordpaddock.com"),
+    ("Man Utd News", "manutdnews.com"),
+    ("The United Stand", "www.theunitedstand.com"),
+    ("The Busby Babe", "thebusbybabe.sbnation.com"),
+    ("We All Follow United", "weallfollowunited.com"),
+]:
+    host = domain.removeprefix("www.")
+    if host not in CLUB_SOURCES["Manchester United"]:
+        CLUB_SOURCES["Manchester United"].append(host)
+    path = "/rss/index.xml" if host.endswith("sbnation.com") else "/feed/"
+    FEEDS.append((publisher, "English", "https://" + domain + path))
+
+for publisher, domain in [
+    ("The Football Faithful", "thefootballfaithful.com"), ("Football Talk", "football-talk.co.uk"),
+    ("EPL Index", "eplindex.com"),
+    ("Just Arsenal", "www.justarsenal.com"), ("The Kop Times", "thekoptimes.com"),
+    ("Chelsea News", "chelsea.news"), ("The Boy Hotspur", "theboyhotspur.com"),
+    ("Barça Blaugranes", "www.barcablaugranes.com"), ("PSG Talk", "psgtalk.com"),
+    ("The Real Champs", "therealchamps.com"), ("JuveFC", "www.juvefc.com"),
+    ("Football Express", "footballexpress.co.uk"),
+]:
+    FEEDS.append((publisher, "English", "https://" + domain + "/feed/"))
+
 
 def main():
     state=Path('discovery-state.json')
