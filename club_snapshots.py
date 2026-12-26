@@ -1,6 +1,7 @@
 """Publish bounded, attributed club feeds from enriched data.json."""
 import html, json, re, unicodedata
 from pathlib import Path
+from functools import lru_cache
 from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key, parse_date
 from enrich import norm
@@ -47,6 +48,9 @@ def normalize_publisher(row):
     row=dict(row)
     host=(urlsplit(row.get('url','')).hostname or '').lower().removeprefix('www.')
     row['source']=PUBLISHER_NAMES.get(host,row.get('source',''))
+    # Previously collected rows can still carry the old language tag.
+    if host=='manutd.one' and re.search(r'[А-Яа-яЁё]',row.get('title','')):
+        row['language']='Russian'
     return row
 
 # Explicit aliases only: preserve existing public feed slugs.
@@ -147,6 +151,12 @@ def incidental_club(row):
     cleaned=re.sub(incidental,'',title,flags=re.I)
     return cleaned!=title and not re.search(pattern,cleaned,re.I)
 
+# These patterns are constant for an edition. Avoid compiling hundreds of
+# player x club combinations per report, especially during archive rebuilds.
+CLUB_MATCHERS={club:re.compile(pattern,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'}
+
+
+@lru_cache(maxsize=8192)
 def invalid_identity(name):
     key=norm(name)
     if key in {'he already','michael owen','paul merson','teddy sheringham','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
@@ -155,7 +165,7 @@ def invalid_identity(name):
         return 'headline_fragment'
     if re.search(r'\b(?:talks|negotiations|approach|agreement|rumours?|gossip|signing|bid|breaking)\b',key):
         return 'headline_fragment'
-    if any(re.fullmatch(pattern,key,re.I) for club,pattern in CLUBS.items() if club!='Other clubs'):
+    if any(pattern.fullmatch(key) for pattern in CLUB_MATCHERS.values()):
         return 'club_name'
     if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino','sir jim ratcliffe','jim ratcliffe','ian wright','david beckham','sir alex ferguson','alex ferguson','roy keane','rio ferdinand','alan shearer','micah richards','mark goldbridge','jorge mendes','mikel arteta','ruben amorim','erik ten hag','luis enrique','jose mourinho','potential starting','starting xi','starting eleven','january transfers','transfer news','breaking news','glazer family','joel glazer','avram glazer'}:
         return 'non_player'
@@ -371,6 +381,10 @@ SEED_PLAYERS = [
   ]
 ]
 
+SEED_MATCHERS=[(names[0],len(key.split())>=2,re.compile(r'(?<!\w)'+re.escape(key)+r'(?!\w)'))
+               for names in SEED_PLAYERS for key in map(norm,names)]
+
+
 def seed_player(row):
     """Prefer unique full names; URL and short aliases are supporting evidence."""
     title=norm(row.get('title',''))
@@ -381,13 +395,7 @@ def seed_player(row):
     # An alternative after "instead of" is not the primary target.
     primary=re.split(r'\binstead of\b',title,maxsplit=1)[0]
     def hits(text, short=False):
-        found=set()
-        for names in SEED_PLAYERS:
-            for alias in names:
-                key=norm(alias)
-                if (len(key.split())>=2 or short) and re.search(r'(?<!\w)'+re.escape(key)+r'(?!\w)',text):
-                    found.add(names[0])
-        return found
+        return {name for name,full,pattern in SEED_MATCHERS if (short or full) and pattern.search(text)}
     # In a replacement headline, the player being replaced is not the target.
     # Require an explicit buying verb and a single known name immediately after it.
     target=re.search(r"\b(?:sign|buy|signing) ([\w’'.-]+(?: [\w’'.-]+){0,3}?) (?:as (?:a |an )?(?:perfect )?.{1,40} replacement|to replace )",primary)
@@ -454,6 +462,7 @@ ROUTE_CLUB_ALIASES = {
     'Leeds United': ('leeds united','leeds'),
     'Bayern Munich': ('bayern munich','fc bayern munich','bayern munchen','fc bayern munchen'),
 }
+@lru_cache(maxsize=2048)
 def route_club_key(value):
     key=norm(clean_club_name(value) or '')
     key=re.sub(r'\b(?:f\.?c\.?|a\.?f\.?c\.?)$', '', key).strip(' .')
@@ -495,6 +504,10 @@ ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
 ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
 ROUTE_OPINION=re.compile(r"\b(?:pundit|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
 
+ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
+
+
+@lru_cache(maxsize=1024)
 def route_canonical(text):
     return next((club for club,pattern in ROUTE_PATTERNS if re.fullmatch(pattern,text,re.I)),None)
 
@@ -542,7 +555,7 @@ def explicit_named_targets(row,name):
             token='__club'+str(len(mapping))+'__'
             mapping[token]=canonical
             return token
-        line=re.sub(ROUTE_COMBINED,replace_club,line,flags=re.I)
+        line=ROUTE_MATCHER.sub(replace_club,line)
         if not mapping:continue
         for pattern in patterns:
             for match in re.finditer(pattern,line,re.I):
@@ -566,17 +579,18 @@ def transfer_relationship(row, item):
             result['to_clubs']=[row['club']]
         return result
     if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):return result
-    for origin,pattern in CLUBS.items():
-        if origin==row.get('club') or origin=='Other clubs': continue
+    named={club for club,matcher in CLUB_MATCHERS.items() if matcher.search(title)}
+    clubs=[(club,pattern) for club,pattern in CLUBS.items() if club in named]
+    for origin,pattern in clubs:
+        if origin==row.get('club'): continue
         if item['direction']=='arrival' and re.search(player+r'\s+from\s+(?:'+pattern+r')\b',title,re.I):
             result.update(from_club=origin,to_club=row['club'],relationship_evidence='headline_explicit')
     if item['direction']=='departure':
-        for destination,pattern in CLUBS.items():
+        for destination,pattern in clubs:
             if destination==row.get('club') or destination=='Other clubs': continue
             if re.search(player+r'.{0,80}\b(?:leave|leaving|depart|departing)\s+(?:'+CLUBS.get(row['club'],re.escape(row['club']))+r')\s+for\s+(?:'+pattern+r')\b',title,re.I):
                 result.update(from_club=row['club'],to_club=destination,relationship_evidence='headline_explicit')
     # Both endpoints must be explicitly tied to the same named player.
-    named={club for club,pattern in CLUBS.items() if club!='Other clubs' and re.search(pattern,title,re.I)}
     for origin in sorted(named):
         for destination in sorted(named-{origin}):
             src=r'\b(?:'+CLUBS[origin]+r')\b'
@@ -585,13 +599,13 @@ def transfer_relationship(row, item):
                 result.update(from_club=origin,to_club=destination,relationship_evidence='headline_explicit')
     if result['from_club']: result['current_club']=result['from_club']
     # Match explicit interest clauses, including coordinated club lists.
-    clubs=[(club,pattern) for club,pattern in CLUBS.items() if club!='Other clubs']
-    combined='(?:'+'|'.join('(?:'+pattern+')' for _,pattern in clubs)+')'
-    group=combined+r'(?:\s*(?:,|and|&|or)\s*'+combined+r'){0,5}'
     interested=set()
-    for match in re.finditer(r'(?P<clubs>'+group+r')\s+(?:(?:are|is|both|reportedly)\s+){0,4}(?:interested in signing|keen to sign|monitoring|tracking|targeting|eyeing|linked with)\s+'+player,title,re.I):
-        for club,pattern in clubs:
-            if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
+    if clubs and re.search(player,title,re.I):
+        combined='(?:'+'|'.join('(?:'+pattern+')' for _,pattern in clubs)+')'
+        group=combined+r'(?:\s*(?:,|and|&|or)\s*'+combined+r'){0,5}'
+        for match in re.finditer(r'(?P<clubs>'+group+r')\s+(?:(?:are|is|both|reportedly)\s+){0,4}(?:interested in signing|keen to sign|monitoring|tracking|targeting|eyeing|linked with)\s+'+player,title,re.I):
+            for club,pattern in clubs:
+                if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
     named_targets=explicit_named_targets(row,name)
     interested.update(named_targets)
     if result['to_club']: interested.add(result['to_club'])
@@ -613,9 +627,11 @@ def description_membership(row, name):
     description=norm(row.get('snippet') or '')
     player=r'\b'+re.escape(norm(name))+r'\b'
     roles=r'(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|center-back|full-back)'
+    if not re.search(player,description,re.I):return None
     matches=set()
-    for club,pattern in CLUBS.items():
-        if club=='Other clubs': continue
+    for club,matcher in CLUB_MATCHERS.items():
+        if not matcher.search(description):continue
+        pattern=matcher.pattern
         if re.search(r'(?:'+pattern+r")(?:['’]s)?\s+"+roles+r'\s+'+player,description,re.I):
             matches.add(club)
     return next(iter(matches)) if len(matches)==1 else None
@@ -669,6 +685,44 @@ def roster_match(row,index):
     name=matches.pop()
     return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
 
+def season_index(profiles, now):
+    """Only unambiguous full names from a fresh official FPL snapshot."""
+    index={}
+    for profile in profiles:
+        if profile.get('source')!='official_fpl':continue
+        pid=profile.get('player_id','')
+        observed=parse_date(profile.get('observed_at'))
+        if not (isinstance(pid,str) and re.fullmatch(r'fpl:2026-27:[1-9][0-9]{0,5}',pid)
+                and observed and timedelta(0)<=now-observed<timedelta(days=1)):continue
+        for alias in [profile.get('name')]+(profile.get('aliases') or []):
+            if isinstance(alias,str) and len(roster_key(alias).split())>=2:
+                index.setdefault(roster_key(alias),{})[pid]=profile
+    return {key:next(iter(rows.values())) for key,rows in index.items() if len(rows)==1}
+
+
+def attach_season(card, entry, profiles):
+    """Season performance never establishes a transfer relationship or player identity."""
+    if card.get('player_metadata_source')!='official_fpl' or entry.get('identity_status') in ('ambiguous','quarantined'):
+        return
+    profile=profiles.get(roster_key(card.get('player_name') or ''))
+    if not profile:return
+    pid=profile['player_id']
+    ids=entry.get('authoritative_identities',{})
+    if ids and set(ids)!={pid}:return
+    if card.get('player_id') and card['player_id']!=pid:return
+    if not card.get('player_id') and (entry.get('identity_status')!='verified' or pid not in ids):return
+    if not profile.get('current_club') or route_club_key(profile['current_club'])!=route_club_key(card.get('player_current_club')):return
+    if profile.get('position') in ('Forward','Midfielder','Defender','Goalkeeper'):
+        card['player_position']=profile['position']
+    stats=profile.get('statistics') or {}
+    if not isinstance(stats,dict) or not re.fullmatch('[A-Z]{3}',stats.get('team') or ''):return
+    for field,low,high in [('minutes',0,4000),('goals',0,100),('assists',0,100),('code',1,99999999)]:
+        if type(stats.get(field)) is not int or not low<=stats[field]<=high:return
+    card['player_id']=pid
+    card['season_stats']={k:stats[k] for k in ('team','code','minutes','goals','assists')}
+    card['season_stats'].update(id=pid,at=int(parse_date(profile['observed_at']).timestamp()))
+
+
 def build(data, registry=None):
     registry=registry or {}
     # Some FPL first or second names include additional given names and surnames.
@@ -703,6 +757,7 @@ def build(data, registry=None):
     groups={}
     now=datetime.now(timezone.utc)
     index=roster_lookup(registry,now)
+    profiles=season_index((data.get('player_metadata') or {}).get('players',[]),now)
     for r in data['items']:
         r=normalize_publisher(r)
         if r.get('kind') not in ('transfer','news'): continue
@@ -724,7 +779,7 @@ def build(data, registry=None):
             if (date < now-timedelta(days=2) or u.scheme!='https'
                 or language.strip().lower() not in ('english','en','en-gb','en-us')
                 or is_transfer(r['title'],r['url'])): continue
-            named={slug(team) for team,pattern in CLUBS.items() if re.search(pattern,r['title'],re.I)}
+            named={slug(team) for team,matcher in CLUB_MATCHERS.items() if matcher.search(r['title'])}
             if named and club not in named: continue
             entry={field:r[field] for field in ('source','url','date','title','kind')}
             entry.update(language='English',club=club)
@@ -911,6 +966,7 @@ def build(data, registry=None):
                     if claim.get('position') in ('GK','DF','MF','FW'): card['player_position']=claim['position']
             if card.get('player_current_club'):
                 card['player_current_club']=clean_club_name(card['player_current_club'])
+                attach_season(card,entry,profiles)
                 portrait=verified_portrait(card,entry,now)
                 if portrait:card['portrait_id']=portrait
             # A complete route requires a named explicit target and a distinct,

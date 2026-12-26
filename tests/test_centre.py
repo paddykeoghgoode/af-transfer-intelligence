@@ -153,3 +153,50 @@ class CentreTests(TestCase):
         feeds=build({'items':[row]})
         for slug in ['crystal-palace','category-premier-league-crystal-palace']:
             self.assertEqual(feeds[slug]['news'][0]['club'],slug)
+
+    def test_exact_fpl_stats_and_no_inferred_destination(self):
+        from article_enrich import season_record
+        stats=season_record(dict(code=4201,minutes=740,goals_scored=4,assists=2),dict(short_name='CHE'))
+        self.assertFalse(season_record(dict(code=4201),dict(short_name='CHE')))
+        claim=dict(player_id='fpl:2026-27:17',source='official_fpl',name='James Example',
+                   position='Forward',current_club='Chelsea',observed_at=collect.NOW.isoformat(),
+                   aliases=['James Example','Example'])
+        registry={'james example':dict(identity_status='verified',display_name='James Example',
+                                       authoritative_identities={claim['player_id']:claim})}
+        row=self.item(kind='transfer',title='James Example transfer update',language='English',
+                      possible_players=['James Example'])
+        profile=dict(claim,statistics=stats)
+        def report(*profiles):
+            return build(dict(items=[row],player_metadata={'players':profiles}),registry)['manchester-united']['items'][0]
+        card=report(profile)
+        self.assertEqual(card['season_stats']['goals'],4)
+        self.assertEqual(card['season_stats']['id'],claim['player_id'])
+        self.assertEqual(card['player_position'],'Forward')
+        self.assertFalse(card.get('to_club'))
+        self.assertNotIn('season_stats',report(profile,dict(profile,player_id='fpl:2026-27:21')))
+        for changes in (dict(player_id='fpl:2026-27:19'),dict(current_club='Arsenal'),
+                        dict(observed_at=(collect.NOW-timedelta(days=2)).isoformat()),
+                        dict(statistics=dict(stats,minutes=-1)),dict(source='wikipedia_squad')):
+            self.assertNotIn('season_stats',report(dict(profile,**changes)))
+
+    def test_corrected_club_sections_and_language(self):
+        for tag,club in [('hullcity','Hull City'),('coventry','Coventry City'),('ipswichtown','Ipswich Town'),('brightonfootball','Brighton')]:
+            url='https://www.theguardian.com/football/'+tag+'/rss'
+            self.assertIn(url,[x[2] for x in collect.FEEDS])
+            self.assertEqual(collect.story_clubs('Club agrees a deal',url,True),[club])
+        self.assertIn(('ManUtd.One','Russian','https://manutd.one/rss.xml'),collect.FEEDS)
+        item=self.item(language='English',title='Трансфер защитника',url='https://manutd.one/article')
+        feed=self.feed(item)
+        self.assertFalse(feed['items'])
+        self.assertEqual(feed['international'][0]['language'],'Russian')
+        self.assertNotIn('international',self.feed(dict(item,title_en='')))
+
+    def test_discovery_uses_same_dates_and_links_as_collection(self):
+        import discover
+        body=f"""<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><language>en</language>
+          <item><title>NUFC sign a striker</title><dc:date>{collect.NOW.isoformat()}</dc:date>
+          <guid>https://example.org/a</guid></item>
+          <item><title>MUFC sign a winger</title><dc:date>{collect.NOW.isoformat()}</dc:date>
+          <link rel="alternate" href="/b"/></item></channel></rss>"""
+        with patch("discover.read",return_value=body.encode()):
+            self.assertEqual(discover.probe('example.org')['status'],'validated')

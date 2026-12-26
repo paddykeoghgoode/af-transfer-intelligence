@@ -42,6 +42,17 @@ def matching_names(index,text):
             if pattern.search(text):
                 yield key
 
+def season_record(player,team):
+    """Use only the official bootstrap already fetched for roster matching."""
+    fields={'code':'code','minutes':'minutes','goals':'goals_scored','assists':'assists'}
+    record={k:player.get(field) for k,field in fields.items()}
+    if not all(type(v) is int and v>=0 for v in record.values()) or not record['code']:
+        return {}
+    if not re.fullmatch('[A-Z]{3}',team.get('short_name') or ''):
+        return {}
+    return dict(record,team=team['short_name'])
+
+
 def main():
     started=time.monotonic()
     p=Path('data.json')
@@ -68,7 +79,9 @@ def main():
                               current_club=club,position=positions.get(player.get('element_type')),
                               source='official_fpl',observed_at=observed_at))
             if club and positions.get(player.get('element_type')):
-                profile_metadata.append(dict(name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(player['team'])+'.png',source='official_fpl',observed_at=observed_at))
+                profile_metadata.append(dict(player_id=fresh[-1]['player_id'],aliases=sorted(aliases),
+                                             statistics=season_record(player,team),
+                                             name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(player['team'])+'.png',source='official_fpl',observed_at=observed_at))
         if fresh:
             roster=fresh
             cache['__official_roster__']=dict(players=roster,checked=time.time())
