@@ -10554,7 +10554,7 @@
     "status": "unverified"
   },
   "extra:blog.domesoccer.jp": {
-    "checked": 1798134986.152287,
+    "checked": 1798310058.378256,
     "status": "checked"
   },
   "extra:americamonumental.bolavip.com": {
@@ -12109,5 +12109,56 @@
       "https://www.arsenalnews.co.uk/category/transfers/feed/"
     ],
     "status": "validated"
+  },
+  "centredevils.co.uk": {
+    "checked": 1798310016.6118631,
+    "status": "unverified"
+  },
+  "sportsmole.co.uk": {
+    "checked": 1798310008.5868044,
+    "feed": [
+      "sportsmole.co.uk",
+      "English",
+      "https://sportsmole.co.uk/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "sport1.de": {
+    "checked": 1798310035.274693,
+    "status": "unverified"
+  },
+  "bulinews.com": {
+    "checked": 1798310008.476372,
+    "feed": [
+      "bulinews.com",
+      "English",
+      "https://bulinews.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "cityxtra.co.uk": {
+    "checked": 1798310008.3052392,
+    "feed": [
+      "cityxtra.co.uk",
+      "English",
+      "https://cityxtra.co.uk/rss/CITYXTRA/full"
+    ],
+    "status": "validated"
+  },
+  "gianlucadimarzio.com": {
+    "checked": 1798310040.0383003,
+    "status": "unverified"
+  },
+  "footballdatabase.eu": {
+    "checked": 1798310009.263083,
+    "status": "unverified"
+  },
+  "futbolfrances.com": {
+    "checked": 1798310044.9329667,
+    "status": "unverified"
+  },
+  "ligaportugal.pt": {
+    "checked": 1798310042.725427,
+    "status": "unverified"
   }
 }
