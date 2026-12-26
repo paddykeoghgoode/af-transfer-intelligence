@@ -89,11 +89,23 @@ MOVE_PHRASES = re.compile(
     r"prêt avec option d.achat|accord de principe pour le transfert|offre pour le recrutement|"
     r"opci[oó]n de compra|cl[aá]usula de rescisi[oó]n|opzione di riscatto|diritto di riscatto|"
     r"empr[eé]stimo com op[cç][aã]o de compra|ausstiegsklausel|kaufoption)\b", re.I)
+# Require a transfer-specific object or time window. A cup exit, a
+# tactical move and a club's January fixtures are ordinary news.
+WINDOW_INTEREST = (r"(?:consider(?:s|ing)? (?:a )?(?:january |summer )?move for|"
+                   r"(?:ready to )?(?:(?:reignite|revive|rekindle)(?:s|d)?|renew(?:s|ed)?) (?:their )?interest in|"
+                   r"(?:remain(?:s)? )?keen on (?:a )?(?:january|summer) move for)")
+WINDOW_NEWS = re.compile(
+    r"\b(?:"+WINDOW_INTEREST+r"|(?:players?|stars?|targets?) considered by [\w .'-]{2,35} ahead of (?:the )?(?:january|summer) window|"
+    r"wants? (?:to leave [\w .'-]{2,32}|[\w .'-]{2,32} exit) in (?:january|the summer)|"
+    r"(?:could|may|might|set to) join [\w .'-]{2,32} in (?:january|the summer)|"
+    r"(?:agent|representative) responds to [\w .'-]{2,32} links|"
+    r"(?:keeping|keep|keeps) a keen eye on (?:this |a )?(?:[\w-]+ ){0,3}(?:forward|winger|striker|defender|midfielder|goalkeeper))\b",re.I)
+
 def is_transfer(title,url="",feed_url=""):
     # Some transfer categories also syndicate unrelated match reactions.
     if "/reactions/" in urllib.parse.urlsplit(url).path:
         feed_url=""
-    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or
+    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or WINDOW_NEWS.search(title) or
         any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
 
 MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
@@ -370,6 +382,22 @@ def merge_report(previous,current):
 FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
 
 
+def retain_reports(rows, limit=3500):
+    # Feed timestamps can represent the same instant in different time zones.
+    # Deduplicate newest first and re-evaluate the retained news backlog too.
+    seen=set()
+    items=[]
+    for row in sorted(rows,key=lambda x:date(x["date"]),reverse=True):
+        key=(row["club"],re.sub(r"\W+"," ",row["title"].lower()).strip())
+        if key in seen: continue
+        seen.add(key)
+        if row["kind"]=="news" and is_transfer(row["title"],row["url"]):
+            row=dict(row,kind="transfer")
+        items.append(row)
+    retained=sorted(items,key=lambda x:x["kind"]!="transfer")[:limit]
+    retained.sort(key=lambda x:date(x["date"]),reverse=True)
+    return retained
+
 def main():
     configured=len(FEEDS)
     state=Path('discovery-state.json')
@@ -392,17 +420,10 @@ def main():
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
         d=date(x.get("date",""))
         if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
-    seen=set(); items=[]
-    for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
-        key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
-        if key not in seen: items.append(x);seen.add(key)
-    # Keep transfer reports ahead of secondary news when a busy day fills the wire.
-    # Preserve chronological display order and the existing dashboard payload bound.
-    retained = sorted(items, key=lambda x: x["kind"] != "transfer")[:3500]
-    retained.sort(key=lambda x: x["date"], reverse=True)
+    retained=retain_reports(rows.values())
     snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources)
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
         if meta_key in old: snapshot[meta_key]=old[meta_key]
     path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
-    print(len(items),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
+    print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
 if __name__=="__main__": main()

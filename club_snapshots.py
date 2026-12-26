@@ -5,7 +5,7 @@ from functools import lru_cache
 from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key, parse_date
 from enrich import norm
-from collect import CLUBS, is_transfer
+from collect import CLUBS, is_transfer, WINDOW_INTEREST
 from urllib.parse import urlsplit, unquote
 
 def verified_portrait(card,entry,now):
@@ -130,6 +130,10 @@ def classify(row):
     departure |= bool(re.search(r"\b(?:set for|pushing for|closing in on) (?:a |an )?"+c+r" exit\b",title))
     departure |= bool(re.search(r"\b(?:want(?:s)? to sign|make(?:s)? contact to sign|bid for) (?:[£€$][\d.]+m(?:illion)? |versatile )?"+c+r" (?:star|striker|player|winger|defender|midfielder|goalkeeper|forward|ace)\b(?! (?:target|replacement))",title))
     if not ROUTE_NEGATIVE.search(title) and not ROUTE_OPINION.search(title) and '?' not in title:
+        arrival |= bool(re.search(c+r"\s+(?:(?:are|is|reportedly|now)\s+){0,3}"+WINDOW_INTEREST+r"\b",title))
+        if club=='aston villa' and re.search(r"\bwants? to leave villa in (?:january|the summer)\b",title):
+            departure=True
+        departure |= bool(re.search(r"\bwants? "+c+r" exit in (?:january|the summer)\b",title))
         arrival |= bool(re.search(c+r"\s+(?:(?:have|has|are|is|now|reportedly)\s+){0,3}(?:weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|make(?:s)? contact to sign|enquiry for|held talks with .{1,55} agent)\b",title))
         arrival |= bool(re.search(r"\b(?:targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+"+c,title))
         departure |= bool(re.search(r"\b(?:transfer from|move from)\s+"+c+r"\s+to\b",title))
@@ -186,7 +190,7 @@ def invalid_identity(name):
 
 # Curated identity seeds; membership is not assumed from a name.
 SEED_PLAYERS = [
-    ['Marcus Rashford'],
+    ['Marcus Rashford'], ['Alejandro Garnacho'],
     ['Morgan Gibbs-White', 'Gibbs-White'], ['Nico Schlotterbeck'],
     ['Sven Botman'], ['Manuel Neuer'], ['Luis Díaz'], ['Hamza Abdelkarim'],
     ['Anis Hadj Moussa'], ['Ilyes Hamache'], ['Akor Adams'], ['Martin Baturina'],
@@ -415,9 +419,19 @@ def seed_player(row):
         targets=hits(target.group(1),True)
         if len(targets)==1:return next(iter(targets))
         return ''
-    for context in (primary,snippet):
-        matches=hits(context)
-        if matches: return next(iter(matches)) if len(matches)==1 else ''
+    matches=hits(primary)
+    if matches: return next(iter(matches)) if len(matches)==1 else ''
+    # Keep short names opt-in and require a transfer verb next to the name.
+    # A comparison, coach quote or byline alone cannot supply an identity.
+    direct=set()
+    for surname,name in [('rashford','Marcus Rashford'),('garnacho','Alejandro Garnacho'),
+                         ('bassey','Calvin Bassey')]:
+        if (re.search(r'\b(?:selling|bid for|move for|talks over|interest in) '+surname+r'\b',primary)
+                or re.search(r'\b'+surname+r' (?:wants to leave|agrees personal terms|targeted by)\b',primary)):
+            direct.add(name)
+    if direct:return next(iter(direct)) if len(direct)==1 else ''
+    matches=hits(snippet)
+    if matches:return next(iter(matches)) if len(matches)==1 else ''
     matches=hits(primary,True)
     if len(matches)==1: return next(iter(matches))
     if matches: return ''
@@ -523,7 +537,7 @@ def route_club_patterns():
 # regex that happens to match a substring of it.
 ROUTE_PATTERNS=route_club_patterns()
 ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
-ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|denies|denied|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
+ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|deny|denies|denied|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
 ROUTE_OPINION=re.compile(r"\b(?:pundit|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
 
 ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
@@ -547,6 +561,7 @@ def explicit_named_targets(row,name):
     verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
     prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
+        r'(?P<clubs>'+group+r')\s+'+prefix+WINDOW_INTEREST+r'\s+'+role+player,
         r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:enquiry for|made an enquiry (?:about|into the signing of)|make(?:s)? (?:an )?approach for|weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|rekindle(?:s|d)? interest in|entered the race to sign)\s+'+player,
         r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:make(?:s)? contact to sign|want(?:s)? to sign)\s+'+club+r"(?:'s)?\s+(?:star|ace|player)\s+"+player,
         player+r"\s+['\u2018]?(?:(?:is |being |is being |has been )?targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+(?P<clubs>"+club+r")",
