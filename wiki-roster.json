@@ -25407,8 +25407,154 @@
     "attempted": 1798214593.2575753
   },
   "Beşiktaş J.K. (football)": {
-    "attempted": 1798259387.5313964,
-    "error": "HTTPError"
+    "league": "Turkish clubs",
+    "club": "Beşiktaş J.K. (football)",
+    "source": "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K.",
+    "observed_at": "2026-12-26T08:34:10.122077+00:00",
+    "players": [
+      "Alexander Nübel",
+      "Amir Murillo",
+      "Azem Yortaç",
+      "Can Keleş",
+      "Doğan Alemdar",
+      "Dušan Vlahović",
+      "Emir Yaşar",
+      "Emirhan Topçu",
+      "Emmanuel Agbadou",
+      "Ernest Poku",
+      "Fabio Miretti",
+      "Junior Olaitan",
+      "Kartal Yılmaz",
+      "Kassoum Ouattara",
+      "Leandro Trossard",
+      "Milot Rashica",
+      "Mustafa Hekimoğlu",
+      "Oh Hyeon-gyu",
+      "Orkun Kökçü",
+      "Ozan Sevim",
+      "Rıdvan Yılmaz",
+      "Salih Özcan",
+      "Sami Bircan",
+      "Semih Kılıçsoy",
+      "Taylan Bulut",
+      "Tiago Djaló",
+      "Václav Černý",
+      "Wilfred Ndidi",
+      "Yasin Özcan",
+      "Ümit Akdağ",
+      "İlhan Fakılı"
+    ],
+    "player_sources": {
+      "Alexander Nübel": {
+        "source_url": "https://en.wikipedia.org/wiki/Alexander_Nübel",
+        "position": "GK"
+      },
+      "Amir Murillo": {
+        "source_url": "https://en.wikipedia.org/wiki/Michael_Amir_Murillo",
+        "position": "DF"
+      },
+      "Can Keleş": {
+        "source_url": "https://en.wikipedia.org/wiki/Can_Keleş",
+        "position": "FW"
+      },
+      "Doğan Alemdar": {
+        "source_url": "https://en.wikipedia.org/wiki/Doğan_Alemdar",
+        "position": "GK"
+      },
+      "Dušan Vlahović": {
+        "source_url": "https://en.wikipedia.org/wiki/Dušan_Vlahović",
+        "position": "FW"
+      },
+      "Emirhan Topçu": {
+        "source_url": "https://en.wikipedia.org/wiki/Emirhan_Topçu",
+        "position": "DF"
+      },
+      "Emmanuel Agbadou": {
+        "source_url": "https://en.wikipedia.org/wiki/Emmanuel_Agbadou",
+        "position": "DF"
+      },
+      "Ernest Poku": {
+        "source_url": "https://en.wikipedia.org/wiki/Ernest_Poku",
+        "position": "FW"
+      },
+      "Fabio Miretti": {
+        "source_url": "https://en.wikipedia.org/wiki/Fabio_Miretti",
+        "position": "MF"
+      },
+      "Junior Olaitan": {
+        "source_url": "https://en.wikipedia.org/wiki/Junior_Olaitan",
+        "position": "MF"
+      },
+      "Kartal Yılmaz": {
+        "source_url": "https://en.wikipedia.org/wiki/Kartal_Yılmaz",
+        "position": "MF"
+      },
+      "Kassoum Ouattara": {
+        "source_url": "https://en.wikipedia.org/wiki/Kassoum_Ouattara",
+        "position": "DF"
+      },
+      "Leandro Trossard": {
+        "source_url": "https://en.wikipedia.org/wiki/Leandro_Trossard",
+        "position": "MF"
+      },
+      "Milot Rashica": {
+        "source_url": "https://en.wikipedia.org/wiki/Milot_Rashica",
+        "position": "FW"
+      },
+      "Mustafa Hekimoğlu": {
+        "source_url": "https://en.wikipedia.org/wiki/Mustafa_Erhan_Hekimoğlu",
+        "position": "FW"
+      },
+      "Oh Hyeon-gyu": {
+        "source_url": "https://en.wikipedia.org/wiki/Oh_Hyeon-gyu",
+        "position": "FW"
+      },
+      "Orkun Kökçü": {
+        "source_url": "https://en.wikipedia.org/wiki/Orkun_Kökçü",
+        "position": "MF"
+      },
+      "Rıdvan Yılmaz": {
+        "source_url": "https://en.wikipedia.org/wiki/Rıdvan_Yılmaz",
+        "position": "DF"
+      },
+      "Salih Özcan": {
+        "source_url": "https://en.wikipedia.org/wiki/Salih_Özcan",
+        "position": "MF"
+      },
+      "Semih Kılıçsoy": {
+        "source_url": "https://en.wikipedia.org/wiki/Semih_Kılıçsoy",
+        "position": "FW"
+      },
+      "Taylan Bulut": {
+        "source_url": "https://en.wikipedia.org/wiki/Taylan_Bulut",
+        "position": "DF"
+      },
+      "Tiago Djaló": {
+        "source_url": "https://en.wikipedia.org/wiki/Tiago_Djaló",
+        "position": "DF"
+      },
+      "Václav Černý": {
+        "source_url": "https://en.wikipedia.org/wiki/Václav_Černý_(footballer)",
+        "position": "MF"
+      },
+      "Wilfred Ndidi": {
+        "source_url": "https://en.wikipedia.org/wiki/Wilfred_Ndidi",
+        "position": "MF"
+      },
+      "Yasin Özcan": {
+        "source_url": "https://en.wikipedia.org/wiki/Yasin_Özcan",
+        "position": "DF"
+      },
+      "Ümit Akdağ": {
+        "source_url": "https://en.wikipedia.org/wiki/Ümit_Akdağ",
+        "position": "DF"
+      },
+      "İlhan Fakılı": {
+        "source_url": "https://en.wikipedia.org/wiki/İlhan_Fakılı",
+        "position": "FW"
+      }
+    },
+    "attempted": 1798274049.5073097
   },
   "Trabzonspor": {
     "league": "Turkish clubs",
