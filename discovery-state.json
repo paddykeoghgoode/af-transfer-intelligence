@@ -4138,7 +4138,7 @@
     "status": "validated"
   },
   "bournemouthecho.co.uk": {
-    "checked": 1798196785.0806825,
+    "checked": 1798284020.6363766,
     "status": "unverified"
   },
   "grimsbytelegraph.co.uk": {
@@ -5480,7 +5480,7 @@
     "status": "unverified"
   },
   "hammyend.com": {
-    "checked": 1798196792.6305525,
+    "checked": 1798284027.142723,
     "status": "unverified"
   },
   "beesotted.com": {
@@ -5528,7 +5528,7 @@
     "status": "unverified"
   },
   "twtd.co.uk": {
-    "checked": 1798196783.698161,
+    "checked": 1798284016.6397386,
     "status": "unverified"
   },
   "sunderlandnation.com": {
@@ -10048,11 +10048,11 @@
     "status": "unverified"
   },
   "extra:feanonline.nl": {
-    "checked": 1798083808.9767654,
+    "checked": 1798284047.8597505,
     "status": "checked"
   },
   "extra:webaslan.com": {
-    "checked": 1798083808.9767754,
+    "checked": 1798284047.859755,
     "status": "checked"
   },
   "feed:https://61saat.com/rss/football": {
@@ -10065,11 +10065,11 @@
     "status": "validated"
   },
   "extra:61saat.com": {
-    "checked": 1798083808.9767826,
+    "checked": 1798284047.859759,
     "status": "checked"
   },
   "extra:vamosciclon.com": {
-    "checked": 1798083808.976786,
+    "checked": 1798284047.8597631,
     "status": "checked"
   },
   "coquimbounido.cl": {
@@ -10558,19 +10558,19 @@
     "status": "checked"
   },
   "extra:americamonumental.bolavip.com": {
-    "checked": 1798110041.447198,
+    "checked": 1798284047.859768,
     "status": "checked"
   },
   "extra:chivaspasion.bolavip.com": {
-    "checked": 1798110041.4472082,
+    "checked": 1798284047.8597713,
     "status": "checked"
   },
   "extra:vamoscruzazul.bolavip.com": {
-    "checked": 1798110041.4472132,
+    "checked": 1798284047.8597744,
     "status": "checked"
   },
   "extra:vanguardia.com.mx": {
-    "checked": 1798110043.3484678,
+    "checked": 1798284047.8597786,
     "status": "checked"
   },
   "ge.globo.com": {
@@ -11063,7 +11063,7 @@
     "status": "validated"
   },
   "dailypost.co.uk": {
-    "checked": 1798196792.1843762,
+    "checked": 1798284026.1223304,
     "status": "unverified"
   },
   "extra:rokerreport.sbnation.com": {
@@ -11642,15 +11642,15 @@
     "status": "checked"
   },
   "extra:toffeeweb.com": {
-    "checked": 1798077821.2203662,
+    "checked": 1798284047.8597171,
     "status": "checked"
   },
   "extra:avillafan.com": {
-    "checked": 1798077821.4310412,
+    "checked": 1798284047.8597298,
     "status": "checked"
   },
   "extra:filbertway.com": {
-    "checked": 1798077821.431054,
+    "checked": 1798284047.8597357,
     "status": "checked"
   },
   "feed:https://arsenalnews.co.uk/category/transfers/feed/": {
@@ -11663,11 +11663,11 @@
     "status": "validated"
   },
   "extra:arsenalnews.co.uk": {
-    "checked": 1798077821.4310641,
+    "checked": 1798284047.859742,
     "status": "checked"
   },
   "extra:westhamworld.co.uk": {
-    "checked": 1798078114.2158566,
+    "checked": 1798284047.8597455,
     "status": "checked"
   },
   "arseblog.news": {
@@ -12098,6 +12098,15 @@
       "gazzetta.gr",
       "Greek",
       "https://www.gazzetta.gr/football/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.arsenalnews.co.uk/category/transfers/feed/": {
+    "checked": 1798284032.6446605,
+    "feed": [
+      "arsenalnews.co.uk",
+      "English",
+      "https://www.arsenalnews.co.uk/category/transfers/feed/"
     ],
     "status": "validated"
   }
