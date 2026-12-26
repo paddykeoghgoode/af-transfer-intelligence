@@ -94632,7 +94632,18 @@
     ],
     "position_ids": [
       "Q90173132"
-    ]
+    ],
+    "photo": {
+      "filename": "Ludwig Augustinsson (2014, cropped).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ludwig_Augustinsson_%282014%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ludwig_Augustinsson_(2014,_cropped).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author_html": "Anders Henrikson",
+      "attribution_required": "true",
+      "checked": 1798281538.083745
+    },
+    "photo_checked": 1798281538.0837502
   },
   "Lukáš Ambros": {
     "image_filename": "Ambros 2026.jpg",
@@ -94656,7 +94667,8 @@
     "nationality_ids": [
       "Q213"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281538.6345925
   },
   "Léo Pétrot": {
     "image_filename": "Léo Pétrot ASSE RCL 2425.jpg",
@@ -94688,7 +94700,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281539.188885
   },
   "Marco Kana": {
     "image_filename": "Marco Kana RSC Anderlecht 2025.jpg",
@@ -94712,7 +94725,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281539.753352
   },
   "Mario Stroeykens": {
     "image_filename": "Mario Stroeykens RSC Anderlecht 2025.jpg",
@@ -94739,7 +94753,8 @@
     ],
     "position_ids": [
       "Q6037916"
-    ]
+    ],
+    "photo_checked": 1798281540.316876
   },
   "Marten Winkler": {
     "image_filename": "Marten Winkler RSC Anderlecht 2026.jpg",
@@ -94761,7 +94776,8 @@
     "nationality_ids": [
       "Q183"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281540.8666232
   },
   "Mihajlo Cvetković": {
     "image_filename": "Cvetkovic 1312 AnderlechtSTVV.jpg",
@@ -94781,7 +94797,8 @@
       }
     ],
     "nationality_ids": [],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281541.4269824
   },
   "Noa Ojea": {
     "image_filename": "Noa Ojea RSC Anderlecht 2026.jpg",
@@ -94803,7 +94820,8 @@
     "nationality_ids": [
       "Q31"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281541.9905334
   },
   "Noah Kalonji": {
     "image_filename": null,
@@ -94850,7 +94868,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281542.5700285
   },
   "Oliver Antman": {
     "image_filename": "Oliver Antman (2022-06-03).jpg",
@@ -94874,7 +94893,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281543.1181812
   },
   "Tawfik Bentayeb": {
     "image_filename": null,
@@ -94944,7 +94964,8 @@
     "nationality_ids": [
       "Q31"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281543.6811814
   },
   "Nathanaël Mbuku": {
     "image_filename": null,
@@ -95132,7 +95153,8 @@
     ],
     "position_ids": [
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281544.2384686
   },
   "Shōgo Taniguchi": {
     "image_filename": "Shogo Taniguchi.jpg",
@@ -95162,7 +95184,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281544.7990124
   },
   "Taiga Hata": {
     "image_filename": null,
@@ -95213,7 +95236,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281545.3636982
   },
   "Wolke Janssens": {
     "image_filename": null,
@@ -95261,7 +95285,8 @@
     ],
     "position_ids": [
       "Q268258"
-    ]
+    ],
+    "photo_checked": 1798281545.9256039
   },
   "David Hrnčár": {
     "image_filename": null,
@@ -95311,7 +95336,8 @@
     ],
     "position_ids": [
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281546.527291
   },
   "Kembo Diliwidi": {
     "image_filename": null,
@@ -95551,7 +95577,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281547.084829
   },
   "Gilles Dewaele": {
     "image_filename": null,
@@ -95624,7 +95651,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281547.6436715
   },
   "Harrison Murray-Campbell": {
     "image_filename": null,
@@ -95692,7 +95720,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281548.2217011
   },
   "Jellert Van Landschoot": {
     "image_filename": null,
@@ -95943,7 +95972,8 @@
     ],
     "position_ids": [
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281548.8079245
   },
   "Anosike Ementa": {
     "image_filename": null,
@@ -96131,7 +96161,8 @@
       }
     ],
     "nationality_ids": [],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281549.3537836
   },
   "Ousseynou Niang": {
     "image_filename": "Belgian Super Cup 2025 - Union SG vs Club Brugge (Ousseynou Niang).jpg",
@@ -96153,7 +96184,8 @@
     "nationality_ids": [
       "Q1041"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281549.927749
   },
   "Salim Diakité": {
     "image_filename": "Palermo FC open practice, 21 August 2024 - Salim Diakité.jpg",
@@ -96175,7 +96207,8 @@
     "nationality_ids": [
       "Q142"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281550.5081818
   },
   "Serxho Ujka": {
     "image_filename": null,
@@ -96388,7 +96421,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281551.0579336
   },
   "Gerson (footballer, born 1997)": {
     "image_filename": "Gerson Santos da Silva 2016.jpg",
@@ -96415,7 +96449,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281551.6090252
   },
   "Jonathan Jesus": {
     "image_filename": null,
@@ -96603,7 +96638,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281552.1684396
   },
   "Lucas Silva (footballer, born 1993)": {
     "image_filename": "Présentation de Lucas Silva au Santiago Bernabeu le 26 janvier 2015 (cropped).JPG",
@@ -96629,7 +96665,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281552.7414823
   },
   "Lucas Villalba": {
     "image_filename": null,
@@ -96690,7 +96727,8 @@
     ],
     "position_ids": [
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281553.309813
   },
   "Luis Sinisterra": {
     "image_filename": "Luis Sinisterra.png",
@@ -96716,7 +96754,8 @@
     ],
     "position_ids": [
       "Q11681748"
-    ]
+    ],
+    "photo_checked": 1798281553.8581502
   },
   "Léo Aragão": {
     "image_filename": null,
@@ -96788,7 +96827,18 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo": {
+      "filename": "Matheus Henrique Match Football Spezia Calcio x US Sassuolo Calcio Stade Alberto Picco - La Spezia (IT42) - 2022-08-27 - 2 (cropped).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Matheus_Henrique_Match_Football_Spezia_Calcio_x_US_Sassuolo_Calcio_Stade_Alberto_Picco_-_La_Spezia_%28IT42%29_-_2022-08-27_-_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matheus_Henrique_Match_Football_Spezia_Calcio_x_US_Sassuolo_Calcio_Stade_Alberto_Picco_-_La_Spezia_(IT42)_-_2022-08-27_-_2_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Chabe01\" title=\"User:Chabe01\">Chabe01</a>",
+      "attribution_required": "true",
+      "checked": 1798281554.4260237
+    },
+    "photo_checked": 1798281554.4260292
   },
   "Matheus Pereira (footballer, born 1996)": {
     "image_filename": "Matheus Pereira.jpg",
@@ -96814,7 +96864,8 @@
     ],
     "position_ids": [
       "Q8025128"
-    ]
+    ],
+    "photo_checked": 1798281554.98694
   },
   "Matías Viña": {
     "image_filename": "Matías Viña.jpg",
@@ -96947,7 +96998,8 @@
     ],
     "position_ids": [
       "Q8025128"
-    ]
+    ],
+    "photo_checked": 1798281555.5364387
   },
   "Zé Lucas (footballer, born 2008)": {
     "image_filename": "Santa Cruz 1X0 Sport Pernambucano BetNacional 2025 (54302495230) Zé Lucas.jpg",
@@ -96969,7 +97021,8 @@
     "nationality_ids": [
       "Q155"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281556.1774743
   },
   "Agustín Rossi (footballer)": {
     "image_filename": null,
@@ -97023,7 +97076,8 @@
     ],
     "position_ids": [
       "Q90173132"
-    ]
+    ],
+    "photo_checked": 1798281556.7292595
   },
   "Andrew (footballer)": {
     "image_filename": null,
@@ -97071,7 +97125,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281557.2948654
   },
   "Ayrton Lucas": {
     "image_filename": "Ayrton Lucas (SPA-KHI21).jpg",
@@ -97097,7 +97152,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281557.8659768
   },
   "Bruno Henrique (footballer, born 1990)": {
     "image_filename": "BARCELONA-SANTOS - Bruno Henrique.jpg",
@@ -97123,7 +97179,8 @@
     ],
     "position_ids": [
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281558.416376
   },
   "Danilo (footballer, born July 1991)": {
     "image_filename": "Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg",
@@ -97150,7 +97207,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281558.9631736
   },
   "Dyogo Alves": {
     "image_filename": null,
@@ -97199,7 +97257,8 @@
     ],
     "position_ids": [
       "Q90173132"
-    ]
+    ],
+    "photo_checked": 1798281559.5103889
   },
   "Erick Pulgar": {
     "image_filename": "ErickPulgar.png",
@@ -97225,7 +97284,18 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo": {
+      "filename": "ErickPulgar.png",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/ErickPulgar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ErickPulgar.png",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/55504888@N00\">DSanchez17</a>",
+      "attribution_required": "true",
+      "checked": 1798281560.0604188
+    },
+    "photo_checked": 1798281560.0604248
   },
   "Evertton Araújo": {
     "image_filename": null,
@@ -97278,7 +97348,8 @@
     ],
     "position_ids": [
       "Q8025128"
-    ]
+    ],
+    "photo_checked": 1798281560.6130304
   },
   "Gonzalo Plata": {
     "image_filename": "Gonzalo Plata Cote D'Ivoire v Ecuador 14 June 2026-12.jpg",
@@ -97303,7 +97374,8 @@
     "position_ids": [
       "Q193592",
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281561.1633854
   },
   "Guillermo Varela": {
     "image_filename": "Guillermo Varela 2022.jpg",
@@ -97330,7 +97402,8 @@
     ],
     "position_ids": [
       "Q90173132"
-    ]
+    ],
+    "photo_checked": 1798281561.7418468
   },
   "Joaquín Freitas": {
     "image_filename": "Foto en el auto de Freitas.png",
@@ -97350,7 +97423,8 @@
       }
     ],
     "nationality_ids": [],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281562.3124454
   },
   "Jorge Carrascal": {
     "image_filename": "Jorge Carrascal in 2022.jpg",
@@ -97376,7 +97450,8 @@
     ],
     "position_ids": [
       "Q8025128"
-    ]
+    ],
+    "photo_checked": 1798281562.8700473
   },
   "Jorginho (footballer, born December 1991)": {
     "image_filename": "2021 FIFA Club World Cup Final - 01 (Jorginho com a medalha do Mundial de Clubes).jpg",
@@ -97403,7 +97478,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281563.44056
   },
   "João Victor (footballer, born January 2007)": {
     "image_filename": null,
@@ -97453,7 +97529,8 @@
     ],
     "position_ids": [
       "Q90326494"
-    ]
+    ],
+    "photo_checked": 1798281563.9948769
   },
   "Luiz Araújo (footballer)": {
     "image_filename": "Luiz Araújo (LOSC) (cropped).jpg",
@@ -97480,7 +97557,8 @@
     "position_ids": [
       "Q193592",
       "Q280658"
-    ]
+    ],
+    "photo_checked": 1798281564.5452855
   },
   "Léo Ortiz": {
     "image_filename": "Leo-Ortiz-Bragantino-Coritiba-jun-2022.jpg",
@@ -97506,7 +97584,8 @@
     ],
     "position_ids": [
       "Q268258"
-    ]
+    ],
+    "photo_checked": 1798281565.1227317
   },
   "Léo Pereira (footballer, born 1996)": {
     "image_filename": "Leo Pereira Brazil V Morocco 13 June 2026-136 (cropped).jpg",
@@ -97532,7 +97611,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281565.6725662
   },
   "Nicolás de la Cruz": {
     "image_filename": "Nicolás de la Cruz.jpg",
@@ -97556,7 +97636,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281566.247949
   },
   "Samuel Lino": {
     "image_filename": "Samuel Lino, FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 83 (cropped).jpg",
@@ -97611,7 +97692,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281566.8014536
   },
   "Vitão (footballer, born February 2000)": {
     "image_filename": "Vitão2020.jpg",
@@ -97637,7 +97719,18 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "photo": {
+      "filename": "Vitão2020.jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Vit%C3%A3o2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vit%C3%A3o2020.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "football.ua",
+      "attribution_required": "true",
+      "checked": 1798281567.350005
+    },
+    "photo_checked": 1798281567.3500113
   },
   "Agustín Giay": {
     "image_filename": "Entrenamiento Argentina Sub20 previo al mundial - BugWarp (36).jpg",
@@ -97661,7 +97754,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281567.9209974
   },
   "Andreas Pereira": {
     "image_filename": "Manchester United v Brentford, 28 July 2021 (01).jpg",
@@ -97688,7 +97782,8 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281568.4698784
   },
   "Arthur Gabriel Santana Marcolino": {
     "image_filename": "Arthur-Palmeiras-Jacuipense-abr26-2.jpg",
@@ -97712,7 +97807,8 @@
     "nationality_ids": [
       "Q155"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281569.014731
   },
   "Bruno Bertinato": {
     "image_filename": null,
@@ -97763,7 +97859,8 @@
     "position_ids": [
       "Q268258",
       "Q336286"
-    ]
+    ],
+    "photo_checked": 1798281569.5636048
   },
   "Carlos Miguel (footballer, born 1998)": {
     "image_filename": "Carlos-miguel-palmeiras-sport-ago-25-5.jpg",
@@ -97787,7 +97884,8 @@
     "nationality_ids": [
       "Q155"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "photo_checked": 1798281570.1121414
   },
   "Emiliano Martínez (footballer, born 1999)": {
     "image_filename": "Emiliano Martinez (dinamarca).jpg",
@@ -97815,7 +97913,18 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo": {
+      "filename": "Emiliano Martinez (dinamarca).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Emiliano_Martinez_%28dinamarca%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emiliano_Martinez_(dinamarca).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dpansarini&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dpansarini (page does not exist)\">Dpansarini</a>",
+      "attribution_required": "false",
+      "checked": 1798281570.6650083
+    },
+    "photo_checked": 1798281570.665013
   },
   "Felipe Anderson": {
     "image_filename": "Felipe Anderson 2021.jpg",
@@ -97842,7 +97951,8 @@
     "position_ids": [
       "Q11681748",
       "Q193592"
-    ]
+    ],
+    "photo_checked": 1798281571.2303772
   },
   "Gustavo Gómez": {
     "image_filename": "Gustavo Gomez France v Paraguay 4 July 2026-029.jpg",
@@ -132049,5 +132159,853 @@
       "Q142"
     ],
     "position_ids": []
+  },
+  "Marco Burch": {
+    "image_filename": null,
+    "qid": "Q87138083",
+    "name": "Marco Burch",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q87138083",
+    "checked": 1798281535.3069232,
+    "birth_dates": [
+      {
+        "time": "+2000-10-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Mathis Lambourde": {
+    "image_filename": null,
+    "qid": "Q118747110",
+    "name": "Mathis Lambourde",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q118747110",
+    "checked": 1798281535.306939,
+    "birth_dates": [
+      {
+        "time": "+2006-01-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [
+      "Q1201458",
+      "Q280658"
+    ]
+  },
+  "Miroslav Stevanović": {
+    "image_filename": null,
+    "qid": "Q2695494",
+    "name": "Miroslav Stevanović",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q2695494",
+    "checked": 1798281535.306952,
+    "birth_dates": [
+      {
+        "time": "+1990-07-29T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q225"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ]
+  },
+  "Pedro Naressi": {
+    "image_filename": "Pedro Naressi.jpg",
+    "qid": "Q65029716",
+    "name": "Pedro Naressi",
+    "aliases": [
+      "Pedro Henrique Naressi Machado",
+      "Pedrinho"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q65029716",
+    "checked": 1798281535.3069663,
+    "birth_dates": [
+      {
+        "time": "+1998-01-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q155"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Quentin Maceiras": {
+    "image_filename": null,
+    "qid": "Q33296888",
+    "name": "Quentin Maceiras",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q33296888",
+    "checked": 1798281535.306975,
+    "birth_dates": [
+      {
+        "time": "+1995-10-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q193592",
+      "Q336286"
+    ]
+  },
+  "Samuel Mráz": {
+    "image_filename": "Mraz (2019).jpg",
+    "qid": "Q16516050",
+    "name": "Samuel Mráz",
+    "aliases": [
+      "Samuel Mraz"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16516050",
+    "checked": 1798281535.306986,
+    "birth_dates": [
+      {
+        "time": "+1997-05-13T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q214"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Steve Rouiller": {
+    "image_filename": null,
+    "qid": "Q27473642",
+    "name": "Steve Rouiller",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q27473642",
+    "checked": 1798281535.3069944,
+    "birth_dates": [
+      {
+        "time": "+1990-07-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Tiemoko Ouattara": {
+    "image_filename": null,
+    "qid": "Q134564125",
+    "name": "Tiemoko Ouattara",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q134564125",
+    "checked": 1798281535.307003,
+    "birth_dates": [
+      {
+        "time": "+2005-05-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q11681748"
+    ]
+  },
+  "Timothé Cognat": {
+    "image_filename": null,
+    "qid": "Q20666445",
+    "name": "Timothé Cognat",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q20666445",
+    "checked": 1798281535.3070118,
+    "birth_dates": [
+      {
+        "time": "+1998-01-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Yoan Severin": {
+    "image_filename": null,
+    "qid": "Q29016862",
+    "name": "Yoan Severin",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q29016862",
+    "checked": 1798281535.3070204,
+    "birth_dates": [
+      {
+        "time": "+1997-01-24T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Alex Král": {
+    "image_filename": "SPA-ZEN 09.19 (2).jpg",
+    "qid": "Q29963119",
+    "name": "Alex Král",
+    "aliases": [
+      "Alex Kral"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q29963119",
+    "checked": 1798281535.3070297,
+    "birth_dates": [
+      {
+        "time": "+1998-05-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q213"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Andreas Cornelius": {
+    "image_filename": "Andreas Cornelius.jpg",
+    "qid": "Q84077",
+    "name": "Andreas Cornelius",
+    "aliases": [
+      "Andreas Evald Cornelius"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q84077",
+    "checked": 1798281535.3070405,
+    "birth_dates": [
+      {
+        "time": "+1993-03-16T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Asger Sørensen": {
+    "image_filename": "Asger Sørensen 2014 FC Liefering v First Vienna FC.jpg",
+    "qid": "Q15915530",
+    "name": "Asger Sørensen",
+    "aliases": [
+      "Asger Strømgaard Sørensen"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q15915530",
+    "checked": 1798281535.3070533,
+    "birth_dates": [
+      {
+        "time": "+1996-06-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Birger Meling": {
+    "image_filename": "Birger Meling 15-10-2026 (cropped).jpg",
+    "qid": "Q20641172",
+    "name": "Birger Meling",
+    "aliases": [
+      "Birger Solberg Meling"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q20641172",
+    "checked": 1798281535.3070757,
+    "birth_dates": [
+      {
+        "time": "+1994-12-17T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q20"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Diant Ramaj": {
+    "image_filename": "Diant Ramaj 15-10-2026 (cropped).jpg",
+    "qid": "Q104177308",
+    "name": "Diant Ramaj",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q104177308",
+    "checked": 1798281535.3070848,
+    "birth_dates": [
+      {
+        "time": "+2001-09-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1246",
+      "Q183"
+    ],
+    "position_ids": [
+      "Q201330"
+    ]
+  },
+  "Felix Beijmo": {
+    "image_filename": "Felix Beijmo 2013 1.jpg",
+    "qid": "Q19754512",
+    "name": "Felix Beijmo",
+    "aliases": [
+      "Felix Olof Allan Nelson Beijmo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q19754512",
+    "checked": 1798281535.3070962,
+    "birth_dates": [
+      {
+        "time": "+1998-01-31T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q34"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Hunor Németh": {
+    "image_filename": "Hunor Németh 15-10-2026 (cropped).jpg",
+    "qid": "Q135921363",
+    "name": "Hunor Németh",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q135921363",
+    "checked": 1798281536.9227247,
+    "birth_dates": [
+      {
+        "time": "+2007-03-16T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q28",
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Junnosuke Suzuki": {
+    "image_filename": "Junnosuke Suzuki 15-10-2026 (cropped).jpg",
+    "qid": "Q109594121",
+    "name": "Junnosuke Suzuki",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q109594121",
+    "checked": 1798281536.9227397,
+    "birth_dates": [
+      {
+        "time": "+2003-07-12T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q17"
+    ],
+    "position_ids": []
+  },
+  "Kenay Myrie": {
+    "image_filename": null,
+    "qid": "Q134725020",
+    "name": "Kenay Myrie",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q134725020",
+    "checked": 1798281536.9227486,
+    "birth_dates": [
+      {
+        "time": "+2006-09-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q800"
+    ],
+    "position_ids": []
+  },
+  "Mads Emil Madsen": {
+    "image_filename": null,
+    "qid": "Q29424622",
+    "name": "Mads Emil Madsen",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q29424622",
+    "checked": 1798281536.922757,
+    "birth_dates": [
+      {
+        "time": "+1998-01-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Magnus Mattsson": {
+    "image_filename": null,
+    "qid": "Q61060042",
+    "name": "Magnus Mattsson",
+    "aliases": [
+      "Magnus Elkjær Mattsson"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q61060042",
+    "checked": 1798281536.9227686,
+    "birth_dates": [
+      {
+        "time": "+1999-02-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Maher Carrizo": {
+    "image_filename": null,
+    "qid": "Q123470286",
+    "name": "Maher Carrizo",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q123470286",
+    "checked": 1798281536.922778,
+    "birth_dates": [
+      {
+        "time": "+2006-02-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q414"
+    ],
+    "position_ids": []
+  },
+  "Marcos López": {
+    "image_filename": "Marcos Johan López Lanfranco Rusia 2018.jpg",
+    "qid": "Q56169455",
+    "name": "Marcos López",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q56169455",
+    "checked": 1798281536.9227881,
+    "birth_dates": [
+      {
+        "time": "+1999-11-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q419"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Mohamed Elyounoussi": {
+    "image_filename": "CSKA Moscow v Basel (3).jpg",
+    "qid": "Q3379222",
+    "name": "Mohamed Elyounoussi",
+    "aliases": [
+      "Mohamed Amine Elyounoussi"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q3379222",
+    "checked": 1798281536.9227998,
+    "birth_dates": [
+      {
+        "time": "+1994-08-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q20"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Rodrigo Huescas": {
+    "image_filename": "Rodrigo Huescas.png",
+    "qid": "Q107759974",
+    "name": "Rodrigo Huescas",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q107759974",
+    "checked": 1798281536.9228156,
+    "birth_dates": [
+      {
+        "time": "+2003-09-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q96"
+    ],
+    "position_ids": []
+  },
+  "Rúnar Alex Rúnarsson": {
+    "image_filename": "Alex Runarsson (cropped).jpg",
+    "qid": "Q17482506",
+    "name": "Rúnar Alex Rúnarsson",
+    "aliases": [
+      "Runar Alex Runarsson",
+      "Rúnar Rúnarsson",
+      "Runar Runarsson"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q17482506",
+    "checked": 1798281536.9228373,
+    "birth_dates": [
+      {
+        "time": "+1995-02-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q189"
+    ],
+    "position_ids": [
+      "Q201330"
+    ]
+  },
+  "Thapelo Maseko": {
+    "image_filename": "Go Ahead Eagles - Mamelodi Sundowns FC - 53066145739.jpg",
+    "qid": "Q124173111",
+    "name": "Thapelo Maseko",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q124173111",
+    "checked": 1798281536.9228454,
+    "birth_dates": [
+      {
+        "time": "+2003-11-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q258"
+    ],
+    "position_ids": [
+      "Q11681748"
+    ]
+  },
+  "Thomas Delaney": {
+    "image_filename": "Delaney, Thomas Werder 17-18 WP (cropped).jpg",
+    "qid": "Q961878",
+    "name": "Thomas Delaney",
+    "aliases": [
+      "Thomas Joseph Delaney"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q961878",
+    "checked": 1798281536.9228573,
+    "birth_dates": [
+      {
+        "time": "+1991-09-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Viktor Daðason": {
+    "image_filename": null,
+    "qid": "Q127556008",
+    "name": "Viktor Daðason",
+    "aliases": [
+      "Viktor Bjarki Dadason",
+      "Viktor Dadason"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q127556008",
+    "checked": 1798281536.9228694,
+    "birth_dates": [
+      {
+        "time": "+2008-06-30T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q189"
+    ],
+    "position_ids": []
+  },
+  "William Clem": {
+    "image_filename": "William Clem 15-10-2026 (cropped).jpg",
+    "qid": "Q114855601",
+    "name": "William Clem",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q114855601",
+    "checked": 1798281536.9228778,
+    "birth_dates": [
+      {
+        "time": "+2004-06-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Ákos Markgráf": {
+    "image_filename": "Ákos Markgráf 2025.jpg",
+    "qid": "Q138369489",
+    "name": "Ákos Markgráf",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q138369489",
+    "checked": 1798281536.9228864,
+    "birth_dates": [
+      {
+        "time": "+2005-06-30T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q28"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Andreas Maxsø": {
+    "image_filename": "Andreas Maxsø, FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021) 47 (cropped).jpg",
+    "qid": "Q16063230",
+    "name": "Andreas Maxsø",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16063230",
+    "checked": 1798281536.9228957,
+    "birth_dates": [
+      {
+        "time": "+1994-03-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q756617"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Cho Gue-sung": {
+    "image_filename": "191130 부산아이파크 VS FC안양 플레이오프, 조규성 2.jpg",
+    "qid": "Q69696822",
+    "name": "Cho Gue-sung",
+    "aliases": [
+      "Cho Kyu-seong",
+      "Jo Gyuseong",
+      "Cho Guesung",
+      "Gue-Sung Cho",
+      "G S Cho",
+      "Jo Gyu-seong"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q69696822",
+    "checked": 1798281536.922911,
+    "birth_dates": [
+      {
+        "time": "+1998-01-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q884"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "David Martínez (footballer, born 2006)": {
+    "image_filename": "Houston Dynamo vs LAFC (Apr 2025) 09.jpg",
+    "qid": "Q111144618",
+    "name": "David Martínez",
+    "aliases": [
+      "David Martínez Morales",
+      "David Emmanuel Martínez Morales"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q111144618",
+    "checked": 1798281536.9229262,
+    "birth_dates": [
+      {
+        "time": "+2006-02-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q717"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
   }
 }
