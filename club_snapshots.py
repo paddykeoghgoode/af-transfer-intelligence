@@ -1007,7 +1007,12 @@ def build(data, registry=None):
         for item in feed['items']:
             key=article_key(item['url']) or item['url']
             item['related_clubs']=sorted(shared[key]-{club})
-    result['category-premier-league-crystal-palace'] = {**result['crystal-palace'], 'club':'category-premier-league-crystal-palace'}
+    # Older hubs still request the long slug. Keep its nested news identifiers
+    # consistent without mutating the canonical Palace snapshot.
+    alias='category-premier-league-crystal-palace'
+    result[alias]={**result['crystal-palace'], 'club':alias}
+    if 'news' in result[alias]:
+        result[alias]['news']=[dict(entry,club=alias) for entry in result[alias]['news']]
     for feed in result.values():
         items=feed['items']
         feed['coverage']={'reports':len(items),'named_reports':sum(bool(x.get('player_name')) for x in items),'article_evidence_reports':sum(bool(x.get('player_evidence')) for x in items),'unique_candidate_names':len({norm(x['player_name']) for x in items if x.get('player_name')})}

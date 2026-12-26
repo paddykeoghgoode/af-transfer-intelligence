@@ -147,3 +147,9 @@ class CentreTests(TestCase):
         for club in ['Ipswich Town','Hull City','Coventry City','Sunderland','AFC Bournemouth','Tottenham Hotspur']:
             self.assertEqual(report_league({'club':club}),'Premier League')
         self.assertEqual(report_league({'club':'West Ham United'}),'Championship')
+
+    def test_legacy_feed_news_matches_requested_slug(self):
+        row=self.item(kind='news',language='English',club='Crystal Palace',title='Crystal Palace team news')
+        feeds=build({'items':[row]})
+        for slug in ['crystal-palace','category-premier-league-crystal-palace']:
+            self.assertEqual(feeds[slug]['news'][0]['club'],slug)
