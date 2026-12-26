@@ -8,6 +8,24 @@ AF Transfer Intelligence is a multilingual football news and transfer-reporting 
 
 [![Collect and publish](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml/badge.svg)](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml)
 
+[Coverage figures and development roadmap](COVERAGE.md) — dated baseline, outstanding work and source links.
+
+## Improve coverage — run the relevant workflow
+
+For current baseline figures and remaining work, see [COVERAGE.md](COVERAGE.md). The figures there are dated, not live.
+
+| Metric or task | Workflow |
+| --- | --- |
+| Verified player identities | [Verify Players](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) |
+| Wikipedia squad coverage and freshness | [Verify Players](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) |
+| Wikidata identities and image discovery | [Verify Players](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) |
+| Photograph licence metadata, downloads and publication | [Verify Players](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) |
+| RSS collection and publisher discovery | [Collect and Publish](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml) |
+| Transfer reports, translation and historical archives | [Collect and Publish](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml) |
+| Club Hubs regression checks and releases | [FPL Plugins Actions](https://github.com/paddykeoghgoode/FPL-plugins/actions) |
+
+To manually accelerate squad, identity or photograph coverage, open **Verify Players**, choose **Run workflow**, select `main` and start the run. Use **Collect and Publish** for RSS and reporting. Both transfer workflows share a concurrency group; avoid queuing many runs at once. Successful runs do not guarantee increases in every metric. Check logs and the [published photograph index](https://paddykeoghgoode.github.io/af-transfer-intelligence/player-photos/index.json) for actual output.
+
 ## Features
 
 | Feature | What it does |
