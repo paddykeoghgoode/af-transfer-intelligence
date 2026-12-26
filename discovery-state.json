@@ -2308,7 +2308,7 @@
     "status": "unverified"
   },
   "portugoal.net": {
-    "checked": 1797778456.6761045,
+    "checked": 1798316949.641033,
     "status": "unverified"
   },
   "prensafutbol.cl": {
@@ -12160,5 +12160,104 @@
   "ligaportugal.pt": {
     "checked": 1798310042.725427,
     "status": "unverified"
+  },
+  "spurscommunity.co.uk": {
+    "checked": 1798316914.9492233,
+    "status": "unverified"
+  },
+  "extra:centredevils.co.uk": {
+    "checked": 1798316957.9611592,
+    "status": "checked"
+  },
+  "extra:oldtraffordfaithful.com": {
+    "checked": 1798316960.565974,
+    "status": "checked"
+  },
+  "extra:weallfollowunited.com": {
+    "checked": 1798316960.565983,
+    "status": "checked"
+  },
+  "extra:theuniteddevils.co.uk": {
+    "checked": 1798316968.7662585,
+    "status": "checked"
+  },
+  "extra:redrants.com": {
+    "checked": 1798316968.7662935,
+    "status": "checked"
+  },
+  "feed:https://arsenalinsider.com/transfers/feed/": {
+    "checked": 1798316951.3216102,
+    "feed": [
+      "arsenalinsider.com",
+      "English",
+      "https://arsenalinsider.com/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:arsenalinsider.com": {
+    "checked": 1798316968.7663007,
+    "status": "checked"
+  },
+  "extra:liverpooloffside.sbnation.com": {
+    "checked": 1798316968.7663054,
+    "status": "checked"
+  },
+  "extra:chelseafconline.com": {
+    "checked": 1798316972.410923,
+    "status": "checked"
+  },
+  "extra:nufcblog.co.uk": {
+    "checked": 1798316972.4109302,
+    "status": "checked"
+  },
+  "extra:astonvillanews.co.uk": {
+    "checked": 1798316972.4109342,
+    "status": "checked"
+  },
+  "extra:royalbluemersey.sbnation.com": {
+    "checked": 1798316972.4109375,
+    "status": "checked"
+  },
+  "feed:https://leedsunited.news/transfers/feed/": {
+    "checked": 1798316957.6238608,
+    "feed": [
+      "leedsunited.news",
+      "English",
+      "https://leedsunited.news/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:leedsunited.news": {
+    "checked": 1798316972.4109423,
+    "status": "checked"
+  },
+  "extra:tbrfootball.com": {
+    "checked": 1798316972.4109452,
+    "status": "checked"
+  },
+  "extra:futebol365.pt": {
+    "checked": 1798316985.9889548,
+    "status": "checked"
+  },
+  "feed:https://sportsmole.co.uk/football/rss.xml": {
+    "checked": 1798316960.1855068,
+    "feed": [
+      "sportsmole.co.uk",
+      "English",
+      "https://sportsmole.co.uk/football/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "extra:sportsmole.co.uk": {
+    "checked": 1798316985.9889627,
+    "status": "checked"
+  },
+  "extra:bulinews.com": {
+    "checked": 1798316985.9889653,
+    "status": "checked"
+  },
+  "extra:cityxtra.co.uk": {
+    "checked": 1798316985.9889688,
+    "status": "checked"
   }
 }
