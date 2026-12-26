@@ -86,6 +86,8 @@ def classify(row):
     arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
     arrival = arrival or bool(re.search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
     arrival = arrival or bool(re.search(c+r'\s+(?:(?:have|has|now|reportedly)\s+){0,2}(?:open(?:s|ed)? talks to sign|submit(?:s|ted)? (?:a |an )?(?:bid|offer) for|make(?:s)? (?:an )?approach to sign|agree(?:s|d)? (?:a )?deal to sign)\b',title))
+    arrival |= bool(re.search(c + r"\s+(?:(?:have|has|are|is|reportedly|now)\s+){0,3}(?:explor(?:e|es|ing) (?:a )?(?:deal|move) for|closing in on (?:a )?(?:deal to sign|move for|signing)|table(?:s|d)? (?:an? )?(?:bid|offer) for|agree(?:s|d)? personal terms with|complete(?:s|d)? the signing of|announce(?:s|d)? the signing of)\b", title))
+    arrival |= bool(re.search(r"\b(?:signs for|signed for|agrees? personal terms with|joins|completes (?:a )?move to)\s+" + c, title))
     # A rival mentioned in a race does not establish an arrival direction.
     departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
     departure = departure or bool(re.search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
@@ -96,6 +98,10 @@ def classify(row):
     arrival = arrival or bool(re.search(c+r' (?:opens? talks for|establish(?:es)? contact for|close in on)\b',title))
     if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):
         return 'unclassified','unclassified'
+    departure |= bool(re.search(c + r"\s+(?:(?:have|has|are|is|reportedly)\s+){0,2}(?:agree(?:s|d)? (?:a )?deal to sell|list(?:s|ed)? .{1,40} for sale|accept(?:s|ed)? (?:an? )?(?:bid|offer) for|ready to loan out|prepared to sell)\b", title))
+    departure |= bool(re.search(r"\b(?:leaves|has left|exits|on loan from|signed from|set to quit)\s+" + c, title))
+    if re.search(r"\b(?:no plans to|not for sale|not leaving|won.t leave|will not leave|denied|dismisses|never signed|has not|have not|rejects? chance to)\b",title):
+        return 'unclassified','unclassified'
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -105,7 +111,7 @@ def incidental_club(row):
     title=norm(row.get('title',''))
     club=row.get('club','')
     pattern=CLUBS.get(club)
-    if re.search(r"\b(?:year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
+    if re.search(r"\b(?:ignore (?:the )?transfer rumou?rs?|ignore (?:the )?transfer speculation|year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
         return True
     if not pattern or classify(row)!=('unclassified','unclassified'):
         return False
@@ -659,6 +665,7 @@ def build(data, registry=None):
         name=profile.get('name')
         if profile.get('source')=='official_fpl' and name and profile.get('current_club') and profile.get('position'):
             player_profiles[norm(name)]=profile
+    international={}
     groups={}
     now=datetime.now(timezone.utc)
     index=roster_lookup(registry,now)
@@ -666,7 +673,6 @@ def build(data, registry=None):
         r=normalize_publisher(r)
         if r.get('kind') != 'transfer': continue
         if incidental_club(r): continue
-        if str(r.get('language','')).strip().lower() not in ('english','en','en-gb','en-us'): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
         if not club or club=='other-clubs' or u.scheme not in ('http','https') or not u.hostname or not r.get('title') or not r.get('source'): continue
@@ -675,6 +681,27 @@ def build(data, registry=None):
             if date.tzinfo is None or not now-timedelta(days=7) <= date <= now+timedelta(minutes=10): continue
         except (ValueError,KeyError,TypeError): continue
         if u.hostname.lower().removeprefix('www.')=='attackingfootball.com': continue
+        language = r.get('language')
+        if not isinstance(language, str) or not language.strip():
+            continue
+        if language.strip().lower() not in ('english','en','en-gb','en-us'):
+            # Supplemental coverage stays separate from the original-English
+            # contract. Never infer player identities, routes or fees from MT.
+            translated = r.get('title_en')
+            if not isinstance(translated, str):
+                continue
+            translated = ' '.join(html.unescape(translated).split())
+            original = ' '.join(html.unescape(r['title']).split())
+            if not translated or not original or translated.casefold() == original.casefold():
+                continue
+            extra = dict(title=original, title_en=translated, source=r['source'],
+                         url=r['url'], date=r['date'], language=language, kind='transfer')
+            bounds = {'title':2048, 'title_en':2048, 'source':250, 'url':4096, 'language':32}
+            if any(len(extra[k].encode()) > size for k,size in bounds.items()):
+                continue
+            international.setdefault(club, []).append((date,extra))
+            groups.setdefault(club, [])
+            continue
         groups.setdefault(club,[]).append((date,r))
     if not data.get('items'): raise ValueError('No input reports; preserving existing feeds')
     for club in ["southampton","arsenal","liverpool","manchester-united","manchester-city","chelsea","real-madrid","barcelona","england","ireland","tottenham-hotspur","newcastle-united","aston-villa","everton","leeds-united","leicester-city","wrexham","birmingham-city","celtic","rangers","bayern-munich","psg","juventus","ac-milan","inter-milan","bournemouth","brentford","brighton","burnley","crystal-palace","fulham","nottingham-forest","sunderland","west-ham-united","wolves","hull-city","coventry-city","ipswich-town"]: groups.setdefault(club,[])
@@ -893,6 +920,22 @@ def build(data, registry=None):
             for item in items:
                 item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'report_count':len(out)}
+        # Keep well below the WordPress two MiB download ceiling. English
+        # records and feed counts retain their original meaning for old clients.
+        supplements = []
+        budget = 1900000 - len(json.dumps(result[club], ensure_ascii=False).encode())
+        for _, item in sorted(international.get(club, []), key=lambda pair:pair[0], reverse=True):
+            key = article_key(item['url']) or item['url']
+            if key in seen:
+                continue
+            size = len(json.dumps(item, ensure_ascii=False).encode()) + 2
+            if len(supplements) >= 100 or size > budget:
+                break
+            supplements.append(item)
+            seen.add(key)
+            budget -= size
+        if supplements:
+            result[club]['international'] = supplements
     # Link only identical articles across club feeds, not merely matching names.
     shared={}
     for club,feed in result.items():

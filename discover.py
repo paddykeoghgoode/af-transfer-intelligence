@@ -46,7 +46,7 @@ def probe(domain, existing=(), language=None, extra=False):
                 nested.feed(read(page,domain).decode("utf-8","replace"))
                 links.urls.extend(urllib.parse.urljoin(page,u) for u in nested.urls)
             except Exception: pass
-        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:16]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/football/feed/",base+"/category/transfers/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/",base+"/flux-rss",base+"/rss-feed",base+"/rss.php",base+"/rss/index.xml",base+"/atom.xml"])):
+        for url in list(dict.fromkeys([urllib.parse.urljoin(base,u) for u in links.urls[:16]]+[base+"/feed/",base+"/rss.xml",base+"/rss",base+"/category/transfers/feed/",base+"/category/transfer-news/feed/",base+"/category/transfer-rumours/feed/",base+"/tag/transfer-news/feed/",base+"/transfers/feed/",base+"/mercato/feed/",base+"/category/football/feed/",base+"/rss/",base+"/feed",base+"/rss.xml/",base+"/feeds/posts/default",base+"/football/rss",base+"/sport/football/rss",base+"/rss/football",base+"/calciomercato/feed/",base+"/flux-rss",base+"/rss-feed",base+"/rss.php",base+"/rss/index.xml",base+"/atom.xml"])):
             if time.monotonic()>deadline: break
             if url.rstrip("/") in {u.rstrip("/") for u in existing}: continue
             if extra and not any(k in url.lower() for k in ("transfer","mercato","fichaj","wechsel","football","futbol","calcio")): continue

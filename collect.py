@@ -75,8 +75,19 @@ CLUBS.update({
 TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b|\bloan(?:ed|s)?\b|\bbid\b|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
 TRANSFER_PATH = re.compile(r"(?:^|[/_-])(?:transfers?|transfer[-_]window|calciomercato|mercato|fichajes?|traspasos?|transferencias?|transfermarkt|transferts?|wechsel|transfery|transfernews)(?:[/_.-]|$)",re.I)
 TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign)|contract (?:renewal|extension)|renew(?:s|ed)? (?:his |her )?contract|(?:transfer|loan) move|(?:transfer|loan) interest|pista de fichaje|pr[eê]t[ée] par|recrutement|inter[eé]s por fichar)\b",re.I)
+# Restrict extra signals to transfer language. Match results, ordinary goals
+# and generic phrases such as "in talks" alone are too ambiguous.
+MOVE_PHRASES = re.compile(
+    r"\b(?:agrees? personal terms|personal terms agreed|undergo(?:es)? (?:a )?medical (?:at|ahead of)|"
+    r"closing in on (?:a )?(?:deal|signing)|(?:open|opens|opened) talks (?:for|to sign)|"
+    r"prepared to sell|ready to loan out|ready to sell|open to selling|put up for sale|hands in (?:a )?transfer request|"
+    r"set to join|agrees? to join|release clause|accept(?:s|ed)? (?:an? )?offer for|(?:submits?|tables?|makes?) (?:an? )?offer for|"
+    r"explor(?:e|es|ing) (?:a )?(?:deal|move) for|(?:linked with|plotting) (?:a )?move (?:for|to)|"
+    r"prêt avec option d.achat|accord de principe pour le transfert|offre pour le recrutement|"
+    r"opci[oó]n de compra|cl[aá]usula de rescisi[oó]n|opzione di riscatto|diritto di riscatto|"
+    r"empr[eé]stimo com op[cç][aã]o de compra|ausstiegsklausel|kaufoption)\b", re.I)
 def is_transfer(title,url="",feed_url=""):
-    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or
+    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or
         any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
 
 MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
@@ -213,6 +224,43 @@ FEEDS.extend([
 ])
 
 
+# Club-specific sources can refer to their own side only by nickname.
+# Keep general feeds outside this mapping. Reachability is measured per run.
+for team, publisher, domain in [
+    ("Manchester United", "CentreDevils", "centredevils.co.uk"),
+    ("Manchester United", "Old Trafford Faithful", "oldtraffordfaithful.com"),
+    ("Manchester United", "We All Follow United", "weallfollowunited.com"),
+    ("Manchester United", "The United Devils", "theuniteddevils.co.uk"),
+    ("Manchester United", "Red Rants", "redrants.com"),
+    ("Arsenal", "Arsenal Insider", "www.arsenalinsider.com"),
+    ("Liverpool", "Liverpool Offside", "liverpooloffside.sbnation.com"),
+    ("Manchester City", "City Xtra", "cityxtra.co.uk"),
+    ("Chelsea", "Chelsea FC Online", "www.chelseafconline.com"),
+    ("Tottenham", "Spurs Community", "www.spurscommunity.co.uk"),
+    ("Newcastle United", "NUFC Blog", "www.nufcblog.co.uk"),
+    ("Aston Villa", "Aston Villa News", "www.astonvillanews.co.uk"),
+    ("Everton", "Royal Blue Mersey", "royalbluemersey.sbnation.com"),
+    ("West Ham", "West Ham Zone", "www.westhamzone.com"),
+    ("Leeds United", "Leeds United News", "www.leedsunited.news"),
+]:
+    path = "/rss/index.xml" if domain.endswith(".sbnation.com") else "/feed/"
+    url = "https://" + domain + path
+    FEEDS.append((publisher, "English", url))
+    FEED_CLUB_CONTEXT[url] = team
+
+FEEDS.extend([
+    ("TBR Football", "English", "https://tbrfootball.com/feed/"),
+    ("The Athletic · Manchester United", "English", "https://www.nytimes.com/athletic/rss/football/manchester-united/"),
+    ("The Guardian · European football", "English", "https://www.theguardian.com/football/europeanfootball/rss"),
+    ("Bundesliga News", "English", "https://bulinews.com/rss"),
+    ("Football Portugal", "English", "https://portugoal.net/?format=feed&type=rss"),
+    ("Futebol 365", "Portuguese", "https://www.futebol365.pt/rss/"),
+    ("Fichajes.net · England", "Spanish", "https://www.fichajes.net/rss/inglaterra"),
+])
+FEED_CLUB_CONTEXT["https://www.nytimes.com/athletic/rss/football/manchester-united/"] = "Manchester United"
+FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
+
+
 def main():
     state=Path('discovery-state.json')
     if state.exists():
@@ -235,7 +283,11 @@ def main():
     for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
         key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
         if key not in seen: items.append(x);seen.add(key)
-    snapshot=dict(demo=False,updated=NOW.isoformat(),items=items[:3500],sources=sources)
+    # Keep transfer reports ahead of secondary news when a busy day fills the wire.
+    # Preserve chronological display order and the existing dashboard payload bound.
+    retained = sorted(items, key=lambda x: x["kind"] != "transfer")[:3500]
+    retained.sort(key=lambda x: x["date"], reverse=True)
+    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources)
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
         if meta_key in old: snapshot[meta_key]=old[meta_key]
     path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
