@@ -26,6 +26,8 @@ LEAGUES = {
 'Portuguese additional clubs': 'S.C. Braga|Vitória S.C.|FC Famalicão|Casa Pia A.C.|Rio Ave F.C.|Moreirense F.C.|G.D. Estoril Praia|Gil Vicente F.C.|F.C. Arouca|C.D. Nacional|C.D. Santa Clara|C.F. Estrela da Amadora|S.C. Farense|AVS Futebol SAD',
 'Belgian clubs': 'Club Brugge KV|R.S.C. Anderlecht|K.R.C. Genk|Royal Antwerp F.C.|Royale Union Saint-Gilloise|K.A.A. Gent|Standard Liège|Cercle Brugge K.S.V.|K.V. Mechelen|K.V.C. Westerlo|Oud-Heverlee Leuven|Royal Charleroi S.C.|Sint-Truidense V.V.|F.C.V. Dender E.H.|K.V. Kortrijk|S.V. Zulte Waregem'
 }
+WIKI_PAGE_TITLES={'Beşiktaş J.K. (football)':'Beşiktaş J.K.'}
+
 class SquadParser(HTMLParser):
     def __init__(self):
         super().__init__(); self.active=False; self.heading=None; self.parts=[]; self.row=False; self.cell=False; self.player=False; self.names=[]; self.cells=[]; self.buf=[]; self.links=[]; self.player_links={}; self.cell_links=[]
@@ -197,7 +199,8 @@ def main():
         eligible.append((league,club))
     for league,club in eligible[:24]:
         old=cache.get(club,{})
-        url='https://en.wikipedia.org/wiki/'+quote(club.replace(' ','_'))
+        wiki_title=WIKI_PAGE_TITLES.get(club,club)
+        url='https://en.wikipedia.org/wiki/'+quote(wiki_title.replace(' ','_'))
         try:
             req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
             with urlopen(req,timeout=8) as response:
