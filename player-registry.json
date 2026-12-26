@@ -1650,6 +1650,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q105477844",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "konstantinos mavropanos": {
@@ -7767,6 +7772,61 @@
       "date": "2026-12-25T14:29:30.885774+00:00"
     }
   },
+  "alvyn sanches": {
+    "aliases": [
+      "Alvyn Sanches"
+    ],
+    "clubs_linked": [
+      "AC Milan"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "alvyn sanches",
+    "display_name": "Alvyn Sanches",
+    "current_club": "BSC Young Boys",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-25T15:00:29+00:00",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alvyn_Sanches",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q105979851": {
+        "image_filename": "Alvyn Sanches.jpg",
+        "qid": "Q105979851",
+        "name": "Alvyn Sanches",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q105979851",
+        "checked": 1798278954.2507865,
+        "birth_dates": [
+          {
+            "time": "+2003-02-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "photo_checked": 1798278959.0750997,
+        "player_id": "wikidata:Q105979851",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
   "morgan gibbs-white": {
     "aliases": [
       "Gibbs-White",
@@ -11815,6 +11875,64 @@
       "date": "2026-12-25T11:07:26.018450+00:00"
     }
   },
+  "samuel essende": {
+    "aliases": [
+      "Samuel Essende"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "samuel essende",
+    "display_name": "Samuel Essende",
+    "current_club": "BSC Young Boys",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-24T21:36:25+00:00",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Samuel_Essende",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q56486404": {
+        "image_filename": "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 24 (Samuel Essende).jpg",
+        "qid": "Q56486404",
+        "name": "Samuel Essende",
+        "aliases": [
+          "Samuel Emmanuel Essende Mbongu"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q56486404",
+        "checked": 1798278955.9220366,
+        "birth_dates": [
+          {
+            "time": "+1998-01-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142",
+          "Q974"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "photo_checked": 1798278959.7168548,
+        "player_id": "wikidata:Q56486404",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
   "lassine sinayoko": {
     "aliases": [
       "Lassine Sinayoko",
@@ -14794,6 +14912,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q23762815",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "yankuba minteh": {
@@ -20514,6 +20637,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q123182314",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "mika biereth": {
@@ -23119,6 +23247,60 @@
       "id": "wikidata:Q107782171",
       "club": "Wolverhampton Wanderers F.C.",
       "date": "2026-12-25T16:14:27.330068+00:00"
+    }
+  },
+  "christian fassnacht": {
+    "aliases": [
+      "Christian Fassnacht"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "display_name": "Christian Fassnacht",
+    "candidate_key": "christian fassnacht",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Christian_Fassnacht",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-22T10:25:00+00:00",
+    "authoritative_identities": {
+      "wikidata:Q27306208": {
+        "image_filename": "Christian Fassnacht (cropped).jpg",
+        "qid": "Q27306208",
+        "name": "Christian Fassnacht",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q27306208",
+        "checked": 1798278954.2508018,
+        "birth_dates": [
+          {
+            "time": "+1993-11-11T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q3446915"
+        ],
+        "player_id": "wikidata:Q27306208",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
     }
   },
   "adama boiro": {
@@ -270284,6 +270466,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q65948503",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "gabriel sigua": {
@@ -270328,6 +270515,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115592990",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "gezim pepsi": {
@@ -270377,6 +270569,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q112692489",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "giacomo koloto": {
@@ -270426,6 +270623,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q138296660",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "jonas harder": {
@@ -270473,6 +270675,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q131573154",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "jonas omlin": {
@@ -270521,6 +270728,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q22342690",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "kazeem olaigbe": {
@@ -270567,6 +270779,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113366789",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "keigo tsunemoto": {
@@ -270613,6 +270830,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q101198734",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "kevin ruegg": {
@@ -270661,6 +270883,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q33885886",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "ludwig małachowski thorell": {
@@ -270711,6 +270938,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q133894880",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "metinho": {
@@ -270762,6 +270994,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q102260164",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "mirko salvi": {
@@ -270810,6 +271047,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q17525065",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "moussa cisse": {
@@ -270858,6 +271100,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q128871829",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "nicolas vouilloz": {
@@ -270906,6 +271153,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96745606",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "philip otele": {
@@ -270956,6 +271208,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:27.557170+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q65259981",
+      "club": "FC Basel",
+      "date": "2026-12-25T18:27:27.557170+00:00"
     }
   },
   "alexander nubel": {
@@ -271004,6 +271261,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q20435178",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "amir murillo": {
@@ -271056,6 +271318,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q27805413",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "can keles": {
@@ -271105,6 +271372,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96207443",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "dogan alemdar": {
@@ -271155,6 +271427,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q66817415",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "emirhan topcu": {
@@ -271203,6 +271480,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q55200567",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "emmanuel agbadou": {
@@ -271253,6 +271535,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q69523791",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "ernest poku": {
@@ -271299,6 +271586,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q106955899",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "junior olaitan": {
@@ -271348,6 +271640,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q111475349",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "kartal yılmaz": {
@@ -271396,6 +271693,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q72414471",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "kassoum ouattara": {
@@ -271443,6 +271745,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q118353095",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "leandro trossard": {
@@ -271491,6 +271798,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6509762",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "milot rashica": {
@@ -271540,6 +271852,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q20744140",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "oh hyeon-gyu": {
@@ -271595,6 +271912,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q63344470",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "orkun kokcu": {
@@ -271644,6 +271966,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q56788302",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "rıdvan yılmaz": {
@@ -271692,6 +272019,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q63073360",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "salih ozcan": {
@@ -271741,6 +272073,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26965570",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "semih kılıcsoy": {
@@ -271787,6 +272124,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q116920755",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "taylan bulut": {
@@ -271833,6 +272175,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q118873004",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "tiago djalo": {
@@ -271881,6 +272228,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q50349931",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "vaclav cerny": {
@@ -271931,6 +272283,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q19588392",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "wilfred ndidi": {
@@ -271981,6 +272338,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q19587938",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
     }
   },
   "yasin ozcan": {
@@ -272026,6 +272388,1693 @@
         "player_id": "wikidata:Q115688303",
         "source": "wikidata",
         "observed_at": "2026-12-26T08:34:10.122077+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115688303",
+      "club": "Beşiktaş J.K. (football)",
+      "date": "2026-12-26T08:34:10.122077+00:00"
+    }
+  },
+  "xherdan shaqiri": {
+    "aliases": [
+      "Xherdan Shaqiri"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Xherdan Shaqiri",
+    "candidate_key": "xherdan shaqiri",
+    "wiki_memberships": {
+      "FC Basel": {
+        "source": "https://en.wikipedia.org/wiki/FC_Basel",
+        "observed_at": "2026-12-25T18:27:27.557170+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Xherdan_Shaqiri",
+        "position": "MF"
+      }
+    },
+    "current_club": "FC Basel",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q252190": {
+        "image_filename": "Xherdan Shaqiri 2018.jpg",
+        "qid": "Q252190",
+        "name": "Xherdan Shaqiri",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q252190",
+        "checked": 1798278954.2507577,
+        "birth_dates": [
+          {
+            "time": "+1991-10-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q11681748",
+          "Q90326494"
+        ],
+        "player_id": "wikidata:Q252190",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:27.557170+00:00"
+      }
+    }
+  },
+  "alan virginius": {
+    "aliases": [
+      "Alan Virginius"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Alan Virginius",
+    "candidate_key": "alan virginius",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alan_Virginius",
+        "position": "FW"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q99485545": {
+        "image_filename": null,
+        "qid": "Q99485545",
+        "name": "Alan Virginius",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q99485545",
+        "checked": 1798278954.250778,
+        "birth_dates": [
+          {
+            "time": "+2003-01-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q99485545",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "armin gigovic": {
+    "aliases": [
+      "Armin Gigović"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Armin Gigović",
+    "candidate_key": "armin gigovic",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Armin_Gigović",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q70251271": {
+        "image_filename": "Armin Gigović 2021.jpg",
+        "qid": "Q70251271",
+        "name": "Armin Gigović",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q70251271",
+        "checked": 1798278954.2507946,
+        "birth_dates": [
+          {
+            "time": "+2002-04-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q225",
+          "Q34"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q70251271",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "cedric zesiger": {
+    "aliases": [
+      "Cédric Zesiger"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Cédric Zesiger",
+    "candidate_key": "cedric zesiger",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Cédric_Zesiger",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q27662789": {
+        "image_filename": null,
+        "qid": "Q27662789",
+        "name": "Cédric Zesiger",
+        "aliases": [
+          "Cédric Adrian Zesiger"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q27662789",
+        "checked": 1798278954.2508118,
+        "birth_dates": [
+          {
+            "time": "+1998-06-24T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q27662789",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "dario marzino": {
+    "aliases": [
+      "Dario Marzino"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Dario Marzino",
+    "candidate_key": "dario marzino",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Dario_Marzino",
+        "position": "GK"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q26248866": {
+        "image_filename": null,
+        "qid": "Q26248866",
+        "name": "Dario Marzino",
+        "aliases": [
+          "Dario Nicola Marzino"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q26248866",
+        "checked": 1798278954.25082,
+        "birth_dates": [
+          {
+            "time": "+1996-09-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q26248866",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "dominik pech": {
+    "aliases": [
+      "Dominik Pech"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Dominik Pech",
+    "candidate_key": "dominik pech",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Dominik_Pech",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q132306817": {
+        "image_filename": null,
+        "qid": "Q132306817",
+        "name": "Dominik Pech",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q132306817",
+        "checked": 1798278954.2508273,
+        "birth_dates": [
+          {
+            "time": "+2006-09-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q213"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q132306817",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "edimilson fernandes": {
+    "aliases": [
+      "Edimilson Fernandes"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Edimilson Fernandes",
+    "candidate_key": "edimilson fernandes",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Edimilson_Fernandes",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q21005806": {
+        "image_filename": "Edimilson Fernandes.jpg",
+        "qid": "Q21005806",
+        "name": "Edimilson Fernandes",
+        "aliases": [
+          "Edimilson Fernandes Ribeiro"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q21005806",
+        "checked": 1798278954.2508368,
+        "birth_dates": [
+          {
+            "time": "+1996-04-15T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q21005806",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "facinet conte": {
+    "aliases": [
+      "Facinet Conte"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Facinet Conte",
+    "candidate_key": "facinet conte",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Facinet_Conte",
+        "position": "FW"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q122461025": {
+        "image_filename": "Facinet Conté.jpg",
+        "qid": "Q122461025",
+        "name": "Facinet Conte",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q122461025",
+        "checked": 1798278954.2508438,
+        "birth_dates": [
+          {
+            "time": "+2005-03-24T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1006",
+          "Q142"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q122461025",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "gregory wuthrich": {
+    "aliases": [
+      "Gregory Wüthrich"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Gregory Wüthrich",
+    "candidate_key": "gregory wuthrich",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gregory_Wüthrich",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q18129382": {
+        "image_filename": "YB vs. FCL - Wüthrich 3.jpg",
+        "qid": "Q18129382",
+        "name": "Gregory Wüthrich",
+        "aliases": [
+          "Gregory Wuethrich"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q18129382",
+        "checked": 1798278954.2508528,
+        "birth_dates": [
+          {
+            "time": "+1994-12-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q117",
+          "Q39"
+        ],
+        "position_ids": [
+          "Q268258"
+        ],
+        "player_id": "wikidata:Q18129382",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "herba guirassy": {
+    "aliases": [
+      "Herba Guirassy"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Herba Guirassy",
+    "candidate_key": "herba guirassy",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Herba_Guirassy",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q129777758": {
+        "image_filename": "Guirassy asse fcn 2425.jpg",
+        "qid": "Q129777758",
+        "name": "Herba Guirassy",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q129777758",
+        "checked": 1798278954.2508597,
+        "birth_dates": [
+          {
+            "time": "+2006-08-29T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1006"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q129777758",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "isaac schmidt": {
+    "aliases": [
+      "Isaac Schmidt"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Isaac Schmidt",
+    "candidate_key": "isaac schmidt",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Isaac_Schmidt",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q97037469": {
+        "image_filename": "Isaac Schmidt 15032025 (2).jpg",
+        "qid": "Q97037469",
+        "name": "Isaac Schmidt",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q97037469",
+        "checked": 1798278954.2508655,
+        "birth_dates": [
+          {
+            "time": "+1999-12-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q97037469",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "joel mall": {
+    "aliases": [
+      "Joël Mall"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Joël Mall",
+    "candidate_key": "joel mall",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Joël_Mall",
+        "position": "GK"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q122261": {
+        "image_filename": null,
+        "qid": "Q122261",
+        "name": "Joël Mall",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q122261",
+        "checked": 1798278954.250872,
+        "birth_dates": [
+          {
+            "time": "+1991-04-05T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q122261",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "kaly sene": {
+    "aliases": [
+      "Kaly Sène"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kaly Sène",
+    "candidate_key": "kaly sene",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kaly_Sène",
+        "position": "FW"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q98592835": {
+        "image_filename": "Kaly Sene 2021.jpg",
+        "qid": "Q98592835",
+        "name": "Mamadou Kaly Sène",
+        "aliases": [
+          "Kaly Sène"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q98592835",
+        "checked": 1798278954.2508936,
+        "birth_dates": [
+          {
+            "time": "+2001-05-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1041"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q98592835",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "lewin blum": {
+    "aliases": [
+      "Lewin Blum"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lewin Blum",
+    "candidate_key": "lewin blum",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lewin_Blum",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q110830881": {
+        "image_filename": null,
+        "qid": "Q110830881",
+        "name": "Lewin Blum",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q110830881",
+        "checked": 1798278954.2509003,
+        "birth_dates": [
+          {
+            "time": "+2001-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 9,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2001-07-27T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q110830881",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "loris benito": {
+    "aliases": [
+      "Loris Benito"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Loris Benito",
+    "candidate_key": "loris benito",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Loris_Benito",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q676721": {
+        "image_filename": "SwitzerlandU21 03 Loris Benito 130606 Sve-Sch 3-2 170826 6200 (cropped).jpg",
+        "qid": "Q676721",
+        "name": "Loris Benito",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q676721",
+        "checked": 1798278954.2509065,
+        "birth_dates": [
+          {
+            "time": "+1992-01-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q676721",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "marvin keller": {
+    "aliases": [
+      "Marvin Keller"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Marvin Keller",
+    "candidate_key": "marvin keller",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marvin_Keller_(footballer)",
+        "position": "GK"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108698128": {
+        "image_filename": null,
+        "qid": "Q108698128",
+        "name": "Marvin Keller",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q108698128",
+        "checked": 1798278954.250912,
+        "birth_dates": [
+          {
+            "time": "+2002-07-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q108698128",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "moritz jenz": {
+    "aliases": [
+      "Moritz Jenz"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Moritz Jenz",
+    "candidate_key": "moritz jenz",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Moritz_Jenz",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q99311305": {
+        "image_filename": null,
+        "qid": "Q99311305",
+        "name": "Moritz Jenz",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q99311305",
+        "checked": 1798278954.2509177,
+        "birth_dates": [
+          {
+            "time": "+1999-04-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q99311305",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "ryan andrews": {
+    "aliases": [
+      "Ryan Andrews"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ryan Andrews",
+    "candidate_key": "ryan andrews",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ryan_Andrews_(footballer)",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q120015669": {
+        "image_filename": "Ryan Andrews 12072025 (4).jpg",
+        "qid": "Q120015669",
+        "name": "Ryan Andrews",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q120015669",
+        "checked": 1798278955.9220126,
+        "birth_dates": [
+          {
+            "time": "+2004-08-26T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q120015669",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "saidy janko": {
+    "aliases": [
+      "Saidy Janko"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Saidy Janko",
+    "candidate_key": "saidy janko",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Saidy_Janko",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q17619317": {
+        "image_filename": "Saidy Janko (cropped).jpg",
+        "qid": "Q17619317",
+        "name": "Saidy Janko",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q17619317",
+        "checked": 1798278955.9220252,
+        "birth_dates": [
+          {
+            "time": "+1995-10-22T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1005",
+          "Q38",
+          "Q39"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q17619317",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "sandro lauper": {
+    "aliases": [
+      "Sandro Lauper"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Sandro Lauper",
+    "candidate_key": "sandro lauper",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Sandro_Lauper",
+        "position": "MF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q27469941": {
+        "image_filename": null,
+        "qid": "Q27469941",
+        "name": "Sandro Lauper",
+        "aliases": [
+          "Sandro Mike Lauper"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q27469941",
+        "checked": 1798278955.9220462,
+        "birth_dates": [
+          {
+            "time": "+1996-10-25T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q27469941",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "stefan bukinac": {
+    "aliases": [
+      "Stefan Bukinac"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Stefan Bukinac",
+    "candidate_key": "stefan bukinac",
+    "wiki_memberships": {
+      "BSC Young Boys": {
+        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Stefan_Bukinac",
+        "position": "DF"
+      }
+    },
+    "current_club": "BSC Young Boys",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q121085782": {
+        "image_filename": "Stefan Bukinac.jpg",
+        "qid": "Q121085782",
+        "name": "Stefan Bukinac",
+        "aliases": [
+          "Стефан Букинац"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q121085782",
+        "checked": 1798278955.9220593,
+        "birth_dates": [
+          {
+            "time": "+2005-07-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q403"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q121085782",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:28.330815+00:00"
+      }
+    }
+  },
+  "alexander hack": {
+    "aliases": [
+      "Alexander Hack"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Alexander Hack",
+    "candidate_key": "alexander hack",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alexander_Hack",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q14816335": {
+        "image_filename": "Alexander Hack Red Bull Atlanta 5.31.25-36 (cropped).jpg",
+        "qid": "Q14816335",
+        "name": "Alexander Hack",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q14816335",
+        "checked": 1798278955.9220679,
+        "birth_dates": [
+          {
+            "time": "+1993-09-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q14816335",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "bledian krasniqi": {
+    "aliases": [
+      "Bledian Krasniqi"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Bledian Krasniqi",
+    "candidate_key": "bledian krasniqi",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Bledian_Krasniqi",
+        "position": "MF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q60621353": {
+        "image_filename": null,
+        "qid": "Q60621353",
+        "name": "Bledian Krasniqi",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q60621353",
+        "checked": 1798278955.922075,
+        "birth_dates": [
+          {
+            "time": "+2001-06-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q60621353",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "chris kablan": {
+    "aliases": [
+      "Chris Kablan"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Chris Kablan",
+    "candidate_key": "chris kablan",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Chris_Kablan",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q34825833": {
+        "image_filename": null,
+        "qid": "Q34825833",
+        "name": "Chris Kablan",
+        "aliases": [
+          "Chris Antoine Kablan"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q34825833",
+        "checked": 1798278955.9220831,
+        "birth_dates": [
+          {
+            "time": "+1994-11-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q34825833",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "damienus reverson": {
+    "aliases": [
+      "Damienus Reverson"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Damienus Reverson",
+    "candidate_key": "damienus reverson",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Damienus_Reverson",
+        "position": "FW"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113623753": {
+        "image_filename": null,
+        "qid": "Q113623753",
+        "name": "Damienus Reverson",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113623753",
+        "checked": 1798278955.9220896,
+        "birth_dates": [
+          {
+            "time": "+2003-10-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q113623753",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "heinz lindner": {
+    "aliases": [
+      "Heinz Lindner"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Heinz Lindner",
+    "candidate_key": "heinz lindner",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Heinz_Lindner",
+        "position": "GK"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q686599": {
+        "image_filename": "Heinz Lindner 9035.JPG",
+        "qid": "Q686599",
+        "name": "Heinz Lindner",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q686599",
+        "checked": 1798278955.9220958,
+        "birth_dates": [
+          {
+            "time": "+1990-07-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q40"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q686599",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "ilan sauter": {
+    "aliases": [
+      "Ilan Sauter"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ilan Sauter",
+    "candidate_key": "ilan sauter",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ilan_Sauter",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q60791291": {
+        "image_filename": null,
+        "qid": "Q60791291",
+        "name": "Ilan Sauter",
+        "aliases": [
+          "Ilon Sauter"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q60791291",
+        "checked": 1798278955.922103,
+        "birth_dates": [
+          {
+            "time": "+2001-02-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q60791291",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "jorge segura": {
+    "aliases": [
+      "Jorge Segura"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jorge Segura",
+    "candidate_key": "jorge segura",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jorge_Segura_(footballer)",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q26838154": {
+        "image_filename": null,
+        "qid": "Q26838154",
+        "name": "Jorge Segura",
+        "aliases": [
+          "Jorge Andres Segura Portocarrero"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q26838154",
+        "checked": 1798278955.9221113,
+        "birth_dates": [
+          {
+            "time": "+1997-01-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q739"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q26838154",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "kevin spadanuda": {
+    "aliases": [
+      "Kevin Spadanuda"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kevin Spadanuda",
+    "candidate_key": "kevin spadanuda",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Spadanuda",
+        "position": "MF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q111149654": {
+        "image_filename": null,
+        "qid": "Q111149654",
+        "name": "Kevin Spadanuda",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q111149654",
+        "checked": 1798278955.9221175,
+        "birth_dates": [
+          {
+            "time": "+1997-01-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q111149654",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "lindrit kamberi": {
+    "aliases": [
+      "Lindrit Kamberi"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lindrit Kamberi",
+    "candidate_key": "lindrit kamberi",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lindrit_Kamberi",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q106797877": {
+        "image_filename": null,
+        "qid": "Q106797877",
+        "name": "Lindrit Kamberi",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q106797877",
+        "checked": 1798278955.9221237,
+        "birth_dates": [
+          {
+            "time": "+1999-10-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q106797877",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "livano comenencia": {
+    "aliases": [
+      "Livano Comenencia"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Livano Comenencia",
+    "candidate_key": "livano comenencia",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Livano_Comenencia",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108800542": {
+        "image_filename": null,
+        "qid": "Q108800542",
+        "name": "Livano Comenencia",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q108800542",
+        "checked": 1798278955.92213,
+        "birth_dates": [
+          {
+            "time": "+2004-02-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29999"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q108800542",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "miguel reichmuth": {
+    "aliases": [
+      "Miguel Reichmuth"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Miguel Reichmuth",
+    "candidate_key": "miguel reichmuth",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Miguel_Reichmuth",
+        "position": "MF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q134704236": {
+        "image_filename": null,
+        "qid": "Q134704236",
+        "name": "Miguel Reichmuth",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q134704236",
+        "checked": 1798278955.9221373,
+        "birth_dates": [
+          {
+            "time": "+2003-10-26T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q134704236",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "selmin hodza": {
+    "aliases": [
+      "Selmin Hodža"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Selmin Hodža",
+    "candidate_key": "selmin hodza",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Selmin_Hodža",
+        "position": "DF"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q121327972": {
+        "image_filename": null,
+        "qid": "Q121327972",
+        "name": "Selmin Hodza",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q121327972",
+        "checked": 1798278955.922154,
+        "birth_dates": [
+          {
+            "time": "+2003-05-24T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q39"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q121327972",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "silas huber": {
+    "aliases": [
+      "Silas Huber"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Silas Huber",
+    "candidate_key": "silas huber",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Silas_Huber",
+        "position": "GK"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q139580725": {
+        "image_filename": null,
+        "qid": "Q139580725",
+        "name": "Silas Huber",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q139580725",
+        "checked": 1798278955.9221594,
+        "birth_dates": [
+          {
+            "time": "+2005-07-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q139580725",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
+      }
+    }
+  },
+  "umeh emmanuel": {
+    "aliases": [
+      "Umeh Emmanuel"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Umeh Emmanuel",
+    "candidate_key": "umeh emmanuel",
+    "wiki_memberships": {
+      "FC Zürich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Umeh_Emmanuel",
+        "position": "FW"
+      }
+    },
+    "current_club": "FC Zürich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q120444790": {
+        "image_filename": null,
+        "qid": "Q120444790",
+        "name": "Umeh Emmanuel",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q120444790",
+        "checked": 1798278955.9221652,
+        "birth_dates": [
+          {
+            "time": "+2004-08-31T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1033"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q120444790",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:29.156869+00:00"
       }
     }
   },
@@ -273718,31 +275767,6 @@
     "learning_status": "provisional",
     "last_report": "2026-12-25T15:12:12+00:00"
   },
-  "alvyn sanches": {
-    "aliases": [
-      "Alvyn Sanches"
-    ],
-    "clubs_linked": [
-      "AC Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "alvyn sanches",
-    "display_name": "Alvyn Sanches",
-    "current_club": "BSC Young Boys",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-25T15:00:29+00:00",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alvyn_Sanches",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad"
-  },
   "affare varela": {
     "aliases": [
       "Affare Varela"
@@ -275329,31 +277353,6 @@
     "last_report": "2026-12-24T21:40:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "samuel essende": {
-    "aliases": [
-      "Samuel Essende"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "samuel essende",
-    "display_name": "Samuel Essende",
-    "current_club": "BSC Young Boys",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-24T21:36:25+00:00",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Samuel_Essende",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "talentvolle bawuah": {
     "aliases": [
@@ -284385,31 +286384,6 @@
     "last_report": "2026-12-22T10:30:01+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "christian fassnacht": {
-    "aliases": [
-      "Christian Fassnacht"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "display_name": "Christian Fassnacht",
-    "candidate_key": "christian fassnacht",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Christian_Fassnacht",
-        "position": "MF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-22T10:25:00+00:00"
   },
   "de kuip": {
     "aliases": [
@@ -303847,25 +305821,6 @@
     "current_club": "FC Basel",
     "membership_source": "wikipedia_squad"
   },
-  "xherdan shaqiri": {
-    "aliases": [
-      "Xherdan Shaqiri"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Xherdan Shaqiri",
-    "candidate_key": "xherdan shaqiri",
-    "wiki_memberships": {
-      "FC Basel": {
-        "source": "https://en.wikipedia.org/wiki/FC_Basel",
-        "observed_at": "2026-12-25T18:27:27.557170+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Xherdan_Shaqiri",
-        "position": "MF"
-      }
-    },
-    "current_club": "FC Basel",
-    "membership_source": "wikipedia_squad"
-  },
   "yannick schweizer": {
     "aliases": [
       "Yannick Schweizer"
@@ -303919,44 +305874,6 @@
     "current_club": "FC Basel",
     "membership_source": "wikipedia_squad"
   },
-  "alan virginius": {
-    "aliases": [
-      "Alan Virginius"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Alan Virginius",
-    "candidate_key": "alan virginius",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alan_Virginius",
-        "position": "FW"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "armin gigovic": {
-    "aliases": [
-      "Armin Gigović"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Armin Gigović",
-    "candidate_key": "armin gigovic",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Armin_Gigović",
-        "position": "MF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
   "benjamin kabeya": {
     "aliases": [
       "Benjamin Kabeya"
@@ -303969,82 +305886,6 @@
       "BSC Young Boys": {
         "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
         "observed_at": "2026-12-25T18:27:28.330815+00:00"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "cedric zesiger": {
-    "aliases": [
-      "Cédric Zesiger"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Cédric Zesiger",
-    "candidate_key": "cedric zesiger",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Cédric_Zesiger",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "dario marzino": {
-    "aliases": [
-      "Dario Marzino"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Dario Marzino",
-    "candidate_key": "dario marzino",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Dario_Marzino",
-        "position": "GK"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "dominik pech": {
-    "aliases": [
-      "Dominik Pech"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Dominik Pech",
-    "candidate_key": "dominik pech",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Dominik_Pech",
-        "position": "MF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "edimilson fernandes": {
-    "aliases": [
-      "Edimilson Fernandes"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Edimilson Fernandes",
-    "candidate_key": "edimilson fernandes",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Edimilson_Fernandes",
-        "position": "MF"
       }
     },
     "current_club": "BSC Young Boys",
@@ -304067,329 +305908,6 @@
     "current_club": "BSC Young Boys",
     "membership_source": "wikipedia_squad"
   },
-  "facinet conte": {
-    "aliases": [
-      "Facinet Conte"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Facinet Conte",
-    "candidate_key": "facinet conte",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Facinet_Conte",
-        "position": "FW"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "gregory wuthrich": {
-    "aliases": [
-      "Gregory Wüthrich"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Gregory Wüthrich",
-    "candidate_key": "gregory wuthrich",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gregory_Wüthrich",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "herba guirassy": {
-    "aliases": [
-      "Herba Guirassy"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Herba Guirassy",
-    "candidate_key": "herba guirassy",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Herba_Guirassy",
-        "position": "MF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "isaac schmidt": {
-    "aliases": [
-      "Isaac Schmidt"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Isaac Schmidt",
-    "candidate_key": "isaac schmidt",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Isaac_Schmidt",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "joel mall": {
-    "aliases": [
-      "Joël Mall"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Joël Mall",
-    "candidate_key": "joel mall",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Joël_Mall",
-        "position": "GK"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "kaly sene": {
-    "aliases": [
-      "Kaly Sène"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kaly Sène",
-    "candidate_key": "kaly sene",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kaly_Sène",
-        "position": "FW"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "lewin blum": {
-    "aliases": [
-      "Lewin Blum"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lewin Blum",
-    "candidate_key": "lewin blum",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lewin_Blum",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "loris benito": {
-    "aliases": [
-      "Loris Benito"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Loris Benito",
-    "candidate_key": "loris benito",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Loris_Benito",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "marvin keller": {
-    "aliases": [
-      "Marvin Keller"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Marvin Keller",
-    "candidate_key": "marvin keller",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marvin_Keller_(footballer)",
-        "position": "GK"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "moritz jenz": {
-    "aliases": [
-      "Moritz Jenz"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Moritz Jenz",
-    "candidate_key": "moritz jenz",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Moritz_Jenz",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "ryan andrews": {
-    "aliases": [
-      "Ryan Andrews"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ryan Andrews",
-    "candidate_key": "ryan andrews",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ryan_Andrews_(footballer)",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "saidy janko": {
-    "aliases": [
-      "Saidy Janko"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Saidy Janko",
-    "candidate_key": "saidy janko",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Saidy_Janko",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "sandro lauper": {
-    "aliases": [
-      "Sandro Lauper"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Sandro Lauper",
-    "candidate_key": "sandro lauper",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Sandro_Lauper",
-        "position": "MF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "stefan bukinac": {
-    "aliases": [
-      "Stefan Bukinac"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Stefan Bukinac",
-    "candidate_key": "stefan bukinac",
-    "wiki_memberships": {
-      "BSC Young Boys": {
-        "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-        "observed_at": "2026-12-25T18:27:28.330815+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Stefan_Bukinac",
-        "position": "DF"
-      }
-    },
-    "current_club": "BSC Young Boys",
-    "membership_source": "wikipedia_squad"
-  },
-  "alexander hack": {
-    "aliases": [
-      "Alexander Hack"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Alexander Hack",
-    "candidate_key": "alexander hack",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alexander_Hack",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "bledian krasniqi": {
-    "aliases": [
-      "Bledian Krasniqi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Bledian Krasniqi",
-    "candidate_key": "bledian krasniqi",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Bledian_Krasniqi",
-        "position": "MF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "chris kablan": {
-    "aliases": [
-      "Chris Kablan"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Chris Kablan",
-    "candidate_key": "chris kablan",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Chris_Kablan",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
   "cosimo fiorini": {
     "aliases": [
       "Cosimo Fiorini"
@@ -304402,25 +305920,6 @@
       "FC Zürich": {
         "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
         "observed_at": "2026-12-25T18:27:29.156869+00:00"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "damienus reverson": {
-    "aliases": [
-      "Damienus Reverson"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Damienus Reverson",
-    "candidate_key": "damienus reverson",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Damienus_Reverson",
-        "position": "FW"
       }
     },
     "current_club": "FC Zürich",
@@ -304460,44 +305959,6 @@
     "current_club": "FC Zürich",
     "membership_source": "wikipedia_squad"
   },
-  "heinz lindner": {
-    "aliases": [
-      "Heinz Lindner"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Heinz Lindner",
-    "candidate_key": "heinz lindner",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Heinz_Lindner",
-        "position": "GK"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "ilan sauter": {
-    "aliases": [
-      "Ilan Sauter"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ilan Sauter",
-    "candidate_key": "ilan sauter",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ilan_Sauter",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
   "jill stiel": {
     "aliases": [
       "Jill Stiel"
@@ -304510,25 +305971,6 @@
       "FC Zürich": {
         "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
         "observed_at": "2026-12-25T18:27:29.156869+00:00"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "jorge segura": {
-    "aliases": [
-      "Jorge Segura"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jorge Segura",
-    "candidate_key": "jorge segura",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jorge_Segura_(footballer)",
-        "position": "DF"
       }
     },
     "current_club": "FC Zürich",
@@ -304551,25 +305993,6 @@
     "current_club": "FC Zürich",
     "membership_source": "wikipedia_squad"
   },
-  "kevin spadanuda": {
-    "aliases": [
-      "Kevin Spadanuda"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kevin Spadanuda",
-    "candidate_key": "kevin spadanuda",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Spadanuda",
-        "position": "MF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
   "leandro schodler": {
     "aliases": [
       "Leandro Schödler"
@@ -304587,44 +306010,6 @@
     "current_club": "FC Zürich",
     "membership_source": "wikipedia_squad"
   },
-  "lindrit kamberi": {
-    "aliases": [
-      "Lindrit Kamberi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lindrit Kamberi",
-    "candidate_key": "lindrit kamberi",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lindrit_Kamberi",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "livano comenencia": {
-    "aliases": [
-      "Livano Comenencia"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Livano Comenencia",
-    "candidate_key": "livano comenencia",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Livano_Comenencia",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
   "mario greco": {
     "aliases": [
       "Mario Greco"
@@ -304637,25 +306022,6 @@
       "FC Zürich": {
         "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
         "observed_at": "2026-12-25T18:27:29.156869+00:00"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "miguel reichmuth": {
-    "aliases": [
-      "Miguel Reichmuth"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Miguel Reichmuth",
-    "candidate_key": "miguel reichmuth",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Miguel_Reichmuth",
-        "position": "MF"
       }
     },
     "current_club": "FC Zürich",
@@ -304765,44 +306131,6 @@
     "current_club": "FC Zürich",
     "membership_source": "wikipedia_squad"
   },
-  "selmin hodza": {
-    "aliases": [
-      "Selmin Hodža"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Selmin Hodža",
-    "candidate_key": "selmin hodza",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Selmin_Hodža",
-        "position": "DF"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "silas huber": {
-    "aliases": [
-      "Silas Huber"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Silas Huber",
-    "candidate_key": "silas huber",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Silas_Huber",
-        "position": "GK"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
   "tyrese pinthus": {
     "aliases": [
       "Tyrese Pinthus"
@@ -304815,25 +306143,6 @@
       "FC Zürich": {
         "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
         "observed_at": "2026-12-25T18:27:29.156869+00:00"
-      }
-    },
-    "current_club": "FC Zürich",
-    "membership_source": "wikipedia_squad"
-  },
-  "umeh emmanuel": {
-    "aliases": [
-      "Umeh Emmanuel"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Umeh Emmanuel",
-    "candidate_key": "umeh emmanuel",
-    "wiki_memberships": {
-      "FC Zürich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-        "observed_at": "2026-12-25T18:27:29.156869+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Umeh_Emmanuel",
-        "position": "FW"
       }
     },
     "current_club": "FC Zürich",
