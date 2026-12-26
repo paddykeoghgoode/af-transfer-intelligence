@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from history import read_archive, article_key, parse_date
 from enrich import norm
-from collect import CLUBS
+from collect import CLUBS, is_transfer
 from urllib.parse import urlsplit, unquote
 
 def verified_portrait(card,entry,now):
@@ -33,6 +33,13 @@ PUBLISHER_NAMES = {
     'marca.com':'Marca','espn.com':'ESPN','espn.in':'ESPN','mirror.co.uk':'The Mirror',
     'thesun.co.uk':'The Sun','thisisanfield.com':'This Is Anfield','justarsenal.com':'Just Arsenal',
     'oldtraffordfaithful.com':'Old Trafford Faithful','90min.com':'90min','tribalfootball.com':'Tribal Football',
+    'utdreport.co.uk':'utdreport','utddistrict.co.uk':'UtdDistrict','manutd.one':'ManUtd.One',
+    'manutdnews.com':'Man Utd News','thepeoplesperson.com':'The Peoples Person',
+    'football.london':'football.london','chroniclelive.co.uk':'Chronicle Live',
+    'birminghammail.co.uk':'Birmingham Live','thehardtackle.com':'The Hard Tackle',
+    'leedsallover.com':'LeedsAllOver','arsenalnews.co.uk':'Arsenal News',
+    'sportbible.com':'SPORTbible','centredevils.co.uk':'CentreDevils',
+    'bbc.co.uk':'BBC Sport','bbc.com':'BBC Sport',
     'unitedinfocus.com':'United in Focus','footballtransfers.com':'FootballTransfers',
 }
 
@@ -44,12 +51,15 @@ def normalize_publisher(row):
 
 # Explicit aliases only: preserve existing public feed slugs.
 CLUB_ALIASES = (
-    ('manchester united','man utd','man united','manchester utd'),
-    ('manchester city','man city'),
-    ('tottenham hotspur','tottenham','spurs'),
-    ('newcastle united','newcastle','newcastle utd'),
-    ('west ham united','west ham','west ham utd'),
-    ('nottingham forest',"nott'm forest",'nottm forest'),
+    ('manchester united','man utd','man united','manchester utd','man. utd','man. united','mufc','manutd'),
+    ('liverpool','lfc'), ('aston villa','avfc'), ('brighton','brighton & hove albion','bhafc'),
+    ('crystal palace','cpfc'), ('ipswich town','ipswich','itfc'), ('leeds united','leeds utd','leeds','lufc'),
+    ('bournemouth','afc bournemouth'),
+    ('manchester city','man city','man. city','mcfc'),
+    ('tottenham hotspur','tottenham','spurs','thfc'),
+    ('newcastle united','newcastle','newcastle utd','nufc'),
+    ('west ham united','west ham','west ham utd','whufc'),
+    ('nottingham forest',"nott'm forest",'nottm forest','notts forest','nffc'),
     ('paris saint-germain','paris saint germain','paris sg','psg','paris st-germain'),
     ('inter milan','inter','internazionale','fc internazionale','inter milano'),
     ('atletico madrid','atletico de madrid','atletico'),
@@ -73,6 +83,10 @@ def classify(row):
     club=norm(row.get('club',''))
     names=club_headline_aliases(club)
     if not club: return 'unclassified','unclassified'
+    if club in ('inter','inter milan','internazionale'):
+        title=re.sub(r'\binter miami\b','',title)
+    if club in ('newcastle','newcastle united'):
+        title=re.sub(r'\bnewcastle (?:united )?jets\b','',title)
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
     if re.search(r'\b(?:pundit|gary neville teases|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
         return 'unclassified','pundit_suggestion'
@@ -102,6 +116,15 @@ def classify(row):
     departure |= bool(re.search(r"\b(?:leaves|has left|exits|on loan from|signed from|set to quit)\s+" + c, title))
     if re.search(r"\b(?:no plans to|not for sale|not leaving|won.t leave|will not leave|denied|dismisses|never signed|has not|have not|rejects? chance to)\b",title):
         return 'unclassified','unclassified'
+    # Treat explicit transfer language as reported interest only. A price,
+    # an unspecified target, a pundit's suggestion or a rejected move is insufficient.
+    if re.search(r"\b(?:no longer|ruled out|not keen|won't join|will not join|not willing|not prepared|not ready|den(?:y|ied)|snub(?:s|bed)?|turns? down|decide[sd]? against)\b",title):
+        return 'unclassified','unclassified'
+    arrival |= bool(re.search(c+r"\s+(?:(?:are|is|now|reportedly|have|has)\s+){0,3}(?:ready to buy|keen on signing|in pole position to sign|hold(?:s|ing)? talks (?:over|about) signing|make(?:s)? (?:formal )?enquir(?:y|ies) (?:over|about) (?:a )?deal to sign|rival(?:s)? [\w -]{2,30} for (?:the )?transfer of)\b",title))
+    arrival |= bool(re.search(r"\b(?:linked with (?:a )?move to|set for (?:a )?move to|on loan to)\s+"+c,title))
+    departure |= bool(re.search(c+r"\s+(?:(?:are|is|now|reportedly)\s+){0,3}(?:ready to offload|willing to offload|looking to offload|prepared to offload|agree(?:s|d)? to loan out)\b",title))
+    departure |= bool(re.search(r"\b(?:set for|pushing for|closing in on) (?:a |an )?"+c+r" exit\b",title))
+    departure |= bool(re.search(r"\b(?:want(?:s)? to sign|make(?:s)? contact to sign|bid for) (?:[£€$][\d.]+m(?:illion)? |versatile )?"+c+r" (?:star|striker|player|winger|defender|midfielder|goalkeeper|forward|ace)\b(?! (?:target|replacement))",title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -111,6 +134,8 @@ def incidental_club(row):
     title=norm(row.get('title',''))
     club=row.get('club','')
     pattern=CLUBS.get(club)
+    if '/reactions/' in urlsplit(row.get('url','')).path and not is_transfer(title,row['url']):
+        return True
     if re.search(r"\b(?:ignore (?:the )?transfer rumou?rs?|ignore (?:the )?transfer speculation|year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
         return True
     if not pattern or classify(row)!=('unclassified','unclassified'):
@@ -124,7 +149,7 @@ def incidental_club(row):
 
 def invalid_identity(name):
     key=norm(name)
-    if key in {'he already','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
+    if key in {'he already','michael owen','paul merson','teddy sheringham','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
         return 'non_player'
     if re.search(r"^(?:ex[- ]|former |under |from |with |after |the |before |as |over |on |in |to |things )|\b(?:his|their|signature|striker|manager|coach|defender|midfielder|winger|already|considering|exit|christmas|verdict|close|move|review)\b",key):
         return 'headline_fragment'
@@ -134,12 +159,13 @@ def invalid_identity(name):
         return 'club_name'
     if key in {'stade rennais','red devils','old trafford','gary neville','paul scholes','mauricio pochettino','sir jim ratcliffe','jim ratcliffe','ian wright','david beckham','sir alex ferguson','alex ferguson','roy keane','rio ferdinand','alan shearer','micah richards','mark goldbridge','jorge mendes','mikel arteta','ruben amorim','erik ten hag','luis enrique','jose mourinho','potential starting','starting xi','starting eleven','january transfers','transfer news','breaking news','glazer family','joel glazer','avram glazer'}:
         return 'non_player'
-    if re.search(r'^(?:addio|mercato|calciomercato|ultime|whispers|make contact|sir|potential)\b|\b(?:starting|ratcliffe|glazers?)\b',key):
+    if re.search(r'^(?:perfect |addio|mercato|calciomercato|ultime|whispers|make contact|sir|potential)\b|\b(?:starting|ratcliffe|glazers?)\b',key):
         return 'headline_fragment'
     return None
 
 # Curated identity seeds; membership is not assumed from a name.
 SEED_PLAYERS = [
+    ['Morgan Gibbs-White', 'Gibbs-White'], ['Nico Schlotterbeck'],
     ['Sven Botman'], ['Manuel Neuer'], ['Luis Díaz'], ['Hamza Abdelkarim'],
     ['Anis Hadj Moussa'], ['Ilyes Hamache'], ['Akor Adams'], ['Martin Baturina'],
   [
@@ -362,6 +388,13 @@ def seed_player(row):
                 if (len(key.split())>=2 or short) and re.search(r'(?<!\w)'+re.escape(key)+r'(?!\w)',text):
                     found.add(names[0])
         return found
+    # In a replacement headline, the player being replaced is not the target.
+    # Require an explicit buying verb and a single known name immediately after it.
+    target=re.search(r"\b(?:sign|buy|signing) ([\w’'.-]+(?: [\w’'.-]+){0,3}?) (?:as (?:a |an )?(?:perfect )?.{1,40} replacement|to replace )",primary)
+    if target:
+        targets=hits(target.group(1),True)
+        if len(targets)==1:return next(iter(targets))
+        return ''
     for context in (primary,snippet):
         matches=hits(context)
         if matches: return next(iter(matches)) if len(matches)==1 else ''
@@ -666,13 +699,14 @@ def build(data, registry=None):
         if profile.get('source')=='official_fpl' and name and profile.get('current_club') and profile.get('position'):
             player_profiles[norm(name)]=profile
     international={}
+    news={}
     groups={}
     now=datetime.now(timezone.utc)
     index=roster_lookup(registry,now)
     for r in data['items']:
         r=normalize_publisher(r)
-        if r.get('kind') != 'transfer': continue
-        if incidental_club(r): continue
+        if r.get('kind') not in ('transfer','news'): continue
+        if r['kind']=='transfer' and incidental_club(r): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
         if not club or club=='other-clubs' or u.scheme not in ('http','https') or not u.hostname or not r.get('title') or not r.get('source'): continue
@@ -683,6 +717,20 @@ def build(data, registry=None):
         if u.hostname.lower().removeprefix('www.')=='attackingfootball.com': continue
         language = r.get('language')
         if not isinstance(language, str) or not language.strip():
+            continue
+        if r['kind']=='news':
+            # Keep editorial context separate. Do not copy transfer headlines,
+            # translated items or stories mentioning only another club into news.
+            if (date < now-timedelta(days=2) or u.scheme!='https'
+                or language.strip().lower() not in ('english','en','en-gb','en-us')
+                or is_transfer(r['title'],r['url'])): continue
+            named={slug(team) for team,pattern in CLUBS.items() if re.search(pattern,r['title'],re.I)}
+            if named and club not in named: continue
+            entry={field:r[field] for field in ('source','url','date','title','kind')}
+            entry.update(language='English',club=club)
+            if any(len(entry[k].encode())>n for k,n in [('title',2048),('url',4096),('source',250)]): continue
+            news.setdefault(club,[]).append((date,entry))
+            groups.setdefault(club,[])
             continue
         if language.strip().lower() not in ('english','en','en-gb','en-us'):
             # Supplemental coverage stays separate from the original-English
@@ -936,6 +984,19 @@ def build(data, registry=None):
             budget -= size
         if supplements:
             result[club]['international'] = supplements
+        headlines=[]
+        titles=set()
+        for _,entry in sorted(news.get(club,[]),key=lambda pair:pair[0],reverse=True):
+            key=article_key(entry['url']) or entry['url']
+            title=' '.join(entry['title'].casefold().split())
+            if key in seen or title in titles:continue
+            size=len(json.dumps(entry,ensure_ascii=False).encode())+2
+            if len(headlines)>=12 or size>budget:break
+            headlines.append(entry)
+            titles.add(title)
+            seen.add(key)
+            budget-=size
+        if headlines:result[club]['news']=headlines
     # Link only identical articles across club feeds, not merely matching names.
     shared={}
     for club,feed in result.items():

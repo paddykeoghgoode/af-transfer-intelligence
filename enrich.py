@@ -22,8 +22,10 @@ def publisher_country(host):
         if host==domain or host.endswith("."+domain): return country
     return COUNTRIES.get(host.split(".")[-1],"Unknown")
 
-LEAGUES={"Premier League":"Manchester United|Manchester City|Arsenal|Liverpool|Chelsea|Tottenham|Newcastle United|Aston Villa|West Ham|Everton|Leeds United|Brighton|Fulham|Brentford|Crystal Palace|Nottingham Forest|Wolves","Serie A":"AC Milan|Inter Milan|Juventus|Napoli|Roma|Lazio|Fiorentina|Atalanta|Bologna","La Liga":"Real Madrid|Barcelona|Atletico Madrid|Valencia|Sevilla|Real Betis|Villarreal","Ligue 1":"Paris Saint-Germain|Marseille|Lyon|Monaco|Lille","Bundesliga":"Bayern Munich|Borussia Dortmund|Bayer Leverkusen|Eintracht Frankfurt|RB Leipzig|VfB Stuttgart|Werder Bremen|Hamburg|Borussia Monchengladbach|Wolfsburg","Eredivisie":"Ajax|PSV|Feyenoord|AZ Alkmaar|FC Twente","Primeira Liga":"Benfica|Porto|Sporting CP","Super Lig":"Galatasaray|Fenerbahce|Besiktas|Trabzonspor"}
+LEAGUES={"Premier League":"Manchester United|Manchester City|Arsenal|Liverpool|Chelsea|Tottenham|Newcastle United|Aston Villa|Everton|Leeds United|Brighton|Fulham|Brentford|Crystal Palace|Nottingham Forest|Sunderland|Bournemouth|Hull City|Coventry City|Ipswich Town","Serie A":"AC Milan|Inter Milan|Juventus|Napoli|Roma|Lazio|Fiorentina|Atalanta|Bologna","La Liga":"Real Madrid|Barcelona|Atletico Madrid|Valencia|Sevilla|Real Betis|Villarreal","Ligue 1":"Paris Saint-Germain|Marseille|Lyon|Monaco|Lille","Bundesliga":"Bayern Munich|Borussia Dortmund|Bayer Leverkusen|Eintracht Frankfurt|RB Leipzig|VfB Stuttgart|Werder Bremen|Hamburg|Borussia Monchengladbach|Wolfsburg","Eredivisie":"Ajax|PSV|Feyenoord|AZ Alkmaar|FC Twente","Primeira Liga":"Benfica|Porto|Sporting CP","Super Lig":"Galatasaray|Fenerbahce|Besiktas|Trabzonspor"}
+# 2026/27 season. The dashboard reads current coverage, not historical standings.
 LEAGUES.update({
+    "Championship": "West Ham|Wolves|Burnley",
     "League of Ireland": "Shamrock Rovers|Bohemians|St Patrick's Athletic|Derry City|Shelbourne|Dundalk|Galway United|Drogheda United|Sligo Rovers|Cork City|Waterford|Cobh Ramblers",
     "MLS": "Inter Miami|LA Galaxy|LAFC|Toronto FC|Vancouver Whitecaps|CF Montréal|Seattle Sounders|New York Red Bulls|New York City FC",
     "Canadian Premier League": "Forge FC|Halifax Wanderers|Atlético Ottawa",
@@ -37,7 +39,8 @@ def report_league(row):
     title=row.get("title","")+" "+row.get("title_en","")
     if row.get("source") in WOMENS_SOURCES or re.search(r"\b(?:women(?:'s|’s)?|WSL|NWSL|frauen|f[eé]minin|femenino)\b",title,re.I):
         return LEAGUE[row["club"]] if LEAGUE.get(row["club"])=="NWSL" else "Women's football / unclassified"
-    return LEAGUE.get(row["club"],"Other / unclassified")
+    canonical={"West Ham United":"West Ham","Tottenham Hotspur":"Tottenham","AFC Bournemouth":"Bournemouth"}
+    return LEAGUE.get(canonical.get(row["club"],row["club"]),"Other / unclassified")
 def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower().replace("’","'")) if not unicodedata.combining(c))
 # Capitalized-word runs with optional surname particles; still a heuristic, not entity verification.
 NAME_PARTICLES={"de","da","do","dos","das","del","di","van","von","der","den","al","bin","la","le","du"}

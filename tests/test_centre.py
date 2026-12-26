@@ -65,3 +65,85 @@ class CentreTests(TestCase):
         self.assertFalse(collect.is_transfer('Reds prepared to face league leaders'))
         self.assertEqual(self.feed(self.item(language='English',
             title='Manager tells Man Utd to ignore transfer rumours'))['items'], [])
+
+    def test_exact_section_context_and_aliases(self):
+        desk='https://football.london/chelsea-fc?service=rss'
+        self.assertEqual(collect.story_clubs('Blues agree a deal',desk,True),['Chelsea'])
+        self.assertEqual(collect.story_clubs('Blues agree a deal','https://football.london/?service=rss',True),[])
+        self.assertEqual(collect.story_clubs('Arsenal injury update',desk,False),['Arsenal'])
+        self.assertEqual(collect.story_clubs('Reds agree a deal','https://www.utdreport.co.uk/category/transfers/feed',True),['Manchester United'])
+        self.assertEqual(collect.story_clubs('Man. Utd and MUFC eye NUFC star',desk,False),['Manchester United','Newcastle United'])
+        self.assertEqual(collect.story_clubs('Inter Miami sign Newcastle Jets forward',desk,False),['Inter Miami'])
+        self.assertEqual(collect.story_clubs("Nott’m Forest injury update",desk,False),['Nottingham Forest'])
+        self.assertEqual(collect.story_clubs('United to face City','https://example.org/rss',False),[])
+        self.assertTrue(set(collect.FEED_CLUB_CONTEXT.values())<=collect.CLUBS.keys())
+        self.assertEqual(len(collect.FEEDS),len({collect.feed_key(f[2]) for f in collect.FEEDS}))
+
+    def test_dublin_core_guid_and_atom_links(self):
+        stamp=collect.NOW.isoformat()
+        body=f"""<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+          <item><title>MUFC willing to offload winger</title><pubDate>bad</pubDate>
+          <dc:date>{stamp}</dc:date><guid>https://example.org/transfer</guid></item>
+          <item><title>NUFC sign winger</title><dc:date>{stamp}</dc:date>
+          <guid isPermaLink="false">https://example.org/id</guid></item>
+          <entry><title>LFC injury update</title><published>{stamp}</published>
+          <link rel="self" href="https://example.org/feed"/><link rel="alternate" href="/news"/></entry>
+        </channel></rss>"""
+        with patch("collect.urllib.request.urlopen",return_value=BytesIO(body.encode())):
+            rows,source=collect.fetch(('News','English','https://example.org/feed'))
+        self.assertEqual(source['status'],'reachable')
+        self.assertEqual([(x['url'],x['club'],x['kind']) for x in rows],[
+            ('https://example.org/transfer','Manchester United','transfer'),
+            ('https://example.org/news','Liverpool','news')])
+
+    def test_date_precedence_and_no_transfer_demotion(self):
+        old=self.item(date=(collect.NOW-timedelta(hours=2)).isoformat(),title='Prior headline')
+        latest=self.item(kind='news',title='Updated headline')
+        for pair in ((old,latest),(latest,old)):
+            result=collect.merge_report(*pair)
+            self.assertEqual(result['title'],'Updated headline')
+            self.assertEqual(result['kind'],'transfer')
+
+    def test_latest_news_separate_from_transfers(self):
+        news=self.item(language='English',kind='news',title='MUFC injury update',
+                       url='https://utdreport.co.uk/a')
+        older=dict(news,title='Training update',url='https://example.org/b',
+                   date=(collect.NOW-timedelta(hours=6)).isoformat())
+        rows=[older,news,news,dict(news,url='https://example.org/c'),
+              dict(news,title='Chelsea team news',url='https://example.org/d'),
+              dict(news,title='Older',url='https://example.org/e',date=(collect.NOW-timedelta(days=3)).isoformat()),
+              dict(news,title='MUFC sign a striker',url='https://example.org/f')]
+        feed=self.feed(*rows)
+        self.assertEqual(feed['items'],[])
+        self.assertEqual(feed['report_count'],0)
+        self.assertEqual([x['title'] for x in feed['news']],['MUFC injury update','Training update'])
+        self.assertEqual(feed['news'][0]['source'],'utdreport')
+        self.assertEqual(feed['news'][0]['club'],'manchester-united')
+        self.assertEqual(len(self.feed(*[dict(news,title=f'Injury {i}',url=f'https://example.org/{i}') for i in range(20)])['news']),12)
+
+    def test_latest_language_and_player_context(self):
+        from club_snapshots import player_name
+        for title,expected in [
+            ('MUFC hold talks over signing striker','arrival'),
+            ('Man. Utd in pole position to sign a striker','arrival'),
+            ('Man United willing to offload defender','departure'),
+            ('Striker set for Manchester United exit','departure'),
+            ('Man Utd not willing to offload defender','unclassified'),
+            ('Man Utd ruled out of race','unclassified'),
+            ('Rival club want to sign Man Utd striker target','unclassified'),
+        ]:
+            self.assertEqual(classify(self.item(title=title))[0],expected,title)
+        self.assertEqual(player_name(self.item(title='Man Utd could sign Gibbs-White as perfect Fernandes replacement',
+            snippet='Bruno Fernandes could leave')),'Morgan Gibbs-White')
+        self.assertEqual(player_name(self.item(title='Best signing since Bruno: Man Utd ready to buy Nico Schlotterbeck',
+            url='https://example.org/nico-schlotterbeck-bruno-fernandes')),'Nico Schlotterbeck')
+        self.assertFalse(collect.is_transfer('Man Utd show signs of improvement in bid to avoid relegation'))
+        self.assertFalse(collect.is_transfer('Manager gives verdict on relegation battle',
+                         'https://example.org/reactions/result','https://example.org/category/transfers/feed/'))
+
+    def test_current_league_membership(self):
+        from enrich import report_league, LEAGUES
+        self.assertEqual(len(LEAGUES['Premier League'].split('|')),20)
+        for club in ['Ipswich Town','Hull City','Coventry City','Sunderland','AFC Bournemouth','Tottenham Hotspur']:
+            self.assertEqual(report_league({'club':club}),'Premier League')
+        self.assertEqual(report_league({'club':'West Ham United'}),'Championship')

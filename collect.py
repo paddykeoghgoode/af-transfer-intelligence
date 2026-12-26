@@ -72,7 +72,7 @@ CLUBS.update({
     "Kerala Blasters": r"kerala blasters", "Mohun Bagan": r"mohun bagan", "Mumbai City": r"mumbai city",
     "Bengaluru FC": r"bengaluru fc", "Vissel Kobe": r"vissel kobe", "Urawa Red Diamonds": r"urawa red diamonds"
 })
-TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b|\bloan(?:ed|s)?\b|\bbid\b|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
+TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b(?! of\b| off\b| autographs?\b)|\bloan(?:ed|s)?\b|\bbid\b(?! to (?:win|avoid|keep|reach|save|end|beat|lift|stay|return|secure victory)\b)|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
 TRANSFER_PATH = re.compile(r"(?:^|[/_-])(?:transfers?|transfer[-_]window|calciomercato|mercato|fichajes?|traspasos?|transferencias?|transfermarkt|transferts?|wechsel|transfery|transfernews)(?:[/_.-]|$)",re.I)
 TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign)|contract (?:renewal|extension)|renew(?:s|ed)? (?:his |her )?contract|(?:transfer|loan) move|(?:transfer|loan) interest|pista de fichaje|pr[eê]t[ée] par|recrutement|inter[eé]s por fichar)\b",re.I)
 # Restrict extra signals to transfer language. Match results, ordinary goals
@@ -80,6 +80,7 @@ TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign
 MOVE_PHRASES = re.compile(
     r"\b(?:agrees? personal terms|personal terms agreed|undergo(?:es)? (?:a )?medical (?:at|ahead of)|"
     r"closing in on (?:a )?(?:deal|signing)|(?:open|opens|opened) talks (?:for|to sign)|"
+    r"willing to offload|ready to offload|willing to sell|(?:january|summer) exit|sale sanctioned|handed in a transfer request|"
     r"prepared to sell|ready to loan out|ready to sell|open to selling|put up for sale|hands in (?:a )?transfer request|"
     r"set to join|agrees? to join|release clause|accept(?:s|ed)? (?:an? )?offer for|(?:submits?|tables?|makes?) (?:an? )?offer for|"
     r"explor(?:e|es|ing) (?:a )?(?:deal|move) for|(?:linked with|plotting) (?:a )?move (?:for|to)|"
@@ -87,6 +88,9 @@ MOVE_PHRASES = re.compile(
     r"opci[oó]n de compra|cl[aá]usula de rescisi[oó]n|opzione di riscatto|diritto di riscatto|"
     r"empr[eé]stimo com op[cç][aã]o de compra|ausstiegsklausel|kaufoption)\b", re.I)
 def is_transfer(title,url="",feed_url=""):
+    # Some transfer categories also syndicate unrelated match reactions.
+    if "/reactions/" in urllib.parse.urlsplit(url).path:
+        feed_url=""
     return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or
         any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
 
@@ -130,18 +134,13 @@ def fetch(feed):
             title=" ".join(html.unescape(e.findtext("title") or "").split())
             author=" ".join(html.unescape(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").split())[:160]
             if "@" in author or "<" in author: author=""
-            link=e.findtext("link") or next((x.get("href","") for x in e.findall("link") if x.get("rel","alternate")=="alternate"),"")
-            d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
+            link=article_link(e, url)
+            d=next((parsed for field in ("pubDate","published","date","updated")
+                    if (parsed:=date((e.findtext(field) or "").strip()))), None)
             if not title or not link.startswith("https://") or not d or not NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): continue
             if excluded(title,link): continue
-            clubs=[c for c,p in CLUBS.items() if re.search(p,title,re.I)]
-            feedhost=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
             transfer=is_transfer(title,link,url)
-            if url in FEED_CLUB_CONTEXT:
-                clubs=list(dict.fromkeys(clubs+[FEED_CLUB_CONTEXT[url]]))
-            if transfer:
-                clubs=list(dict.fromkeys(clubs+[c for c,domains in CLUB_SOURCES.items() if feedhost in domains]))
-            if not clubs and name in ("The Peoples Person","United in Focus","Stretty News"): clubs=["Manchester United"]
+            clubs=story_clubs(title,url,transfer)
             if not clubs and transfer: clubs=["Other clubs"]
             if not clubs: continue
             u=urllib.parse.urlsplit(link)
@@ -258,14 +257,120 @@ FEEDS.extend([
     ("Fichajes.net · England", "Spanish", "https://www.fichajes.net/rss/inglaterra"),
 ])
 FEED_CLUB_CONTEXT["https://www.nytimes.com/athletic/rss/football/manchester-united/"] = "Manchester United"
+
+# Exact sections only. Preserve the query so a general feed on the same host
+# never inherits one of these desks. Monitor new candidates on each run.
+for team, publisher, section in [
+    ("Manchester United", "utdreport", "utdreport.co.uk/category/transfers/feed/"),
+    ("Manchester United", "utdreport", "utdreport.co.uk/feed/"),
+    ("Manchester United", "ManUtd.One", "manutd.one/rss.xml"),
+    ("Arsenal", "Arsenal News", "arsenalnews.co.uk/category/transfers/feed/"),
+    ("Leeds United", "LeedsAllOver", "leedsallover.com/category/transfers/feed/"),
+    ("Arsenal", "football.london", "www.football.london/arsenal-fc/?service=rss"),
+    ("Chelsea", "football.london", "www.football.london/chelsea-fc/?service=rss"),
+    ("Tottenham", "football.london", "www.football.london/tottenham-hotspur-fc/?service=rss"),
+    ("West Ham", "football.london", "www.football.london/west-ham-united-fc/?service=rss"),
+    ("Crystal Palace", "football.london", "www.football.london/crystal-palace-fc/?service=rss"),
+    ("Manchester United", "Manchester Evening News", "www.manchestereveningnews.co.uk/sport/football/manchester-united-fc/?service=rss"),
+    ("Manchester City", "Manchester Evening News", "www.manchestereveningnews.co.uk/sport/football/manchester-city-fc/?service=rss"),
+    ("Everton", "Liverpool Echo", "www.liverpoolecho.co.uk/sport/football/everton-fc/?service=rss"),
+    ("Liverpool", "Liverpool Echo", "www.liverpoolecho.co.uk/sport/football/liverpool-fc/?service=rss"),
+    ("Newcastle United", "Chronicle Live", "www.chroniclelive.co.uk/all-about/newcastle-united-fc?service=rss"),
+    ("Sunderland", "Chronicle Live", "www.chroniclelive.co.uk/all-about/sunderland-afc?service=rss"),
+    ("Aston Villa", "Birmingham Live", "www.birminghammail.co.uk/all-about/aston-villa-fc?service=rss"),
+]:
+    url="https://"+section
+    FEEDS.append((publisher,"English",url))
+    FEED_CLUB_CONTEXT[url]=team
+
+for team, tag in [
+    ("Real Madrid","realmadrid"), ("Barcelona","barcelona"), ("Bayern Munich","bayernmunich"),
+    ("Borussia Dortmund","borussiadortmund"), ("Juventus","juventus"), ("Inter Milan","internazionale"),
+    ("Atletico Madrid","atleticomadrid"), ("Ajax","ajax"), ("Benfica","benfica"), ("Napoli","napoli"),
+]:
+    url=f"https://www.theguardian.com/football/{tag}/rss"
+    FEEDS.append(("The Guardian","English",url))
+    FEED_CLUB_CONTEXT[url]=team
+FEED_CLUB_CONTEXT.update({
+    "https://www.manchestereveningnews.co.uk/all-about/manchester-united-transfer-news?service=rss":"Manchester United",
+    "https://www.liverpoolecho.co.uk/all-about/liverpool-fc-transfer-news?service=rss":"Liverpool",
+})
+FEEDS.extend([
+    ("Eyefootball", "English", "https://www.eyefootball.com/rss_news_main.xml"),
+    ("The Hard Tackle", "English", "https://thehardtackle.com/category/transfers/feed/"),
+])
+
+CLUBS.update({
+    "Manchester United":r"\b(?:man(?:chester)?\.?\s+(?:united|utd)|manutd|mufc)\b",
+    "Manchester City":r"\b(?:man(?:chester)?\.?\s+city|mcfc)\b",
+    "Newcastle United":r"\b(?:newcastle(?! jets\b| united jets\b)(?: (?:utd|united))?|nufc)\b",
+    "Tottenham":r"\b(?:tottenham(?: hotspur)?|spurs|thfc)\b",
+    "West Ham":r"\b(?:west ham(?: united| utd)?|whufc)\b",
+    "Leeds United":r"\b(?:leeds(?: united| utd)?|lufc)\b",
+    "Nottingham Forest":r"\b(?:nott(?:ingham|['’]?m|s) forest|nffc)\b",
+    "Paris Saint-Germain":r"\b(?:psg|paris (?:saint|st)[ -]germain|paris sg)\b",
+})
+for team, code in [("Liverpool","lfc"),("Aston Villa","avfc"),("Brighton","bhafc"),
+                   ("Crystal Palace","cpfc"),("Ipswich Town","itfc")]:
+    CLUBS[team]+=rf"|\b{code}\b"
+
+def feed_key(url):
+    u=urllib.parse.urlsplit(url)
+    return (u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),u.query)
+
+CANONICAL_TEAMS={"Tottenham Hotspur":"Tottenham","West Ham United":"West Ham"}
+FEED_CLUB_CONTEXT={url:CANONICAL_TEAMS.get(team,team) for url,team in FEED_CLUB_CONTEXT.items()}
+CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
+
+def story_clubs(title,url,transfer):
+    clubs=[club for club,pattern in CLUBS.items() if re.search(pattern,title,re.I)]
+    host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
+    context=CONTEXT.get(feed_key(url))
+    # A tag page can carry stories explicitly about a different club. Do not
+    # import these into the general news column on the strength of the tag.
+    if context and (transfer or not clubs):
+        clubs.append(context)
+    if transfer or not clubs:
+        clubs.extend(c for c,domains in CLUB_SOURCES.items() if host in domains)
+    return list(dict.fromkeys(clubs))
+
+def article_link(entry,feed):
+    candidates=[]
+    for node in entry.findall("link"):
+        if node.get("rel","alternate")=="alternate":
+            candidates.append(node.get("href") or node.text or "")
+    guid=entry.find("guid")
+    if guid is not None and guid.get("isPermaLink","true").lower()=="true":
+        candidates.append(guid.text or "")
+    for value in candidates:
+        value=value.strip()
+        if value.startswith("/") and not value.startswith("//"):
+            value=urllib.parse.urljoin(feed,value)
+        if value.startswith("https://") and urllib.parse.urlsplit(value).hostname:
+            return value
+    return ""
+
+def merge_report(previous,current):
+    if not previous:return current
+    # Do not let later fetch order demote a transfer or rewind a newer headline.
+    older,newer=sorted((previous,current),key=lambda row:date(row["date"]))
+    result={**older,**newer}
+    if older["kind"]=="transfer" and "/reactions/" not in urllib.parse.urlsplit(newer["url"]).path:
+        result["kind"]="transfer"
+    return result
+
 FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
 
 
 def main():
+    configured=len(FEEDS)
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
-    FEEDS[:]=list({f[2].rstrip("/"):f for f in FEEDS}.values())
+    # Keep the tested URL and display label for a pinned endpoint.
+    pinned={feed_key(f[2]) for f in FEEDS[:configured]}
+    FEEDS[:]=list({f[2].rstrip("/"):f for i,f in enumerate(FEEDS)
+                   if i<configured or feed_key(f[2]) not in pinned}.values())
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     for batch,source in results:
@@ -278,7 +383,7 @@ def main():
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
         d=date(x.get("date",""))
-        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]={**rows.get(x["id"],{}),**x}
+        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
     seen=set(); items=[]
     for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
         key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
