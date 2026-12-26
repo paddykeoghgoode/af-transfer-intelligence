@@ -30,3 +30,13 @@ class NamedRouteTests(unittest.TestCase):
         self.assertIsNone(item['to_club'])
     def test_player_first_phrase(self):
         self.assertEqual(explicit_named_targets(self.row('Roberto Fernandez heavily linked with a potential move to FC Bayern Munich'),'Roberto Fernandez'),{'Bayern Munich':'headline_explicit'})
+    def test_pursuit_and_loan_coverage(self):
+        for title in [
+            'Manchester United in pole position to sign Roberto Fernandez',
+            'Manchester United line up loan move for Roberto Fernandez',
+            'Manchester United make enquiries over revival of Roberto Fernandez transfer deal',
+            'Manchester United have been handed fresh encouragement in their pursuit of Roberto Fernandez',
+            'Manchester United could have an opportunity to sign Espanyol striker Roberto Fernandez',
+        ]:
+            self.assertEqual(explicit_named_targets(self.row(title),'Roberto Fernandez'),{'Manchester United':'headline_explicit'},title)
+        self.assertEqual(explicit_named_targets(self.row('Manchester United look to sign their next Roberto Fernandez'),'Roberto Fernandez'),{})
