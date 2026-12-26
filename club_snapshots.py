@@ -469,14 +469,19 @@ def explicit_named_targets(row,name):
     club=r'__club\d+__'
     group=club+r'(?:\s*(?:,|and|&|or|rivals?|competing with|battling with|battle with)\s*'+club+r'){0,5}'
     # Allow a short positional description immediately before the named player.
-    role=r'(?:(?:[\w£€.-]+\s+){0,5}(?:striker|midfielder|defender|winger|goalkeeper|forward|centre-back|center-back|full-back|attacker)\s+)?'
-    verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s|d)? (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?move for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
-    prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could)\s+){0,4}'
+    role=r'(?:(?:[\w£€.-]+\s+){0,5}(?:striker|midfielder|defender|winger|goalkeeper|forward|centre-back|center-back|full-back|attacker|international)\s+)?'
+    verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
+    prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
         r'(?P<clubs>'+group+r')\s+'+prefix+verbs+r'\s+'+role+player,
         r'(?P<clubs>'+group+r')\s+(?:in|for)\s+'+player+r'\s+(?:race|transfer race|pursuit)\b',
         r'(?P<clubs>'+group+r')\s+(?:think they will beat|could beat)\s+'+club+r'\s+to\s+'+player+r'\s+signing\b',
         player+r'\s+(?:reportedly\s+)?(?:(?:is|has been|could|will|would|wants to|set to|is set to|suggested he would be open to|has suggested he would be open to)\s+){0,4}(?:join|joining|move to|sign for|linked (?:with|to)(?: a potential move to)?|heavily linked with a potential move to)\s+(?P<clubs>'+group+r')',
+        r'(?P<clubs>'+group+r')\s+(?:transfer news\s*:\s*)?(?:have|has)\s+(?:been handed (?:fresh )?(?:encouragement|a boost)|received a boost)\s+in\s+(?:their|its)\s+pursuit of\s+'+player,
+        r'(?P<clubs>'+group+r')\s+(?:reportedly\s+)?(?:look to have been handed (?:a )?(?:potentially significant )?boost|have been handed (?:a )?boost)\s+in\s+(?:their|its)\s+pursuit of\s+'+player,
+        r'(?P<clubs>'+group+r')\s+(?:could have|have|has)\s+(?:an |a )?(?:january )?opportunity to sign\s+'+role+player,
+        r'(?P<clubs>'+group+r')\s+(?:make|makes)\s+enquiries over (?:a )?(?:revival of )?'+player+r'\s+transfer\b',
+        r'(?P<clubs>'+group+r')\s+(?:are |is )?(?:reportedly )?(?:keen on a reunion with|could reignite (?:their|its) pursuit of)\s+'+role+player,
         player+r'\s+(?:is\s+)?(?:reportedly\s+)?(?:emerging as\s+)?(?:a\s+)?(?:leading\s+)?transfer target for\s+(?P<clubs>'+group+r')',
         player+r'\s+to\s+(?P<clubs>'+club+r')\s+(?:back on|transfer|move|loan|switch)\b',
         player+r'\s+.{0,30}\b(?:move|transfer|loan)\s+from\s+'+club+r'\s+to\s+(?P<clubs>'+club+r')',
