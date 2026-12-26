@@ -16221,6 +16221,61 @@
       "date": "2026-12-25T16:03:24.741955+00:00"
     }
   },
+  "owen elding": {
+    "aliases": [
+      "Owen Elding"
+    ],
+    "clubs_linked": [
+      "Atalanta"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "owen elding",
+    "display_name": "Owen Elding",
+    "current_club": "Hibernian F.C.",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-23T19:00:00+00:00",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Owen_Elding",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q133849478": {
+        "image_filename": null,
+        "qid": "Q133849478",
+        "name": "Owen Elding",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q133849478",
+        "checked": 1798253940.7580886,
+        "birth_dates": [
+          {
+            "time": "+2006-03-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145",
+          "Q27"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q133849478",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
   "nnamdi collins": {
     "aliases": [
       "Nnamdi Collins"
@@ -18168,6 +18223,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q65684173",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "pape gueye": {
@@ -20939,6 +20999,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q7609694",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "goncalo inacio": {
@@ -26411,6 +26476,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q137570380",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "arthur avom": {
@@ -258043,6 +258113,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:19.812290+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q116213349",
+      "club": "Rangers F.C.",
+      "date": "2026-12-25T18:27:19.812290+00:00"
     }
   },
   "amadou ba-sy": {
@@ -258090,6 +258165,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q121333956",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "aron benjaminsen": {
@@ -258134,6 +258214,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q141289304",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "beau reus": {
@@ -258180,6 +258265,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q101576159",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "blair spittal": {
@@ -258228,6 +258318,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q18128293",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "calvin miller": {
@@ -258276,6 +258371,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q28045315",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "christian borchgrevink": {
@@ -258326,6 +258426,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q48850639",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "claudio braga": {
@@ -258376,6 +258481,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q122998118",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "craig halkett": {
@@ -258424,6 +258534,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q23007748",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "elton kabangu": {
@@ -258472,6 +258587,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q40673500",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "finlay pollock": {
@@ -258518,6 +258638,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q107565459",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "harry milne": {
@@ -258564,6 +258689,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q120913872",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "james wilson": {
@@ -258612,6 +258742,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q130572772",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "jamie mccart": {
@@ -258660,6 +258795,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26405670",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "jordi altena": {
@@ -258716,6 +258856,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q122801793",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "kieran wright": {
@@ -258762,6 +258907,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q100559555",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "laurent mendy": {
@@ -258808,6 +258958,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q137864483",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "malachi fagan-walcott": {
@@ -258858,6 +259013,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q87461718",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "oisin mcentee": {
@@ -258908,6 +259068,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115205877",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "pierre landry kabore": {
@@ -258956,6 +259121,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q126965696",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "rogers mato": {
@@ -259012,6 +259182,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q110622354",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "ryan fulton": {
@@ -259062,6 +259237,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q22280163",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "sabah kerjota": {
@@ -259108,6 +259288,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q135450386",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "sabri guendouz": {
@@ -259155,6 +259340,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q140364405",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "stuart findlay": {
@@ -259205,6 +259395,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16236745",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "tom renaud": {
@@ -259251,6 +259446,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q140365417",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "tomas bent magnusson": {
@@ -259297,6 +259497,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q135652471",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "yan dhanda": {
@@ -259347,6 +259552,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q56043350",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "zander clark": {
@@ -259397,6 +259607,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:20.603621+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q16769732",
+      "club": "Heart of Midlothian F.C.",
+      "date": "2026-12-25T18:27:20.603621+00:00"
     }
   },
   "adam mayor": {
@@ -259443,6 +259658,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115756199",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "alex williams": {
@@ -259487,6 +259707,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q136032024",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "ante suto": {
@@ -259533,6 +259758,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q138025320",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "azeem abdulai": {
@@ -259579,6 +259809,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113483655",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "callum wright": {
@@ -259627,6 +259862,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q105546034",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "felix passlack": {
@@ -259675,6 +259915,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q20995048",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "grant hanley": {
@@ -259724,6 +259969,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q1362064",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "jack iredale": {
@@ -259774,6 +260024,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q49184483",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "jamie mcgrath": {
@@ -259824,6 +260079,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q27915140",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "jason kerr": {
@@ -259872,6 +260132,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q41199527",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "joe newell": {
@@ -259922,6 +260187,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6211533",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "jordan obita": {
@@ -259972,6 +260242,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6276860",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "jordan smith": {
@@ -260022,6 +260297,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q28748042",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "josh mulligan": {
@@ -260068,6 +260348,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q97131817",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "kanayo megwa": {
@@ -260114,6 +260399,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q120718089",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "marko ivezic": {
@@ -260160,6 +260450,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q111356863",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "martin boyle": {
@@ -260208,6 +260503,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6775043",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
     }
   },
   "miguel chaiwa": {
@@ -260259,6 +260559,2232 @@
         "player_id": "wikidata:Q113132938",
         "source": "wikidata",
         "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113132938",
+      "club": "Hibernian F.C.",
+      "date": "2026-12-25T18:27:21.515923+00:00"
+    }
+  },
+  "murray johnson": {
+    "aliases": [
+      "Murray Johnson"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Murray Johnson",
+    "candidate_key": "murray johnson",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Murray_Johnson",
+        "position": "GK"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q120868360": {
+        "image_filename": null,
+        "qid": "Q120868360",
+        "name": "Murray Johnson",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q120868360",
+        "checked": 1798253940.7580624,
+        "birth_dates": [
+          {
+            "time": "+2004-11-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q120868360",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "nathan lowe": {
+    "aliases": [
+      "Nathan Lowe"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Nathan Lowe",
+    "candidate_key": "nathan lowe",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nathan_Lowe",
+        "position": "FW"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q116820699": {
+        "image_filename": null,
+        "qid": "Q116820699",
+        "name": "Nathan Lowe",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q116820699",
+        "checked": 1798253940.758074,
+        "birth_dates": [
+          {
+            "time": "+2005-09-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q116820699",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "nicky cadden": {
+    "aliases": [
+      "Nicky Cadden"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Nicky Cadden",
+    "candidate_key": "nicky cadden",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nicky_Cadden",
+        "position": "MF"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q30039582": {
+        "image_filename": "Nicky Cadden.jpg",
+        "qid": "Q30039582",
+        "name": "Nicky Cadden",
+        "aliases": [
+          "Nicholas Cadden"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q30039582",
+        "checked": 1798253940.7580833,
+        "birth_dates": [
+          {
+            "time": "+1996-09-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q30039582",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "rabbi matondo": {
+    "aliases": [
+      "Rabbi Matondo"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Rabbi Matondo",
+    "candidate_key": "rabbi matondo",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rabbi_Matondo",
+        "position": "FW"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q56071338": {
+        "image_filename": "Matondo 050719.jpg",
+        "qid": "Q56071338",
+        "name": "Rabbi Matondo",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q56071338",
+        "checked": 1798253940.7580953,
+        "birth_dates": [
+          {
+            "time": "+2000-09-09T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q8025128"
+        ],
+        "player_id": "wikidata:Q56071338",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "raphael sallinger": {
+    "aliases": [
+      "Raphael Sallinger"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Raphael Sallinger",
+    "candidate_key": "raphael sallinger",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Raphael_Sallinger",
+        "position": "GK"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q29982276": {
+        "image_filename": "TSV Hartberg vs SKN St. Pölten (24).jpg",
+        "qid": "Q29982276",
+        "name": "Raphael Sallinger",
+        "aliases": [
+          "Raphael Lukas Sallinger"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q29982276",
+        "checked": 1798253940.758103,
+        "birth_dates": [
+          {
+            "time": "+1995-12-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q40"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q29982276",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "rocky bushiri": {
+    "aliases": [
+      "Rocky Bushiri"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Rocky Bushiri",
+    "candidate_key": "rocky bushiri",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rocky_Bushiri",
+        "position": "DF"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q46312338": {
+        "image_filename": null,
+        "qid": "Q46312338",
+        "name": "Rocky Bushiri",
+        "aliases": [
+          "Rocky Bushiri Kisonga"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q46312338",
+        "checked": 1798253940.758109,
+        "birth_dates": [
+          {
+            "time": "+1999-11-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q31",
+          "Q974"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q46312338",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "thibault klidje": {
+    "aliases": [
+      "Thibault Klidjé"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Thibault Klidjé",
+    "candidate_key": "thibault klidje",
+    "wiki_memberships": {
+      "Hibernian F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Thibault_Klidjé",
+        "position": "FW"
+      }
+    },
+    "current_club": "Hibernian F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108853597": {
+        "image_filename": null,
+        "qid": "Q108853597",
+        "name": "Thibault Klidje",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q108853597",
+        "checked": 1798253940.758121,
+        "birth_dates": [
+          {
+            "time": "+2001-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 9,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2001-07-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q945"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q108853597",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:21.515923+00:00"
+      }
+    }
+  },
+  "afeez aremu": {
+    "aliases": [
+      "Afeez Aremu"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Afeez Aremu",
+    "candidate_key": "afeez aremu",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Afeez_Aremu",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q28870644": {
+        "image_filename": null,
+        "qid": "Q28870644",
+        "name": "Afeez Aremu",
+        "aliases": [
+          "Aremu Afeez",
+          "Afeez Aremu Olalekan"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q28870644",
+        "checked": 1798253940.7581286,
+        "birth_dates": [
+          {
+            "time": "+1999-10-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1033"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q28870644",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "alexander briedl": {
+    "aliases": [
+      "Alexander Briedl"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Alexander Briedl",
+    "candidate_key": "alexander briedl",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alexander_Briedl",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q105737607": {
+        "image_filename": null,
+        "qid": "Q105737607",
+        "name": "Alexander Briedl",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q105737607",
+        "checked": 1798253940.7581341,
+        "birth_dates": [
+          {
+            "time": "+2002-04-21T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q40"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q105737607",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "ante palaversa": {
+    "aliases": [
+      "Ante Palaversa"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ante Palaversa",
+    "candidate_key": "ante palaversa",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ante_Palaversa",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q56223508": {
+        "image_filename": "Ante Palaversa 2022.jpg",
+        "qid": "Q56223508",
+        "name": "Ante Palaversa",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q56223508",
+        "checked": 1798253940.75814,
+        "birth_dates": [
+          {
+            "time": "+2000-04-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q224"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q56223508",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "ayoub mouloua": {
+    "aliases": [
+      "Ayoub Mouloua"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ayoub Mouloua",
+    "candidate_key": "ayoub mouloua",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ayoub_Mouloua",
+        "position": "FW"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q140046822": {
+        "image_filename": null,
+        "qid": "Q140046822",
+        "name": "Ayoub Mouloua",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q140046822",
+        "checked": 1798253940.7581453,
+        "birth_dates": [
+          {
+            "time": "+2002-09-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q140046822",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "brad lyons": {
+    "aliases": [
+      "Brad Lyons"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Brad Lyons",
+    "candidate_key": "brad lyons",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Brad_Lyons",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q60733975": {
+        "image_filename": null,
+        "qid": "Q60733975",
+        "name": "Brad Lyons",
+        "aliases": [
+          "Brad Joseph Lyons"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q60733975",
+        "checked": 1798253940.758151,
+        "birth_dates": [
+          {
+            "time": "+1997-05-26T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q60733975",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "chris cadden": {
+    "aliases": [
+      "Chris Cadden"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Chris Cadden",
+    "candidate_key": "chris cadden",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Chris_Cadden",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q16229969": {
+        "image_filename": "Украина U-21 - Шотландия U-21 4-0. 6 сентября 2016 года — 708227 (cropped).jpg",
+        "qid": "Q16229969",
+        "name": "Chris Cadden",
+        "aliases": [
+          "Christopher Cadden"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q16229969",
+        "checked": 1798253940.7581575,
+        "birth_dates": [
+          {
+            "time": "+1996-09-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592",
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q16229969",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "connor ronan": {
+    "aliases": [
+      "Connor Ronan"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Connor Ronan",
+    "candidate_key": "connor ronan",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Connor_Ronan",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q28027213": {
+        "image_filename": null,
+        "qid": "Q28027213",
+        "name": "Connor Ronan",
+        "aliases": [
+          "Connor Patrick Ronan"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q28027213",
+        "checked": 1798253940.758164,
+        "birth_dates": [
+          {
+            "time": "+1998-03-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145",
+          "Q27"
+        ],
+        "position_ids": [
+          "Q2827965"
+        ],
+        "player_id": "wikidata:Q28027213",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "dan happe": {
+    "aliases": [
+      "Dan Happe"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Dan Happe",
+    "candidate_key": "dan happe",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Dan_Happe",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q29263986": {
+        "image_filename": "Dan Happe 26072025 (1).jpg",
+        "qid": "Q29263986",
+        "name": "Dan Happe",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q29263986",
+        "checked": 1798253940.7581692,
+        "birth_dates": [
+          {
+            "time": "+1998-09-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q29263986",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "daniel klein": {
+    "aliases": [
+      "Daniel Klein"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Daniel Klein",
+    "candidate_key": "daniel klein",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Daniel_Klein_(footballer)",
+        "position": "GK"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q97345998": {
+        "image_filename": null,
+        "qid": "Q97345998",
+        "name": "Daniel Klein",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q97345998",
+        "checked": 1798253940.758175,
+        "birth_dates": [
+          {
+            "time": "+2001-03-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q97345998",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "emmanuel gyamfi": {
+    "aliases": [
+      "Emmanuel Gyamfi"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Emmanuel Gyamfi",
+    "candidate_key": "emmanuel gyamfi",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Emmanuel_Gyamfi_(footballer,_born_2004)",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q128852557": {
+        "image_filename": null,
+        "qid": "Q128852557",
+        "name": "Emmanuel Gyamfi",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q128852557",
+        "checked": 1798253940.7581804,
+        "birth_dates": [
+          {
+            "time": "+2004-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 9,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2004-07-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q128852557",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "gavin molloy": {
+    "aliases": [
+      "Gavin Molloy"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Gavin Molloy",
+    "candidate_key": "gavin molloy",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gavin_Molloy",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q128825294": {
+        "image_filename": null,
+        "qid": "Q128825294",
+        "name": "Gavin Molloy",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q128825294",
+        "checked": 1798253940.7581863,
+        "birth_dates": [
+          {
+            "time": "+2001-10-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q128825294",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "hicham mahou": {
+    "aliases": [
+      "Hicham Mahou"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Hicham Mahou",
+    "candidate_key": "hicham mahou",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Hicham_Mahou",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q30274614": {
+        "image_filename": null,
+        "qid": "Q30274614",
+        "name": "Hicham Mahou",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q30274614",
+        "checked": 1798253940.7581902,
+        "birth_dates": [
+          {
+            "time": "+1999-07-02T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q30274614",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "jack milne": {
+    "aliases": [
+      "Jack Milne"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jack Milne",
+    "candidate_key": "jack milne",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jack_Milne_(footballer)",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q115152837": {
+        "image_filename": null,
+        "qid": "Q115152837",
+        "name": "Jack Milne",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q115152837",
+        "checked": 1798253940.7581952,
+        "birth_dates": [
+          {
+            "time": "+2003-02-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q115152837",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "kevin nisbet": {
+    "aliases": [
+      "Kevin Nisbet"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kevin Nisbet",
+    "candidate_key": "kevin nisbet",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Nisbet",
+        "position": "FW"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q21003935": {
+        "image_filename": "Kevin Nisbet 16082025 (1).jpg",
+        "qid": "Q21003935",
+        "name": "Kevin Nisbet",
+        "aliases": [
+          "Kevin Michael Nisbet"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q21003935",
+        "checked": 1798253940.758201,
+        "birth_dates": [
+          {
+            "time": "+1997-03-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q21003935",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "kristers tobers": {
+    "aliases": [
+      "Kristers Tobers"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kristers Tobers",
+    "candidate_key": "kristers tobers",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kristers_Tobers",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q47353277": {
+        "image_filename": "Latvia national team captain Kristers Tobers.jpg",
+        "qid": "Q47353277",
+        "name": "Kristers Tobers",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q47353277",
+        "checked": 1798253940.7582064,
+        "birth_dates": [
+          {
+            "time": "+2000-12-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q211"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q47353277",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "lewis mayo": {
+    "aliases": [
+      "Lewis Mayo"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lewis Mayo",
+    "candidate_key": "lewis mayo",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lewis_Mayo_(footballer)",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q87074914": {
+        "image_filename": "Espana-escocia-sub19-3 (32156296097) (mayo).jpg",
+        "qid": "Q87074914",
+        "name": "Lewis Mayo",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q87074914",
+        "checked": 1798253940.7582111,
+        "birth_dates": [
+          {
+            "time": "+2000-03-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q87074914",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "lewis smith": {
+    "aliases": [
+      "Lewis Smith"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lewis Smith",
+    "candidate_key": "lewis smith",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lewis_Smith_(footballer)",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q60734756": {
+        "image_filename": "Acciesu19-Basel-24102018-1 (Smith).jpg",
+        "qid": "Q60734756",
+        "name": "Lewis Smith",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q60734756",
+        "checked": 1798253940.758216,
+        "birth_dates": [
+          {
+            "time": "+2000-03-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q60734756",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "marius muller": {
+    "aliases": [
+      "Marius Müller"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Marius Müller",
+    "candidate_key": "marius muller",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marius_Müller_(footballer,_born_1993)",
+        "position": "GK"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q16888045": {
+        "image_filename": "Marius-mueller.jpg",
+        "qid": "Q16888045",
+        "name": "Marius Müller",
+        "aliases": [
+          "Müller, Marius"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q16888045",
+        "checked": 1798253940.7582247,
+        "birth_dates": [
+          {
+            "time": "+1993-07-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q16888045",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "mats knoester": {
+    "aliases": [
+      "Mats Knoester"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Mats Knoester",
+    "candidate_key": "mats knoester",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Mats_Knoester",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q61678027": {
+        "image_filename": null,
+        "qid": "Q61678027",
+        "name": "Mats Knoester",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q61678027",
+        "checked": 1798253940.7582295,
+        "birth_dates": [
+          {
+            "time": "+1998-11-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29999"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q61678027",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "mitchel frame": {
+    "aliases": [
+      "Mitchel Frame"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Mitchel Frame",
+    "candidate_key": "mitchel frame",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Mitchel_Frame",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q123786756": {
+        "image_filename": null,
+        "qid": "Q123786756",
+        "name": "Mitchel Frame",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q123786756",
+        "checked": 1798253940.758235,
+        "birth_dates": [
+          {
+            "time": "+2006-01-25T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q123786756",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "mitchy ntelo": {
+    "aliases": [
+      "Mitchy Ntelo"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Mitchy Ntelo",
+    "candidate_key": "mitchy ntelo",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Mitchy_Ntelo",
+        "position": "FW"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q100288423": {
+        "image_filename": null,
+        "qid": "Q100288423",
+        "name": "Mitchy Ntelo",
+        "aliases": [
+          "Mitchy-Yorham Ntelo Mbala"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q100288423",
+        "checked": 1798253942.2051206,
+        "birth_dates": [
+          {
+            "time": "+2001-05-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q100288423",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "nesta guinness-walker": {
+    "aliases": [
+      "Nesta Guinness-Walker"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Nesta Guinness-Walker",
+    "candidate_key": "nesta guinness-walker",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nesta_Guinness-Walker",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q66132333": {
+        "image_filename": null,
+        "qid": "Q66132333",
+        "name": "Nesta Guinness-Walker",
+        "aliases": [
+          "Nesta Pierre Guinness-Walker"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q66132333",
+        "checked": 1798253942.2051322,
+        "birth_dates": [
+          {
+            "time": "+1999-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 9,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+1999-09-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q66132333",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "nicky devlin": {
+    "aliases": [
+      "Nicky Devlin"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Nicky Devlin",
+    "candidate_key": "nicky devlin",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nicky_Devlin",
+        "position": "DF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q7028581": {
+        "image_filename": null,
+        "qid": "Q7028581",
+        "name": "Nicky Devlin",
+        "aliases": [
+          "Nicholas Devlin"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q7028581",
+        "checked": 1798253942.20514,
+        "birth_dates": [
+          {
+            "time": "+1993-10-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q7028581",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "stuart armstrong": {
+    "aliases": [
+      "Stuart Armstrong"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Stuart Armstrong",
+    "candidate_key": "stuart armstrong",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Stuart_Armstrong",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q4069670": {
+        "image_filename": "Stuart Armstrong 2019.jpg",
+        "qid": "Q4069670",
+        "name": "Stuart Armstrong",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q4069670",
+        "checked": 1798253942.2051475,
+        "birth_dates": [
+          {
+            "time": "+1992-03-30T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q4069670",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "tony yogane": {
+    "aliases": [
+      "Tony Yogane"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Tony Yogane",
+    "candidate_key": "tony yogane",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Tony_Yogane",
+        "position": "MF"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q130316133": {
+        "image_filename": "Tony Yogane, Dundee F.C. football, July 2025.jpg",
+        "qid": "Q130316133",
+        "name": "Tony Yogane",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q130316133",
+        "checked": 1798253942.205153,
+        "birth_dates": [
+          {
+            "time": "+2005-09-24T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q130316133",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "toyosi olusanya": {
+    "aliases": [
+      "Toyosi Olusanya"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Toyosi Olusanya",
+    "candidate_key": "toyosi olusanya",
+    "wiki_memberships": {
+      "Aberdeen F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Toyosi_Olusanya",
+        "position": "FW"
+      }
+    },
+    "current_club": "Aberdeen F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q24039515": {
+        "image_filename": "Austin vs Houston Dynamo (2025 US Open Cup) 06.jpg",
+        "qid": "Q24039515",
+        "name": "Toyosi Olusanya",
+        "aliases": [
+          "Olutoyosi Olusanya"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q24039515",
+        "checked": 1798253942.205159,
+        "birth_dates": [
+          {
+            "time": "+1997-10-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q24039515",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:22.260764+00:00"
+      }
+    }
+  },
+  "bert esselink": {
+    "aliases": [
+      "Bert Esselink"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Bert Esselink",
+    "candidate_key": "bert esselink",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Bert_Esselink",
+        "position": "DF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q110307493": {
+        "image_filename": "Bert Esselink Hearts v Dundee United 9 Aug 2026-052.jpg",
+        "qid": "Q110307493",
+        "name": "Bert Esselink",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q110307493",
+        "checked": 1798253942.205166,
+        "birth_dates": [
+          {
+            "time": "+1999-08-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29999"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q110307493",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "daniel bennie": {
+    "aliases": [
+      "Daniel Bennie"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Daniel Bennie",
+    "candidate_key": "daniel bennie",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Daniel_Bennie",
+        "position": "FW"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q123235832": {
+        "image_filename": "Daniel Bennie 15032025 (1).jpg",
+        "qid": "Q123235832",
+        "name": "Daniel Bennie",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q123235832",
+        "checked": 1798253942.2051706,
+        "birth_dates": [
+          {
+            "time": "+2006-04-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q408"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q123235832",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "dario naamo": {
+    "aliases": [
+      "Dario Naamo"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Dario Naamo",
+    "candidate_key": "dario naamo",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Dario_Naamo",
+        "position": "DF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q123002371": {
+        "image_filename": "Dario Naamo Hearts v Dundee United 9 Aug 2026-071.jpg",
+        "qid": "Q123002371",
+        "name": "Dario Naamo",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q123002371",
+        "checked": 1798253942.205176,
+        "birth_dates": [
+          {
+            "time": "+2005-05-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q33"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q123002371",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "dylan tait": {
+    "aliases": [
+      "Dylan Tait"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Dylan Tait",
+    "candidate_key": "dylan tait",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Dylan_Tait",
+        "position": "MF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q100548817": {
+        "image_filename": "Dylan Tait Hearts v Dundee United 9 Aug 2026-083.jpg",
+        "qid": "Q100548817",
+        "name": "Dylan Tait",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q100548817",
+        "checked": 1798253942.2051806,
+        "birth_dates": [
+          {
+            "time": "+2001-10-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2001-12-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q100548817",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "emmanuel agyei": {
+    "aliases": [
+      "Emmanuel Agyei"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Emmanuel Agyei",
+    "candidate_key": "emmanuel agyei",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Emmanuel_Agyei",
+        "position": "MF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q129859586": {
+        "image_filename": "Emmanuel Agyei Hearts v Dundee United 9 Aug 2026-013.jpg",
+        "qid": "Q129859586",
+        "name": "Emmanuel Agyei",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q129859586",
+        "checked": 1798253942.2051864,
+        "birth_dates": [
+          {
+            "time": "+2004-11-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q117"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q129859586",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "idjessi metsoko": {
+    "aliases": [
+      "Idjessi Metsoko"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Idjessi Metsoko",
+    "candidate_key": "idjessi metsoko",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Idjessi_Metsoko",
+        "position": "FW"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q124647358": {
+        "image_filename": "Idjessi Metsoko Hearts v Dundee United 9 Aug 2026-170 (cropped).jpg",
+        "qid": "Q124647358",
+        "name": "Idjessi Metsoko",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q124647358",
+        "checked": 1798253942.205191,
+        "birth_dates": [
+          {
+            "time": "+2002-03-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q124647358",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "iurie iovu": {
+    "aliases": [
+      "Iurie Iovu"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Iurie Iovu",
+    "candidate_key": "iurie iovu",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Iurie_Iovu",
+        "position": "DF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q109590243": {
+        "image_filename": "Iurie Iovu Hearts v Dundee United 9 Aug 2026-012.jpg",
+        "qid": "Q109590243",
+        "name": "Iurie Iovu",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q109590243",
+        "checked": 1798253942.2051957,
+        "birth_dates": [
+          {
+            "time": "+2002-07-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q217"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q109590243",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "jack walton": {
+    "aliases": [
+      "Jack Walton"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jack Walton",
+    "candidate_key": "jack walton",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jack_Walton_(footballer)",
+        "position": "GK"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q60733962": {
+        "image_filename": "Jack Walton Hearts v Dundee United 9 Aug 2026-102 (cropped).jpg",
+        "qid": "Q60733962",
+        "name": "Jack Walton",
+        "aliases": [
+          "Jack James Walton"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q60733962",
+        "checked": 1798253942.2052014,
+        "birth_dates": [
+          {
+            "time": "+1998-04-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q60733962",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "jesse randall": {
+    "aliases": [
+      "Jesse Randall"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jesse Randall",
+    "candidate_key": "jesse randall",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jesse_Randall",
+        "position": "FW"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q118287620": {
+        "image_filename": "Jesse Randall.jpg",
+        "qid": "Q118287620",
+        "name": "Jesse Randall",
+        "aliases": [
+          "Jesse Carmichael Randall"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q118287620",
+        "checked": 1798253942.2052076,
+        "birth_dates": [
+          {
+            "time": "+2002-08-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q664"
+        ],
+        "position_ids": [
+          "Q1369558"
+        ],
+        "player_id": "wikidata:Q118287620",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "jordan amissah": {
+    "aliases": [
+      "Jordan Amissah"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jordan Amissah",
+    "candidate_key": "jordan amissah",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jordan_Amissah",
+        "position": "GK"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113628688": {
+        "image_filename": "Jordan Amissah Hearts v Dundee United 9 Aug 2026-001.jpg",
+        "qid": "Q113628688",
+        "name": "Jordan Amissah",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113628688",
+        "checked": 1798253942.205212,
+        "birth_dates": [
+          {
+            "time": "+2001-08-02T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q113628688",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "joshua rawlins": {
+    "aliases": [
+      "Joshua Rawlins"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Joshua Rawlins",
+    "candidate_key": "joshua rawlins",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Joshua_Rawlins",
+        "position": "DF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q102070070": {
+        "image_filename": "Joshua Rawlins Hearts v Dundee United 9 Aug 2026-108.jpg",
+        "qid": "Q102070070",
+        "name": "Joshua Rawlins",
+        "aliases": [
+          "Joshua James Rawlins"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q102070070",
+        "checked": 1798253942.205218,
+        "birth_dates": [
+          {
+            "time": "+2004-04-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q408"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q102070070",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "kevin ciubotaru": {
+    "aliases": [
+      "Kevin Ciubotaru"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kevin Ciubotaru",
+    "candidate_key": "kevin ciubotaru",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Ciubotaru",
+        "position": "DF"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q118134512": {
+        "image_filename": null,
+        "qid": "Q118134512",
+        "name": "Kevin Ciubotaru",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q118134512",
+        "checked": 1798253942.205223,
+        "birth_dates": [
+          {
+            "time": "+2004-02-02T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q218",
+          "Q38"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q118134512",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
+      }
+    }
+  },
+  "lachlan rose": {
+    "aliases": [
+      "Lachlan Rose"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lachlan Rose",
+    "candidate_key": "lachlan rose",
+    "wiki_memberships": {
+      "Dundee United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lachlan_Rose",
+        "position": "FW"
+      }
+    },
+    "current_club": "Dundee United F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q104884130": {
+        "image_filename": "Lachlan Rose Hearts v Dundee United 9 Aug 2026-109.jpg",
+        "qid": "Q104884130",
+        "name": "Lachlan Rose",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q104884130",
+        "checked": 1798253942.205229,
+        "birth_dates": [
+          {
+            "time": "+1999-05-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [],
+        "position_ids": [],
+        "player_id": "wikidata:Q104884130",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T18:27:23.020399+00:00"
       }
     }
   },
@@ -267351,31 +269877,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-23T19:10:10+00:00"
-  },
-  "owen elding": {
-    "aliases": [
-      "Owen Elding"
-    ],
-    "clubs_linked": [
-      "Atalanta"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "owen elding",
-    "display_name": "Owen Elding",
-    "current_club": "Hibernian F.C.",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-23T19:00:00+00:00",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Owen_Elding",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "transferschok vinicius": {
     "aliases": [
@@ -290733,329 +293234,6 @@
     "current_club": "Hibernian F.C.",
     "membership_source": "wikipedia_squad"
   },
-  "murray johnson": {
-    "aliases": [
-      "Murray Johnson"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Murray Johnson",
-    "candidate_key": "murray johnson",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Murray_Johnson",
-        "position": "GK"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "nathan lowe": {
-    "aliases": [
-      "Nathan Lowe"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Nathan Lowe",
-    "candidate_key": "nathan lowe",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nathan_Lowe",
-        "position": "FW"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "nicky cadden": {
-    "aliases": [
-      "Nicky Cadden"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Nicky Cadden",
-    "candidate_key": "nicky cadden",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nicky_Cadden",
-        "position": "MF"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "rabbi matondo": {
-    "aliases": [
-      "Rabbi Matondo"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Rabbi Matondo",
-    "candidate_key": "rabbi matondo",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rabbi_Matondo",
-        "position": "FW"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "raphael sallinger": {
-    "aliases": [
-      "Raphael Sallinger"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Raphael Sallinger",
-    "candidate_key": "raphael sallinger",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Raphael_Sallinger",
-        "position": "GK"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "rocky bushiri": {
-    "aliases": [
-      "Rocky Bushiri"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Rocky Bushiri",
-    "candidate_key": "rocky bushiri",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rocky_Bushiri",
-        "position": "DF"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "thibault klidje": {
-    "aliases": [
-      "Thibault Klidjé"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Thibault Klidjé",
-    "candidate_key": "thibault klidje",
-    "wiki_memberships": {
-      "Hibernian F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-        "observed_at": "2026-12-25T18:27:21.515923+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Thibault_Klidjé",
-        "position": "FW"
-      }
-    },
-    "current_club": "Hibernian F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "afeez aremu": {
-    "aliases": [
-      "Afeez Aremu"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Afeez Aremu",
-    "candidate_key": "afeez aremu",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Afeez_Aremu",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "alexander briedl": {
-    "aliases": [
-      "Alexander Briedl"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Alexander Briedl",
-    "candidate_key": "alexander briedl",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alexander_Briedl",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "ante palaversa": {
-    "aliases": [
-      "Ante Palaversa"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ante Palaversa",
-    "candidate_key": "ante palaversa",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ante_Palaversa",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "ayoub mouloua": {
-    "aliases": [
-      "Ayoub Mouloua"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ayoub Mouloua",
-    "candidate_key": "ayoub mouloua",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ayoub_Mouloua",
-        "position": "FW"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "brad lyons": {
-    "aliases": [
-      "Brad Lyons"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Brad Lyons",
-    "candidate_key": "brad lyons",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Brad_Lyons",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "chris cadden": {
-    "aliases": [
-      "Chris Cadden"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Chris Cadden",
-    "candidate_key": "chris cadden",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Chris_Cadden",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "connor ronan": {
-    "aliases": [
-      "Connor Ronan"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Connor Ronan",
-    "candidate_key": "connor ronan",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Connor_Ronan",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "dan happe": {
-    "aliases": [
-      "Dan Happe"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Dan Happe",
-    "candidate_key": "dan happe",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Dan_Happe",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "daniel klein": {
-    "aliases": [
-      "Daniel Klein"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Daniel Klein",
-    "candidate_key": "daniel klein",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Daniel_Klein_(footballer)",
-        "position": "GK"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "emmanuel gyamfi": {
-    "aliases": [
-      "Emmanuel Gyamfi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Emmanuel Gyamfi",
-    "candidate_key": "emmanuel gyamfi",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Emmanuel_Gyamfi_(footballer,_born_2004)",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
   "findlay marshall": {
     "aliases": [
       "Findlay Marshall"
@@ -291070,310 +293248,6 @@
         "observed_at": "2026-12-25T18:27:22.260764+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Findlay_Marshall",
         "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "gavin molloy": {
-    "aliases": [
-      "Gavin Molloy"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Gavin Molloy",
-    "candidate_key": "gavin molloy",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gavin_Molloy",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "hicham mahou": {
-    "aliases": [
-      "Hicham Mahou"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Hicham Mahou",
-    "candidate_key": "hicham mahou",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Hicham_Mahou",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "jack milne": {
-    "aliases": [
-      "Jack Milne"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jack Milne",
-    "candidate_key": "jack milne",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jack_Milne_(footballer)",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "kevin nisbet": {
-    "aliases": [
-      "Kevin Nisbet"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kevin Nisbet",
-    "candidate_key": "kevin nisbet",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Nisbet",
-        "position": "FW"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "kristers tobers": {
-    "aliases": [
-      "Kristers Tobers"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kristers Tobers",
-    "candidate_key": "kristers tobers",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kristers_Tobers",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "lewis mayo": {
-    "aliases": [
-      "Lewis Mayo"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lewis Mayo",
-    "candidate_key": "lewis mayo",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lewis_Mayo_(footballer)",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "lewis smith": {
-    "aliases": [
-      "Lewis Smith"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lewis Smith",
-    "candidate_key": "lewis smith",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lewis_Smith_(footballer)",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "marius muller": {
-    "aliases": [
-      "Marius Müller"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Marius Müller",
-    "candidate_key": "marius muller",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marius_Müller_(footballer,_born_1993)",
-        "position": "GK"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "mats knoester": {
-    "aliases": [
-      "Mats Knoester"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Mats Knoester",
-    "candidate_key": "mats knoester",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Mats_Knoester",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "mitchel frame": {
-    "aliases": [
-      "Mitchel Frame"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Mitchel Frame",
-    "candidate_key": "mitchel frame",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Mitchel_Frame",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "mitchy ntelo": {
-    "aliases": [
-      "Mitchy Ntelo"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Mitchy Ntelo",
-    "candidate_key": "mitchy ntelo",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Mitchy_Ntelo",
-        "position": "FW"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "nesta guinness-walker": {
-    "aliases": [
-      "Nesta Guinness-Walker"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Nesta Guinness-Walker",
-    "candidate_key": "nesta guinness-walker",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nesta_Guinness-Walker",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "nicky devlin": {
-    "aliases": [
-      "Nicky Devlin"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Nicky Devlin",
-    "candidate_key": "nicky devlin",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nicky_Devlin",
-        "position": "DF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "stuart armstrong": {
-    "aliases": [
-      "Stuart Armstrong"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Stuart Armstrong",
-    "candidate_key": "stuart armstrong",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Stuart_Armstrong",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "tony yogane": {
-    "aliases": [
-      "Tony Yogane"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Tony Yogane",
-    "candidate_key": "tony yogane",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Tony_Yogane",
-        "position": "MF"
-      }
-    },
-    "current_club": "Aberdeen F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "toyosi olusanya": {
-    "aliases": [
-      "Toyosi Olusanya"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Toyosi Olusanya",
-    "candidate_key": "toyosi olusanya",
-    "wiki_memberships": {
-      "Aberdeen F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-        "observed_at": "2026-12-25T18:27:22.260764+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Toyosi_Olusanya",
-        "position": "FW"
       }
     },
     "current_club": "Aberdeen F.C.",
@@ -291398,25 +293272,6 @@
     "current_club": "Dundee United F.C.",
     "membership_source": "wikipedia_squad"
   },
-  "bert esselink": {
-    "aliases": [
-      "Bert Esselink"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Bert Esselink",
-    "candidate_key": "bert esselink",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Bert_Esselink",
-        "position": "DF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
   "cohen leiper": {
     "aliases": [
       "Cohen Leiper"
@@ -291429,234 +293284,6 @@
       "Dundee United F.C.": {
         "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
         "observed_at": "2026-12-25T18:27:23.020399+00:00"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "daniel bennie": {
-    "aliases": [
-      "Daniel Bennie"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Daniel Bennie",
-    "candidate_key": "daniel bennie",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Daniel_Bennie",
-        "position": "FW"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "dario naamo": {
-    "aliases": [
-      "Dario Naamo"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Dario Naamo",
-    "candidate_key": "dario naamo",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Dario_Naamo",
-        "position": "DF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "dylan tait": {
-    "aliases": [
-      "Dylan Tait"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Dylan Tait",
-    "candidate_key": "dylan tait",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Dylan_Tait",
-        "position": "MF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "emmanuel agyei": {
-    "aliases": [
-      "Emmanuel Agyei"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Emmanuel Agyei",
-    "candidate_key": "emmanuel agyei",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Emmanuel_Agyei",
-        "position": "MF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "idjessi metsoko": {
-    "aliases": [
-      "Idjessi Metsoko"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Idjessi Metsoko",
-    "candidate_key": "idjessi metsoko",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Idjessi_Metsoko",
-        "position": "FW"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "iurie iovu": {
-    "aliases": [
-      "Iurie Iovu"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Iurie Iovu",
-    "candidate_key": "iurie iovu",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Iurie_Iovu",
-        "position": "DF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "jack walton": {
-    "aliases": [
-      "Jack Walton"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jack Walton",
-    "candidate_key": "jack walton",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jack_Walton_(footballer)",
-        "position": "GK"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "jesse randall": {
-    "aliases": [
-      "Jesse Randall"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jesse Randall",
-    "candidate_key": "jesse randall",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jesse_Randall",
-        "position": "FW"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "jordan amissah": {
-    "aliases": [
-      "Jordan Amissah"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jordan Amissah",
-    "candidate_key": "jordan amissah",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jordan_Amissah",
-        "position": "GK"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "joshua rawlins": {
-    "aliases": [
-      "Joshua Rawlins"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Joshua Rawlins",
-    "candidate_key": "joshua rawlins",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Joshua_Rawlins",
-        "position": "DF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "kevin ciubotaru": {
-    "aliases": [
-      "Kevin Ciubotaru"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kevin Ciubotaru",
-    "candidate_key": "kevin ciubotaru",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_Ciubotaru",
-        "position": "DF"
-      }
-    },
-    "current_club": "Dundee United F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "lachlan rose": {
-    "aliases": [
-      "Lachlan Rose"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lachlan Rose",
-    "candidate_key": "lachlan rose",
-    "wiki_memberships": {
-      "Dundee United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-        "observed_at": "2026-12-25T18:27:23.020399+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lachlan_Rose",
-        "position": "FW"
       }
     },
     "current_club": "Dundee United F.C.",
