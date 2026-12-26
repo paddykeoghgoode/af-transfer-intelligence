@@ -80,6 +80,8 @@ TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign
 MOVE_PHRASES = re.compile(
     r"\b(?:agrees? personal terms|personal terms agreed|undergo(?:es)? (?:a )?medical (?:at|ahead of)|"
     r"closing in on (?:a )?(?:deal|signing)|(?:open|opens|opened) talks (?:for|to sign)|"
+    r"weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|"
+    r"(?:decision on|in talks over) selling|held talks with .{1,55} agent|(?:set |expected )?to leave in (?:january|the summer)|"
     r"willing to offload|ready to offload|willing to sell|(?:january|summer) exit|sale sanctioned|handed in a transfer request|"
     r"prepared to sell|ready to loan out|ready to sell|open to selling|put up for sale|hands in (?:a )?transfer request|"
     r"set to join|agrees? to join|release clause|accept(?:s|ed)? (?:an? )?offer for|(?:submits?|tables?|makes?) (?:an? )?offer for|"

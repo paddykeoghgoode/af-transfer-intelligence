@@ -40,3 +40,45 @@ class NamedRouteTests(unittest.TestCase):
         ]:
             self.assertEqual(explicit_named_targets(self.row(title),'Roberto Fernandez'),{'Manchester United':'headline_explicit'},title)
         self.assertEqual(explicit_named_targets(self.row('Manchester United look to sign their next Roberto Fernandez'),'Roberto Fernandez'),{})
+
+    def test_enquiry_and_named_target_apply_to_both_teams(self):
+        for title in [
+            'Man Utd react to Bayern Munich enquiry for Roberto Fernandez transfer',
+            "Roberto Fernandez 'targeted by Bayern Munich' as Man United exit talks initiated",
+            'Roberto Fernandez a shock Bayern Munich transfer target',
+            'Bayern Munich make contact to sign Man Utd star Roberto Fernandez',
+            'Bayern Munich weighing up move for Roberto Fernandez from Manchester United',
+        ]:
+            rows=[self.row(title,club=c) for c in ('Manchester United','Bayern Munich')]
+            feeds=build({'items':rows},self.registry('Man Utd'))
+            for slug,direction in [('manchester-united','departure'),('bayern-munich','arrival')]:
+                item=feeds[slug]['items'][0]
+                self.assertEqual(item['direction'],direction,title)
+                self.assertEqual(item['to_club'],'Bayern Munich',title)
+
+    def test_context_and_unrelated_players(self):
+        from club_snapshots import player_name
+        claim=next(iter(self.registry()['roberto fernandez']['authoritative_identities'].values()))
+        row=self.row('Roberto Fernandez targeted by Bayern Munich',player_identity=claim,
+                     snippet='Harry Kane is injured and his club need cover.')
+        self.assertEqual(player_name(row),'Roberto Fernandez')
+        for title in ['Bayern deny interest after Roberto Fernandez ruled out',
+                      'Roberto Fernandez not targeted by Bayern Munich',
+                      'Is Roberto Fernandez a Bayern Munich transfer target?']:
+            self.assertFalse(explicit_named_targets(self.row(title),'Roberto Fernandez'))
+        title='Liverpool rekindle interest in Roberto Fernandez as Man Utd weigh up move for German defender'
+        items=[self.row(title,club=c,player_identity=claim,identity_evidence='official_roster_name_match')
+               for c in ('Manchester United','Liverpool')]
+        feeds=build({'items':items},self.registry())
+        self.assertFalse(feeds['manchester-united']['items'][0].get('player_id'))
+        self.assertFalse(feeds['manchester-united']['items'][0].get('player_candidate'))
+        self.assertEqual(feeds['liverpool']['items'][0]['player_candidate'],'Roberto Fernandez')
+        self.assertFalse(build({'items':[self.row('Forward wants to leave Aston Villa')]})['manchester-united']['items'])
+
+    def test_transfer_headlines_missed_by_generic_news(self):
+        from collect import is_transfer
+        for title in ['Man Utd reach decision on selling striker to Bayern',
+                      'Bayern Munich weighing up move for Marcus Rashford from Manchester United',
+                      "Manchester United held talks with Fulham defender's agent"]:
+            self.assertTrue(is_transfer(title),title)
+        self.assertFalse(is_transfer('Manchester United held talks with the local council'))

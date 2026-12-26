@@ -129,6 +129,11 @@ def classify(row):
     departure |= bool(re.search(c+r"\s+(?:(?:are|is|now|reportedly)\s+){0,3}(?:ready to offload|willing to offload|looking to offload|prepared to offload|agree(?:s|d)? to loan out)\b",title))
     departure |= bool(re.search(r"\b(?:set for|pushing for|closing in on) (?:a |an )?"+c+r" exit\b",title))
     departure |= bool(re.search(r"\b(?:want(?:s)? to sign|make(?:s)? contact to sign|bid for) (?:[£€$][\d.]+m(?:illion)? |versatile )?"+c+r" (?:star|striker|player|winger|defender|midfielder|goalkeeper|forward|ace)\b(?! (?:target|replacement))",title))
+    if not ROUTE_NEGATIVE.search(title) and not ROUTE_OPINION.search(title) and '?' not in title:
+        arrival |= bool(re.search(c+r"\s+(?:(?:have|has|are|is|now|reportedly)\s+){0,3}(?:weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|make(?:s)? contact to sign|enquiry for|held talks with .{1,55} agent)\b",title))
+        arrival |= bool(re.search(r"\b(?:targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+"+c,title))
+        departure |= bool(re.search(r"\b(?:transfer from|move from)\s+"+c+r"\s+to\b",title))
+        departure |= bool(re.search(c+r"\s+(?:exit talks|reach(?:es|ed)? (?:a )?decision on selling|(?:first-team )?(?:stars?|players?) to leave in (?:january|the summer))\b",title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
@@ -138,6 +143,12 @@ def incidental_club(row):
     title=norm(row.get('title',''))
     club=row.get('club','')
     pattern=CLUBS.get(club)
+    # Do not let a specialist feed alone turn a different club's explicit exit
+    # story into a new transfer link for the page's club.
+    if pattern and not re.search(pattern,title,re.I) and re.search(r"\b(?:wants? to leave|asks? to leave|set to leave)\b",title):
+        if any(re.search(r"\b(?:wants? to leave|asks? to leave|set to leave)\s+(?:"+p+r")\b",title,re.I)
+               for team,p in CLUBS.items() if team!=club and team!='Other clubs'):
+            if not re.search(pattern,row.get('snippet') or '',re.I):return True
     if '/reactions/' in urlsplit(row.get('url','')).path and not is_transfer(title,row['url']):
         return True
     if re.search(r"\b(?:ignore (?:the )?transfer rumou?rs?|ignore (?:the )?transfer speculation|year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
@@ -175,6 +186,7 @@ def invalid_identity(name):
 
 # Curated identity seeds; membership is not assumed from a name.
 SEED_PLAYERS = [
+    ['Marcus Rashford'],
     ['Morgan Gibbs-White', 'Gibbs-White'], ['Nico Schlotterbeck'],
     ['Sven Botman'], ['Manuel Neuer'], ['Luis Díaz'], ['Hamza Abdelkarim'],
     ['Anis Hadj Moussa'], ['Ilyes Hamache'], ['Akor Adams'], ['Martin Baturina'],
@@ -414,6 +426,16 @@ def seed_player(row):
 
 def player_name(row):
     author_key=norm(row.get('author') or '')
+    # A full verified name in the headline outranks a secondary player in the
+    # publisher summary (for example an injured teammate or a comparison).
+    identity=row.get('player_identity') or {}
+    title=norm(row.get('title','')).split(' instead of ',1)[0]
+    if identity.get('source') in ('official_fpl','wikipedia_squad') and identity.get('name'):
+        for alias in [identity['name']]+(identity.get('aliases') or []):
+            if (isinstance(alias,str) and len(alias.split())>=2 and norm(alias)!=author_key
+                    and norm(identity['name'])!=author_key and not invalid_identity(identity['name'])
+                    and re.search(r'(?<!\w)'+re.escape(norm(alias))+r'(?!\w)',title)):
+                return identity['name']
     seeded=seed_player(row)
     if seeded and not row.get('player_evidence') and (not author_key or norm(seeded)!=author_key): return seeded
     # Reject verbs, clubs and commentators before forming a story key.
@@ -501,7 +523,7 @@ def route_club_patterns():
 # regex that happens to match a substring of it.
 ROUTE_PATTERNS=route_club_patterns()
 ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
-ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
+ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|denies|denied|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
 ROUTE_OPINION=re.compile(r"\b(?:pundit|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
 
 ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
@@ -514,7 +536,7 @@ def route_canonical(text):
 def explicit_named_targets(row,name):
     """Recognise narrow subject/verb/player phrases in original English text."""
     title=norm(html.unescape(row.get('title','')))
-    if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return {}
+    if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title) or '?' in title:return {}
     aliases=route_player_aliases(row,name)
     name_pattern=r'(?<!\w)(?:'+'|'.join(re.escape(a) for a in aliases if a)+r')(?!\w)'
     player=r'__player__'
@@ -525,6 +547,10 @@ def explicit_named_targets(row,name):
     verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
     prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
+        r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:enquiry for|made an enquiry (?:about|into the signing of)|make(?:s)? (?:an )?approach for|weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|rekindle(?:s|d)? interest in|entered the race to sign)\s+'+player,
+        r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:make(?:s)? contact to sign|want(?:s)? to sign)\s+'+club+r"(?:'s)?\s+(?:star|ace|player)\s+"+player,
+        player+r"\s+['\u2018]?(?:(?:is |being |is being |has been )?targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+(?P<clubs>"+club+r")",
+        player+r"\s+(?:is )?(?:a |an )?(?:shock |surprise |january )?(?P<clubs>"+club+r") transfer target\b",
         r'(?P<clubs>'+group+r')\s+'+prefix+verbs+r'\s+'+role+player,
         r'(?P<clubs>'+group+r')\s+(?:in|for)\s+'+player+r'\s+(?:race|transfer race|pursuit)\b',
         r'(?P<clubs>'+group+r')\s+(?:think they will beat|could beat)\s+'+club+r'\s+to\s+'+player+r'\s+signing\b',
@@ -579,6 +605,7 @@ def transfer_relationship(row, item):
             result['to_clubs']=[row['club']]
         return result
     if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):return result
+    if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title) or '?' in title:return result
     named={club for club,matcher in CLUB_MATCHERS.items() if matcher.search(title)}
     clubs=[(club,pattern) for club,pattern in CLUBS.items() if club in named]
     for origin,pattern in clubs:
@@ -597,7 +624,14 @@ def transfer_relationship(row, item):
             dst=r'\b(?:'+CLUBS[destination]+r')\b'
             if re.search(player+r' (?:move |transfer )?from '+src+' to '+dst,title,re.I) or re.search(dst+r' (?:agree deal to sign|in talks to sign|sign|set to sign) '+player+' from '+src,title,re.I):
                 result.update(from_club=origin,to_club=destination,relationship_evidence='headline_explicit')
-    if result['from_club']: result['current_club']=result['from_club']
+    # A named move with a stated origin must work from both club pages.
+    if not result['from_club']:
+        for origin,pattern in clubs:
+            if re.search(r'\b(?:weigh(?:s|ing)? up (?:a )?move for|in talks to sign|bid for)\s+'+player+r"\s+from\s+(?:"+pattern+r")\b",title,re.I):
+                result.update(from_club=origin,relationship_evidence='headline_explicit')
+                break
+    if result['from_club']:
+        result.update(current_club=result['from_club'],current_club_evidence='headline_explicit')
     # Match explicit interest clauses, including coordinated club lists.
     interested=set()
     if clubs and re.search(player,title,re.I):
@@ -684,6 +718,21 @@ def roster_match(row,index):
     if len(matches)!=1:return ''
     name=matches.pop()
     return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
+
+def unrelated_clause(row, candidate):
+    """Separate two distinct club stories joined by 'as' in one headline."""
+    if not candidate:return False
+    title=norm(row.get('title',''))
+    parts=re.split(r'\s+as\s+',title)
+    if len(parts)!=2:return False
+    left,right=parts
+    pattern=CLUBS.get(row.get('club'))
+    if not pattern or re.search(pattern,left,re.I) or not re.search(pattern,right,re.I):return False
+    if norm(candidate) not in left or norm(candidate) in right:return False
+    return bool(re.search(r"\b(?:interest in|move for|bid for|to sign|signing)\b",left)
+                and re.search(r"\b(?:move for|bid for|to sign|targeting|eyeing)\b",right)
+                and not re.search(r"\b(?:him|same|also|rival|race|too)\b",right))
+
 
 def season_index(profiles, now):
     """Only unambiguous full names from a fresh official FPL snapshot."""
@@ -836,6 +885,15 @@ def build(data, registry=None):
             if match and (not candidate or roster_key(candidate)==roster_key(match)):
                 candidate=match
                 r=dict(r,player_evidence=['squad_headline'])
+            if unrelated_clause(r,candidate):
+                candidate=''
+                r={k:v for k,v in r.items() if k not in ('player_identity','player_evidence','identity_evidence','article_direction','article_report_type')}
+                out[-1].pop('possible_players',None)
+            identity=r.get('player_identity') or {}
+            if candidate and identity.get('name') and roster_key(candidate) not in {
+                    roster_key(alias) for alias in [identity['name']]+(identity.get('aliases') or []) if isinstance(alias,str)}:
+                # A curated title match cannot inherit someone else's ID or club.
+                r={k:v for k,v in r.items() if k not in ('player_identity','identity_evidence','player_evidence')}
             candidates=[candidate]
             # Re-evaluate archived reports against the current authoritative registry.
             # Exact, unambiguous names only; never promote quarantined candidates.
