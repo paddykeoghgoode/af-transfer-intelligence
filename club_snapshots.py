@@ -386,6 +386,127 @@ def player_name(row):
     hits=[name for k,name in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',title)]
     return hits[0] if len(hits)==1 else ''
 
+# Names and club variants here identify a reported destination, not a confirmed move.
+# Keep the matcher anchored to the named player and explicit transfer wording;
+# a feed tag, a rival mention, or a historical club alone is not evidence.
+ROUTE_CLUB_ALIASES = {
+    'Espanyol': ('espanyol','rcd espanyol'),
+    'Como': ('como','como 1907'),
+    'Rosenborg': ('rosenborg','rosenborg bk'),
+    'Bournemouth': ('bournemouth','afc bournemouth'),
+    'Sunderland': ('sunderland','sunderland afc'),
+    'Leicester City': ('leicester city','leicester'),
+    'Southampton': ('southampton',),
+    'Wrexham': ('wrexham',),
+    'Birmingham City': ('birmingham city',),
+    'Hull City': ('hull city',),
+    'Coventry City': ('coventry city',),
+    'Ipswich Town': ('ipswich town',),
+    'Burnley': ('burnley',),
+    'Rennes': ('rennes','stade rennais'),
+    'Lens': ('lens','rc lens'),
+    'Al-Ittihad': ('al ittihad','al-ittihad','al-ittihad club (jeddah)'),
+    'RB Leipzig': ('rb leipzig','rasenballsport leipzig'),
+    'Bayer Leverkusen': ('bayer leverkusen','bayer 04 leverkusen','leverkusen'),
+    'Real Madrid': ('real madrid','real madrid cf'),
+    'Monaco': ('monaco','as monaco','as monaco fc'),
+    'River Plate': ('river plate','club atletico river plate'),
+    'Brighton': ('brighton','brighton and hove albion','brighton & hove albion'),
+    'Leeds United': ('leeds united','leeds'),
+    'Bayern Munich': ('bayern munich','fc bayern munich','bayern munchen','fc bayern munchen'),
+}
+def route_club_key(value):
+    key=norm(clean_club_name(value) or '')
+    key=re.sub(r'\b(?:f\.?c\.?|a\.?f\.?c\.?)$', '', key).strip(' .')
+    for canonical,aliases in ROUTE_CLUB_ALIASES.items():
+        if key in aliases or key==norm(canonical):return norm(canonical)
+    return club_headline_aliases(key)[0]
+
+def route_player_aliases(row, name):
+    """Only reuse aliases of the same upstream identity, not other named players."""
+    aliases={norm(name)}
+    identity=row.get('player_identity') or {}
+    identity_names={norm(v) for v in [identity.get('name','')]+(identity.get('aliases') or []) if isinstance(v,str) and v}
+    if aliases & identity_names:
+        aliases |= {v for v in identity_names if len(v.split())>=2}
+    for group in SEED_PLAYERS:
+        values={norm(x) for x in group}
+        if aliases & values:
+            aliases |= {v for v in values if len(v.split())>=2}
+    return sorted(aliases,key=lambda x:(-len(x),x))
+
+def route_club_patterns():
+    # Boundaries avoid recognising "Inter" inside an unrelated word. Keep the
+    # longest named club first so Inter Milan is never also treated as AC Milan.
+    patterns={}
+    for club,pattern in CLUBS.items():
+        if club=='Other clubs':continue
+        patterns[club]=[pattern]
+    for group in CLUB_ALIASES:
+        canonical=next((c for c in patterns if norm(c) in group),None)
+        if canonical:patterns[canonical].extend(re.escape(x) for x in group)
+    for club,aliases in ROUTE_CLUB_ALIASES.items():
+        patterns.setdefault(club,[]).extend(re.escape(x) for x in aliases)
+    return [(club,r'(?<!\w)(?:'+'|'.join(sorted(set(parts[1:]),key=lambda x:-len(x))+parts[:1])+r')(?!\w)') for club,parts in sorted(patterns.items(),key=lambda x:-len(x[0]))]
+
+# Build once; the matched text is mapped back to one canonical club, never every
+# regex that happens to match a substring of it.
+ROUTE_PATTERNS=route_club_patterns()
+ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
+ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
+ROUTE_OPINION=re.compile(r"\b(?:pundit|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
+
+def route_canonical(text):
+    return next((club for club,pattern in ROUTE_PATTERNS if re.fullmatch(pattern,text,re.I)),None)
+
+def explicit_named_targets(row,name):
+    """Recognise narrow subject/verb/player phrases in original English text."""
+    title=norm(html.unescape(row.get('title','')))
+    if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return {}
+    aliases=route_player_aliases(row,name)
+    name_pattern=r'(?<!\w)(?:'+'|'.join(re.escape(a) for a in aliases if a)+r')(?!\w)'
+    player=r'__player__'
+    club=r'__club\d+__'
+    group=club+r'(?:\s*(?:,|and|&|or|rivals?|competing with|battling with|battle with)\s*'+club+r'){0,5}'
+    # Allow a short positional description immediately before the named player.
+    role=r'(?:(?:[\w£€.-]+\s+){0,5}(?:striker|midfielder|defender|winger|goalkeeper|forward|centre-back|center-back|full-back|attacker)\s+)?'
+    verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s|d)? (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?move for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
+    prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could)\s+){0,4}'
+    patterns=[
+        r'(?P<clubs>'+group+r')\s+'+prefix+verbs+r'\s+'+role+player,
+        r'(?P<clubs>'+group+r')\s+(?:in|for)\s+'+player+r'\s+(?:race|transfer race|pursuit)\b',
+        r'(?P<clubs>'+group+r')\s+(?:think they will beat|could beat)\s+'+club+r'\s+to\s+'+player+r'\s+signing\b',
+        player+r'\s+(?:reportedly\s+)?(?:(?:is|has been|could|will|would|wants to|set to|is set to|suggested he would be open to|has suggested he would be open to)\s+){0,4}(?:join|joining|move to|sign for|linked (?:with|to)(?: a potential move to)?|heavily linked with a potential move to)\s+(?P<clubs>'+group+r')',
+        player+r'\s+(?:is\s+)?(?:reportedly\s+)?(?:emerging as\s+)?(?:a\s+)?(?:leading\s+)?transfer target for\s+(?P<clubs>'+group+r')',
+        player+r'\s+to\s+(?P<clubs>'+club+r')\s+(?:back on|transfer|move|loan|switch)\b',
+        player+r'\s+.{0,30}\b(?:move|transfer|loan)\s+from\s+'+club+r'\s+to\s+(?P<clubs>'+club+r')',
+        r'(?P<clubs>'+group+r')\s+(?:have|has)\s+established contact with\s+'+club+r'\s+over\s+(?:a possible|a potential|a)\s+deal for\s+'+player,
+        r'(?P<clubs>'+group+r')\s+(?:are|is)\s+(?:keeping tabs on|interested in signing)\s+'+role+player,
+    ]
+    targets={}
+    lines=[(title,'headline_explicit')]
+    if row.get('snippet_type')=='publisher_description':
+        lines.extend((norm(html.unescape(line)),'publisher_description') for line in re.split(r'(?<=[.!?])\s+',row.get('snippet') or '') if line)
+    for line,evidence in lines:
+        if ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line):continue
+        line=re.sub(name_pattern,player,line,re.I)
+        if player not in line:continue
+        mapping={}
+        def replace_club(match):
+            canonical=route_canonical(match.group())
+            if not canonical:return match.group()
+            token='__club'+str(len(mapping))+'__'
+            mapping[token]=canonical
+            return token
+        line=re.sub(ROUTE_COMBINED,replace_club,line,flags=re.I)
+        if not mapping:continue
+        for pattern in patterns:
+            for match in re.finditer(pattern,line,re.I):
+                for team in re.finditer(club,match.group('clubs'),re.I):
+                    canonical=mapping.get(team.group())
+                    if canonical:targets.setdefault(canonical,evidence)
+    return targets
+
 def transfer_relationship(row, item):
     """Only explicit named-player transfer wording establishes endpoints."""
     name=item.get('player_name')
@@ -427,13 +548,18 @@ def transfer_relationship(row, item):
     for match in re.finditer(r'(?P<clubs>'+group+r')\s+(?:(?:are|is|both|reportedly)\s+){0,4}(?:interested in signing|keen to sign|monitoring|tracking|targeting|eyeing|linked with)\s+'+player,title,re.I):
         for club,pattern in clubs:
             if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
+    named_targets=explicit_named_targets(row,name)
+    interested.update(named_targets)
     if result['to_club']: interested.add(result['to_club'])
-    interested.discard(result['from_club'])
+    interested={club for club in interested if route_club_key(club)!=route_club_key(result['from_club'])}
+    if named_targets and not result['relationship_evidence']:
+        result['relationship_evidence']='headline_explicit' if 'headline_explicit' in named_targets.values() else 'publisher_description'
+    if len(interested)==1 and not result['to_club']:result['to_club']=next(iter(interested))
     result['interested_clubs']=sorted(interested)
     result['to_clubs']=sorted(interested)
     if len(interested)>1:
         result['to_club']=None
-        result['relationship_evidence']='headline_explicit'
+        if not result['relationship_evidence']:result['relationship_evidence']='headline_explicit'
     return result
 
 
@@ -707,6 +833,26 @@ def build(data, registry=None):
                 card['player_current_club']=clean_club_name(card['player_current_club'])
                 portrait=verified_portrait(card,entry,now)
                 if portrait:card['portrait_id']=portrait
+            # A complete route requires a named explicit target and a distinct,
+            # attributable current club. Do not use the feed tag as evidence.
+            if card.get('report_type') not in ('contract','pundit_suggestion') and card.get('to_clubs'):
+                current=card.get('current_club')
+                source=card.get('current_club_evidence')
+                if not current and card.get('player_metadata_source') in ('official_fpl','wikipedia_squad'):
+                    current=card.get('player_current_club')
+                    source=card.get('player_metadata_source')
+                if current and source in ('official_roster','official_fpl','wikipedia_squad','publisher_description','corroborated_publisher_claim','headline_explicit'):
+                    targets=[target for target in card['to_clubs'] if route_club_key(target)!=route_club_key(current)]
+                    card['to_clubs']=card['interested_clubs']=targets
+                    card['to_club']=targets[0] if len(targets)==1 else None
+                    if targets and not card.get('from_club'):
+                        card.update(from_club=current,from_club_evidence='current_club_inferred')
+                    if targets and card.get('direction')=='unclassified':
+                        context=route_club_key(r.get('club'))
+                        if context in {route_club_key(target) for target in targets}:
+                            card.update(direction='arrival',report_type='reported_interest',direction_evidence=card.get('relationship_evidence'))
+                        elif context==route_club_key(current):
+                            card.update(direction='departure',report_type='reported_exit',direction_evidence=card.get('relationship_evidence'))
             if card.get('current_club'):
                 card['current_club']=clean_club_name(card['current_club'])
             if card.get('from_club'):
@@ -985,3 +1131,4 @@ def main():
     for p in dest.glob('*.json'):
         if p.stem not in feeds: p.unlink()
 if __name__=='__main__': main()
+
