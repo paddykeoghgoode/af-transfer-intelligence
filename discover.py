@@ -29,7 +29,7 @@ class Links(HTMLParser):
         if tag=="a" and a.get("href") and re.search(r"(?:rss|atom|/feed)(?:[/?._-]|$)",a["href"],re.I): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
 def probe(domain, existing=(), language=None, extra=False):
-    from collect import is_transfer,date,NOW,CLUB_SOURCES
+    from collect import is_transfer,article_date,article_link,NOW,CLUB_SOURCES
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
     deadline=time.monotonic()+35
@@ -67,8 +67,8 @@ def probe(domain, existing=(), language=None, extra=False):
                 fresh=False
                 for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
                     title=e.findtext("title") or ""
-                    d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
-                    link=e.findtext("link") or next((a.get("href","") for a in e.findall("link") if a.get("rel","alternate")=="alternate"),"")
+                    d=article_date(e)
+                    link=article_link(e,url)
                     if not link.startswith("https://") or host(link)!=domain: continue
                     if d and 0<=(NOW-d).total_seconds()<14*86400 and (is_transfer(title,link,url) or (specialist and transfer_words.search(title))):
                         recent.add(title.lower())

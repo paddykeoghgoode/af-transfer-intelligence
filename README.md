@@ -1,5 +1,15 @@
 # AF | Transfer Intelligence
 
+**Transfer hub · Code updated 2026-12-27T04:33:33Z** · [Commit 8cf78dd](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/8cf78dd5e99fd1576e85dd6d4a60aaa06699cc17)
+
+Added 34 RSS feeds that returned recent articles during checks on 27 December, including the replacement Brighton feed. The collector now has 410 configured endpoints before discovery. Run `python3 check_sources.py` for a read-only check of these feeds. Each line shows the URL, status, distinct articles, transfer articles and article hosts.
+
+A named transfer with supported endpoints can appear on both clubs’ pages. The original source and publication time stay attached. Each additional club gets at most 24 linked reports per snapshot, newest first. Identical article links, ambiguous routes, questions, denials, contracts and opinion pieces cannot create extra cards through this process.
+
+**Transfer hub · Code updated 2026-12-26T23:35:04Z** · [Commit 8e91a28](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/8e91a285e1e605c01a665be0fb5946d7dc6bafb9)
+
+The collector rechecks retained news for January exits, renewed interest and approaches. Explicit player wording helps distinguish targets from incidental mentions. Duplicate headlines now keep the newest publication time across time zones. The dashboard still prioritises transfers within the 3,500-record limit.
+
 **Global football. Local sources.**
 
 AF Transfer Intelligence is a multilingual football news and transfer-reporting dashboard that brings together international publishers, local club coverage and emerging transfer stories in one searchable interface. It is designed to help readers discover reporting beyond the English-language football news cycle while keeping every article attributed to its original source.
