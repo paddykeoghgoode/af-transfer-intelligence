@@ -295996,6 +295996,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q42948040",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
     }
   },
   "balsa popovic": {
@@ -296042,6 +296047,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q37816706",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
     }
   },
   "bruno onyemaechi": {
@@ -296095,6 +296105,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q108218019",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
     }
   },
   "chiquinho": {
@@ -296146,6 +296161,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q17486571",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
     }
   },
   "clayton": {
@@ -296192,6 +296212,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q111947959",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
     }
   },
   "david carmo": {
@@ -296239,6 +296264,265 @@
           "Q336286"
         ],
         "player_id": "wikidata:Q56678375",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q56678375",
+      "club": "Olympiacos F.C.",
+      "date": "2026-12-26T20:38:02.773821+00:00"
+    }
+  },
+  "gelson martins": {
+    "aliases": [
+      "Gelson Martins"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Gelson Martins",
+    "candidate_key": "gelson martins",
+    "wiki_memberships": {
+      "Olympiacos F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gelson_Martins",
+        "position": "MF"
+      }
+    },
+    "current_club": "Olympiacos F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q17560793": {
+        "image_filename": "Russia-Portugal CC2017 (14) (cropped).jpg",
+        "qid": "Q17560793",
+        "name": "Gelson Martins",
+        "aliases": [
+          "Gelson Dany Batalha Martins"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q17560793",
+        "checked": 1798355579.4635718,
+        "birth_dates": [
+          {
+            "time": "+1995-05-11T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1011",
+          "Q45"
+        ],
+        "position_ids": [
+          "Q8025128"
+        ],
+        "photo_checked": 1798355580.7007306,
+        "player_id": "wikidata:Q17560793",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00"
+      }
+    }
+  },
+  "gustavo puerta": {
+    "aliases": [
+      "Gustavo Puerta"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Gustavo Puerta",
+    "candidate_key": "gustavo puerta",
+    "wiki_memberships": {
+      "Olympiacos F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gustavo_Puerta",
+        "position": "MF"
+      }
+    },
+    "current_club": "Olympiacos F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q116447721": {
+        "image_filename": "Gustavo Puerta 2023.jpg",
+        "qid": "Q116447721",
+        "name": "Gustavo Puerta",
+        "aliases": [
+          "Gustavo Adolfo Puerta Molano"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q116447721",
+        "checked": 1798355579.4635897,
+        "birth_dates": [
+          {
+            "time": "+2003-07-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q739"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "photo_checked": 1798355581.352458,
+        "player_id": "wikidata:Q116447721",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00"
+      }
+    }
+  },
+  "gustavo sa": {
+    "aliases": [
+      "Gustavo Sá"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Gustavo Sá",
+    "candidate_key": "gustavo sa",
+    "wiki_memberships": {
+      "Olympiacos F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gustavo_Sá",
+        "position": "MF"
+      }
+    },
+    "current_club": "Olympiacos F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q115733324": {
+        "image_filename": null,
+        "qid": "Q115733324",
+        "name": "Gustavo Sá",
+        "aliases": [
+          "Gustavo Filipe Alves de Freitas Azevedo e Sá"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q115733324",
+        "checked": 1798355579.4636047,
+        "birth_dates": [
+          {
+            "time": "+2004-11-11T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q45"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q115733324",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00"
+      }
+    }
+  },
+  "joel roca": {
+    "aliases": [
+      "Joel Roca"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Joel Roca",
+    "candidate_key": "joel roca",
+    "wiki_memberships": {
+      "Olympiacos F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Joel_Roca",
+        "position": "MF"
+      }
+    },
+    "current_club": "Olympiacos F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113628690": {
+        "image_filename": null,
+        "qid": "Q113628690",
+        "name": "Joel Roca",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113628690",
+        "checked": 1798355579.4636133,
+        "birth_dates": [
+          {
+            "time": "+2005-07-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          {
+            "time": "+2005-06-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q113628690",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00"
+      }
+    }
+  },
+  "jota silva": {
+    "aliases": [
+      "Jota Silva"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Jota Silva",
+    "candidate_key": "jota silva",
+    "wiki_memberships": {
+      "Olympiacos F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+        "observed_at": "2026-12-26T20:38:02.773821+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jota_Silva",
+        "position": "MF"
+      }
+    },
+    "current_club": "Olympiacos F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q105945662": {
+        "image_filename": "Jota Silva image upload jpg.jpg",
+        "qid": "Q105945662",
+        "name": "Jota Silva",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q105945662",
+        "checked": 1798355579.4636219,
+        "birth_dates": [
+          {
+            "time": "+1999-08-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q45"
+        ],
+        "position_ids": [
+          "Q1369558"
+        ],
+        "photo_checked": 1798355582.0058823,
+        "player_id": "wikidata:Q105945662",
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:02.773821+00:00"
       }
@@ -332028,101 +332312,6 @@
         "observed_at": "2026-12-26T20:38:02.773821+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Dimitrios_Stournaras",
         "position": "GK"
-      }
-    },
-    "current_club": "Olympiacos F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "gelson martins": {
-    "aliases": [
-      "Gelson Martins"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Gelson Martins",
-    "candidate_key": "gelson martins",
-    "wiki_memberships": {
-      "Olympiacos F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
-        "observed_at": "2026-12-26T20:38:02.773821+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gelson_Martins",
-        "position": "MF"
-      }
-    },
-    "current_club": "Olympiacos F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "gustavo puerta": {
-    "aliases": [
-      "Gustavo Puerta"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Gustavo Puerta",
-    "candidate_key": "gustavo puerta",
-    "wiki_memberships": {
-      "Olympiacos F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
-        "observed_at": "2026-12-26T20:38:02.773821+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gustavo_Puerta",
-        "position": "MF"
-      }
-    },
-    "current_club": "Olympiacos F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "gustavo sa": {
-    "aliases": [
-      "Gustavo Sá"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Gustavo Sá",
-    "candidate_key": "gustavo sa",
-    "wiki_memberships": {
-      "Olympiacos F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
-        "observed_at": "2026-12-26T20:38:02.773821+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gustavo_Sá",
-        "position": "MF"
-      }
-    },
-    "current_club": "Olympiacos F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "joel roca": {
-    "aliases": [
-      "Joel Roca"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Joel Roca",
-    "candidate_key": "joel roca",
-    "wiki_memberships": {
-      "Olympiacos F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
-        "observed_at": "2026-12-26T20:38:02.773821+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Joel_Roca",
-        "position": "MF"
-      }
-    },
-    "current_club": "Olympiacos F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "jota silva": {
-    "aliases": [
-      "Jota Silva"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Jota Silva",
-    "candidate_key": "jota silva",
-    "wiki_memberships": {
-      "Olympiacos F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
-        "observed_at": "2026-12-26T20:38:02.773821+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jota_Silva",
-        "position": "MF"
       }
     },
     "current_club": "Olympiacos F.C.",

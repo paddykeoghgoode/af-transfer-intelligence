@@ -142470,5 +142470,139 @@
     "position_ids": [
       "Q336286"
     ]
+  },
+  "Gelson Martins": {
+    "image_filename": "Russia-Portugal CC2017 (14) (cropped).jpg",
+    "qid": "Q17560793",
+    "name": "Gelson Martins",
+    "aliases": [
+      "Gelson Dany Batalha Martins"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q17560793",
+    "checked": 1798355579.4635718,
+    "birth_dates": [
+      {
+        "time": "+1995-05-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1011",
+      "Q45"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ],
+    "photo_checked": 1798355580.7007306
+  },
+  "Gustavo Puerta": {
+    "image_filename": "Gustavo Puerta 2023.jpg",
+    "qid": "Q116447721",
+    "name": "Gustavo Puerta",
+    "aliases": [
+      "Gustavo Adolfo Puerta Molano"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q116447721",
+    "checked": 1798355579.4635897,
+    "birth_dates": [
+      {
+        "time": "+2003-07-23T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q739"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798355581.352458
+  },
+  "Gustavo Sá": {
+    "image_filename": null,
+    "qid": "Q115733324",
+    "name": "Gustavo Sá",
+    "aliases": [
+      "Gustavo Filipe Alves de Freitas Azevedo e Sá"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q115733324",
+    "checked": 1798355579.4636047,
+    "birth_dates": [
+      {
+        "time": "+2004-11-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": []
+  },
+  "Joel Roca": {
+    "image_filename": null,
+    "qid": "Q113628690",
+    "name": "Joel Roca",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q113628690",
+    "checked": 1798355579.4636133,
+    "birth_dates": [
+      {
+        "time": "+2005-07-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      {
+        "time": "+2005-06-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": []
+  },
+  "Jota Silva": {
+    "image_filename": "Jota Silva image upload jpg.jpg",
+    "qid": "Q105945662",
+    "name": "Jota Silva",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q105945662",
+    "checked": 1798355579.4636219,
+    "birth_dates": [
+      {
+        "time": "+1999-08-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": [
+      "Q1369558"
+    ],
+    "photo_checked": 1798355582.0058823
   }
 }
