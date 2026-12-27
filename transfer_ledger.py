@@ -15,6 +15,11 @@ ROUNDUPS = {"https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-out
             "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"}
 
 
+LEGACY_HOSTS = set(OFFICIAL)
+OFFICIAL.update({"www.arsenal.com":"arsenal","www.avfc.co.uk":"aston-villa",
+                 "www.brightonandhovealbion.com":"brighton"})
+
+
 def ledger(rows):
     clubs, seen, links = {}, set(), set()
     for r in rows:
@@ -136,6 +141,11 @@ def publish(dest):
     dest.mkdir(exist_ok=True, parents=True)
     tmp = dest/"ledger.tmp"
     tmp.write_text(json.dumps(output, allow_nan=False))
+    tmp.replace(dest/"ledger-expanded.json")
+    # Earlier WordPress releases reject the whole document for an unknown host.
+    legacy=ledger([r for r in data["moves"] if urlsplit(r["announcement"]).hostname in LEGACY_HOSTS])
+    legacy.update(generated_at=output["generated_at"],cohorts=output["cohorts"])
+    tmp.write_text(json.dumps(legacy, allow_nan=False))
     tmp.replace(dest/"ledger.json")
     tmp.write_text(dashboard(output), encoding="utf-8")
     tmp.replace(dest/"index.html")

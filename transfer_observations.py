@@ -40,7 +40,7 @@ def capture(feeds, route, now, path=Path("transfer-observations.json")):
             url=link._replace(query="",fragment="").geturl()
             row=dict(player_id=player,seller=seller,buyer=club,source=url,reported_at=at.astimezone(timezone.utc).isoformat(),
                      observed=now.isoformat(),review_after=(now+timedelta(days=60)).isoformat(),
-                     status="awaiting_review")
+                     status="awaiting_review", byline=str(item.get("author") or "").strip().casefold()[:120])
             if key not in first or (row["reported_at"],url)<(first[key]["reported_at"],first[key]["source"]):
                 first[key]=row
     saved.update(first)

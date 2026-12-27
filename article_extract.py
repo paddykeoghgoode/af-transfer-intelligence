@@ -47,6 +47,11 @@ class ArticleParser(HTMLParser):
                         self.names.append((value,kind))
                 break
 
+def family_reference(key, text):
+    person=re.escape(normalise(key))
+    kin=r'(?:brother|sister|son|daughter|cousin|father|mother|herman[oa]|hij[oa]|prim[oa]|padre|frere|soeur|fils|fille|pere|fratello|sorella|figli[oa]|irmao|irma|filh[oa]|pai|bruder|schwester|sohn|vater)'
+    return bool(re.search(rf"\b{kin} (?:of |de |di |do |da |von |d['’]){person}\b|\b{person}(?:['’]s|s) (?:younger |older |little )?{kin}\b",normalise(text)))
+
 def extract(html, roster=(), learned=(), extra_authors=()):
     parser=ArticleParser()
     parser.feed(html[:1000000])
@@ -61,12 +66,10 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
     snippet=' '.join(snippet.split()[:25])
     # Read a bounded article window for identification only. Keep snippets short.
-    paragraphs=parser.paragraphs[:12]
+    paragraphs=parser.paragraphs[:16]
     family=normalise(' '.join([context]+paragraphs))
     def relative(key):
-        person=re.escape(key)
-        kin=r'(?:brother|sister|son|daughter|cousin)'
-        return re.search(rf"\b{kin} of {person}\b|\b{person}['’]s (?:younger |older )?{kin}\b",family)
+        return family_reference(key,family)
     candidates={k:v for k,v in candidates.items() if not relative(k)}
     matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',normalise(context))]
     if not matched:
@@ -75,14 +78,15 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     # Explicit positional descriptions in the introduction identify the footballer,
     # not the pundit or coach quoted in the headline.
     intro=' '.join(paragraphs+parser.descriptions[:1])
-    role_names=re.findall(r"\b(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|full-back)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
+    role_names=re.findall(r"\b(?i:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|full-back|delantero|defensa|centrocampista|portero|attaquant|milieu de terrain|défenseur|gardien|attaccante|difensore|centrocampista|portiere|atacante|zagueiro|goleiro|stürmer|verteidiger|torwart)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
     role_names=list({normalise(n):n for n in role_names if normalise(n) not in authors and not relative(normalise(n))}.values())
     role_player=role_names[0] if len(role_names)==1 else None
     if role_player and not matched:
         matched=[{'name':role_player}]
     identity=None
+    hits={}
     if not matched:
-        intro=normalise(' '.join(parser.metadata+paragraphs))
+        intro=normalise(' '.join(parser.headings[:2]+parser.metadata+paragraphs))
         hits={}
         for record in roster:
             for alias in record.get('aliases',[]):
@@ -94,8 +98,8 @@ def extract(html, roster=(), learned=(), extra_authors=()):
             identity=next(iter(hits.values()))
             matched=[{'name':identity['name']}]
     learned_player=None
-    if not matched:
-        intro=normalise(' '.join(parser.metadata+paragraphs))
+    if not matched and len(hits)<=1:
+        intro=normalise(' '.join(parser.headings[:2]+parser.metadata+paragraphs))
         hits={}
         for record in learned:
             name=record.get('display_name','')
@@ -109,4 +113,7 @@ def extract(html, roster=(), learned=(), extra_authors=()):
         if len(hits)==1:
             learned_player=next(iter(hits.values()))
             matched=[{'name':learned_player}]
+    if len(role_names)>1 or len(hits)>1:
+        matched=[]
+        role_player=learned_player=identity=None
     return {'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}

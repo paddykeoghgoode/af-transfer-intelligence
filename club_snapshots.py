@@ -3,6 +3,7 @@ import html, json, re, unicodedata
 from pathlib import Path
 from functools import lru_cache
 from datetime import datetime, timezone, timedelta
+from article_extract import family_reference
 from history import read_archive, article_key, parse_date
 from enrich import norm
 from collect import CLUBS, is_transfer, WINDOW_INTEREST
@@ -440,6 +441,12 @@ def seed_player(row):
     return next(iter(matches)) if len(matches)==1 else ''
 
 def player_name(row):
+    candidate=primary_name(row)
+    if candidate and family_reference(candidate, (row.get("title") or "")+" "+(row.get("snippet") or "")):
+        return ""
+    return candidate
+
+def primary_name(row):
     author_key=norm(row.get('author') or '')
     # A full verified name in the headline outranks a secondary player in the
     # publisher summary (for example an injured teammate or a comparison).
@@ -786,6 +793,7 @@ def unrelated_clause(row, candidate):
     if not candidate:return False
     title=norm(row.get('title',''))
     person=re.escape(norm(candidate))
+    if family_reference(candidate,title+' '+(row.get('snippet') or '')):return True
     kin=r'(?:brother|sister|son|daughter|cousin)'
     if re.search(rf"\b{kin} of {person}\b|\b{person}'s (?:younger |older )?{kin}\b",title):
         return True
@@ -943,6 +951,7 @@ def build(data, registry=None):
         name=profile.get('name')
         if profile.get('source')=='official_fpl' and name and profile.get('current_club') and profile.get('position'):
             player_profiles[norm(name)]=profile
+    originals={}
     international={}
     news={}
     groups={}
@@ -981,6 +990,9 @@ def build(data, registry=None):
         if language.strip().lower() not in ('english','en','en-gb','en-us'):
             # Supplemental coverage stays separate from the original-English
             # contract. Never infer player identities, routes or fees from MT.
+            original=' '.join(html.unescape(r['title']).split())
+            if original and len(original)<=400 and r['url'].startswith('https://') and len(r['url'])<=1024:
+                originals.setdefault(club,[]).append(dict(title=original,url=r['url'],source=r['source'][:100],language=language[:32],date=r['date']))
             translated = r.get('title_en')
             if not isinstance(translated, str):
                 continue
@@ -1242,6 +1254,11 @@ def build(data, registry=None):
         # Keep well below the WordPress two MiB download ceiling. English
         # records and feed counts retain their original meaning for old clients.
         supplements = []
+        if club in originals:
+            links={r['url']:r for r in originals[club]}
+            selected=sorted(links.values(),key=lambda r:r['date'],reverse=True)[:12]
+            if len(json.dumps(result[club],ensure_ascii=False).encode())<1850000:
+                result[club]['original_sources']=selected
         budget = 1900000 - len(json.dumps(result[club], ensure_ascii=False).encode())
         for _, item in sorted(international.get(club, []), key=lambda pair:pair[0], reverse=True):
             key = article_key(item['url']) or item['url']
@@ -1467,7 +1484,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         trusted_ev=ev in {('structured_article',),('official_roster_article',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
         identity_name=(row.get('player_identity') or {}).get('name') if iev in ('official_roster_name_match','wikipedia_squad_match') else None
         candidate=identity_name.strip() if isinstance(identity_name,str) and identity_name.strip() else (names[0].strip() if len(names)==1 and isinstance(names[0],str) else '')
-        if trusted_ev and candidate:
+        if trusted_ev and candidate and not unrelated_clause(row,candidate):
             name=norm(candidate)
             author_key=norm(row.get('author') or '')
             if name and (not author_key or name!=author_key) and not invalid_identity(candidate) and len((registry or {}).get(name,{}).get('authoritative_identities',{}))<=1 and (registry or {}).get(name,{}).get('identity_status') not in ('ambiguous','quarantined'):
@@ -1497,6 +1514,12 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         if entry.get('identity_status')!='verified' or len(identities)!=1: continue
         pid,identity=next(iter(identities.items()))
         if identity.get('source')!='wikidata' or not re.fullmatch(r'wikidata:Q[1-9][0-9]*',pid) or identity.get('player_id')!=pid: continue
+        claims=entry.get('wiki_memberships',{})
+        if len(claims)==1:
+            club,claim=next(iter(claims.items()))
+            observed=parse_date(claim.get('observed_at'))
+            if observed and timedelta(0)<=datetime.now(timezone.utc)-observed<=timedelta(days=7):
+                info['squad']={'club':club,'position':claim.get('position'),'observed':claim['observed_at']}
         aliases.setdefault(pid,[]).append(key)
     indexes['verified_player_aliases']={pid:sorted(keys) for pid,keys in aliases.items()}
     dest.mkdir(parents=True,exist_ok=True)
@@ -1515,7 +1538,14 @@ def main():
     from transfer_ledger import publish
     publish(dest/'verified')
     from transfer_observations import capture
-    capture(feeds,route_hubs,datetime.now(timezone.utc))
+    now=datetime.now(timezone.utc)
+    observations=capture(feeds,route_hubs,now)
+    from transfer_research import attach
+    aliases=json.loads(Path("archive-index/index.json").read_text())["verified_player_aliases"]
+    reviews=json.loads(Path("transfer-reviews.json").read_text())
+    attach(feeds,registry,observations,reviews,now,
+           lambda c: FEED_BY_CLUB.get(route_club_key(c),slug(c)),
+           {pid for pid,keys in aliases.items() if len(keys)==1})
     for club,feed in feeds.items():
         p=dest/(club+'.json'); tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(feed,ensure_ascii=False)); tmp.replace(p)
     for p in dest.glob('*.json'):
