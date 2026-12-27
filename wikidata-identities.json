@@ -143349,5 +143349,111 @@
       "Q336286"
     ],
     "photo_checked": 1798371516.0027926
+  },
+  "Fyodor Chalov": {
+    "image_filename": "Gol 8995 0.jpg",
+    "qid": "Q27049164",
+    "name": "Fyodor Chalov",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q27049164",
+    "checked": 1798372659.0296023,
+    "birth_dates": [
+      {
+        "time": "+1998-04-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q159"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798372660.3748536
+  },
+  "Giannis Michailidis": {
+    "image_filename": "Giannis Michailidis 2020.png",
+    "qid": "Q94730449",
+    "name": "Giannis Michailidis",
+    "aliases": [
+      "Ioannis Michaliidis"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q94730449",
+    "checked": 1798372659.0296185,
+    "birth_dates": [
+      {
+        "time": "+2000-02-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798372661.0254602
+  },
+  "Greg Taylor (Scottish footballer)": {
+    "image_filename": "Greg Taylor 2019 (cropped).jpg",
+    "qid": "Q24688832",
+    "name": "Greg Taylor",
+    "aliases": [
+      "Greg John Taylor"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q24688832",
+    "checked": 1798372659.0296292,
+    "birth_dates": [
+      {
+        "time": "+1997-11-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q145"
+    ],
+    "position_ids": [
+      "Q90173132"
+    ],
+    "photo_checked": 1798372661.6665354
+  },
+  "Jiří Pavlenka": {
+    "image_filename": "Jiří Pavlenka, CZE-NIR 2019-10-14 (4).jpg",
+    "qid": "Q15124046",
+    "name": "Jiří Pavlenka",
+    "aliases": [
+      "Jiri Pavlenka"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q15124046",
+    "checked": 1798372659.0296433,
+    "birth_dates": [
+      {
+        "time": "+1992-04-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q213"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo_checked": 1798372662.3280976
   }
 }

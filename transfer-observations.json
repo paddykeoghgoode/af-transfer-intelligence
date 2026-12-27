@@ -1,1 +1,112 @@
-{}
+{
+  "fpl:2026-27:122|brighton|liverpool": {
+    "buyer": "liverpool",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:122",
+    "reported_at": "2026-12-26T16:29:45+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "brighton",
+    "source": "https://footballwhispers.com/blog/liverpool-yankuba-minteh-man-utd-nico-schlotterbeck-transfer-news/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:369|liverpool|bayern-munich": {
+    "buyer": "bayern-munich",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:369",
+    "reported_at": "2026-12-26T09:00:00+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "liverpool",
+    "source": "https://www.bavarianfootballworks.com/bayern-munich-transfer-news-rumors/298130/liverpool-manager-andoni-iraola-plays-coy-on-rio-ngumoha-bayern-munich-links",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:392|manchester-city|marseille": {
+    "buyer": "marseille",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:392",
+    "reported_at": "2026-12-27T11:28:26+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "manchester-city",
+    "source": "https://www.getfootballnewsfrance.com/2026/marseille-join-the-race-to-sign-manchester-citys-rayan-ait-nouri/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:411|manchester-city|barcelona": {
+    "buyer": "barcelona",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:411",
+    "reported_at": "2026-12-26T09:17:49+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "manchester-city",
+    "source": "https://www.teamtalk.com/manchester-city/real-madrid-manchester-city-erling-haaland-barcelona",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:415|manchester-united|juventus": {
+    "buyer": "juventus",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:415",
+    "reported_at": "2026-12-25T18:43:23+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "manchester-united",
+    "source": "https://thepeoplesperson.com/2026/12/25/juventus-contact-patrick-dorgu-as-man-united-reject-loan-326110/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:41|aston-villa|atletico-madrid": {
+    "buyer": "atletico-madrid",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:41",
+    "reported_at": "2026-12-26T08:58:16+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "aston-villa",
+    "source": "https://thehardtackle.com/transfer-news/2026/12/26/atletico-madrid-line-up-january-move-for-emiliano-buendia/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:422|manchester-united|galatasaray": {
+    "buyer": "galatasaray",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:422",
+    "reported_at": "2026-12-26T15:59:19+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "manchester-united",
+    "source": "https://sportwitness.co.uk/manchester-united-man-offered-as-january-exit-seems-likely-clubs-being-lined-up/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:429|manchester-united|bayern-munich": {
+    "buyer": "bayern-munich",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:429",
+    "reported_at": "2026-12-26T17:51:09+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "manchester-united",
+    "source": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:55|aston-villa|newcastle-united": {
+    "buyer": "newcastle-united",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:55",
+    "reported_at": "2026-12-25T19:15:13+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "aston-villa",
+    "source": "https://www.givemesport.com/newcastle-finally-replace-isak-with-ollie-watkins/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:78|bournemouth|manchester-city": {
+    "buyer": "manchester-city",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:78",
+    "reported_at": "2026-12-27T07:00:05+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "bournemouth",
+    "source": "https://mancitynews.com/man-city-transfer-news-junior-kroupi-3/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:94|brentford|arsenal": {
+    "buyer": "arsenal",
+    "observed": "2026-12-27T11:58:50.491130+00:00",
+    "player_id": "fpl:2026-27:94",
+    "reported_at": "2026-12-26T00:20:11+00:00",
+    "review_after": "2027-02-25T11:58:50.491130+00:00",
+    "seller": "brentford",
+    "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
+    "status": "awaiting_review"
+  }
+}
