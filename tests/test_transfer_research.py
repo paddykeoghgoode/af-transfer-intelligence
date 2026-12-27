@@ -65,3 +65,27 @@ class Research(unittest.TestCase):
         self.assertEqual(result["2-0"]["n"],30)
         reviews["1-1"]["reviewed_at"]=now.isoformat()
         self.assertFalse(calibrated_links(rows,reviews,now))
+
+    def test_profile_links(self):
+        from club_snapshots import link_profiles, publish_history_indexes
+        now=datetime.now(timezone.utc)
+        claims=dict(name='John Smith',squad=dict(club='Porto',observed=now.isoformat()))
+        wiki=dict(player_id='wiki:john smith|porto',name='John Smith',current_club='Porto',source='wikipedia_squad')
+        player=dict(player_id='fpl:2026-27:14',player_code=963,name='John Smith',current_club='Arsenal',source='official_fpl')
+        def item(identity):
+            return dict(player_identity=identity,player_id=identity['player_id'],player_name=identity['name'],
+                        club='Arsenal',kind='transfer',title='John Smith linked with a move',
+                        url='https://news.test/story',date=now.isoformat())
+        with tempfile.TemporaryDirectory() as d:
+            publish_history_indexes([item(player),dict(item(player),club='Fulham')],Path(d))
+            archive=json.loads((Path(d)/'index.json').read_text())
+            self.assertEqual(archive['players'][archive['fpl_codes']['963']]['reports'],1)
+            archive['players']['test']=claims
+            archive['verified_player_aliases']={'wikidata:Q2':['test']}
+            items=[item(wiki),item(player),item(dict(wiki,current_club='Roma'))]
+            link_profiles({'a':{'items':items}},archive,now)
+            self.assertEqual([x.get('archive_profile') for x in items],['wikidata:Q2','fpl-code:963',None])
+            archive['verified_player_aliases']['wikidata:Q3']=['test']
+            one=item(wiki)
+            link_profiles({'a':{'items':[one]}},archive,now)
+            self.assertNotIn('archive_profile',one)

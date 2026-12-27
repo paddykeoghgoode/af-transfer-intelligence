@@ -1465,6 +1465,8 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     from history import atomic_write
     groups={}
     group_names={}
+    fpl={}
+    fpl_seen=set()
     seen=set()
     for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
         if row.get('kind')!='transfer': continue
@@ -1484,6 +1486,18 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         trusted_ev=ev in {('structured_article',),('official_roster_article',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
         identity_name=(row.get('player_identity') or {}).get('name') if iev in ('official_roster_name_match','wikipedia_squad_match') else None
         candidate=identity_name.strip() if isinstance(identity_name,str) and identity_name.strip() else (names[0].strip() if len(names)==1 and isinstance(names[0],str) else '')
+        identity=row.get('player_identity') or {}
+        code=identity.get('player_code')
+        if (identity.get('source')=='official_fpl' and type(code) is int and code>0
+                and re.fullmatch(r'fpl:20[0-9]{2}-[0-9]{2}:[1-9][0-9]*',identity.get('player_id') or '')
+                and identity.get('name') and norm(identity['name'])!=norm(row.get('author') or '')
+                and not invalid_identity(identity['name']) and not unrelated_clause(row,identity['name'])
+                and (code,key) not in fpl_seen):
+            archive_key=hashlib.sha256(f'fpl-code:{code}'.encode()).hexdigest()[:24]
+            fpl_seen.add((code,key))
+            fpl[archive_key]=code
+            groups.setdefault(('players',archive_key),[]).append(row)
+            group_names.setdefault(archive_key,identity['name'])
         if trusted_ev and candidate and not unrelated_clause(row,candidate):
             name=norm(candidate)
             author_key=norm(row.get('author') or '')
@@ -1509,6 +1523,14 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         indexes[kind][key]=info
     aliases={}
     for key,info in indexes['players'].items():
+        if key in fpl:
+            code=fpl[key]
+            indexes.setdefault('fpl_codes',{})[str(code)]=key
+            latest=groups['players',key][0]['player_identity']
+            info['fpl_code']=code
+            info['squad']={'club':latest.get('current_club'),'position':latest.get('position'),
+                           'observed':latest.get('observed_at'),'source':'FPL'}
+            continue
         entry=registry.get(norm(info['name']),{})
         identities=entry.get('authoritative_identities',{})
         if entry.get('identity_status')!='verified' or len(identities)!=1: continue
@@ -1524,6 +1546,32 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     indexes['verified_player_aliases']={pid:sorted(keys) for pid,keys in aliases.items()}
     dest.mkdir(parents=True,exist_ok=True)
     atomic_write(dest/'index.json',json.dumps(indexes,ensure_ascii=False).encode())
+
+def link_profiles(feeds,archive,now):
+    """Keep the original feed ID. Resolve a separate link only with matching evidence."""
+    links={}
+    for pid,keys in archive['verified_player_aliases'].items():
+        if len(keys)!=1:
+            continue
+        info=archive['players'][keys[0]]
+        claim=info.get('squad') or {}
+        at=parse_date(claim.get('observed'))
+        if claim.get('club') and at and timedelta(0)<=now-at<=timedelta(days=7):
+            links.setdefault((norm(info['name']),norm(claim['club'])),set()).add(pid)
+    for feed in feeds.values():
+        for row in feed['items']:
+            identity=row.get('player_identity') or {}
+            if not row.get('player_id') or identity.get('player_id')!=row['player_id']:
+                continue
+            if norm(identity.get('name') or '')!=norm(row.get('player_name') or ''):
+                continue
+            code=identity.get('player_code')
+            if identity.get('source')=='official_fpl' and type(code) is int and str(code) in archive.get('fpl_codes',{}):
+                row['archive_profile']='fpl-code:'+str(code)
+            elif identity.get('source')=='wikipedia_squad' and row['player_id'].startswith('wiki:'):
+                targets=links.get((norm(identity['name']),norm(identity.get('current_club') or '')),set())
+                if len(targets)==1:
+                    row['archive_profile']=next(iter(targets))
 
 def main():
     data=json.loads(Path('data.json').read_text())
@@ -1541,7 +1589,9 @@ def main():
     now=datetime.now(timezone.utc)
     observations=capture(feeds,route_hubs,now)
     from transfer_research import attach
-    aliases=json.loads(Path("archive-index/index.json").read_text())["verified_player_aliases"]
+    archive=json.loads(Path("archive-index/index.json").read_text())
+    aliases=archive["verified_player_aliases"]
+    link_profiles(feeds,archive,now)
     reviews=json.loads(Path("transfer-reviews.json").read_text())
     attach(feeds,registry,observations,reviews,now,
            lambda c: FEED_BY_CLUB.get(route_club_key(c),slug(c)),

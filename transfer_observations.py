@@ -11,6 +11,25 @@ def capture(feeds, route, now, path=Path("transfer-observations.json")):
     if not isinstance(saved,dict):
         raise ValueError("Invalid observations")
     first={}
+    # Restore missing bylines for early captures only on exact article and timestamp.
+    authors={}
+    for feed in feeds.values():
+        for item in feed.get('items',[]):
+            author=str(item.get('author') or '').strip().casefold()
+            if not author or len(author)>120:
+                continue
+            try:
+                link=urlsplit(item['url'])._replace(query='',fragment='').geturl()
+                at=datetime.fromisoformat(item['date'].replace('Z','+00:00')).astimezone(timezone.utc).isoformat()
+                authors.setdefault((item.get('player_id'),link,at),set()).add(author)
+            except (TypeError,KeyError,ValueError,AttributeError):
+                continue
+    updated=False
+    for row in saved.values():
+        hits=authors.get((row.get('player_id'),row.get('source'),row.get('reported_at')),set())
+        if 'byline' not in row and len(hits)==1:
+            row['byline']=next(iter(hits))
+            updated=True
     for club,feed in feeds.items():
         for item in feed.get("items",[]):
             if item.get("direction")!="arrival" or item.get("kind")!="transfer":
@@ -44,7 +63,7 @@ def capture(feeds, route, now, path=Path("transfer-observations.json")):
             if key not in first or (row["reported_at"],url)<(first[key]["reported_at"],first[key]["source"]):
                 first[key]=row
     saved.update(first)
-    if first or not path.exists():
+    if first or updated or not path.exists():
         tmp=path.with_suffix(".tmp")
         tmp.write_text(json.dumps(saved,sort_keys=True,indent=2)+"\n")
         tmp.replace(path)
