@@ -142736,5 +142736,110 @@
       "Q90173132"
     ],
     "photo_checked": 1798363937.381409
+  },
+  "Marius Mouandilmadji": {
+    "image_filename": "Marius Mouandilmadji, 06012026 (cropped).jpg",
+    "qid": "Q55956377",
+    "name": "Marius Mouandilmadji",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q55956377",
+    "checked": 1798365740.8419464,
+    "birth_dates": [
+      {
+        "time": "+1998-01-22T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q657"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798365742.1355054
+  },
+  "Nair Tiknizyan": {
+    "image_filename": "Nair Tiknizyan 2021.jpg",
+    "qid": "Q40467236",
+    "name": "Nair Tiknizyan",
+    "aliases": [
+      "Nair Hovhannesi Tiknizyan"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q40467236",
+    "checked": 1798365740.8419638,
+    "birth_dates": [
+      {
+        "time": "+1999-05-12T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q159"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798365742.7363467
+  },
+  "Panagiotis Retsos": {
+    "image_filename": "Panagiotis-Retsos-August-2018.jpg",
+    "qid": "Q27048847",
+    "name": "Panagiotis Retsos",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q27048847",
+    "checked": 1798365740.8419757,
+    "birth_dates": [
+      {
+        "time": "+1998-08-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q258",
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798365743.3357916
+  },
+  "Remo Freuler": {
+    "image_filename": "RemoFreuler.jpg",
+    "qid": "Q16595441",
+    "name": "Remo Freuler",
+    "aliases": [
+      "Remo Marco Freuler"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16595441",
+    "checked": 1798365740.8419888,
+    "birth_dates": [
+      {
+        "time": "+1992-04-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798365743.9557836
   }
 }
