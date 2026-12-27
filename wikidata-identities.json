@@ -144615,5 +144615,102 @@
       "checked": 1798412253.157994
     },
     "photo_checked": 1798412253.1579986
+  },
+  "Erik Palmer-Brown": {
+    "image_filename": "FC RB Salzburg versus FK Austria Wien (28. September 2019) 07.jpg",
+    "qid": "Q16887738",
+    "name": "Erik Palmer-Brown",
+    "aliases": [
+      "Erik Ross Palmer-Brown"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16887738",
+    "checked": 1798413509.9431896,
+    "birth_dates": [
+      {
+        "time": "+1997-04-24T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q30"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798413511.172923
+  },
+  "Etienne Camara": {
+    "image_filename": "ETIENNE CAMARA.jpg",
+    "qid": "Q104764325",
+    "name": "Etienne Camara",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q104764325",
+    "checked": 1798413509.9432044,
+    "birth_dates": [
+      {
+        "time": "+2003-03-30T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798413511.7499256
+  },
+  "Facundo Pellistri": {
+    "image_filename": "Facundo Pellistri WC2022.jpg",
+    "qid": "Q72091732",
+    "name": "Facundo Pellistri",
+    "aliases": [
+      "Facundo Pellistri Rebollo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q72091732",
+    "checked": 1798413509.9432163,
+    "birth_dates": [
+      {
+        "time": "+2001-12-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q77"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798413512.3002715
+  },
+  "Giannis Bokos": {
+    "image_filename": null,
+    "qid": "Q138608014",
+    "name": "Giannis Bokos",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q138608014",
+    "checked": 1798413509.943225,
+    "birth_dates": [
+      {
+        "time": "+2007-02-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
   }
 }
