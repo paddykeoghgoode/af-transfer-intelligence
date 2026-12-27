@@ -3,7 +3,7 @@ import json
 import math
 import unicodedata
 import re
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
@@ -96,12 +96,23 @@ li{margin:.75rem 0}section{margin:2rem 0}div{overflow:auto}summary{cursor:pointe
 <p>Selected permanent moves only. These figures cover the deals listed here.
 Fees exclude conditional add-ons. A dash means no recorded deal on that side.
 Undisclosed means the source gives no exact base fee. These moves are excluded from fee totals.</p></header>''']
-    for window in sorted(data["clubs"],reverse=True):
+    if data.get("generated_at"):
+        stamp = datetime.fromtimestamp(data["generated_at"], timezone.utc)
+        page.append(f'<p>Dashboard generated {stamp:%d %b %Y %H:%M} UTC. Coverage is partial.</p>')
+    for window in sorted(data["clubs"], key=lambda w: (w[:4], w.endswith("summer")), reverse=True):
         page.append(f'<section><h2>{name(window)}</h2><div><table><thead><tr><th>Club</th>'
-                    '<th>Spending</th><th>Income</th></tr></thead><tbody>')
+                    '<th>Spending</th><th>Income</th><th>Balance of listed deals</th></tr></thead><tbody>')
         for club, row in sorted(data["clubs"][window].items()):
+            balance = "Unavailable"
+            currencies = {c for side in row.values() for c in side["known"]}
+            if len(currencies) == 1 and not any(side["undisclosed"] for side in row.values()):
+                currency = currencies.pop()
+                spend = row.get("spending", {}).get("known", {}).get(currency, 0)
+                income = row.get("income", {}).get("known", {}).get(currency, 0)
+                label = "Net spend" if spend >= income else "Net income"
+                balance = f"{label} {currency} {abs(spend-income):,}"
             page.append(f'<tr><th scope="row">{name(club)}</th><td>{amounts(row.get("spending"))}</td>'
-                        f'<td>{amounts(row.get("income"))}</td></tr>')
+                        f'<td>{amounts(row.get("income"))}</td><td>{balance}</td></tr>')
         page.append('</tbody></table></div><details open><summary>Deals and club announcements</summary><ul>')
         for r in data["transfers"]:
             if r["window"] != window:
@@ -116,6 +127,7 @@ Undisclosed means the source gives no exact base fee. These moves are excluded f
 def publish(dest):
     data = json.loads(Path(__file__).with_name("reviewed_moves.json").read_text())
     output = ledger(data["moves"])
+    output["generated_at"] = int(datetime.now(timezone.utc).timestamp())
     output["cohorts"] = {band: likelihood(data["outcomes"], date.today(), band)
                          for band in ("single", "corroborated")}
     dest.mkdir(exist_ok=True, parents=True)
