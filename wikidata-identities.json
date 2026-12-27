@@ -142319,5 +142319,156 @@
       "Q280658"
     ],
     "photo_checked": 1798350298.4858775
+  },
+  "Ayoub El Kaabi": {
+    "image_filename": "Ayoub El Kaabi France v Morocco 9 July 2026-131.jpg",
+    "qid": "Q42948040",
+    "name": "Ayoub El Kaabi",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q42948040",
+    "checked": 1798353335.0764327,
+    "birth_dates": [
+      {
+        "time": "+1993-06-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1028"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798353336.2713768
+  },
+  "Balša Popović": {
+    "image_filename": null,
+    "qid": "Q37816706",
+    "name": "Balša Popović",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q37816706",
+    "checked": 1798353335.0764499,
+    "birth_dates": [
+      {
+        "time": "+2000-06-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q236"
+    ],
+    "position_ids": []
+  },
+  "Bruno Onyemaechi": {
+    "image_filename": null,
+    "qid": "Q108218019",
+    "name": "Sopuruchukwu Onyemaechi",
+    "aliases": [
+      "Sopuruchukwu Bruno Onyemaechi",
+      "Bruno Onyemaechi"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q108218019",
+    "checked": 1798353335.076465,
+    "birth_dates": [
+      {
+        "time": "+1999-04-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1033"
+    ],
+    "position_ids": [
+      "Q124650007",
+      "Q268258",
+      "Q280658"
+    ]
+  },
+  "Chiquinho (footballer, born 1995)": {
+    "image_filename": "Chiquinho, SLB 2023.png",
+    "qid": "Q17486571",
+    "name": "Chiquinho",
+    "aliases": [
+      "Francisco Leonel Lima Silva Machado"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q17486571",
+    "checked": 1798353335.0764787,
+    "birth_dates": [
+      {
+        "time": "+1995-07-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798353336.863877
+  },
+  "Clayton (footballer, born 1999)": {
+    "image_filename": null,
+    "qid": "Q111947959",
+    "name": "Clayton",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q111947959",
+    "checked": 1798353335.0764868,
+    "birth_dates": [
+      {
+        "time": "+1999-01-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q155"
+    ],
+    "position_ids": []
+  },
+  "David Carmo": {
+    "image_filename": null,
+    "qid": "Q56678375",
+    "name": "David Carmo",
+    "aliases": [
+      "David Mota Veiga Teixeira Carmo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q56678375",
+    "checked": 1798353335.0764968,
+    "birth_dates": [
+      {
+        "time": "+1999-07-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
   }
 }
