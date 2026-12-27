@@ -1,13 +1,17 @@
 """Reviewed permanent transfers only. RSS is never a confirmation source."""
 import json
 import math
+import unicodedata
 import re
 from datetime import date
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 
-OFFICIAL = {"www.manutd.com": "manchester-united", "english.ajax.nl": "ajax"}
+OFFICIAL = {"www.manutd.com": "manchester-united", "english.ajax.nl": "ajax",
+            "www.mancity.com": "manchester-city", "www.liverpoolfc.com": "liverpool",
+            "www.chelseafc.com": "chelsea"}
+ROUNDUPS = {"https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"}
 
 
 def ledger(rows):
@@ -16,16 +20,18 @@ def ledger(rows):
         src, dst = r["seller"], r["buyer"]
         window = r["window"]
         url = urlsplit(r["announcement"])
-        key = window, r["player"], src, dst
-        if (r["status"] != "completed" or not r["player"].strip()
+        player = "".join(c for c in unicodedata.normalize("NFKD", r["player"].casefold()) if c.isalnum())
+        key = window, player, src
+        link = url.netloc, url.path.rstrip("/"), player if r["announcement"] in ROUNDUPS else ""
+        if (r["status"] != "completed" or not player or url.fragment or url.query
                 or not re.fullmatch(r"20[0-9]{2}-(winter|summer)", window)
                 or not all(re.fullmatch("[a-z0-9-]+", c) for c in (src, dst))
-                or src == dst or key in seen or url.path in links
+                or src == dst or key in seen or link in links
                 or url.scheme != "https" or not url.path.strip("/")
                 or OFFICIAL.get(url.netloc) not in (src, dst)):
             raise ValueError("Invalid or duplicate reviewed transfer")
         seen.add(key)
-        links.add(url.path)
+        links.add(link)
         fee, currency = r["base_fee"], r["currency"]
         if fee is None:
             if currency is not None:
@@ -89,7 +95,7 @@ li{margin:.75rem 0}section{margin:2rem 0}div{overflow:auto}summary{cursor:pointe
 <body><header><a href="../../">Attacking Football</a><h1>Confirmed transfers</h1>
 <p>Selected permanent moves only. These figures cover the deals listed here.
 Fees exclude conditional add-ons. A dash means no recorded deal on that side.
-Undisclosed amounts are excluded from totals.</p></header>''']
+Undisclosed means the source gives no exact base fee. These moves are excluded from fee totals.</p></header>''']
     for window in sorted(data["clubs"],reverse=True):
         page.append(f'<section><h2>{name(window)}</h2><div><table><thead><tr><th>Club</th>'
                     '<th>Spending</th><th>Income</th></tr></thead><tbody>')

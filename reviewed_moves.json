@@ -69,6 +69,156 @@
       "currency": "EUR",
       "status": "completed",
       "announcement": "https://english.ajax.nl/articles/brian-brobbey-leaves-for-sunderland/"
+    },
+    {
+      "player": "Jorrel Hato",
+      "window": "2025-summer",
+      "seller": "ajax",
+      "buyer": "chelsea",
+      "base_fee": 44180000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/jorrel-hato-leaves-for-chelsea"
+    },
+    {
+      "player": "Carlos Forbs",
+      "window": "2023-summer",
+      "seller": "manchester-city",
+      "buyer": "ajax",
+      "base_fee": 14000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-sign-carlos-roberto-forbs-borges/"
+    },
+    {
+      "player": "Sean Steur",
+      "window": "2026-summer",
+      "seller": "ajax",
+      "buyer": "newcastle-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/sean-steur-joins-newcastle-united/"
+    },
+    {
+      "player": "Elliot Anderson",
+      "window": "2026-summer",
+      "seller": "nottingham-forest",
+      "buyer": "manchester-city",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.mancity.com/news/mens/elliot-anderson-signs-for-man-city-63920416"
+    },
+    {
+      "player": "Bradley Barcola",
+      "window": "2026-summer",
+      "seller": "psg",
+      "buyer": "liverpool",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.liverpoolfc.com/news/liverpool-sign-bradley-barcola-paris-saint-germain"
+    },
+    {
+      "player": "Valentín Barco",
+      "window": "2026-summer",
+      "seller": "strasbourg",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Pep Chavarría",
+      "window": "2026-summer",
+      "seller": "rayo-vallecano",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Maxence Lacroix",
+      "window": "2026-summer",
+      "seller": "crystal-palace",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Emiliano Martínez",
+      "window": "2026-summer",
+      "seller": "aston-villa",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Marco Palestra",
+      "window": "2026-summer",
+      "seller": "atalanta",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Geovany Quenda",
+      "window": "2026-summer",
+      "seller": "sporting-cp",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Morgan Rogers",
+      "window": "2026-summer",
+      "seller": "aston-villa",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Danny Welbeck",
+      "window": "2026-summer",
+      "seller": "brighton",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Harrison Bettoni",
+      "window": "2026-summer",
+      "seller": "wigan-athletic",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Alfie Osborne",
+      "window": "2026-summer",
+      "seller": "hearts",
+      "buyer": "chelsea",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
     }
   ],
   "outcomes": []
