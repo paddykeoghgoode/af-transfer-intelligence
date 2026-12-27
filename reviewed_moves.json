@@ -479,6 +479,46 @@
       "currency": null,
       "status": "completed",
       "announcement": "https://english.ajax.nl/articles/marcos-leonardo-joins-ajax-from-al-hilal/"
+    },
+    {
+      "player": "Oscar Gloukh",
+      "window": "2025-summer",
+      "seller": "rb-salzburg",
+      "buyer": "ajax",
+      "base_fee": 14750000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-rb-salzburg-reach-agreement-on-oscar-gloukh/"
+    },
+    {
+      "player": "Kenneth Taylor",
+      "window": "2026-winter",
+      "seller": "ajax",
+      "buyer": "lazio",
+      "base_fee": 16850000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-lazio-reach-agreement-on-kenneth-taylor/"
+    },
+    {
+      "player": "Josip Šutalo",
+      "window": "2023-summer",
+      "seller": "dinamo-zagreb",
+      "buyer": "ajax",
+      "base_fee": 20500000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-dinamo-zagreb-reach-agreement-on-sutalo/"
+    },
+    {
+      "player": "Owen Wijndal",
+      "window": "2022-summer",
+      "seller": "az-alkmaar",
+      "buyer": "ajax",
+      "base_fee": 10000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-az-reach-agreement-for-owen-wijndal"
     }
   ],
   "outcomes": []

@@ -91,3 +91,13 @@ class LedgerTests(unittest.TestCase):
         united_row = next(part for part in page.split("<tr>") if ">Manchester United</th>" in part)
         self.assertNotIn("GBP 0", united_row.split("</tr>")[0])
         self.assertIn("Free transfer", page)
+
+    def test_reviewed_base_fees(self):
+        from transfer_ledger import dashboard
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
+        data = ledger(rows)
+        ajax = data["clubs"]["2022-summer"]["ajax"]
+        self.assertEqual(ajax["spending"]["known"], {"EUR": 10000000})
+        self.assertIn("Net income EUR 142,370,000", dashboard(data))
+        self.assertEqual(data["clubs"]["2026-winter"]["lazio"]["spending"]["known"]["EUR"], 16850000)
+        self.assertIn("Known base fees for 1 of 2 listed moves. Undisclosed: 1.", dashboard(ledger([rows[1], next(r for r in rows if r["player"]=="Oscar Gloukh")])))
