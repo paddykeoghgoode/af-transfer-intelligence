@@ -9,6 +9,16 @@
     "source": "https://footballwhispers.com/blog/liverpool-yankuba-minteh-man-utd-nico-schlotterbeck-transfer-news/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:160|aston-villa|roma": {
+    "buyer": "roma",
+    "observed": "2026-12-27T20:56:34.184542+00:00",
+    "player_id": "fpl:2026-27:160",
+    "reported_at": "2026-12-27T19:35:00+00:00",
+    "review_after": "2027-02-25T20:56:34.184542+00:00",
+    "seller": "aston-villa",
+    "source": "https://football-italia.net/report-roma-renew-interest-in-chelsea-garnacho/",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:369|liverpool|bayern-munich": {
     "buyer": "bayern-munich",
     "observed": "2026-12-27T11:58:50.491130+00:00",
