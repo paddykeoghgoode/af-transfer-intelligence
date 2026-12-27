@@ -97,7 +97,14 @@ class LedgerTests(unittest.TestCase):
         rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
         data = ledger(rows)
         ajax = data["clubs"]["2022-summer"]["ajax"]
-        self.assertEqual(ajax["spending"]["known"], {"EUR": 10000000})
-        self.assertIn("Net income EUR 142,370,000", dashboard(data))
+        self.assertEqual(ajax["spending"]["known"], {"EUR": 41250000})
+        self.assertIn("Net income EUR 111,120,000", dashboard(data))
         self.assertEqual(data["clubs"]["2026-winter"]["lazio"]["spending"]["known"]["EUR"], 16850000)
         self.assertIn("Known base fees for 1 of 2 listed moves. Undisclosed: 1.", dashboard(ledger([rows[1], next(r for r in rows if r["player"]=="Oscar Gloukh")])))
+
+    def test_city_ledger(self):
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
+        summer = ledger(rows)["clubs"]["2026-summer"]
+        self.assertGreaterEqual(summer["manchester-city"]["income"]["undisclosed"], 3)
+        self.assertGreaterEqual(summer["leeds-united"]["spending"]["undisclosed"], 1)
+        self.assertEqual([r["buyer"] for r in rows if r["player"]=="Pierce Charles"], ["manchester-city"])

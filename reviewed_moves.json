@@ -519,6 +519,66 @@
       "currency": "EUR",
       "status": "completed",
       "announcement": "https://english.ajax.nl/articles/ajax-and-az-reach-agreement-for-owen-wijndal"
+    },
+    {
+      "player": "Nico González",
+      "window": "2026-summer",
+      "seller": "manchester-city",
+      "buyer": "newcastle-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.mancity.com/news/mens/nico-gonzalez-joins-newcastle-man-city-63923363"
+    },
+    {
+      "player": "Savinho",
+      "window": "2026-summer",
+      "seller": "manchester-city",
+      "buyer": "tottenham-hotspur",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.mancity.com/news/mens/savinho-joins-tottenham-hotspur-63923242"
+    },
+    {
+      "player": "James Trafford",
+      "window": "2026-summer",
+      "seller": "manchester-city",
+      "buyer": "leeds-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.mancity.com/citytv/mens/james-trafford-man-city-best-bits-63921612"
+    },
+    {
+      "player": "Pierce Charles",
+      "window": "2026-summer",
+      "seller": "sheffield-wednesday",
+      "buyer": "manchester-city",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.mancity.com/news/mens/pierce-charles-signs-63919126"
+    },
+    {
+      "player": "Carter Pinnington",
+      "window": "2026-summer",
+      "seller": "liverpool",
+      "buyer": "west-bromwich-albion",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.liverpoolfc.com/news/carter-pinnington-joins-west-bromwich-albion"
+    },
+    {
+      "player": "Steven Bergwijn",
+      "window": "2022-summer",
+      "seller": "tottenham-hotspur",
+      "buyer": "ajax",
+      "base_fee": 31250000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-tottenham-hotspur-reach-agreement-for-steven-bergwijn/"
     }
   ],
   "outcomes": []
