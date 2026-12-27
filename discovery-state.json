@@ -12331,5 +12331,38 @@
       "https://empireofthekop.com/category/transfer-rumours/feed/"
     ],
     "status": "validated"
+  },
+  "feed:https://arsenalstation.com/tag/transfer-news/feed/": {
+    "checked": 1798350158.4039402,
+    "feed": [
+      "arsenalstation.com",
+      "English",
+      "https://arsenalstation.com/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:arsenalstation.com": {
+    "checked": 1798350158.4040432,
+    "status": "checked"
+  },
+  "extra:grandoldteam.com": {
+    "checked": 1798350168.8582017,
+    "status": "checked"
+  },
+  "extra:celticquicknews.co.uk": {
+    "checked": 1798350171.3308713,
+    "status": "checked"
+  },
+  "extra:westlondonsport.com": {
+    "checked": 1798350174.2645504,
+    "status": "checked"
+  },
+  "extra:manunitednews.com": {
+    "checked": 1798350174.2645617,
+    "status": "checked"
+  },
+  "extra:mirror.co.uk": {
+    "checked": 1798350174.2645664,
+    "status": "checked"
   }
 }

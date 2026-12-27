@@ -142165,5 +142165,159 @@
       "Q193592"
     ],
     "photo_checked": 1798346975.5252697
+  },
+  "Unai Hernández": {
+    "image_filename": null,
+    "qid": "Q116878118",
+    "name": "Unai Hernández",
+    "aliases": [
+      "Unai Hernández Lorenzo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q116878118",
+    "checked": 1798350296.0408537,
+    "birth_dates": [
+      {
+        "time": "+2004-12-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q16501245"
+    ]
+  },
+  "Vladyslav Krapyvtsov": {
+    "image_filename": null,
+    "qid": "Q132181636",
+    "name": "Vladyslav Krapyvtsov",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q132181636",
+    "checked": 1798350296.0408728,
+    "birth_dates": [
+      {
+        "time": "+2005-06-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q212"
+    ],
+    "position_ids": []
+  },
+  "Vladyslav Vanat": {
+    "image_filename": "Владислав Ванат. 1 вересня 2024 року — 1555370 (cropped).jpg",
+    "qid": "Q106781889",
+    "name": "Vladyslav Vanat",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q106781889",
+    "checked": 1798350296.040886,
+    "birth_dates": [
+      {
+        "time": "+2002-01-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q212"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798350297.3482156
+  },
+  "Yáser Asprilla": {
+    "image_filename": null,
+    "qid": "Q108922253",
+    "name": "Yáser Asprilla",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q108922253",
+    "checked": 1798350296.040899,
+    "birth_dates": [
+      {
+        "time": "+2003-11-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q739"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Àlex Moreno": {
+    "image_filename": "Alex morenoElche vs Mallorca 8 4.jpg",
+    "qid": "Q16235660",
+    "name": "Alexandre Moreno Lopera",
+    "aliases": [
+      "Álex Moreno",
+      "Alex Moreno"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16235660",
+    "checked": 1798350296.040915,
+    "birth_dates": [
+      {
+        "time": "+1993-06-08T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ],
+    "photo_checked": 1798350297.9241545
+  },
+  "Armando González (footballer, born 2003)": {
+    "image_filename": "Armando González.png",
+    "qid": "Q124283356",
+    "name": "Armando González",
+    "aliases": [
+      "Armando González Alba",
+      "La Hormiga",
+      "Hormiga González"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q124283356",
+    "checked": 1798350296.040933,
+    "birth_dates": [
+      {
+        "time": "+2003-04-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q96"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798350298.4858775
   }
 }
