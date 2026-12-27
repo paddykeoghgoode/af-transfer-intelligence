@@ -144712,5 +144712,111 @@
     ],
     "nationality_ids": [],
     "position_ids": []
+  },
+  "Giorgos Katris": {
+    "image_filename": "Georgius katris.jpg",
+    "qid": "Q137824419",
+    "name": "Giorgos Katris",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q137824419",
+    "checked": 1798414340.2667465,
+    "birth_dates": [
+      {
+        "time": "+2005-10-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798414341.6276157
+  },
+  "Giorgos Kyriakopoulos": {
+    "image_filename": "Giorgos Kyriakopoulos Match Football Spezia Calcio x US Sassuolo Calcio Stade Alberto Picco - La Spezia (IT42) - 2022-08-27 - 6 (cropped).jpg",
+    "qid": "Q56562247",
+    "name": "Giorgos Kyriakopoulos",
+    "aliases": [
+      "Georgios Kyriakopoulos",
+      "Giorgios Kyriakopoulos"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q56562247",
+    "checked": 1798414340.2667706,
+    "birth_dates": [
+      {
+        "time": "+1996-02-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798414342.2241907
+  },
+  "Imrân Louza": {
+    "image_filename": "Imran Louza 12072025 (1).jpg",
+    "qid": "Q60676070",
+    "name": "Imrân Louza",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q60676070",
+    "checked": 1798414340.2667878,
+    "birth_dates": [
+      {
+        "time": "+1999-05-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798414342.8467188
+  },
+  "Iñaki Peña": {
+    "image_filename": "Iñaki Peña.jpg",
+    "qid": "Q77237821",
+    "name": "Iñaki Peña",
+    "aliases": [
+      "Ignacio Peña Sotorres",
+      "Inaki Pena"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q77237821",
+    "checked": 1798414340.266807,
+    "birth_dates": [
+      {
+        "time": "+1999-03-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo_checked": 1798414343.4693325
   }
 }
