@@ -142841,5 +142841,114 @@
       "Q193592"
     ],
     "photo_checked": 1798365743.9557836
+  },
+  "Roman Yaremchuk": {
+    "image_filename": "Roman Yaremchuk 2021.jpg",
+    "qid": "Q16724213",
+    "name": "Roman Yaremchuk",
+    "aliases": [
+      "Roman Olehovych Yaremchuk"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16724213",
+    "checked": 1798366131.1656654,
+    "birth_dates": [
+      {
+        "time": "+1995-11-27T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q212"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798366132.4712934
+  },
+  "Santiago Hezze": {
+    "image_filename": "Santiago Hezze, 2024 Summer Olympics.jpg",
+    "qid": "Q87310074",
+    "name": "Santiago Hezze",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q87310074",
+    "checked": 1798366131.1656816,
+    "birth_dates": [
+      {
+        "time": "+2001-10-22T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q414"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo": {
+      "filename": "Santiago Hezze, 2024 Summer Olympics.jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Santiago_Hezze%2C_2024_Summer_Olympics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Hezze,_2024_Summer_Olympics.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.argentina.gob.ar\">Argentina.gob.ar</a>",
+      "attribution_required": "true",
+      "checked": 1798366133.040156
+    },
+    "photo_checked": 1798366133.0401623
+  },
+  "Stefan Ortega": {
+    "image_filename": "ManCity20240722-051 (Ortega).jpg",
+    "qid": "Q821646",
+    "name": "Stefan Ortega",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q821646",
+    "checked": 1798366131.1656933,
+    "birth_dates": [
+      {
+        "time": "+1992-11-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q183"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo_checked": 1798366133.5996728
+  },
+  "Theofanis Bakoulas": {
+    "image_filename": null,
+    "qid": "Q133294693",
+    "name": "Theofanīs Mpakoulas",
+    "aliases": [
+      "Theofanis Bakoulas"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q133294693",
+    "checked": 1798366131.165707,
+    "birth_dates": [
+      {
+        "time": "+2005-01-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
   }
 }

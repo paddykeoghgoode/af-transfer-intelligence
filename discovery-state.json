@@ -3168,7 +3168,7 @@
     "status": "unverified"
   },
   "voetbalnieuws.be": {
-    "checked": 1798079691.899329,
+    "checked": 1798365986.1641545,
     "feed": [
       "voetbalnieuws.be",
       "Dutch",
@@ -12364,5 +12364,14 @@
   "extra:mirror.co.uk": {
     "checked": 1798350174.2645664,
     "status": "checked"
+  },
+  "psvinside.nl": {
+    "checked": 1798365962.6276507,
+    "feed": [
+      "psvinside.nl",
+      "Dutch",
+      "https://www.psvinside.nl/feed.xml"
+    ],
+    "status": "validated"
   }
 }
