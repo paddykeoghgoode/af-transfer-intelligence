@@ -1,5 +1,11 @@
 # AF | Transfer Intelligence
 
+**Updated 2026-12-27T05:01:09Z UTC**
+
+Player matching reads up to 12 qualifying article paragraphs. The public snippet limit stays at 25 words. Family references and split club headlines have additional checks. Run python -m unittest discover -s tests to check the examples.
+
+### Previous release
+
 **Transfer hub · Code updated 2026-12-27T04:33:33Z** · [Commit 8cf78dd](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/8cf78dd5e99fd1576e85dd6d4a60aaa06699cc17)
 
 Added 34 RSS feeds that returned recent articles during checks on 27 December, including the replacement Brighton feed. The collector now has 410 configured endpoints before discovery. Run `python3 check_sources.py` for a read-only check of these feeds. Each line shows the URL, status, distinct articles, transfer articles and article hosts.

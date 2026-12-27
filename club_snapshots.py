@@ -785,7 +785,11 @@ def unrelated_clause(row, candidate):
     """Separate two distinct club stories joined by 'as' in one headline."""
     if not candidate:return False
     title=norm(row.get('title',''))
-    parts=re.split(r'\s+as\s+',title)
+    person=re.escape(norm(candidate))
+    kin=r'(?:brother|sister|son|daughter|cousin)'
+    if re.search(rf"\b{kin} of {person}\b|\b{person}'s (?:younger |older )?{kin}\b",title):
+        return True
+    parts=re.split(r'\s+(?:as|while|whilst|meanwhile)\s+',title)
     if len(parts)!=2:return False
     left,right=parts
     pattern=CLUBS.get(row.get('club'))
