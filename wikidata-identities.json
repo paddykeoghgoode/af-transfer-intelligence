@@ -144403,5 +144403,103 @@
       "Q201330"
     ],
     "photo_checked": 1798406804.1319838
+  },
+  "Zini (footballer)": {
+    "image_filename": null,
+    "qid": "Q108451955",
+    "name": "Zini",
+    "aliases": [
+      "Ambrosini António Cabaça Salvador",
+      "Zine",
+      "Zini Salvador"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q108451955",
+    "checked": 1798411410.2427561,
+    "birth_dates": [
+      {
+        "time": "+2002-07-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q916"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Adriano Jagušić": {
+    "image_filename": "Adriano Jagušić NKSlavenBelupo 10.jpg",
+    "qid": "Q133449580",
+    "name": "Adriano Jagušić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q133449580",
+    "checked": 1798411410.2427769,
+    "birth_dates": [
+      {
+        "time": "+2005-09-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798411411.599808
+  },
+  "Anass Salah-Eddine": {
+    "image_filename": "Anass Salah-Eddine France v Morocco 9 July 2026-002.jpg",
+    "qid": "Q65131685",
+    "name": "Anass Salah-Eddine",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q65131685",
+    "checked": 1798411410.2427893,
+    "birth_dates": [
+      {
+        "time": "+2002-01-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1028",
+      "Q29999"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798411412.198784
+  },
+  "Andrews Tetteh": {
+    "image_filename": "Sweden - Greece13 (Andreas Tetteh).jpg",
+    "qid": "Q112418644",
+    "name": "Andrews Tetteh",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q112418644",
+    "checked": 1798411410.2428012,
+    "birth_dates": [
+      {
+        "time": "+2001-05-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": [],
+    "photo_checked": 1798411412.810196
   }
 }

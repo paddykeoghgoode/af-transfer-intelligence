@@ -89,6 +89,16 @@
     "source": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:42|crystal-palace|sunderland": {
+    "buyer": "sunderland",
+    "observed": "2026-12-27T22:45:03.688763+00:00",
+    "player_id": "fpl:2026-27:42",
+    "reported_at": "2026-12-27T21:06:01+00:00",
+    "review_after": "2027-02-25T22:45:03.688763+00:00",
+    "seller": "crystal-palace",
+    "source": "https://www.sportsmole.co.uk/football/sunderland/transfer-talk/news/open-to-move-sunderland-make-contact-with-palace-attacker_611918.html",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:55|aston-villa|newcastle-united": {
     "buyer": "newcastle-united",
     "observed": "2026-12-27T11:58:50.491130+00:00",
