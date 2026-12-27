@@ -11,7 +11,8 @@ from urllib.parse import urlsplit
 OFFICIAL = {"www.manutd.com": "manchester-united", "english.ajax.nl": "ajax",
             "www.mancity.com": "manchester-city", "www.liverpoolfc.com": "liverpool",
             "www.chelseafc.com": "chelsea"}
-ROUNDUPS = {"https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"}
+ROUNDUPS = {"https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs",
+            "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"}
 
 
 def ledger(rows):
@@ -117,7 +118,7 @@ Undisclosed means the source gives no exact base fee. These moves are excluded f
         for r in data["transfers"]:
             if r["window"] != window:
                 continue
-            fee = "Undisclosed" if r["base_fee"] is None else f'{r["currency"]} {r["base_fee"]:,}'
+            fee = "Free transfer" if r["base_fee"] == 0 else "Undisclosed" if r["base_fee"] is None else f'{r["currency"]} {r["base_fee"]:,}'
             page.append(f'<li><a href="{escape(r["announcement"])}">{escape(r["player"])}</a>'
                         f' · {name(r["seller"])} → {name(r["buyer"])} · {fee}</li>')
         page.append('</ul></details></section>')

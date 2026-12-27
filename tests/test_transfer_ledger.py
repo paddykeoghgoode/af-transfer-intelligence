@@ -70,9 +70,19 @@ class LedgerTests(unittest.TestCase):
         rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
         summer = ledger(rows)["clubs"]["2026-summer"]
         self.assertGreaterEqual(summer["chelsea"]["spending"]["undisclosed"], 10)
-        self.assertEqual(summer["aston-villa"]["income"]["undisclosed"], 2)
+        self.assertEqual(summer["aston-villa"]["income"]["undisclosed"], 3)
         source = next(r for r in rows if r["player"]=="Emiliano Martínez")
         with self.assertRaises(ValueError):
             ledger([source,dict(source,player="EMILIANO MARTINEZ")])
         with self.assertRaises(ValueError):
             ledger([dict(source, buyer="liverpool")])
+
+    def test_united_roundup(self):
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
+        clubs = ledger(rows)["clubs"]
+        united = clubs["2026-summer"]["manchester-united"]
+        self.assertEqual(united["spending"], {"known": {"GBP": 0}, "undisclosed": 5})
+        self.assertEqual(united["income"], {"known": {"GBP": 0}, "undisclosed": 13})
+        self.assertEqual(clubs["2023-summer"]["west-ham-united"]["spending"]["known"]["EUR"], 81000000)
+        self.assertFalse(any(r["player"] in ("Andre Onana", "Jadon Sancho") and r["window"] == "2026-summer" for r in rows))
+        self.assertIsNone(next(r for r in rows if r["player"] == "Mika Godts")["base_fee"])
