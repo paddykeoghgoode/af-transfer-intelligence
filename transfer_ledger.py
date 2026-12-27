@@ -101,7 +101,11 @@ Undisclosed means the source gives no exact base fee. These moves are excluded f
         stamp = datetime.fromtimestamp(data["generated_at"], timezone.utc)
         page.append(f'<p>Dashboard generated {stamp:%d %b %Y %H:%M} UTC. Coverage is partial.</p>')
     for window in sorted(data["clubs"], key=lambda w: (w[:4], w.endswith("summer")), reverse=True):
-        page.append(f'<section><h2>{name(window)}</h2><div><table><thead><tr><th>Club</th>'
+        deals = [r for r in data["transfers"] if r["window"] == window]
+        disclosed = sum(r["base_fee"] is not None for r in deals)
+        page.append(f'<section><h2>{name(window)}</h2>'
+                    f'<p>Known base fees for {disclosed} of {len(deals)} listed moves. '
+                    f'Undisclosed: {len(deals)-disclosed}.</p><div><table><thead><tr><th>Club</th>'
                     '<th>Spending</th><th>Income</th><th>Balance of listed deals</th></tr></thead><tbody>')
         for club, row in sorted(data["clubs"][window].items()):
             balance = "Unavailable"
@@ -115,9 +119,7 @@ Undisclosed means the source gives no exact base fee. These moves are excluded f
             page.append(f'<tr><th scope="row">{name(club)}</th><td>{amounts(row.get("spending"))}</td>'
                         f'<td>{amounts(row.get("income"))}</td><td>{balance}</td></tr>')
         page.append('</tbody></table></div><details open><summary>Deals and club announcements</summary><ul>')
-        for r in data["transfers"]:
-            if r["window"] != window:
-                continue
+        for r in deals:
             fee = "Free transfer" if r["base_fee"] == 0 else "Undisclosed" if r["base_fee"] is None else f'{r["currency"]} {r["base_fee"]:,}'
             page.append(f'<li><a href="{escape(r["announcement"])}">{escape(r["player"])}</a>'
                         f' · {name(r["seller"])} → {name(r["buyer"])} · {fee}</li>')
