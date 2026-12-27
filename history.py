@@ -13,7 +13,8 @@ import subprocess
 from collections import defaultdict
 from itertools import chain
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit
+from urllib.parse import urlsplit
+from article_url import article_key
 
 from collect import FEEDS, excluded, is_transfer
 from enrich import names, norm, publisher_country, report_league
@@ -37,22 +38,6 @@ def parse_date(value):
 
 def iso(value):
     return value.isoformat()
-
-
-def article_key(url):
-    try:
-        u = urlsplit(url)
-        if u.scheme != "https" or not u.hostname or u.username or u.password:
-            return ""
-        host = u.hostname.lower().removeprefix("www.")
-        query = urlencode(sorted(
-            ((k, v) for k, v in parse_qsl(u.query, keep_blank_values=True)
-             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid")),
-            key=lambda p: p[0],
-        ))
-        return host + u.path.rstrip("/") + ("?" + query if query else "")
-    except (ValueError, TypeError):
-        return ""
 
 
 def row_key(row):
@@ -158,7 +143,7 @@ def merge_archive(existing, snapshots, now, *, max_rows=MAX_ROWS):
         if raw.get("kind") == "transfer" and key[0] and published and published <= now + dt.timedelta(minutes=10):
             # Previous shards were validated when written. Do not run name
             # extraction over the entire archive on every collection.
-            rows[key] = dict(raw)
+            rows[key] = merge_row(rows[key], raw) if key in rows else dict(raw)
     for snapshot, reclassify in snapshots:
         if snapshot.get("demo") is not False:
             continue

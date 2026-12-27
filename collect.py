@@ -9,6 +9,7 @@ import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from article_url import article_key
 
 FEEDS = [
 ("BBC Sport","English","https://feeds.bbci.co.uk/sport/football/rss.xml"),
@@ -431,15 +432,20 @@ def retain_reports(rows, limit=3500):
     # Feed timestamps can represent the same instant in different time zones.
     # Deduplicate newest first and re-evaluate the retained news backlog too.
     seen=set()
-    items=[]
+    articles={}
     for row in sorted(rows,key=lambda x:date(x["date"]),reverse=True):
         key=(row["club"],re.sub(r"\W+"," ",row["title"].lower()).strip())
-        if key in seen: continue
+        url_key = article_key(row["url"])
+        if not url_key or key in seen: continue
         seen.add(key)
         if row["kind"]=="news" and is_transfer(row["title"],row["url"]):
             row=dict(row,kind="transfer")
-        items.append(row)
-    retained=sorted(items,key=lambda x:x["kind"]!="transfer")[:limit]
+        identity = (row["club"], url_key)
+        if identity not in articles:
+            articles[identity] = row
+        elif row["kind"] == "transfer" and "/reactions/" not in urllib.parse.urlsplit(articles[identity]["url"]).path:
+            articles[identity] = dict(articles[identity], kind="transfer")
+    retained=sorted(articles.values(),key=lambda x:x["kind"]!="transfer")[:limit]
     retained.sort(key=lambda x:date(x["date"]),reverse=True)
     return retained
 
@@ -462,8 +468,8 @@ def main():
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     for batch,source in results:
-        source['transfer_reports']=len({x['url'] for x in batch if x['kind']=='transfer'})
-        source['unique_reports']=len({x['url'] for x in batch})
+        source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})
+        source['unique_reports']=len({key for x in batch if (key:=article_key(x['url']))})
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
     path=Path("data.json")
     old=json.loads(path.read_text()) if path.exists() else {}

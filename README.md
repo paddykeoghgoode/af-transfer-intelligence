@@ -1,5 +1,11 @@
 # AF | Transfer Intelligence
 
+**2026-12-27T09:58:49Z · AF-07.02 / AF-07.03 — Deduplicate articles and align FPL roster IDs**
+
+Live reports and archive shards share an HTTPS article key. Tracking parameters, fragments, www and trailing slashes are ignored. Club coverage and meaningful query values remain separate. Existing archive collisions keep the earliest observation. Headline filtering still applies. Syndication across unrelated domains is not evidence of independence.
+
+Official roster and profile records now carry player_id (fpl:2026-27:N), player_code, club_id (fpl:2026-27:team:N) and club_code from the same bootstrap. The club is current at observation time. Never use it to reconstruct past fixture sides. Temporary player codes are excluded. Both producers mirror fpl_identity.py and the same test vector. Run python3 -m unittest discover -s tests.
+
 **Updated 2026-12-27T05:01:09Z UTC**
 
 Player matching reads up to 12 qualifying article paragraphs. The public snippet limit stays at 25 words. Family references and split club headlines have additional checks. Run python -m unittest discover -s tests to check the examples.

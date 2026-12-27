@@ -8,6 +8,7 @@ from collections import Counter
 from urllib.robotparser import RobotFileParser
 from article_extract import extract, normalise
 from html import escape
+from fpl_identity import identity_index
 from club_snapshots import player_name, invalid_identity
 from club_snapshots import classify
 from history import read_archive, write_archive, parse_date, article_key
@@ -64,10 +65,12 @@ def main():
     # Official FPL roster: stable season-scoped IDs, club membership and playing position.
     try:
         payload=json.loads(fetch('https://fantasy.premierleague.com/api/bootstrap-static/',8000000))
+        identities=identity_index(payload, '2026-27')
         teams={t['id']:t for t in payload['teams']}
         positions={1:'Goalkeeper',2:'Defender',3:'Midfielder',4:'Forward'}
         observed_at=datetime.now(timezone.utc).isoformat()
         for player in payload['elements']:
+            if player.get('has_temporary_code'): continue
             name=' '.join((player['first_name']+' '+player['second_name']).split())
             team=teams.get(player['team'],{})
             club=team.get('name')
@@ -75,13 +78,13 @@ def main():
             given=player['first_name'].split()
             if given and player['web_name'] in player['second_name'].split():
                 aliases.add(given[0]+' '+player['web_name'])
-            fresh.append(dict(player_id='fpl:2026-27:'+str(player['id']),name=name,aliases=sorted(aliases),
+            fresh.append(dict(**identities[player['id']],name=name,aliases=sorted(aliases),
                               current_club=club,position=positions.get(player.get('element_type')),
                               source='official_fpl',observed_at=observed_at))
             if club and positions.get(player.get('element_type')):
-                profile_metadata.append(dict(player_id=fresh[-1]['player_id'],aliases=sorted(aliases),
+                profile_metadata.append(dict(**identities[player['id']],aliases=sorted(aliases),
                                              statistics=season_record(player,team),
-                                             name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(player['team'])+'.png',source='official_fpl',observed_at=observed_at))
+                                             name=name,current_club=club,position=positions[player['element_type']],crest_url='https://resources.premierleague.com/premierleague/badges/70/t'+str(team['code'])+'.png',source='official_fpl',observed_at=observed_at))
         if fresh:
             roster=fresh
             cache['__official_roster__']=dict(players=roster,checked=time.time())
