@@ -336,6 +336,12 @@ for team, code in [("Liverpool","lfc"),("Aston Villa","avfc"),("Brighton","bhafc
 
 # Team desks use the exact feed URL. A publisher home page does not
 # establish a relationship to any club or a player's destination.
+CLUBS.update({
+    'Real Betis':r'\b(?:real )?betis(?: balompi[eé])?\b',
+    'Rangers':r"(?<!park )(?<!park-)(?<!sligo )(?<!york )\brangers\b",
+    'Inter Milan':r'\b(?:inter milan|internazionale|inter(?![ -]miami\b))\b',
+    'AC Milan':r'\bac milan\b|(?<!inter )(?<!inter-)\bmilan\b',
+})
 CLUB_DESKS = [
     ('The Athletic', 'https://www.nytimes.com/athletic/rss/football/'+key+'/', team)
     for key,team in [
@@ -353,36 +359,18 @@ CLUB_DESKS = [
     ('The Guardian','https://www.theguardian.com/football/celtic/rss','Celtic'),
     ('The Guardian','https://www.theguardian.com/football/rangers/rss','Rangers'),
     ('The Guardian','https://www.theguardian.com/football/parisstgermain/rss','Paris Saint-Germain'),
-    ('The Guardian','https://www.theguardian.com/football/bayerleverkusen/rss','Bayer Leverkusen'),
-    ('The Guardian','https://www.theguardian.com/football/roma/rss','Roma'),
     ('Arsenal Station','https://www.arsenalstation.com/feed/','Arsenal'),
     ('Grand Old Team','https://www.grandoldteam.com/feed/','Everton'),
     ('Celtic Quick News','https://www.celticquicknews.co.uk/feed/','Celtic'),
     ('West London Sport','https://www.westlondonsport.com/feed/',None),
-    ('The Peoples Person','https://thepeoplesperson.com/category/manchester-united-transfers/feed/','Manchester United'),
-    ('Stretty News','https://strettynews.com/category/transfer-news/feed/','Manchester United'),
-    ('United in Focus','https://www.unitedinfocus.com/transfers/feed/','Manchester United'),
-    ('UtdDistrict','https://utddistrict.co.uk/category/transfers/feed/','Manchester United'),
-    ('CentreDevils','https://centredevils.co.uk/category/transfers/feed/','Manchester United'),
-    ('Man Utd News','https://manutdnews.com/category/transfers/feed/','Manchester United'),
     ('Man United News','https://manunitednews.com/feed/','Manchester United'),
-    ('The United Stand','https://www.theunitedstand.com/feed/','Manchester United'),
     ('Mirror Football','https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss','Manchester United'),
     ('Mirror Football','https://www.mirror.co.uk/sport/football/transfer-news/?service=rss',None),
     ('Manchester Evening News','https://www.manchestereveningnews.co.uk/all-about/manchester-city-transfer-news?service=rss','Manchester City'),
     ('Liverpool Echo','https://www.liverpoolecho.co.uk/all-about/everton-fc-transfer-news?service=rss','Everton'),
-    ('Chronicle Live','https://www.chroniclelive.co.uk/all-about/newcastle-united-transfer-news?service=rss','Newcastle United'),
     ('Birmingham Live','https://www.birminghammail.co.uk/all-about/aston-villa-transfer-news?service=rss','Aston Villa'),
-    ('City Xtra','https://cityxtra.co.uk/feed/','Manchester City'),
     ('Anfield Watch','https://www.anfieldwatch.co.uk/liverpool-fc/news/feed/','Liverpool'),
-    ('The Kop Times','https://thekoptimes.com/feed/','Liverpool'),
     ('CaughtOffside','https://www.caughtoffside.com/tags/premier-league/manchester-united/feed/','Manchester United'),
-    ('GOAL','https://www.goal.com/feeds/en/news',None),
-    ('Spurs Web','https://www.spurs-web.com/transfers/feed/','Tottenham'),
-    ('Chelsea News','https://chelsea.news/category/transfer-news/feed/','Chelsea'),
-    ('The Chelsea Chronicle','https://www.thechelseachronicle.com/transfers/feed/','Chelsea'),
-    ('Football Espana','https://www.football-espana.net/category/transfer-news/feed/',None),
-    ('The Guardian','https://www.theguardian.com/football/acmilan/rss','AC Milan'),
     ('The Athletic','https://www.nytimes.com/athletic/rss/football/fc-barcelona/','Barcelona'),
 ]
 for label, endpoint, team in CLUB_DESKS:
@@ -397,15 +385,17 @@ CANONICAL_TEAMS={"Tottenham Hotspur":"Tottenham","West Ham United":"West Ham"}
 FEED_CLUB_CONTEXT={url:CANONICAL_TEAMS.get(team,team) for url,team in FEED_CLUB_CONTEXT.items()}
 CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
 
+DESK_KEYS={feed_key(url) for _,url,_ in CLUB_DESKS}
+
+
 def story_clubs(title,url,transfer):
     clubs=[club for club,pattern in CLUBS.items() if re.search(pattern,title,re.I)]
     host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
-    context=CONTEXT.get(feed_key(url))
-    # A tag page can carry stories explicitly about a different club. Do not
-    # import these into the general news column on the strength of the tag.
-    if context and (transfer or not clubs):
-        clubs.append(context)
-    if transfer or not clubs:
+    key=feed_key(url)
+    context=CONTEXT.get(key)
+    # Club desks sometimes carry unrelated roundups. Prefer the named teams.
+    if not clubs or (transfer and key not in DESK_KEYS):
+        if context: clubs.append(context)
         clubs.extend(c for c,domains in CLUB_SOURCES.items() if host in domains)
     return list(dict.fromkeys(clubs))
 
@@ -453,15 +443,22 @@ def retain_reports(rows, limit=3500):
     retained.sort(key=lambda x:date(x["date"]),reverse=True)
     return retained
 
+def unique_feeds(feeds):
+    # Configured feeds come first, before any discovered aliases.
+    unique={}
+    for feed in feeds:
+        path=urllib.parse.urlsplit(feed[2]).path.lower()
+        if '/comments/feed' in path: continue
+        unique.setdefault(feed_key(feed[2]),feed)
+    return list(unique.values())
+
+
 def main():
-    configured=len(FEEDS)
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
-    # Keep the tested URL and display label for a pinned endpoint.
-    pinned={feed_key(f[2]) for f in FEEDS[:configured]}
-    FEEDS[:]=list({f[2].rstrip("/"):f for i,f in enumerate(FEEDS)
-                   if i<configured or feed_key(f[2]) not in pinned}.values())
+    # Do not request a publisher twice for www or trailing-slash aliases.
+    FEEDS[:]=unique_feeds(FEEDS)
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     for batch,source in results:
