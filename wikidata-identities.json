@@ -143992,5 +143992,112 @@
       "Q45"
     ],
     "position_ids": []
+  },
+  "Hakim Sahabo": {
+    "image_filename": "Hakim Sahabo in Lille (cropped).png",
+    "qid": "Q114314882",
+    "name": "Hakim Sahabo",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q114314882",
+    "checked": 1798398807.8142254,
+    "birth_dates": [
+      {
+        "time": "+2005-06-16T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1037",
+      "Q31"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798398809.8287954
+  },
+  "Harold Moukoudi": {
+    "image_filename": "Harold Moukoudi - Lens B - Le Havre B (13-08-2016).jpg",
+    "qid": "Q28077976",
+    "name": "Harold Moukoudi",
+    "aliases": [
+      "Harold Desty Moukoudi"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q28077976",
+    "checked": 1798398807.81424,
+    "birth_dates": [
+      {
+        "time": "+1997-11-27T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1009",
+      "Q142"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798398810.416305
+  },
+  "João Mário (footballer, born January 1993)": {
+    "image_filename": "Loco-SportLis (5).jpg",
+    "qid": "Q6298271",
+    "name": "João Mário",
+    "aliases": [
+      "João Mário Naval da Costa Eduardo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q6298271",
+    "checked": 1798398807.8142512,
+    "birth_dates": [
+      {
+        "time": "+1993-01-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45",
+      "Q916"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798398809.213728
+  },
+  "Kaan Kairinen": {
+    "image_filename": "Kaan Kairinen 2.jpg",
+    "qid": "Q18632885",
+    "name": "Kaan Kairinen",
+    "aliases": [
+      "Kasper Kaan Kairinen"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q18632885",
+    "checked": 1798398807.8142579,
+    "birth_dates": [
+      {
+        "time": "+1998-12-22T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q33"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798398811.0144408
   }
 }
