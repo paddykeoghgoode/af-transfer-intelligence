@@ -1,5 +1,11 @@
 # AF | Transfer Intelligence
 
+**2026-12-27T09:58:49Z · AF-07.02 / AF-07.03 — Deduplicate articles and align FPL roster IDs**
+
+Live reports and archive shards share an HTTPS article key. Tracking parameters, fragments, www and trailing slashes are ignored. Club coverage and meaningful query values remain separate. Existing archive collisions keep the earliest observation. Headline filtering still applies. Syndication across unrelated domains is not evidence of independence.
+
+Official roster and profile records now carry player_id (fpl:2026-27:N), player_code, club_id (fpl:2026-27:team:N) and club_code from the same bootstrap. The club is current at observation time. Never use it to reconstruct past fixture sides. Temporary player codes are excluded. Both producers mirror fpl_identity.py and the same test vector. Run python3 -m unittest discover -s tests.
+
 **AF-07.01 / AF-07.04 / AF-07.05 / AF-07.08 · 2026-12-27T09:54:41Z**
 
 RSS collection now records attempts, error type on failure, and the newest usable entry time per endpoint. Existing status and report counts are unchanged. Freshness describes the first 80 entries at collection time, before football filters. A titled HTTPS entry dated within three days (allowing ten minutes of clock skew) counts as recent. Older entries are stale. Missing usable dates give unknown. These fields do not establish live coverage or publisher reliability.
