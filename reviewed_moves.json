@@ -219,6 +219,266 @@
       "currency": null,
       "status": "completed",
       "announcement": "https://www.chelseafc.com/en/news/article/summer-transfers-2026-all-the-chelsea-ins-outs-and-new-contracts-so-far"
+    },
+    {
+      "player": "Carlos Baleba",
+      "window": "2026-summer",
+      "seller": "brighton",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Karl Darlow",
+      "window": "2026-summer",
+      "seller": "leeds-united",
+      "buyer": "manchester-united",
+      "base_fee": 0,
+      "currency": "GBP",
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Kit Margetson",
+      "window": "2026-summer",
+      "seller": "swansea-city",
+      "buyer": "manchester-united",
+      "base_fee": 0,
+      "currency": "GBP",
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Cristian Orozco",
+      "window": "2026-summer",
+      "seller": "fortaleza-ceif",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Andrey Santos",
+      "window": "2026-summer",
+      "seller": "chelsea",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Tynan Thompson",
+      "window": "2026-summer",
+      "seller": "tottenham-hotspur",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Youri Tielemans",
+      "window": "2026-summer",
+      "seller": "aston-villa",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Sonny Aljofree",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "rotherham-united",
+      "base_fee": 0,
+      "currency": "GBP",
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "James Bailey",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "stockport-county",
+      "base_fee": 0,
+      "currency": "GBP",
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Gabriele Biancheri",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "fc-wacker-innsbruck",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Louie Bradbury",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "stoke-city",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Casemiro",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "inter-miami",
+      "base_fee": 0,
+      "currency": "GBP",
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Toby Collyer",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "west-bromwich-albion",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Ethan Ennis",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "stockport-county",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Tyler Fredricson",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "lausanne-sport",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Rasmus Højlund",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "napoli",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Louis Jackson",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "st-mirren",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Tyrell Malacia",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "cincinnati",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Habeeb Ogunneye",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "arsenal",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "James Overy",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "sydney-fc",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "James Scanlon",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "arsenal",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Radek Vítek",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "middlesbrough",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Ethan Williams",
+      "window": "2026-summer",
+      "seller": "manchester-united",
+      "buyer": "peterborough-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/uniteds-summer-transfers-ins-and-outs"
+    },
+    {
+      "player": "Edson Álvarez",
+      "window": "2023-summer",
+      "seller": "ajax",
+      "buyer": "west-ham-united",
+      "base_fee": 38000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-west-ham-united-fc-reach-agreement-on-edson-alvarez"
+    },
+    {
+      "player": "Mika Godts",
+      "window": "2026-summer",
+      "seller": "ajax",
+      "buyer": "psg",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/mika-godts-leaves-for-paris-saint-germain"
+    },
+    {
+      "player": "Marcos Leonardo",
+      "window": "2026-summer",
+      "seller": "al-hilal",
+      "buyer": "ajax",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/marcos-leonardo-joins-ajax-from-al-hilal/"
     }
   ],
   "outcomes": []
