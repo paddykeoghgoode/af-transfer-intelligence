@@ -49,3 +49,14 @@ class LedgerTests(unittest.TestCase):
         self.assertIn("1 undisclosed", page)
         self.assertNotIn("<unsafe>", page)
         self.assertEqual(page.count('href="https://'), 7)
+
+    def test_roundup(self):
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
+        summer = ledger(rows)["clubs"]["2026-summer"]
+        self.assertGreaterEqual(summer["chelsea"]["spending"]["undisclosed"], 10)
+        self.assertEqual(summer["aston-villa"]["income"]["undisclosed"], 2)
+        source = next(r for r in rows if r["player"]=="Emiliano Martínez")
+        with self.assertRaises(ValueError):
+            ledger([source,dict(source,player="EMILIANO MARTINEZ")])
+        with self.assertRaises(ValueError):
+            ledger([dict(source, buyer="liverpool")])
