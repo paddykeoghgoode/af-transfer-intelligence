@@ -579,6 +579,36 @@
       "currency": "EUR",
       "status": "completed",
       "announcement": "https://english.ajax.nl/articles/ajax-and-tottenham-hotspur-reach-agreement-for-steven-bergwijn/"
+    },
+    {
+      "player": "Piero Hincapié",
+      "window": "2026-summer",
+      "seller": "bayer-leverkusen",
+      "buyer": "arsenal",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.arsenal.com/news/piero-hincapie-joins-arsenal-in-permanent-deal-a64GQ9s3sBkl"
+    },
+    {
+      "player": "Diego Coppola",
+      "window": "2026-summer",
+      "seller": "brighton",
+      "buyer": "paris-fc",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.brightonandhovealbion.com/media-article/mft-transfer-news-diego-coppola-paris-fc-july-2026"
+    },
+    {
+      "player": "Johan Manzambi",
+      "window": "2026-summer",
+      "seller": "freiburg",
+      "buyer": "aston-villa",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.avfc.co.uk/news/2026/july/17/signing-aston-villa-confirm-johan-manzambi-signing"
     }
   ],
   "outcomes": []
