@@ -334,6 +334,44 @@ for team, code in [("Liverpool","lfc"),("Aston Villa","avfc"),("Brighton","bhafc
                    ("Crystal Palace","cpfc"),("Ipswich Town","itfc")]:
     CLUBS[team]+=rf"|\b{code}\b"
 
+# Team desks use the exact feed URL. A publisher home page does not
+# establish a relationship to any club or a player's destination.
+CLUB_DESKS = [
+    ('The Athletic', 'https://www.nytimes.com/athletic/rss/football/'+key+'/', team)
+    for key,team in [
+        ('arsenal','Arsenal'), ('aston-villa','Aston Villa'), ('bournemouth','Bournemouth'),
+        ('brighton-and-hove-albion','Brighton'), ('chelsea','Chelsea'), ('everton','Everton'),
+        ('ipswich-town','Ipswich Town'), ('leeds-united','Leeds United'), ('liverpool','Liverpool'),
+        ('manchester-city','Manchester City'), ('newcastle-united','Newcastle United'),
+        ('nottingham-forest','Nottingham Forest'), ('tottenham-hotspur','Tottenham'),
+        ('west-ham-united','West Ham'), ('wolverhampton-wanderers','Wolves'),
+        ('real-madrid','Real Madrid'), ('barcelona','Barcelona'), ('bayern-munich','Bayern Munich'),
+    ]
+] + [
+    ('BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/celtic/rss.xml','Celtic'),
+    ('BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/rangers/rss.xml','Rangers'),
+    ('The Guardian','https://www.theguardian.com/football/celtic/rss','Celtic'),
+    ('The Guardian','https://www.theguardian.com/football/rangers/rss','Rangers'),
+    ('The Guardian','https://www.theguardian.com/football/parisstgermain/rss','Paris Saint-Germain'),
+    ('The Guardian','https://www.theguardian.com/football/milan/rss','AC Milan'),
+    ('The Guardian','https://www.theguardian.com/football/bayerleverkusen/rss','Bayer Leverkusen'),
+    ('The Guardian','https://www.theguardian.com/football/roma/rss','Roma'),
+    ('Arsenal Station','https://www.arsenalstation.com/feed/','Arsenal'),
+    ('Grand Old Team','https://www.grandoldteam.com/feed/','Everton'),
+    ('Celtic Quick News','https://www.celticquicknews.co.uk/feed/','Celtic'),
+    ('The Palace Way','https://thepalaceway.com/feed/','Crystal Palace'),
+    ('West London Sport','https://www.westlondonsport.com/feed/',None),
+    ('SportsLens','https://sportslens.com/feed/',None),
+    ('The Sports Bank','https://www.thesportsbank.net/feed/',None),
+    ('Football.co.uk','https://feeds.feedburner.com/PremierLeagueFootballNews',None),
+    ('Football.co.uk','https://feeds.feedburner.com/ChampionshipFootballNews',None),
+    ('Football.co.uk','https://feeds.feedburner.com/ScottishPremiershipFootballNews',None),
+    ('Football.co.uk','https://feeds.feedburner.com/EuropeanNewsFootballNews',None),
+]
+for label, endpoint, team in CLUB_DESKS:
+    FEEDS.append((label,'English',endpoint))
+    if team: FEED_CLUB_CONTEXT[endpoint]=team
+
 def feed_key(url):
     u=urllib.parse.urlsplit(url)
     return (u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),u.query)
