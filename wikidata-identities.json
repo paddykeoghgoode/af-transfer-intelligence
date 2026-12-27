@@ -142604,5 +142604,137 @@
       "Q1369558"
     ],
     "photo_checked": 1798355582.0058823
+  },
+  "Kostas Fortounis": {
+    "image_filename": "Konstantinos Fortounis1112.jpg",
+    "qid": "Q313822",
+    "name": "Kostas Fortounis",
+    "aliases": [
+      "Konstantinos \"Kostas\" Fortounis"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q313822",
+    "checked": 1798363934.463985,
+    "birth_dates": [
+      {
+        "time": "+1992-10-16T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798363935.6240768
+  },
+  "Leon Bailey": {
+    "image_filename": "Leon Bailey bei der Saisoneroeffnung August 2018.jpg",
+    "qid": "Q20890178",
+    "name": "Leon Bailey",
+    "aliases": [
+      "Leon Patrick Bailey"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q20890178",
+    "checked": 1798363934.4640012,
+    "birth_dates": [
+      {
+        "time": "+1997-08-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q766"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ],
+    "photo_checked": 1798363936.206782
+  },
+  "Lorenzo Pirola": {
+    "image_filename": "Lorenzo Pirola, Milan - Salernitana 13-03-2023 (cropped).jpg",
+    "qid": "Q67387532",
+    "name": "Lorenzo Pirola",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q67387532",
+    "checked": 1798363934.4640102,
+    "birth_dates": [
+      {
+        "time": "+2002-02-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q38"
+    ],
+    "position_ids": [
+      "Q268258"
+    ],
+    "photo_checked": 1798363936.7881246
+  },
+  "Lorenzo Scipioni": {
+    "image_filename": null,
+    "qid": "Q130216412",
+    "name": "Lorenzo Scipioni",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q130216412",
+    "checked": 1798363934.4640174,
+    "birth_dates": [
+      {
+        "time": "+2004-00-00T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 9,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      {
+        "time": "+2004-11-24T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Manolis Saliakas": {
+    "image_filename": "Chris Willock.jpg",
+    "qid": "Q21066359",
+    "name": "Manolis Saliakas",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q21066359",
+    "checked": 1798363934.464024,
+    "birth_dates": [
+      {
+        "time": "+1996-09-12T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q90173132"
+    ],
+    "photo_checked": 1798363937.381409
   }
 }
