@@ -143455,5 +143455,103 @@
       "Q201330"
     ],
     "photo_checked": 1798372662.3280976
+  },
+  "Jonjoe Kenny": {
+    "image_filename": "Jonjoe Kenny 2022.jpg",
+    "qid": "Q18015191",
+    "name": "Jonjoe Kenny",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q18015191",
+    "checked": 1798379992.0157595,
+    "birth_dates": [
+      {
+        "time": "+1997-03-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q145"
+    ],
+    "position_ids": [
+      "Q336286",
+      "Q90173132"
+    ],
+    "photo_checked": 1798379993.2070546
+  },
+  "Kiril Despodov": {
+    "image_filename": "Kiril Despodov 1.JPG",
+    "qid": "Q6415174",
+    "name": "Kiril Despodov",
+    "aliases": [
+      "Kiril Vasilev Despodov"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q6415174",
+    "checked": 1798379992.0157778,
+    "birth_dates": [
+      {
+        "time": "+1996-11-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q219"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798379993.8295524
+  },
+  "Konstantinos Balomenos": {
+    "image_filename": null,
+    "qid": "Q111459638",
+    "name": "Konstantinos Balomenos",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q111459638",
+    "checked": 1798379992.0157893,
+    "birth_dates": [
+      {
+        "time": "+2002-03-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Kristijan Jakić": {
+    "image_filename": "Kristijan Jakic Croatia v Portugal 2 July 2026-213.jpg",
+    "qid": "Q27106995",
+    "name": "Kristijan Jakić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q27106995",
+    "checked": 1798379992.0158,
+    "birth_dates": [
+      {
+        "time": "+1997-05-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798379994.4286683
   }
 }
