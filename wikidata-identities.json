@@ -144818,5 +144818,119 @@
       "Q201330"
     ],
     "photo_checked": 1798414343.4693325
+  },
+  "Kings Kangwa": {
+    "image_filename": "Kings Kangwa 2022.jpg",
+    "qid": "Q65548517",
+    "name": "Kings Kangwa",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q65548517",
+    "checked": 1798415460.4646811,
+    "birth_dates": [
+      {
+        "time": "+1999-04-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      {
+        "time": "+1999-06-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q953"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798415461.7445168
+  },
+  "Konstantinos Kotsaris": {
+    "image_filename": null,
+    "qid": "Q26837846",
+    "name": "Konstantinos Kotsaris",
+    "aliases": [
+      "Kostas Kotsaris"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q26837846",
+    "checked": 1798415460.4647171,
+    "birth_dates": [
+      {
+        "time": "+1996-07-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q201330"
+    ]
+  },
+  "Levi García": {
+    "image_filename": "USMNT vs. Trinidad and Tobago (48124938623) (cropped).jpg",
+    "qid": "Q22004457",
+    "name": "Levi Garcia",
+    "aliases": [
+      "Levi Samuel García"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q22004457",
+    "checked": 1798415460.464735,
+    "birth_dates": [
+      {
+        "time": "+1997-11-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q754"
+    ],
+    "position_ids": [
+      "Q193592",
+      "Q280658"
+    ],
+    "photo_checked": 1798415462.3301008
+  },
+  "Lucas Chaves": {
+    "image_filename": null,
+    "qid": "Q43380449",
+    "name": "Lucas Cháves",
+    "aliases": [
+      "Lucas Chávez",
+      "Lucas Abraham Chaves"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q43380449",
+    "checked": 1798415460.4647512,
+    "birth_dates": [
+      {
+        "time": "+1995-08-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q414"
+    ],
+    "position_ids": [
+      "Q201330"
+    ]
   }
 }

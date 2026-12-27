@@ -340,8 +340,13 @@
     "status": "unverified"
   },
   "fussballtransfers.com": {
-    "checked": 1798023356.8932354,
-    "status": "unverified"
+    "checked": 1798415209.565366,
+    "feed": [
+      "fussballtransfers.com",
+      "German",
+      "https://www.fussballtransfers.com/rss-feed"
+    ],
+    "status": "validated"
   },
   "futbolred.com": {
     "checked": 1798365523.4862976,
@@ -5899,7 +5904,7 @@
     "status": "unverified"
   },
   "loftforwords.co.uk": {
-    "checked": 1797801422.78892,
+    "checked": 1798415244.2907865,
     "status": "unverified"
   },
   "millwallfc.co.uk": {
@@ -5915,7 +5920,7 @@
     "status": "unverified"
   },
   "charltonlife.com": {
-    "checked": 1797801428.8877661,
+    "checked": 1798415247.9647796,
     "status": "unverified"
   },
   "charltonafc.com": {
@@ -5949,7 +5954,7 @@
     "status": "unverified"
   },
   "swanseaindependent.co.uk": {
-    "checked": 1797801438.8912156,
+    "checked": 1798415253.400182,
     "status": "unverified"
   },
   "cardiffcityforum.co.uk": {
@@ -5969,11 +5974,11 @@
     "status": "unverified"
   },
   "plymouthargyle.co.uk": {
-    "checked": 1797801431.4614785,
+    "checked": 1798415242.5155277,
     "status": "unverified"
   },
   "pasoti.co.uk": {
-    "checked": 1797801425.8624074,
+    "checked": 1798415237.7666368,
     "status": "unverified"
   },
   "exetercityfc.co.uk": {
@@ -6017,39 +6022,39 @@
     "status": "checked"
   },
   "extra:sempreinter.com": {
-    "checked": 1798223091.5497816,
+    "checked": 1798415339.495789,
     "status": "checked"
   },
   "extra:rousingthekop.com": {
-    "checked": 1798223091.5497835,
+    "checked": 1798415339.4957938,
     "status": "checked"
   },
   "extra:thechelseachronicle.com": {
-    "checked": 1798223091.549786,
+    "checked": 1798415339.4957974,
     "status": "checked"
   },
   "extra:thewesthamway.com": {
-    "checked": 1798223596.912394,
+    "checked": 1798415339.4958007,
     "status": "checked"
   },
   "extra:hammers.news": {
-    "checked": 1798223596.912403,
+    "checked": 1798415339.495804,
     "status": "checked"
   },
   "extra:goodisonnews.com": {
-    "checked": 1798223596.9124084,
+    "checked": 1798415339.495808,
     "status": "checked"
   },
   "extra:thecelticstar.com": {
-    "checked": 1798223601.3726206,
+    "checked": 1798415347.4483006,
     "status": "checked"
   },
   "extra:planetfootball.com": {
-    "checked": 1798223601.3726265,
+    "checked": 1798415347.4483075,
     "status": "checked"
   },
   "extra:sportsworldghana.com": {
-    "checked": 1798223607.463902,
+    "checked": 1798415350.6607735,
     "status": "checked"
   },
   "extra:sportsration.com": {
@@ -6093,43 +6098,53 @@
     "status": "checked"
   },
   "northerntribune.ca": {
-    "checked": 1797804993.2603443,
+    "checked": 1798415212.9896827,
     "status": "unverified"
   },
   "pepeta.co.ke": {
-    "checked": 1797805023.3461478,
-    "status": "unverified"
+    "checked": 1798415235.2418573,
+    "feed": [
+      "pepeta.co.ke",
+      "English",
+      "https://pepeta.co.ke/category/transfers/feed/"
+    ],
+    "status": "validated"
   },
   "herfootballhub.com": {
-    "checked": 1797805004.1525197,
+    "checked": 1798415220.271853,
     "status": "unverified"
   },
   "canadasoccer.com": {
-    "checked": 1797805017.8959224,
+    "checked": 1798415210.5160208,
     "status": "unverified"
   },
   "onesoccer.ca": {
-    "checked": 1797804993.2453394,
+    "checked": 1798415211.0236385,
     "status": "unverified"
   },
   "theblazingmusket.com": {
-    "checked": 1797805004.143435,
+    "checked": 1798415219.2493248,
     "status": "unverified"
   },
   "phillysoccerpage.net": {
-    "checked": 1797805004.5693302,
+    "checked": 1798415242.5508866,
     "status": "unverified"
   },
   "thecup.us": {
-    "checked": 1797804992.393794,
+    "checked": 1798415243.5383928,
     "status": "unverified"
   },
   "uslchampionship.com": {
-    "checked": 1797804998.784903,
-    "status": "unverified"
+    "checked": 1798415208.7749698,
+    "feed": [
+      "uslchampionship.com",
+      "English",
+      "https://uslchampionship.com/news_rss_feed?tags=2425607,2356889,2356907,2356901,2356896,2356886,2356893,2356900,2356892,2356911,2356895,2356899,2356888,2356887,2356904,2356919,2356921,2356942,2356922,2356939,2356915,2356916,2356944,2356918,2356938,2356943,2356914,2356920,2356941,2356913,2430134,2424354,2427472,2424366,2427468,2424346,2430124,2424350,2424360,2427466,2580152,2424352,2427467,2424370,2453473,2482866,2482961,2482971,2453476,2447544,2580135,2639268,2428854,2454163,2357328,5028503,5344431,2451565,2424358,3118976,2603770,9167373,5125923,2425682,2349190"
+    ],
+    "status": "validated"
   },
   "mlssoccer.com": {
-    "checked": 1797805009.2157192,
+    "checked": 1798415242.3428974,
     "status": "unverified"
   },
   "shekicks.net": {
@@ -6141,11 +6156,11 @@
     "status": "unverified"
   },
   "equalizersoccer.com": {
-    "checked": 1797805023.266815,
+    "checked": 1798415248.6968257,
     "status": "unverified"
   },
   "girlsontheball.com": {
-    "checked": 1797804998.7761033,
+    "checked": 1798415223.7299533,
     "status": "unverified"
   },
   "ourgamemag.com": {
@@ -6157,31 +6172,31 @@
     "status": "unverified"
   },
   "thewomensgame.com": {
-    "checked": 1797804989.7937856,
+    "checked": 1798415209.0504851,
     "status": "unverified"
   },
   "africanfootball.com": {
-    "checked": 1797805018.213019,
+    "checked": 1798415244.615433,
     "status": "unverified"
   },
   "foot-africa.com": {
-    "checked": 1797804989.053264,
+    "checked": 1798415208.7384243,
     "status": "unverified"
   },
   "football-tribe.com": {
-    "checked": 1797805023.6550095,
+    "checked": 1798415252.410005,
     "status": "unverified"
   },
   "thepapare.com": {
-    "checked": 1797805024.30403,
+    "checked": 1798415255.218243,
     "status": "unverified"
   },
   "goalnepal.com": {
-    "checked": 1797805028.1552598,
+    "checked": 1798415264.6618843,
     "status": "unverified"
   },
   "thebridge.in": {
-    "checked": 1797805024.1132932,
+    "checked": 1798415253.5766928,
     "status": "unverified"
   },
   "mykhel.com": {
@@ -6189,31 +6204,31 @@
     "status": "unverified"
   },
   "bolalob.com": {
-    "checked": 1797805004.6445563,
+    "checked": 1798415231.5268838,
     "status": "unverified"
   },
   "bola.com": {
-    "checked": 1797805008.0002074,
+    "checked": 1798415240.9833915,
     "status": "unverified"
   },
   "superball.id": {
-    "checked": 1797804992.6695817,
+    "checked": 1798415209.376534,
     "status": "unverified"
   },
   "bongda24h.vn": {
-    "checked": 1797805015.6098,
+    "checked": 1798415242.6321995,
     "status": "unverified"
   },
   "aseanfootball.org": {
-    "checked": 1797805028.3600879,
+    "checked": 1798415269.1247523,
     "status": "unverified"
   },
   "vocketfc.com": {
-    "checked": 1797804997.567195,
+    "checked": 1798415208.987909,
     "status": "unverified"
   },
   "futbolnica.net": {
-    "checked": 1797805001.881282,
+    "checked": 1798415220.881034,
     "status": "unverified"
   },
   "eyefootball.com": {
@@ -6221,51 +6236,51 @@
     "status": "unverified"
   },
   "maxifoot.fr": {
-    "checked": 1797805034.1371217,
+    "checked": 1798415262.0520003,
     "status": "unverified"
   },
   "pompeynews.com": {
-    "checked": 1797805034.0927806,
+    "checked": 1798415261.7804458,
     "status": "unverified"
   },
   "pompey-fans.com": {
-    "checked": 1797805012.0990255,
+    "checked": 1798415217.6175678,
     "status": "unverified"
   },
   "derbycounty.news": {
-    "checked": 1797805009.7730951,
+    "checked": 1798415216.3340638,
     "status": "unverified"
   },
   "dcfc.co.uk": {
-    "checked": 1797805018.160833,
+    "checked": 1798415221.6811702,
     "status": "unverified"
   },
   "stokecityfc.com": {
-    "checked": 1797805024.8217285,
+    "checked": 1798415237.8437707,
     "status": "unverified"
   },
   "pnefc.net": {
-    "checked": 1797805020.037668,
+    "checked": 1798415224.0743258,
     "status": "unverified"
   },
   "pne-online.net": {
-    "checked": 1797805013.125009,
+    "checked": 1798415213.6837814,
     "status": "unverified"
   },
   "rovers.co.uk": {
-    "checked": 1797805022.8458204,
+    "checked": 1798415227.7258887,
     "status": "unverified"
   },
   "roverschat.com": {
-    "checked": 1797805010.2707067,
+    "checked": 1798415208.6911964,
     "status": "unverified"
   },
   "burnleyfootballclub.com": {
-    "checked": 1797805033.499319,
+    "checked": 1798415252.5219462,
     "status": "unverified"
   },
   "uptheclarets.com": {
-    "checked": 1797805047.8953114,
+    "checked": 1798415283.9032192,
     "status": "unverified"
   },
   "wba.co.uk": {
@@ -6278,11 +6293,11 @@
     "status": "validated"
   },
   "westbromnews.co.uk": {
-    "checked": 1797805018.7782433,
+    "checked": 1798415216.4873214,
     "status": "unverified"
   },
   "coventrycity.news": {
-    "checked": 1797805015.392642,
+    "checked": 1798415210.8253732,
     "status": "unverified"
   },
   "skybluestalk.co.uk": {
@@ -6304,15 +6319,15 @@
     "status": "validated"
   },
   "hattersnews.co.uk": {
-    "checked": 1797805023.8812783,
+    "checked": 1798415229.9692652,
     "status": "unverified"
   },
   "middlesbroughfc.com": {
-    "checked": 1797805025.3550406,
+    "checked": 1798415225.731504,
     "status": "unverified"
   },
   "oneboro.co.uk": {
-    "checked": 1797805054.557253,
+    "checked": 1798415288.9276962,
     "status": "unverified"
   },
   "barnsleyfc.co.uk": {
@@ -6325,131 +6340,146 @@
     "status": "validated"
   },
   "bbs.barnsleyfc.org.uk": {
-    "checked": 1797805018.239159,
+    "checked": 1798415211.3115072,
     "status": "unverified"
   },
   "huddersfieldtown.com": {
-    "checked": 1797805019.9063184,
+    "checked": 1798415212.960583,
     "status": "unverified"
   },
   "downatthemac.proboards.com": {
-    "checked": 1797805054.5703087,
+    "checked": 1798415265.915756,
     "status": "unverified"
   },
   "blackpoolfc.co.uk": {
-    "checked": 1797805029.192611,
+    "checked": 1798415237.8283296,
     "status": "unverified"
   },
   "boltonwanderers.news": {
-    "checked": 1797805025.1652603,
+    "checked": 1798415230.7481372,
     "status": "unverified"
   },
   "bwfc.co.uk": {
-    "checked": 1797805053.0133455,
+    "checked": 1798415259.6414905,
     "status": "unverified"
   },
   "wiganathletic.com": {
-    "checked": 1797805034.0159118,
+    "checked": 1798415243.2744205,
     "status": "unverified"
   },
   "wigan.vitalfootball.co.uk": {
-    "checked": 1797805053.9910662,
+    "checked": 1798415273.1694765,
     "status": "unverified"
   },
   "nottscountyfc.co.uk": {
-    "checked": 1797805039.745256,
+    "checked": 1798415253.9068067,
     "status": "unverified"
   },
   "mansfieldtown.net": {
-    "checked": 1797805039.4514523,
+    "checked": 1798415251.1546106,
     "status": "unverified"
   },
   "chesterfield-fc.co.uk": {
-    "checked": 1797805037.1775854,
+    "checked": 1798415249.793527,
     "status": "unverified"
   },
   "wrexhamafc.co.uk": {
-    "checked": 1797805039.5340602,
+    "checked": 1798415250.0966501,
     "status": "unverified"
   },
   "tranmererovers.co.uk": {
-    "checked": 1797805039.9424872,
-    "status": "unverified"
+    "checked": 1798415243.8474293,
+    "feed": [
+      "tranmererovers.co.uk",
+      "English",
+      "https://tranmererovers.co.uk/rss.xml"
+    ],
+    "status": "validated"
   },
   "grimsby-townfc.co.uk": {
-    "checked": 1797805027.7261405,
+    "checked": 1798415228.2274377,
     "status": "unverified"
   },
   "thefishy.co.uk": {
-    "checked": 1797805040.9311776,
+    "checked": 1798415256.5341194,
     "status": "unverified"
   },
   "doncasterroversfc.co.uk": {
-    "checked": 1797805037.9419124,
+    "checked": 1798415252.640357,
     "status": "unverified"
   },
   "lincolncityfc.co.uk": {
-    "checked": 1797805025.1223965,
+    "checked": 1798415224.42714,
     "status": "unverified"
   },
   "staceywest.net": {
-    "checked": 1797805042.7111886,
-    "status": "unverified"
+    "checked": 1798415247.2594328,
+    "feed": [
+      "staceywest.net",
+      "English",
+      "https://staceywest.net/category/transfers/feed/"
+    ],
+    "status": "validated"
   },
   "cambridgeunited.com": {
-    "checked": 1797805055.450294,
+    "checked": 1798415261.970498,
     "status": "unverified"
   },
   "peterboroughunited.com": {
-    "checked": 1797805054.051305,
+    "checked": 1798415255.1688578,
     "status": "unverified"
   },
   "theposh.com": {
-    "checked": 1797805054.3922756,
+    "checked": 1798415259.9906309,
     "status": "unverified"
   },
   "ntfc.co.uk": {
-    "checked": 1797805044.9207375,
+    "checked": 1798415255.1165972,
     "status": "unverified"
   },
   "cobblers.co.uk": {
-    "checked": 1797805029.9552624,
+    "checked": 1798415229.749417,
     "status": "unverified"
   },
   "stevenagefc.com": {
-    "checked": 1797805045.5987828,
+    "checked": 1798415258.6273913,
     "status": "unverified"
   },
   "wycombewanderers.co.uk": {
-    "checked": 1797805031.5006535,
+    "checked": 1798415231.4067197,
     "status": "unverified"
   },
   "shrewsburytown.com": {
-    "checked": 1797805047.203792,
+    "checked": 1798415274.4795613,
     "status": "unverified"
   },
   "salfordcityfc.co.uk": {
-    "checked": 1797805049.0378373,
+    "checked": 1798415259.916773,
     "status": "unverified"
   },
   "crewealex.net": {
-    "checked": 1797805049.779237,
-    "status": "unverified"
+    "checked": 1798415250.296162,
+    "feed": [
+      "crewealex.net",
+      "English",
+      "https://crewealex.net/rss.xml"
+    ],
+    "status": "validated"
   },
   "port-vale.co.uk": {
-    "checked": 1797805058.9925182,
+    "checked": 1798415262.5613408,
     "status": "unverified"
   },
   "onevalefan.co.uk": {
-    "checked": 1797805063.187019,
+    "checked": 1798415282.8786488,
     "status": "unverified"
   },
   "bradfordcityafc.com": {
-    "checked": 1797805050.6438985,
+    "checked": 1798415261.0890179,
     "status": "unverified"
   },
   "widthofapost.com": {
-    "checked": 1797805044.6322,
+    "checked": 1798415248.8292084,
     "status": "unverified"
   },
   "harrogatetownafc.com": {
@@ -6462,43 +6492,48 @@
     "status": "validated"
   },
   "yorkcityfootballclub.co.uk": {
-    "checked": 1797805054.7991798,
+    "checked": 1798415266.2488654,
     "status": "unverified"
   },
   "oldhamathletic.co.uk": {
-    "checked": 1797805056.4195292,
+    "checked": 1798415267.1552584,
     "status": "unverified"
   },
   "rochdaleafc.co.uk": {
-    "checked": 1797805047.373324,
+    "checked": 1798415284.1344848,
     "status": "unverified"
   },
   "hartlepoolunited.co.uk": {
-    "checked": 1797805077.253759,
+    "checked": 1798415299.527937,
     "status": "unverified"
   },
   "gateshead-fc.com": {
-    "checked": 1797805057.8221874,
-    "status": "unverified"
+    "checked": 1798415254.871319,
+    "feed": [
+      "gateshead-fc.com",
+      "English",
+      "https://gateshead-fc.com/feed/"
+    ],
+    "status": "validated"
   },
   "altrinchamfc.com": {
-    "checked": 1797805046.4181314,
+    "checked": 1798415253.7293518,
     "status": "unverified"
   },
   "fc-halifax.com": {
-    "checked": 1797805042.7868354,
+    "checked": 1798415243.778596,
     "status": "unverified"
   },
   "southendunited.co.uk": {
-    "checked": 1797805059.6177313,
+    "checked": 1798415266.9447498,
     "status": "unverified"
   },
   "shrimpers-online.co.uk": {
-    "checked": 1797805044.7437508,
+    "checked": 1798415245.2374966,
     "status": "unverified"
   },
   "barnetfc.com": {
-    "checked": 1797805084.8825955,
+    "checked": 1798415301.6088684,
     "status": "unverified"
   },
   "bromleyfc.co.uk": {
@@ -6511,95 +6546,95 @@
     "status": "validated"
   },
   "dagenhamandredbridge.com": {
-    "checked": 1797805045.6610136,
+    "checked": 1798415245.3647683,
     "status": "unverified"
   },
   "eastleighfc.com": {
-    "checked": 1797805080.8327045,
+    "checked": 1798415289.129618,
     "status": "unverified"
   },
   "wokingfc.co.uk": {
-    "checked": 1797805082.8143072,
+    "checked": 1798415296.3586292,
     "status": "unverified"
   },
   "yeoviltown.com": {
-    "checked": 1797805081.2347608,
+    "checked": 1798415287.0664568,
     "status": "unverified"
   },
   "gloverscast.co.uk": {
-    "checked": 1797805087.7711604,
+    "checked": 1798415305.700252,
     "status": "unverified"
   },
   "torquayunited.com": {
-    "checked": 1797805082.430313,
+    "checked": 1798415296.9330964,
     "status": "unverified"
   },
   "scunthorpe-united.co.uk": {
-    "checked": 1797805074.238965,
+    "checked": 1798415295.221359,
     "status": "unverified"
   },
   "herefordfc.co.uk": {
-    "checked": 1797805066.2535045,
+    "checked": 1798415275.9569414,
     "status": "unverified"
   },
   "kidderminsterharriers.com": {
-    "checked": 1797805086.8455708,
+    "checked": 1798415301.994648,
     "status": "unverified"
   },
   "chesterfc.com": {
-    "checked": 1797805086.8746316,
+    "checked": 1798415302.0963786,
     "status": "unverified"
   },
   "scarboroughathletic.com": {
-    "checked": 1797805064.7498915,
+    "checked": 1798415267.687992,
     "status": "unverified"
   },
   "darlingtonfc.co.uk": {
-    "checked": 1797805092.4271502,
+    "checked": 1798415304.56794,
     "status": "unverified"
   },
   "buxtonfc.co.uk": {
-    "checked": 1797805063.622699,
+    "checked": 1798415266.773287,
     "status": "unverified"
   },
   "chorleyfc.com": {
-    "checked": 1797805070.751544,
+    "checked": 1798415273.5071924,
     "status": "unverified"
   },
   "curzon-ashton.co.uk": {
-    "checked": 1797805089.865855,
+    "checked": 1798415297.5401971,
     "status": "unverified"
   },
   "spenno.co.uk": {
-    "checked": 1797805054.728498,
+    "checked": 1798415254.072533,
     "status": "unverified"
   },
   "alfreton-town.com": {
-    "checked": 1797805054.803349,
+    "checked": 1798415254.804597,
     "status": "unverified"
   },
   "desporto.sapo.pt": {
-    "checked": 1797805080.1916869,
+    "checked": 1798415284.5015974,
     "status": "unverified"
   },
   "noticiasaominuto.com": {
-    "checked": 1797805089.8474786,
+    "checked": 1798415302.3338945,
     "status": "unverified"
   },
   "observador.pt": {
-    "checked": 1797805077.91312,
+    "checked": 1798415287.9479082,
     "status": "unverified"
   },
   "publico.pt": {
-    "checked": 1797805074.7754452,
+    "checked": 1798415285.9779003,
     "status": "unverified"
   },
   "dn.pt": {
-    "checked": 1797805067.007828,
+    "checked": 1798415264.4558823,
     "status": "unverified"
   },
   "jn.pt": {
-    "checked": 1797805060.098815,
+    "checked": 1798415255.9765015,
     "status": "unverified"
   },
   "extra:kingfut.com": {
@@ -6712,15 +6747,15 @@
     "status": "unverified"
   },
   "rr.pt": {
-    "checked": 1797805441.7301,
+    "checked": 1798415276.4027946,
     "status": "unverified"
   },
   "tsf.pt": {
-    "checked": 1797805442.2988405,
+    "checked": 1798415276.6410208,
     "status": "unverified"
   },
   "renascenca.pt": {
-    "checked": 1797805441.6849298,
+    "checked": 1798415277.6132631,
     "status": "unverified"
   },
   "antena1.rtp.pt": {
@@ -6753,7 +6788,7 @@
     "status": "unverified"
   },
   "correiodamanhapt.com": {
-    "checked": 1797805440.8238297,
+    "checked": 1798415274.256407,
     "status": "unverified"
   },
   "sporting.pt": {
@@ -6801,7 +6836,7 @@
     "status": "unverified"
   },
   "portalbenfica.com": {
-    "checked": 1797805440.9542387,
+    "checked": 1798415274.6311193,
     "status": "unverified"
   },
   "serbenfiquista.com": {
@@ -6813,7 +6848,7 @@
     "status": "unverified"
   },
   "sportingsempre.net": {
-    "checked": 1797805442.1352887,
+    "checked": 1798415275.729958,
     "status": "unverified"
   },
   "forumscp.com": {
@@ -11514,11 +11549,11 @@
     "status": "checked"
   },
   "extra:rte.ie": {
-    "checked": 1798223091.5497758,
+    "checked": 1798415339.4957812,
     "status": "checked"
   },
   "extra:nytimes.com": {
-    "checked": 1798223091.5497787,
+    "checked": 1798415339.4957855,
     "status": "checked"
   },
   "feed:https://www.sportsworldghana.com/category/transfers/feed/": {
@@ -13192,6 +13227,130 @@
       "sempremilan.com",
       "English",
       "https://sempremilan.com/category/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.sportsjoe.ie/tag/transfer-news/feed/": {
+    "checked": 1798415311.3777773,
+    "feed": [
+      "sportsjoe.ie",
+      "English",
+      "https://www.sportsjoe.ie/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:sportsjoe.ie": {
+    "checked": 1798415311.3812075,
+    "status": "checked"
+  },
+  "feed:https://irishpost.com/category/transfer-news/feed/": {
+    "checked": 1798415306.381079,
+    "feed": [
+      "irishpost.com",
+      "English",
+      "https://irishpost.com/category/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:irishpost.com": {
+    "checked": 1798415311.3812156,
+    "status": "checked"
+  },
+  "extra:allezleslions.net": {
+    "checked": 1798415328.0249984,
+    "status": "checked"
+  },
+  "extra:meridiano.net": {
+    "checked": 1798415328.0250065,
+    "status": "checked"
+  },
+  "feed:https://www.football.by/rss": {
+    "checked": 1798415318.0033238,
+    "feed": [
+      "football.by",
+      "Russian",
+      "https://www.football.by/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:football.by": {
+    "checked": 1798415328.0250127,
+    "status": "checked"
+  },
+  "feed:https://terrikon.com/rss/football": {
+    "checked": 1798415308.2074254,
+    "feed": [
+      "terrikon.com",
+      "Russian",
+      "https://terrikon.com/rss/football"
+    ],
+    "status": "validated"
+  },
+  "extra:terrikon.com": {
+    "checked": 1798415328.0250175,
+    "status": "checked"
+  },
+  "extra:sportekspres.com": {
+    "checked": 1798415330.001023,
+    "status": "checked"
+  },
+  "extra:fotbalportal.cz": {
+    "checked": 1798415330.00103,
+    "status": "checked"
+  },
+  "extra:sport.interia.pl": {
+    "checked": 1798415339.495757,
+    "status": "checked"
+  },
+  "feed:https://mufcmpb.com/category/transfers/feed/": {
+    "checked": 1798415311.6329656,
+    "feed": [
+      "mufcmpb.com",
+      "English",
+      "https://mufcmpb.com/category/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:mufcmpb.com": {
+    "checked": 1798415339.4957652,
+    "status": "checked"
+  },
+  "feed:https://www.vitalfootball.co.uk/tag/transfer-news/feed/": {
+    "checked": 1798415334.4214964,
+    "feed": [
+      "vitalfootball.co.uk",
+      "English",
+      "https://www.vitalfootball.co.uk/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:vitalfootball.co.uk": {
+    "checked": 1798415339.4957702,
+    "status": "checked"
+  },
+  "feed:https://www.nottinghamforest.news/transfers/feed/": {
+    "checked": 1798415314.1418762,
+    "feed": [
+      "nottinghamforest.news",
+      "English",
+      "https://www.nottinghamforest.news/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:nottinghamforest.news": {
+    "checked": 1798415339.4957743,
+    "status": "checked"
+  },
+  "extra:readingfc.co.uk": {
+    "checked": 1798415339.4957776,
+    "status": "checked"
+  },
+  "feed:https://rousingthekop.com/transfers/feed/": {
+    "checked": 1798415317.2960267,
+    "feed": [
+      "rousingthekop.com",
+      "English",
+      "https://rousingthekop.com/transfers/feed/"
     ],
     "status": "validated"
   }
