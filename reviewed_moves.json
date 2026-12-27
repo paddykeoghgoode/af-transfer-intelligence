@@ -19,6 +19,56 @@
       "currency": null,
       "status": "completed",
       "announcement": "https://www.manutd.com/en/news/matheus-cunha-signs-for-man-utd-from-wolves"
+    },
+    {
+      "player": "Lisandro Martínez",
+      "window": "2022-summer",
+      "seller": "ajax",
+      "buyer": "manchester-united",
+      "base_fee": 57370000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/lisandro-martinez-transfer-completed"
+    },
+    {
+      "player": "Jurriën Timber",
+      "window": "2023-summer",
+      "seller": "ajax",
+      "buyer": "arsenal",
+      "base_fee": 40000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-arsenal-reach-agreement-on-jurrien-timber"
+    },
+    {
+      "player": "Mohammed Kudus",
+      "window": "2023-summer",
+      "seller": "ajax",
+      "buyer": "west-ham-united",
+      "base_fee": 43000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-west-ham-united-fc-reach-agreement-on-mohammed-kudus"
+    },
+    {
+      "player": "Calvin Bassey",
+      "window": "2023-summer",
+      "seller": "ajax",
+      "buyer": "fulham",
+      "base_fee": 22500000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/ajax-and-fulham-fc-reach-agreement-on-calvin-bassey/"
+    },
+    {
+      "player": "Brian Brobbey",
+      "window": "2025-summer",
+      "seller": "ajax",
+      "buyer": "sunderland",
+      "base_fee": 20000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/brian-brobbey-leaves-for-sunderland/"
     }
   ],
   "outcomes": []

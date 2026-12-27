@@ -38,3 +38,14 @@ class LedgerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             publish(Path(folder))
             self.assertEqual(json.loads((Path(folder)/"ledger.json").read_text())["coverage"], "partial")
+
+    def test_dashboard(self):
+        from transfer_ledger import dashboard
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"][:7]
+        rows[0]["player"] = "<unsafe>"
+        page = dashboard(ledger(rows))
+        self.assertIn("EUR 152,370,000", page)
+        self.assertIn("EUR 105,500,000", page)
+        self.assertIn("1 undisclosed", page)
+        self.assertNotIn("<unsafe>", page)
+        self.assertEqual(page.count('href="https://'), 7)
