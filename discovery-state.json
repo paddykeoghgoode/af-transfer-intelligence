@@ -1766,7 +1766,7 @@
     "status": "validated"
   },
   "extra:calciomercato.it": {
-    "checked": 1798169067.220204,
+    "checked": 1798346833.2230208,
     "status": "checked"
   },
   "feed:https://calcionapoli24.it/feed/": {
@@ -1779,7 +1779,7 @@
     "status": "validated"
   },
   "extra:calcionapoli24.it": {
-    "checked": 1798169067.2202122,
+    "checked": 1798346833.223027,
     "status": "checked"
   },
   "feed:https://calcionews24.com/feed/": {
@@ -1792,31 +1792,31 @@
     "status": "validated"
   },
   "extra:calcionews24.com": {
-    "checked": 1798169067.2202158,
+    "checked": 1798346833.2230334,
     "status": "checked"
   },
   "extra:campo.dk": {
-    "checked": 1798169067.2202187,
+    "checked": 1798346833.223038,
     "status": "checked"
   },
   "extra:canadiansoccerdaily.com": {
-    "checked": 1798169067.2202215,
+    "checked": 1798346833.2230422,
     "status": "checked"
   },
   "extra:canarias7.es": {
-    "checked": 1798169067.220224,
+    "checked": 1798346833.2230475,
     "status": "checked"
   },
   "extra:caughtoffside.com": {
-    "checked": 1798169067.2202263,
+    "checked": 1798346833.2230515,
     "status": "checked"
   },
   "extra:championat.com": {
-    "checked": 1798169067.2202284,
+    "checked": 1798346833.2230554,
     "status": "checked"
   },
   "extra:claretandhugh.info": {
-    "checked": 1798169067.2202306,
+    "checked": 1798346833.2230601,
     "status": "checked"
   },
   "laola1.at": {
@@ -2128,15 +2128,15 @@
     "status": "unverified"
   },
   "extra:coeurmarseillais.fr": {
-    "checked": 1798169067.220233,
+    "checked": 1798346833.223065,
     "status": "checked"
   },
   "extra:colunadofla.com": {
-    "checked": 1798169073.790427,
+    "checked": 1798346845.3301873,
     "status": "checked"
   },
   "extra:come-on-fc.com": {
-    "checked": 1798169073.7904341,
+    "checked": 1798346845.3301945,
     "status": "checked"
   },
   "feed:https://completesports.com/category/transfers/feed/": {
@@ -2149,7 +2149,7 @@
     "status": "validated"
   },
   "extra:completesports.com": {
-    "checked": 1798169073.7904377,
+    "checked": 1798346846.034601,
     "status": "checked"
   },
   "feed:https://cultofcalcio.com/rss.xml": {
@@ -2162,11 +2162,11 @@
     "status": "validated"
   },
   "extra:cultofcalcio.com": {
-    "checked": 1798169086.8803165,
+    "checked": 1798346852.2420533,
     "status": "checked"
   },
   "extra:dailycannon.com": {
-    "checked": 1798169086.880325,
+    "checked": 1798346852.24206,
     "status": "checked"
   },
   "extra:dailyrecord.co.uk": {
@@ -2174,27 +2174,27 @@
     "status": "checked"
   },
   "extra:depor.com": {
-    "checked": 1798169086.8803287,
+    "checked": 1798346852.2420633,
     "status": "checked"
   },
   "extra:diariovasco.com": {
-    "checked": 1798169086.8803322,
+    "checked": 1798346852.2420666,
     "status": "checked"
   },
   "extra:digisport.ro": {
-    "checked": 1798169105.6463137,
+    "checked": 1798346865.5770493,
     "status": "checked"
   },
   "extra:dobleamarilla.com.ar": {
-    "checked": 1798169105.646321,
+    "checked": 1798346865.5770574,
     "status": "checked"
   },
   "extra:dzfoot.com": {
-    "checked": 1798169105.6463249,
+    "checked": 1798346865.577061,
     "status": "checked"
   },
   "extra:elcomercio.es": {
-    "checked": 1798169105.6463292,
+    "checked": 1798346865.577064,
     "status": "checked"
   },
   "feed:https://elfutbolero.com.mx/rss.xml": {
@@ -2207,11 +2207,11 @@
     "status": "validated"
   },
   "extra:elfutbolero.com.mx": {
-    "checked": 1798169105.6463323,
+    "checked": 1798346865.5770667,
     "status": "checked"
   },
   "extra:empireofthekop.com": {
-    "checked": 1798169105.6463356,
+    "checked": 1798346865.5770714,
     "status": "checked"
   },
   "extra:eplindex.com": {
@@ -10862,7 +10862,7 @@
     "status": "validated"
   },
   "extra:mountakhab.net": {
-    "checked": 1798169059.7494843,
+    "checked": 1798346833.2230062,
     "status": "checked"
   },
   "feed:https://calcionapoli24.it/feeds/posts/default": {
@@ -12284,6 +12284,51 @@
       "alfredopedulla.com",
       "Italian",
       "https://alfredopedulla.com/mercato/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://calciomercato.it/rss": {
+    "checked": 1798346803.8451269,
+    "feed": [
+      "calciomercato.it",
+      "Italian",
+      "https://calciomercato.it/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.calcionews24.com/rss": {
+    "checked": 1798346816.2258096,
+    "feed": [
+      "calcionews24.com",
+      "Italian",
+      "https://www.calcionews24.com/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://claretandhugh.info/tag/transfer-news/feed/": {
+    "checked": 1798346806.3070948,
+    "feed": [
+      "claretandhugh.info",
+      "English",
+      "https://claretandhugh.info/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://coeurmarseillais.fr/mercato/feed/": {
+    "checked": 1798346817.024108,
+    "feed": [
+      "coeurmarseillais.fr",
+      "French",
+      "https://coeurmarseillais.fr/mercato/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://empireofthekop.com/category/transfer-rumours/feed/": {
+    "checked": 1798346841.1408808,
+    "feed": [
+      "empireofthekop.com",
+      "English",
+      "https://empireofthekop.com/category/transfer-rumours/feed/"
     ],
     "status": "validated"
   }

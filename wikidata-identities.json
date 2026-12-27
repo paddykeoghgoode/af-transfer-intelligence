@@ -141917,7 +141917,18 @@
     ],
     "position_ids": [
       "Q193592"
-    ]
+    ],
+    "photo": {
+      "filename": "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%E2%80%9CSiempre_hay_que_so%C3%B1ar_y_vuestras_gestas_nos_hacen_ir_so%C3%B1ando%2C_so%C3%B1ando%2C_so%C3%B1ando%E2%80%A6%E2%80%9D_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSiempre_hay_que_so%C3%B1ar_y_vuestras_gestas_nos_hacen_ir_so%C3%B1ando,_so%C3%B1ando,_so%C3%B1ando%E2%80%A6%E2%80%9D_01_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://diario.madrid.es/\">Diario de Madrid</a>",
+      "attribution_required": "true",
+      "checked": 1798346973.8422427
+    },
+    "photo_checked": 1798346973.8422484
   },
   "Holmes Junior": {
     "image_filename": null,
@@ -142004,5 +142015,155 @@
       "Q29"
     ],
     "position_ids": []
+  },
+  "Javier Boñar": {
+    "image_filename": null,
+    "qid": "Q114834222",
+    "name": "Javier Boñar",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q114834222",
+    "checked": 1798346972.5759048,
+    "birth_dates": [
+      {
+        "time": "+2005-06-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": []
+  },
+  "Mateu Morey": {
+    "image_filename": null,
+    "qid": "Q42427279",
+    "name": "Mateu Morey",
+    "aliases": [
+      "Mateu Jaume Morey Bauzà"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q42427279",
+    "checked": 1798346972.5759237,
+    "birth_dates": [
+      {
+        "time": "+2000-03-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q336286"
+    ]
+  },
+  "Mauro Furtado": {
+    "image_filename": null,
+    "qid": "Q134609383",
+    "name": "Mauro Furtado",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q134609383",
+    "checked": 1798346972.5759358,
+    "birth_dates": [
+      {
+        "time": "+2008-07-30T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": []
+  },
+  "Oleksandr Pyshchur (footballer, born 2005)": {
+    "image_filename": "Oleksandr Oleksandrovych Pyshchur 2026.jpg",
+    "qid": "Q110897291",
+    "name": "Oleksandr Pyshchur",
+    "aliases": [
+      "Oleksandr Oleksandrovych Pyshchur"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q110897291",
+    "checked": 1798346972.5759506,
+    "birth_dates": [
+      {
+        "time": "+2005-01-24T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q212"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798346974.412081
+  },
+  "Paulo Gazzaniga": {
+    "image_filename": "Paulo Gazzaniga - Audi-quattro-Cup (2015).jpg",
+    "qid": "Q93578",
+    "name": "Paulo Gazzaniga",
+    "aliases": [
+      "Paulo Dino Gazzaniga"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q93578",
+    "checked": 1798346972.5759628,
+    "birth_dates": [
+      {
+        "time": "+1992-01-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q414"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo_checked": 1798346974.9623277
+  },
+  "Portu": {
+    "image_filename": "Portu RSO.jpg",
+    "qid": "Q15917247",
+    "name": "Cristian Portugués",
+    "aliases": [
+      "Portu",
+      "Cristian Portugués Manzanera"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q15917247",
+    "checked": 1798346972.575979,
+    "birth_dates": [
+      {
+        "time": "+1992-05-21T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798346975.5252697
   }
 }
