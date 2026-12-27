@@ -60,34 +60,42 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     candidates={k:v for k,v in candidates.items() if k not in authors}
     snippet=next((' '.join(d.split()) for d in parser.descriptions if len(d.split())>=8),'')
     snippet=' '.join(snippet.split()[:25])
+    # Read a bounded article window for identification only. Keep snippets short.
+    paragraphs=parser.paragraphs[:12]
+    family=normalise(' '.join([context]+paragraphs))
+    def relative(key):
+        person=re.escape(key)
+        kin=r'(?:brother|sister|son|daughter|cousin)'
+        return re.search(rf"\b{kin} of {person}\b|\b{person}['’]s (?:younger |older )?{kin}\b",family)
+    candidates={k:v for k,v in candidates.items() if not relative(k)}
     matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',normalise(context))]
     if not matched:
-        intro=normalise(' '.join(parser.paragraphs[:3]))
+        intro=normalise(' '.join(paragraphs))
         matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',intro)]
     # Explicit positional descriptions in the introduction identify the footballer,
     # not the pundit or coach quoted in the headline.
-    intro=' '.join(parser.paragraphs[:3]+parser.descriptions[:1])
+    intro=' '.join(paragraphs+parser.descriptions[:1])
     role_names=re.findall(r"\b(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|full-back)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
-    role_names=list({normalise(n):n for n in role_names if normalise(n) not in authors}.values())
+    role_names=list({normalise(n):n for n in role_names if normalise(n) not in authors and not relative(normalise(n))}.values())
     role_player=role_names[0] if len(role_names)==1 else None
     if role_player and not matched:
         matched=[{'name':role_player}]
     identity=None
     if not matched:
-        intro=normalise(' '.join(parser.metadata+parser.paragraphs[:3]))
+        intro=normalise(' '.join(parser.metadata+paragraphs))
         hits={}
         for record in roster:
             for alias in record.get('aliases',[]):
                 key=normalise(alias)
                 if len(key.split())<2 or key in authors: continue
-                if re.search(r'\b'+re.escape(key)+r'\b',intro):
+                if re.search(r'\b'+re.escape(key)+r'\b',intro) and not relative(key):
                     hits[record['player_id']]=record
         if len(hits)==1:
             identity=next(iter(hits.values()))
             matched=[{'name':identity['name']}]
     learned_player=None
     if not matched:
-        intro=normalise(' '.join(parser.metadata+parser.paragraphs[:3]))
+        intro=normalise(' '.join(parser.metadata+paragraphs))
         hits={}
         for record in learned:
             name=record.get('display_name','')
@@ -96,7 +104,7 @@ def extract(html, roster=(), learned=(), extra_authors=()):
             for alias in set([name]+record.get('aliases',[])):
                 alias_key=normalise(alias)
                 if len(alias_key.split())<2 or alias_key in authors: continue
-                if re.search(r'\b'+re.escape(alias_key)+r'\b',intro):
+                if re.search(r'\b'+re.escape(alias_key)+r'\b',intro) and not relative(alias_key):
                     hits[record.get('candidate_key') or key]=name
         if len(hits)==1:
             learned_player=next(iter(hits.values()))
