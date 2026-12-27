@@ -142950,5 +142950,107 @@
     ],
     "nationality_ids": [],
     "position_ids": []
+  },
+  "Oleksandr Zinchenko (footballer)": {
+    "image_filename": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2777 by Stepro.jpg",
+    "qid": "Q19636859",
+    "name": "Oleksandr Zinchenko",
+    "aliases": [
+      "Oleksandr Volodymyrovych Zinchenko"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q19636859",
+    "checked": 1798368221.425558,
+    "birth_dates": [
+      {
+        "time": "+1996-12-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q212"
+    ],
+    "position_ids": [
+      "Q65658786"
+    ],
+    "photo_checked": 1798368228.850638
+  },
+  "Yusuf Yazıcı": {
+    "image_filename": "Rus-Turkey (6).jpg",
+    "qid": "Q23063190",
+    "name": "Yusuf Yazıcı",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q23063190",
+    "checked": 1798368227.5556133,
+    "birth_dates": [
+      {
+        "time": "+1997-01-29T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q43"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798368229.4114425
+  },
+  "Zinedin Smajlović": {
+    "image_filename": null,
+    "qid": "Q124547016",
+    "name": "Zinedin Smajlović",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q124547016",
+    "checked": 1798368227.555628,
+    "birth_dates": [
+      {
+        "time": "+2003-12-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q34"
+    ],
+    "position_ids": []
+  },
+  "Abdul Rahman Baba": {
+    "image_filename": "2018 Baba Rahman (cropped).jpg",
+    "qid": "Q317389",
+    "name": "Baba Rahman",
+    "aliases": [
+      "Abdul Rahman Baba"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q317389",
+    "checked": 1798368227.5556395,
+    "birth_dates": [
+      {
+        "time": "+1994-07-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q117"
+    ],
+    "position_ids": [
+      "Q268258",
+      "Q90173132"
+    ],
+    "photo_checked": 1798368229.9697425
   }
 }
