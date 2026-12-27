@@ -190,7 +190,7 @@
     "status": "validated"
   },
   "theuniteddevils.co.uk": {
-    "checked": 1797775085.0485473,
+    "checked": 1798389792.03794,
     "status": "unverified"
   },
   "mufc.net": {
@@ -1010,7 +1010,7 @@
     "status": "validated"
   },
   "come-on-fc.com": {
-    "checked": 1798215730.4153712,
+    "checked": 1798389788.7728236,
     "feed": [
       "come-on-fc.com",
       "German",
@@ -1051,7 +1051,7 @@
     "status": "unverified"
   },
   "dailytrust.com": {
-    "checked": 1797776728.3356247,
+    "checked": 1798389802.3998318,
     "status": "unverified"
   },
   "dalealbo.cl": {
@@ -1063,7 +1063,7 @@
     "status": "unverified"
   },
   "deichstube.de": {
-    "checked": 1797776742.7077143,
+    "checked": 1798389821.3006353,
     "status": "unverified"
   },
   "depor.com": {
@@ -1076,7 +1076,7 @@
     "status": "validated"
   },
   "dhnet.be": {
-    "checked": 1797776729.69296,
+    "checked": 1798389810.234888,
     "status": "unverified"
   },
   "diariodemallorca.es": {
@@ -1084,7 +1084,7 @@
     "status": "unverified"
   },
   "diariodesevilla.es": {
-    "checked": 1797776729.061588,
+    "checked": 1798389793.77334,
     "status": "unverified"
   },
   "diarioinformacion.com": {
@@ -1105,7 +1105,7 @@
     "status": "unverified"
   },
   "diez.hn": {
-    "checked": 1797776727.93946,
+    "checked": 1798389795.245173,
     "status": "unverified"
   },
   "dobleamarilla.com.ar": {
@@ -1118,15 +1118,15 @@
     "status": "validated"
   },
   "dongqiudi.com": {
-    "checked": 1797776799.443933,
+    "checked": 1798389835.5499978,
     "status": "unverified"
   },
   "dsport.bg": {
-    "checked": 1797776748.918939,
+    "checked": 1798389830.677665,
     "status": "unverified"
   },
   "dynamo.kiev.ua": {
-    "checked": 1797776743.5471265,
+    "checked": 1798389828.297737,
     "status": "unverified"
   },
   "dynamomania.com": {
@@ -1147,7 +1147,7 @@
     "status": "unverified"
   },
   "ekipa.svet24.si": {
-    "checked": 1797776731.1822658,
+    "checked": 1798389795.094417,
     "status": "unverified"
   },
   "elbocon.pe": {
@@ -1196,12 +1196,17 @@
     "status": "unverified"
   },
   "eldiariomontanes.es": {
-    "checked": 1797776728.9643033,
+    "checked": 1798389786.1995752,
     "status": "unverified"
   },
   "elgoldigital.com": {
-    "checked": 1797776734.477637,
-    "status": "unverified"
+    "checked": 1798389783.898692,
+    "feed": [
+      "elgoldigital.com",
+      "Spanish",
+      "https://www.elgoldigital.com/feed/"
+    ],
+    "status": "validated"
   },
   "elgrafico.com": {
     "checked": 1798388889.5120647,
@@ -1212,7 +1217,7 @@
     "status": "unverified"
   },
   "elheraldo.co": {
-    "checked": 1797776731.8300054,
+    "checked": 1798389813.3617053,
     "status": "unverified"
   },
   "elintransigente.com": {
@@ -1220,7 +1225,7 @@
     "status": "unverified"
   },
   "elnacional.cat": {
-    "checked": 1797776742.7122371,
+    "checked": 1798389827.2845,
     "status": "unverified"
   },
   "elpais.com.uy": {
@@ -1228,11 +1233,11 @@
     "status": "unverified"
   },
   "elperiodicodearagon.com": {
-    "checked": 1797776729.3776875,
+    "checked": 1798389789.4241743,
     "status": "unverified"
   },
   "elsalvador.com": {
-    "checked": 1797776729.2722812,
+    "checked": 1798389799.547853,
     "status": "unverified"
   },
   "eltiempo.com": {
@@ -1240,7 +1245,7 @@
     "status": "unverified"
   },
   "eluniverso.com": {
-    "checked": 1797776734.6272306,
+    "checked": 1798389808.9327579,
     "status": "unverified"
   },
   "eplindex.com": {
@@ -1262,39 +1267,44 @@
     "status": "validated"
   },
   "esportes.r7.com": {
-    "checked": 1797776740.401387,
+    "checked": 1798389824.9337196,
     "status": "unverified"
   },
   "esto.com.mx": {
-    "checked": 1797776728.0739465,
+    "checked": 1798389776.7477484,
     "status": "unverified"
   },
   "eurosport.no": {
-    "checked": 1797776731.510859,
+    "checked": 1798389798.708566,
     "status": "unverified"
   },
   "everardoherrera.com": {
-    "checked": 1797776737.9999137,
+    "checked": 1798389798.1975458,
     "status": "unverified"
   },
   "express.de": {
-    "checked": 1797776747.3464,
+    "checked": 1798389831.0313811,
     "status": "unverified"
   },
   "expressen.se": {
-    "checked": 1797776740.0621417,
+    "checked": 1798389820.6763358,
     "status": "unverified"
   },
   "extratime.com": {
-    "checked": 1797776736.0513318,
+    "checked": 1798389799.9662063,
     "status": "unverified"
   },
   "fanatik.ro": {
-    "checked": 1797776738.664584,
-    "status": "unverified"
+    "checked": 1798389789.816201,
+    "feed": [
+      "fanatik.ro",
+      "Romanian",
+      "https://www.fanatik.ro/feed"
+    ],
+    "status": "validated"
   },
   "farodevigo.es": {
-    "checked": 1797776734.765586,
+    "checked": 1798389800.3131058,
     "status": "unverified"
   },
   "fcgfans.nl": {
@@ -1307,75 +1317,80 @@
     "status": "validated"
   },
   "firenzeviola.it": {
-    "checked": 1797776745.777122,
-    "status": "unverified"
+    "checked": 1798389799.2672296,
+    "feed": [
+      "firenzeviola.it",
+      "Italian",
+      "https://www.firenzeviola.it/rss"
+    ],
+    "status": "validated"
   },
   "footamateur.fr": {
-    "checked": 1797776739.2000425,
+    "checked": 1798389811.8756819,
     "status": "unverified"
   },
   "football.ua": {
-    "checked": 1797776742.7359302,
+    "checked": 1798389814.4538171,
     "status": "unverified"
   },
   "football24.ua": {
-    "checked": 1797776737.2567916,
+    "checked": 1798389797.167108,
     "status": "unverified"
   },
   "footballaustralia.com.au": {
-    "checked": 1797776760.880658,
+    "checked": 1798389834.3167331,
     "status": "unverified"
   },
   "footballcounter.com": {
-    "checked": 1797776750.4065373,
+    "checked": 1798389826.2895176,
     "status": "unverified"
   },
   "footballist.co.kr": {
-    "checked": 1797776781.8851738,
+    "checked": 1798389834.795243,
     "status": "unverified"
   },
   "footballmadeinghana.com": {
-    "checked": 1797776734.5492291,
+    "checked": 1798389786.5569236,
     "status": "unverified"
   },
   "footsenegal.com": {
-    "checked": 1797776772.33802,
+    "checked": 1798389837.1359532,
     "status": "unverified"
   },
   "forzapescara.com": {
-    "checked": 1797776755.9296505,
+    "checked": 1798389832.6733034,
     "status": "unverified"
   },
   "fosonline.gr": {
-    "checked": 1797776738.7976074,
+    "checked": 1798389799.4260132,
     "status": "unverified"
   },
   "fotbal.cz": {
-    "checked": 1797776736.0438726,
+    "checked": 1798389789.045656,
     "status": "unverified"
   },
   "fotball.no": {
-    "checked": 1797776755.932954,
+    "checked": 1798389833.024284,
     "status": "unverified"
   },
   "fotbollgoteborg.se": {
-    "checked": 1797776736.846745,
+    "checked": 1798389786.6442356,
     "status": "unverified"
   },
   "fotbollkanalen.se": {
-    "checked": 1797776737.4537551,
+    "checked": 1798389788.5893939,
     "status": "unverified"
   },
   "fotbollskane.se": {
-    "checked": 1797776762.6409783,
+    "checked": 1798389825.2307518,
     "status": "unverified"
   },
   "fotbollsmagasinet.se": {
-    "checked": 1797776738.31916,
+    "checked": 1798389788.8610013,
     "status": "unverified"
   },
   "fotbollsthlm.se": {
-    "checked": 1797776766.534804,
+    "checked": 1798389825.1557753,
     "status": "unverified"
   },
   "extra:1908.nl": {
@@ -1461,15 +1476,15 @@
     "status": "checked"
   },
   "fotbolltransfers.com": {
-    "checked": 1797777209.172248,
+    "checked": 1798389821.127515,
     "status": "unverified"
   },
   "fotbolti.net": {
-    "checked": 1797777208.8692794,
+    "checked": 1798389816.097374,
     "status": "unverified"
   },
   "fotospor.com": {
-    "checked": 1797777205.0922313,
+    "checked": 1798389802.0358531,
     "status": "unverified"
   },
   "fourfourtwo.co.kr": {
@@ -1477,44 +1492,49 @@
     "status": "unverified"
   },
   "foxsports.com.mx": {
-    "checked": 1797777205.7681503,
+    "checked": 1798389802.1608095,
     "status": "unverified"
   },
   "fredrikstadfk.no": {
-    "checked": 1797777209.43168,
+    "checked": 1798389825.2931576,
     "status": "unverified"
   },
   "ftbl.com.au": {
-    "checked": 1797777206.3461127,
+    "checked": 1798389805.2208602,
     "status": "unverified"
   },
   "fussball-liveticker.eu": {
-    "checked": 1797777215.993015,
+    "checked": 1798389829.9642906,
     "status": "unverified"
   },
   "futbalportal.net": {
-    "checked": 1797777225.109959,
+    "checked": 1798389865.247439,
     "status": "unverified"
   },
   "futbol.com.pa": {
-    "checked": 1797777206.2802022,
+    "checked": 1798389802.7060263,
     "status": "unverified"
   },
   "futbol.com.uy": {
-    "checked": 1797777227.112249,
+    "checked": 1798389857.9730113,
     "status": "unverified"
   },
   "futbolarena.com": {
-    "checked": 1797777219.462524,
+    "checked": 1798389857.145929,
     "status": "unverified"
   },
   "futbolas.lt": {
-    "checked": 1797777205.1584322,
+    "checked": 1798389803.1294956,
     "status": "unverified"
   },
   "futbolcentroamerica.com": {
-    "checked": 1797777206.61815,
-    "status": "unverified"
+    "checked": 1798389805.6358607,
+    "feed": [
+      "futbolcentroamerica.com",
+      "Spanish",
+      "https://futbolcentroamerica.com/rss/feed"
+    ],
+    "status": "validated"
   },
   "futbolecuador.com": {
     "checked": 1797777205.1359751,
@@ -1526,19 +1546,19 @@
     "status": "validated"
   },
   "futbolfantasy.com": {
-    "checked": 1797777216.0264912,
+    "checked": 1798389848.6003785,
     "status": "unverified"
   },
   "futbolperuano.com": {
-    "checked": 1797777208.1858938,
+    "checked": 1798389821.7520387,
     "status": "unverified"
   },
   "futbolsapiens.com": {
-    "checked": 1797777234.1868374,
+    "checked": 1798389866.6105149,
     "status": "unverified"
   },
   "futboltotal.com.mx": {
-    "checked": 1797777218.9867566,
+    "checked": 1798389853.8255424,
     "status": "unverified"
   },
   "futebol365.pt": {
@@ -1546,23 +1566,28 @@
     "status": "unverified"
   },
   "futebolatino.com.br": {
-    "checked": 1797777233.1233163,
-    "status": "unverified"
+    "checked": 1798389832.4274676,
+    "feed": [
+      "futebolatino.com.br",
+      "Portuguese",
+      "https://futebolatino.com.br/feed/"
+    ],
+    "status": "validated"
   },
   "futebolbahiano.org": {
     "checked": 1797777281.8225024,
     "status": "unverified"
   },
   "futebolcearense.net": {
-    "checked": 1797777206.0550506,
+    "checked": 1798389804.9940624,
     "status": "unverified"
   },
   "futebolnaveia.com.br": {
-    "checked": 1797777216.7432458,
+    "checked": 1798389838.5853667,
     "status": "unverified"
   },
   "gauchazh.clicrbs.com.br": {
-    "checked": 1797777215.255261,
+    "checked": 1798389823.6250958,
     "status": "unverified"
   },
   "geissblog.koeln": {
@@ -1575,19 +1600,24 @@
     "status": "validated"
   },
   "germanijak.hr": {
-    "checked": 1797777217.799807,
-    "status": "unverified"
+    "checked": 1798389823.0076478,
+    "feed": [
+      "germanijak.hr",
+      "Croatian",
+      "https://germanijak.hr/rss/0.xml"
+    ],
+    "status": "validated"
   },
   "girondins4ever.com": {
-    "checked": 1797777231.4654496,
+    "checked": 1798389862.6429136,
     "status": "unverified"
   },
   "goal.com.cn": {
-    "checked": 1797777224.0793269,
+    "checked": 1798389823.5996938,
     "status": "unverified"
   },
   "goal.pl": {
-    "checked": 1797777222.9757504,
+    "checked": 1798389857.1547832,
     "status": "unverified"
   },
   "gol.bg": {
@@ -1595,11 +1625,11 @@
     "status": "unverified"
   },
   "gol.dnevnik.hr": {
-    "checked": 1797777215.1170883,
+    "checked": 1798389821.7070727,
     "status": "unverified"
   },
   "gol.mk": {
-    "checked": 1797777231.8490794,
+    "checked": 1798389864.1421678,
     "status": "unverified"
   },
   "gong.bg": {
@@ -1607,11 +1637,16 @@
     "status": "unverified"
   },
   "grada3.com": {
-    "checked": 1797777235.3348668,
-    "status": "unverified"
+    "checked": 1798389834.0264633,
+    "feed": [
+      "grada3.com",
+      "Spanish",
+      "https://www.grada3.com/feed/"
+    ],
+    "status": "validated"
   },
   "granadadigital.es": {
-    "checked": 1797777210.2681992,
+    "checked": 1798389811.9458237,
     "status": "unverified"
   },
   "gremistas.net": {
@@ -1619,15 +1654,15 @@
     "status": "unverified"
   },
   "guatefutbol.com": {
-    "checked": 1797777231.4455867,
+    "checked": 1798389836.2217262,
     "status": "unverified"
   },
   "gunes.com": {
-    "checked": 1797777220.9659479,
+    "checked": 1798389834.4262233,
     "status": "unverified"
   },
   "hayters.com": {
-    "checked": 1797777239.3423243,
+    "checked": 1798389868.5025613,
     "status": "unverified"
   },
   "heraldo.es": {
@@ -1640,15 +1675,25 @@
     "status": "validated"
   },
   "hotsport.rs": {
-    "checked": 1797777240.3278623,
-    "status": "unverified"
+    "checked": 1798389837.1147633,
+    "feed": [
+      "hotsport.rs",
+      "Serbian",
+      "https://hotsport.rs/feed/"
+    ],
+    "status": "validated"
   },
   "ideal.es": {
-    "checked": 1797777225.5344212,
-    "status": "unverified"
+    "checked": 1798389833.1745665,
+    "feed": [
+      "ideal.es",
+      "Spanish",
+      "https://www.ideal.es/rss/2.0/?section="
+    ],
+    "status": "validated"
   },
   "iftwc.com": {
-    "checked": 1797777229.46934,
+    "checked": 1798389846.2297907,
     "status": "unverified"
   },
   "igol.pl": {
@@ -1661,19 +1706,19 @@
     "status": "validated"
   },
   "ilmessaggero.it": {
-    "checked": 1797777239.0372846,
+    "checked": 1798389865.684756,
     "status": "unverified"
   },
   "ilnapolista.it": {
-    "checked": 1797777245.0572176,
+    "checked": 1798389871.656855,
     "status": "unverified"
   },
   "ilromanista.eu": {
-    "checked": 1797777243.1450362,
+    "checked": 1798389869.579942,
     "status": "unverified"
   },
   "iltalehti.fi": {
-    "checked": 1797777226.1955187,
+    "checked": 1798389841.079344,
     "status": "unverified"
   },
   "independiente.com": {
@@ -1681,11 +1726,11 @@
     "status": "unverified"
   },
   "indianfootball.com": {
-    "checked": 1797777232.6939101,
+    "checked": 1798389844.5082235,
     "status": "unverified"
   },
   "indosport.com": {
-    "checked": 1797777235.9310253,
+    "checked": 1798389839.5857484,
     "status": "unverified"
   },
   "inews.sk": {
@@ -1702,11 +1747,11 @@
     "status": "validated"
   },
   "infotbal.cz": {
-    "checked": 1797777228.411756,
+    "checked": 1798389827.0185194,
     "status": "unverified"
   },
   "inpaok.com": {
-    "checked": 1797777241.13732,
+    "checked": 1798389856.1660984,
     "status": "unverified"
   },
   "interfootball.co.kr": {
@@ -1731,7 +1776,7 @@
     "status": "validated"
   },
   "itatiaia.com.br": {
-    "checked": 1797777240.4413164,
+    "checked": 1798389851.8501523,
     "status": "unverified"
   },
   "juanfutbol.com": {
@@ -1739,11 +1784,11 @@
     "status": "unverified"
   },
   "keepup.com.au": {
-    "checked": 1797777245.509659,
+    "checked": 1798389854.0405598,
     "status": "unverified"
   },
   "kenyans.co.ke": {
-    "checked": 1797777245.883618,
+    "checked": 1798389858.507885,
     "status": "unverified"
   },
   "kickgh.com": {
@@ -1751,15 +1796,15 @@
     "status": "unverified"
   },
   "kickoff.com": {
-    "checked": 1797777236.1368904,
+    "checked": 1798389834.2389266,
     "status": "unverified"
   },
   "kooora.com": {
-    "checked": 1797777246.4277415,
+    "checked": 1798389863.5750659,
     "status": "unverified"
   },
   "krone.at": {
-    "checked": 1797777243.816869,
+    "checked": 1798389851.543481,
     "status": "unverified"
   },
   "kurier.at": {
@@ -1775,7 +1820,7 @@
     "status": "unverified"
   },
   "lance.com.br": {
-    "checked": 1797777244.9457576,
+    "checked": 1798389845.8243003,
     "status": "unverified"
   },
   "extra:barcauniversal.com": {
@@ -2314,11 +2359,11 @@
     "status": "checked"
   },
   "barcauniversal.com": {
-    "checked": 1798215701.847415,
+    "checked": 1798389772.8344462,
     "status": "unverified"
   },
   "butfootballclub.fr": {
-    "checked": 1798215697.487975,
+    "checked": 1798389792.2708824,
     "feed": [
       "butfootballclub.fr",
       "French",
@@ -2327,7 +2372,7 @@
     "status": "validated"
   },
   "fichajes.net": {
-    "checked": 1798215697.0725808,
+    "checked": 1798389783.5051665,
     "feed": [
       "fichajes.net",
       "Spanish",
@@ -2336,19 +2381,19 @@
     "status": "validated"
   },
   "getfootballnewsfrance.com": {
-    "checked": 1798215705.9676962,
+    "checked": 1798389789.108905,
     "status": "unverified"
   },
   "getfootballnewsitaly.com": {
-    "checked": 1798215707.9988253,
+    "checked": 1798389791.8934362,
     "status": "unverified"
   },
   "getfootballnewsspain.com": {
-    "checked": 1798215707.1253502,
+    "checked": 1798389790.4704735,
     "status": "unverified"
   },
   "giallorossi.net": {
-    "checked": 1798215697.962798,
+    "checked": 1798389766.6214926,
     "feed": [
       "giallorossi.net",
       "Italian",
@@ -2357,15 +2402,15 @@
     "status": "validated"
   },
   "kick442.com": {
-    "checked": 1798215710.90505,
+    "checked": 1798389798.001844,
     "status": "unverified"
   },
   "kingfut.com": {
-    "checked": 1798303205.9985962,
+    "checked": 1798389769.2157004,
     "status": "unverified"
   },
   "madriduniversal.com": {
-    "checked": 1798215706.2144134,
+    "checked": 1798389783.4445107,
     "status": "unverified"
   },
   "record.pt": {
@@ -2373,11 +2418,11 @@
     "status": "unverified"
   },
   "soka25east.com": {
-    "checked": 1798215710.2320166,
+    "checked": 1798389796.0446246,
     "status": "unverified"
   },
   "soydelrojo.com": {
-    "checked": 1798215728.9159489,
+    "checked": 1798389774.0941422,
     "feed": [
       "soydelrojo.com",
       "Spanish",
@@ -2386,7 +2431,7 @@
     "status": "validated"
   },
   "tothelaneandback.com": {
-    "checked": 1798215696.7509768,
+    "checked": 1798389788.4881208,
     "feed": [
       "tothelaneandback.com",
       "English",
@@ -2395,7 +2440,7 @@
     "status": "validated"
   },
   "zambianfootball.co.zm": {
-    "checked": 1798215710.7280583,
+    "checked": 1798389767.6767516,
     "status": "unverified"
   },
   "portaldoatleticano.com.br": {
@@ -2723,7 +2768,7 @@
     "status": "validated"
   },
   "voetbalkrant.com": {
-    "checked": 1798215696.931307,
+    "checked": 1798389769.7039666,
     "feed": [
       "voetbalkrant.com",
       "Dutch",
@@ -3292,7 +3337,7 @@
     "status": "unverified"
   },
   "walfoot.be": {
-    "checked": 1798215697.0814,
+    "checked": 1798389769.7284467,
     "feed": [
       "walfoot.be",
       "French",
@@ -5579,7 +5624,7 @@
     "status": "unverified"
   },
   "beesotted.com": {
-    "checked": 1798215728.338475,
+    "checked": 1798389785.1001372,
     "status": "unverified"
   },
   "brentfordfc.com": {
@@ -5909,7 +5954,7 @@
     "status": "unverified"
   },
   "ourgamemag.com": {
-    "checked": 1798110018.6839979,
+    "checked": 1798389771.4727747,
     "status": "unverified"
   },
   "scotwomensfootball.com": {
@@ -6055,7 +6100,7 @@
     "status": "validated"
   },
   "lutontown.co.uk": {
-    "checked": 1798303217.384005,
+    "checked": 1798389784.0209298,
     "feed": [
       "lutontown.co.uk",
       "English",
@@ -6914,7 +6959,7 @@
     "status": "unverified"
   },
   "portaldogremista.com.br": {
-    "checked": 1798215727.8934562,
+    "checked": 1798389769.7141643,
     "feed": [
       "portaldogremista.com.br",
       "Portuguese",
@@ -7872,7 +7917,7 @@
     "status": "unverified"
   },
   "barcawelt.de": {
-    "checked": 1797833729.6826537,
+    "checked": 1798389801.3884811,
     "feed": [
       "barcawelt.de",
       "German",
@@ -8101,7 +8146,7 @@
     "status": "unverified"
   },
   "paristeam.fr": {
-    "checked": 1798215711.9070837,
+    "checked": 1798389786.5626745,
     "status": "unverified"
   },
   "allezparis.fr": {
@@ -9710,7 +9755,7 @@
     "status": "unverified"
   },
   "blog.domesoccer.jp": {
-    "checked": 1798215700.0034678,
+    "checked": 1798389774.652248,
     "feed": [
       "blog.domesoccer.jp",
       "Japanese",
@@ -11405,7 +11450,7 @@
     "status": "validated"
   },
   "footballshoot.com": {
-    "checked": 1798215698.2946694,
+    "checked": 1798389782.5055811,
     "feed": [
       "footballshoot.com",
       "English",
@@ -11486,7 +11531,7 @@
     "status": "validated"
   },
   "weallfollowunited.com": {
-    "checked": 1798001256.9177268,
+    "checked": 1798389765.873573,
     "status": "unverified"
   },
   "tottenhamblog.com": {
@@ -11949,27 +11994,27 @@
     "status": "validated"
   },
   "extra:utddistrict.co.uk": {
-    "checked": 1798215049.8011496,
+    "checked": 1798389926.604959,
     "status": "checked"
   },
   "extra:therepublikofmancunia.com": {
-    "checked": 1798215056.2928467,
+    "checked": 1798389926.6049645,
     "status": "checked"
   },
   "extra:manutdnews.com": {
-    "checked": 1798215062.499809,
+    "checked": 1798389926.6049695,
     "status": "checked"
   },
   "extra:manchesterunitedlatestnews.com": {
-    "checked": 1798215075.16429,
+    "checked": 1798389934.9653769,
     "status": "checked"
   },
   "extra:thebusbybabe.sbnation.com": {
-    "checked": 1798215075.164303,
+    "checked": 1798389934.9653869,
     "status": "checked"
   },
   "extra:reddevilarmada.com": {
-    "checked": 1798215075.1643069,
+    "checked": 1798389934.9653916,
     "status": "checked"
   },
   "extra:chelsea.news": {
@@ -12538,6 +12583,105 @@
       "voetbalprimeur.nl",
       "Dutch",
       "https://www.voetbalprimeur.nl/rss/football"
+    ],
+    "status": "validated"
+  },
+  "extra:ajax1.nl": {
+    "checked": 1798389891.2837634,
+    "status": "checked"
+  },
+  "extra:defensacentral.com": {
+    "checked": 1798389891.2837758,
+    "status": "checked"
+  },
+  "extra:feyenoordpings.nl": {
+    "checked": 1798389891.2837815,
+    "status": "checked"
+  },
+  "extra:lapaginamillonaria.com": {
+    "checked": 1798389891.2837856,
+    "status": "checked"
+  },
+  "extra:lephoceen.fr": {
+    "checked": 1798389898.5796628,
+    "status": "checked"
+  },
+  "extra:planetabj.com": {
+    "checked": 1798389898.5796702,
+    "status": "checked"
+  },
+  "extra:psvfans.nl": {
+    "checked": 1798389898.5796735,
+    "status": "checked"
+  },
+  "extra:vocegiallorossa.it": {
+    "checked": 1798389899.6354945,
+    "status": "checked"
+  },
+  "extra:verdazzo.com.br": {
+    "checked": 1798389899.6355016,
+    "status": "checked"
+  },
+  "extra:milanlive.it": {
+    "checked": 1798389915.9943163,
+    "status": "checked"
+  },
+  "extra:fcinter1908.it": {
+    "checked": 1798389915.9943268,
+    "status": "checked"
+  },
+  "extra:cittaceleste.it": {
+    "checked": 1798389915.9943304,
+    "status": "checked"
+  },
+  "extra:managingmadrid.com": {
+    "checked": 1798389915.9943345,
+    "status": "checked"
+  },
+  "extra:canal-supporters.com": {
+    "checked": 1798389926.6049204,
+    "status": "checked"
+  },
+  "extra:bvbwld.de": {
+    "checked": 1798389926.6049345,
+    "status": "checked"
+  },
+  "extra:abendzeitung-muenchen.de": {
+    "checked": 1798389926.6049392,
+    "status": "checked"
+  },
+  "feed:https://www.calciocasteddu.it/comments/feed/": {
+    "checked": 1798389898.7650044,
+    "feed": [
+      "calciocasteddu.it",
+      "Italian",
+      "https://www.calciocasteddu.it/comments/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:calciocasteddu.it": {
+    "checked": 1798389926.604949,
+    "status": "checked"
+  },
+  "feed:https://calciospezia.it/feed/": {
+    "checked": 1798389898.2338011,
+    "feed": [
+      "calciospezia.it",
+      "Italian",
+      "https://calciospezia.it/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:calciospezia.it": {
+    "checked": 1798389926.6049552,
+    "status": "checked"
+  },
+  "feed:https://manutdnews.com/tag/transfer-news/feed/": {
+    "checked": 1798389905.7901118,
+    "feed": [
+      "manutdnews.com",
+      "English",
+      "https://manutdnews.com/tag/transfer-news/feed/"
     ],
     "status": "validated"
   }

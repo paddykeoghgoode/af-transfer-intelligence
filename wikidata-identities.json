@@ -143782,5 +143782,114 @@
       "Q280658"
     ],
     "photo_checked": 1798389415.4790237
+  },
+  "Alberto Brignoli": {
+    "image_filename": "Benevento - Milan (brignoli) (cropped).jpg",
+    "qid": "Q16524787",
+    "name": "Alberto Brignoli",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16524787",
+    "checked": 1798390174.313635,
+    "birth_dates": [
+      {
+        "time": "+1991-08-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q38"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo": {
+      "filename": "Benevento - Milan (brignoli) (cropped).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Benevento_-_Milan_%28brignoli%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Benevento_-_Milan_(brignoli)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Alexdevil\" title=\"User:Alexdevil\">Alexdevil</a>",
+      "attribution_required": "true",
+      "checked": 1798390175.6236422
+    },
+    "photo_checked": 1798390175.623648
+  },
+  "Barnabás Varga": {
+    "image_filename": "FC RB Salzburg gegen SV Mattersburg (Barnabás Varga).jpg",
+    "qid": "Q27000690",
+    "name": "Barnabás Varga",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q27000690",
+    "checked": 1798390174.3136551,
+    "birth_dates": [
+      {
+        "time": "+1994-10-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q28"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798390176.2811487
+  },
+  "Charalampos Lykogiannis": {
+    "image_filename": "Charis Lykogiannis (cropped).jpg",
+    "qid": "Q2961319",
+    "name": "Charalampos Lykogiannis",
+    "aliases": [
+      "Babis Lykogiannis"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q2961319",
+    "checked": 1798390174.3136704,
+    "birth_dates": [
+      {
+        "time": "+1993-10-22T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798390176.9335337
+  },
+  "Christos Alexiou": {
+    "image_filename": null,
+    "qid": "Q134381077",
+    "name": "Christos Alexiou",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q134381077",
+    "checked": 1798390174.313684,
+    "birth_dates": [
+      {
+        "time": "+2005-06-30T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": []
   }
 }
