@@ -143553,5 +143553,82 @@
       "Q193592"
     ],
     "photo_checked": 1798379994.4286683
+  },
+  "Ognjen Ugrešić": {
+    "image_filename": null,
+    "qid": "Q133930896",
+    "name": "Ognjen Ugrešić",
+    "aliases": [
+      "Ognjen Ugresic"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q133930896",
+    "checked": 1798382067.215116,
+    "birth_dates": [
+      {
+        "time": "+2006-07-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": []
+  },
+  "Pantelis Chatzidiakos": {
+    "image_filename": "SønderjyskE - FC København, 27. September 2025 - j (Pantelis Chatzidiakos).jpg",
+    "qid": "Q21725506",
+    "name": "Pantelis Hatzidiakos",
+    "aliases": [
+      "Pantelis Chatzidiakos"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q21725506",
+    "checked": 1798382067.215132,
+    "birth_dates": [
+      {
+        "time": "+1997-01-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29999",
+      "Q41"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798382068.4565117
+  },
+  "Shola Shoretire": {
+    "image_filename": "Shola Shoretire 2021 (cropped).jpg",
+    "qid": "Q105622926",
+    "name": "Shola Shoretire",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q105622926",
+    "checked": 1798382067.2151403,
+    "birth_dates": [
+      {
+        "time": "+2004-02-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q145"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798382069.0554404
   }
 }

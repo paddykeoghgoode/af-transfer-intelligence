@@ -300740,6 +300740,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:03.467956+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q18015191",
+      "club": "PAOK FC",
+      "date": "2026-12-26T20:38:03.467956+00:00"
     }
   },
   "kiril despodov": {
@@ -300791,6 +300796,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:03.467956+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q6415174",
+      "club": "PAOK FC",
+      "date": "2026-12-26T20:38:03.467956+00:00"
     }
   },
   "konstantinos balomenos": {
@@ -300835,6 +300845,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:03.467956+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q111459638",
+      "club": "PAOK FC",
+      "date": "2026-12-26T20:38:03.467956+00:00"
     }
   },
   "kristijan jakic": {
@@ -300881,6 +300896,160 @@
         ],
         "photo_checked": 1798379994.4286683,
         "player_id": "wikidata:Q27106995",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q27106995",
+      "club": "PAOK FC",
+      "date": "2026-12-26T20:38:03.467956+00:00"
+    }
+  },
+  "ognjen ugresic": {
+    "aliases": [
+      "Ognjen Ugrešić"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ognjen Ugrešić",
+    "candidate_key": "ognjen ugresic",
+    "wiki_memberships": {
+      "PAOK FC": {
+        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ognjen_Ugrešić",
+        "position": "MF"
+      }
+    },
+    "current_club": "PAOK FC",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q133930896": {
+        "image_filename": null,
+        "qid": "Q133930896",
+        "name": "Ognjen Ugrešić",
+        "aliases": [
+          "Ognjen Ugresic"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q133930896",
+        "checked": 1798382067.215116,
+        "birth_dates": [
+          {
+            "time": "+2006-07-15T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q403"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q133930896",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00"
+      }
+    }
+  },
+  "pantelis chatzidiakos": {
+    "aliases": [
+      "Pantelis Chatzidiakos"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Pantelis Chatzidiakos",
+    "candidate_key": "pantelis chatzidiakos",
+    "wiki_memberships": {
+      "PAOK FC": {
+        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Pantelis_Chatzidiakos",
+        "position": "DF"
+      }
+    },
+    "current_club": "PAOK FC",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q21725506": {
+        "image_filename": "SønderjyskE - FC København, 27. September 2025 - j (Pantelis Chatzidiakos).jpg",
+        "qid": "Q21725506",
+        "name": "Pantelis Hatzidiakos",
+        "aliases": [
+          "Pantelis Chatzidiakos"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q21725506",
+        "checked": 1798382067.215132,
+        "birth_dates": [
+          {
+            "time": "+1997-01-18T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29999",
+          "Q41"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "photo_checked": 1798382068.4565117,
+        "player_id": "wikidata:Q21725506",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00"
+      }
+    }
+  },
+  "shola shoretire": {
+    "aliases": [
+      "Shola Shoretire"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Shola Shoretire",
+    "candidate_key": "shola shoretire",
+    "wiki_memberships": {
+      "PAOK FC": {
+        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
+        "observed_at": "2026-12-26T20:38:03.467956+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Shola_Shoretire",
+        "position": "MF"
+      }
+    },
+    "current_club": "PAOK FC",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q105622926": {
+        "image_filename": "Shola Shoretire 2021 (cropped).jpg",
+        "qid": "Q105622926",
+        "name": "Shola Shoretire",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q105622926",
+        "checked": 1798382067.2151403,
+        "birth_dates": [
+          {
+            "time": "+2004-02-02T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "photo_checked": 1798382069.0554404,
+        "player_id": "wikidata:Q105622926",
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:03.467956+00:00"
       }
@@ -337640,63 +337809,6 @@
         "source": "https://en.wikipedia.org/wiki/PAOK_FC",
         "observed_at": "2026-12-26T20:38:03.467956+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Mady_Camara",
-        "position": "MF"
-      }
-    },
-    "current_club": "PAOK FC",
-    "membership_source": "wikipedia_squad"
-  },
-  "ognjen ugresic": {
-    "aliases": [
-      "Ognjen Ugrešić"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ognjen Ugrešić",
-    "candidate_key": "ognjen ugresic",
-    "wiki_memberships": {
-      "PAOK FC": {
-        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
-        "observed_at": "2026-12-26T20:38:03.467956+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ognjen_Ugrešić",
-        "position": "MF"
-      }
-    },
-    "current_club": "PAOK FC",
-    "membership_source": "wikipedia_squad"
-  },
-  "pantelis chatzidiakos": {
-    "aliases": [
-      "Pantelis Chatzidiakos"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Pantelis Chatzidiakos",
-    "candidate_key": "pantelis chatzidiakos",
-    "wiki_memberships": {
-      "PAOK FC": {
-        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
-        "observed_at": "2026-12-26T20:38:03.467956+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Pantelis_Chatzidiakos",
-        "position": "DF"
-      }
-    },
-    "current_club": "PAOK FC",
-    "membership_source": "wikipedia_squad"
-  },
-  "shola shoretire": {
-    "aliases": [
-      "Shola Shoretire"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Shola Shoretire",
-    "candidate_key": "shola shoretire",
-    "wiki_memberships": {
-      "PAOK FC": {
-        "source": "https://en.wikipedia.org/wiki/PAOK_FC",
-        "observed_at": "2026-12-26T20:38:03.467956+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Shola_Shoretire",
         "position": "MF"
       }
     },
