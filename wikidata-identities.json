@@ -144501,5 +144501,119 @@
     "nationality_ids": [],
     "position_ids": [],
     "photo_checked": 1798411412.810196
+  },
+  "Azzedine Ounahi": {
+    "image_filename": "Azzedine Ounahi Brazil V Morocco 13 June 2026-159 (cropped).jpg",
+    "qid": "Q108109586",
+    "name": "Azzedine Ounahi",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q108109586",
+    "checked": 1798412249.913106,
+    "birth_dates": [
+      {
+        "time": "+2000-04-19T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1028",
+      "Q142"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798412251.218567
+  },
+  "Cyriel Dessers": {
+    "image_filename": "Cyriel Dessers 2017 (cropped).jpg",
+    "qid": "Q16236083",
+    "name": "Cyriel Dessers",
+    "aliases": [
+      "Cyriel Kolawole Dessers"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16236083",
+    "checked": 1798412249.913123,
+    "birth_dates": [
+      {
+        "time": "+1994-12-08T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1033",
+      "Q31"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798412251.8628237
+  },
+  "Davide Calabria": {
+    "image_filename": "Calabria2022Salzburg.jpg",
+    "qid": "Q20019273",
+    "name": "Davide Calabria",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q20019273",
+    "checked": 1798412249.9131324,
+    "birth_dates": [
+      {
+        "time": "+1996-12-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q38"
+    ],
+    "position_ids": [
+      "Q90173132"
+    ],
+    "photo_checked": 1798412252.5086071
+  },
+  "Elmin Rastoder": {
+    "image_filename": "ELMIN RASTODER.jpg",
+    "qid": "Q113154366",
+    "name": "Elmin Rastoder",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q113154366",
+    "checked": 1798412249.9131408,
+    "birth_dates": [
+      {
+        "time": "+2001-10-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo": {
+      "filename": "ELMIN RASTODER.jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/ELMIN_RASTODER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ELMIN_RASTODER.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Biso\" title=\"User:Biso\">Biso</a>",
+      "attribution_required": "true",
+      "checked": 1798412253.157994
+    },
+    "photo_checked": 1798412253.1579986
   }
 }

@@ -3358,7 +3358,7 @@
     "status": "unverified"
   },
   "vff.org.vn": {
-    "checked": 1797780544.3720336,
+    "checked": 1798411912.4079797,
     "status": "unverified"
   },
   "voetbal24.be": {
@@ -3434,11 +3434,11 @@
     "status": "unverified"
   },
   "webthethao.vn": {
-    "checked": 1797780544.4283032,
+    "checked": 1798411899.6472957,
     "status": "unverified"
   },
   "weser-kurier.de": {
-    "checked": 1797780550.6458263,
+    "checked": 1798411907.3770597,
     "status": "unverified"
   },
   "winsports.co": {
@@ -3472,7 +3472,7 @@
     "status": "unverified"
   },
   "zhibo8.com": {
-    "checked": 1797780556.6342044,
+    "checked": 1798411907.7611232,
     "status": "unverified"
   },
   "thedailybriefing.io": {
@@ -3485,7 +3485,7 @@
     "status": "validated"
   },
   "lancs.live": {
-    "checked": 1797780559.1530926,
+    "checked": 1798411909.0551126,
     "status": "unverified"
   },
   "yorkshirepost.co.uk": {
@@ -3537,7 +3537,7 @@
     "status": "unverified"
   },
   "bristolpost.co.uk": {
-    "checked": 1797780561.3290122,
+    "checked": 1798411907.3310525,
     "status": "unverified"
   },
   "football.london": {
@@ -3589,15 +3589,15 @@
     "status": "unverified"
   },
   "trainingground.guru": {
-    "checked": 1797780574.244737,
+    "checked": 1798411908.362936,
     "status": "unverified"
   },
   "academyfootball.info": {
-    "checked": 1797780557.220312,
+    "checked": 1798411891.5401752,
     "status": "unverified"
   },
   "scottishfootball.news": {
-    "checked": 1797780544.9536605,
+    "checked": 1798411879.6083424,
     "status": "unverified"
   },
   "glasgowworld.com": {
@@ -3610,8 +3610,13 @@
     "status": "validated"
   },
   "edinburghnews.scotsman.com": {
-    "checked": 1797780553.7731435,
-    "status": "unverified"
+    "checked": 1798411873.2541618,
+    "feed": [
+      "edinburghnews.scotsman.com",
+      "English",
+      "https://www.edinburghnews.scotsman.com/rss"
+    ],
+    "status": "validated"
   },
   "pressandjournal.co.uk": {
     "checked": 1798411117.4267375,
@@ -3622,11 +3627,11 @@
     "status": "unverified"
   },
   "eveningtelegraph.co.uk": {
-    "checked": 1797780549.7317991,
+    "checked": 1798411889.5646157,
     "status": "unverified"
   },
   "glasgowtimes.co.uk": {
-    "checked": 1797780561.8890965,
+    "checked": 1798411907.5843449,
     "status": "unverified"
   },
   "heraldscotland.com": {
@@ -3666,187 +3671,197 @@
     "status": "validated"
   },
   "irishexaminer.com": {
-    "checked": 1797780548.0439556,
+    "checked": 1798411886.0081124,
     "status": "unverified"
   },
   "donegallive.ie": {
-    "checked": 1797780559.3991902,
+    "checked": 1798411906.9241126,
     "status": "unverified"
   },
   "galwaybeo.ie": {
-    "checked": 1797780576.5764377,
+    "checked": 1798411915.3635802,
     "status": "unverified"
   },
   "limerickleader.ie": {
-    "checked": 1797780559.701297,
+    "checked": 1798411907.9889035,
     "status": "unverified"
   },
   "waterford-news.ie": {
-    "checked": 1797780577.2458448,
+    "checked": 1798411918.3826516,
     "status": "unverified"
   },
   "lequipe.fr": {
-    "checked": 1797780549.9534316,
+    "checked": 1798411883.3800275,
     "status": "unverified"
   },
   "ouest-france.fr": {
-    "checked": 1797780555.7534397,
+    "checked": 1798411892.7908592,
     "status": "unverified"
   },
   "ledauphine.com": {
-    "checked": 1797780582.7870524,
+    "checked": 1798411929.3183339,
     "status": "unverified"
   },
   "leprogres.fr": {
-    "checked": 1797780580.0708008,
+    "checked": 1798411924.70432,
     "status": "unverified"
   },
   "lanouvellerepublique.fr": {
-    "checked": 1797780555.2258158,
+    "checked": 1798411889.7259338,
     "status": "unverified"
   },
   "estrepublicain.fr": {
-    "checked": 1797780581.0413074,
+    "checked": 1798411928.4304235,
     "status": "unverified"
   },
   "republicain-lorrain.fr": {
-    "checked": 1797780582.2904394,
+    "checked": 1798411927.9972873,
     "status": "unverified"
   },
   "lalsace.fr": {
-    "checked": 1797780587.0957668,
+    "checked": 1798411938.6184638,
     "status": "unverified"
   },
   "nicematin.com": {
-    "checked": 1797780571.5945961,
+    "checked": 1798411907.2752762,
     "status": "unverified"
   },
   "varmatin.com": {
-    "checked": 1797780566.8077264,
+    "checked": 1798411898.3520727,
     "status": "unverified"
   },
   "laprovence.com": {
-    "checked": 1797780567.0408454,
+    "checked": 1798411903.1557639,
     "status": "unverified"
   },
   "midilibre.fr": {
-    "checked": 1797780585.6917264,
+    "checked": 1798411930.2698326,
     "status": "unverified"
   },
   "ladepeche.fr": {
-    "checked": 1797780589.4040077,
+    "checked": 1798411939.850833,
     "status": "unverified"
   },
   "sudouest.fr": {
-    "checked": 1797780590.2965386,
+    "checked": 1798411944.1775122,
     "status": "unverified"
   },
   "charentelibre.fr": {
-    "checked": 1797780590.5522828,
+    "checked": 1798411944.5939882,
     "status": "unverified"
   },
   "paris-normandie.fr": {
-    "checked": 1797780575.213328,
+    "checked": 1798411908.4070027,
     "status": "unverified"
   },
   "actu.fr": {
-    "checked": 1797780575.2024877,
+    "checked": 1798411900.0681217,
     "status": "unverified"
   },
   "francebleu.fr": {
-    "checked": 1797780575.663052,
+    "checked": 1798411913.821358,
     "status": "unverified"
   },
   "ici.fr": {
-    "checked": 1797780587.916388,
+    "checked": 1798411935.6352735,
     "status": "unverified"
   },
   "letelegramme.fr": {
-    "checked": 1797780569.9561102,
+    "checked": 1798411889.8608096,
     "status": "unverified"
   },
   "footamateur.letelegramme.fr": {
-    "checked": 1797780564.5691016,
+    "checked": 1798411878.1759152,
     "status": "unverified"
   },
   "kicker.de": {
-    "checked": 1797780566.4852905,
+    "checked": 1798411878.7321098,
     "status": "unverified"
   },
   "rbb24.de": {
-    "checked": 1797780599.0035148,
+    "checked": 1798411944.2115576,
     "status": "unverified"
   },
   "mdr.de": {
-    "checked": 1797780599.1983936,
+    "checked": 1798411945.1346943,
     "status": "unverified"
   },
   "ndr.de": {
-    "checked": 1797780586.7803295,
+    "checked": 1798411929.5832787,
     "status": "unverified"
   },
   "br.de": {
-    "checked": 1797780602.6775358,
+    "checked": 1798411951.5156224,
     "status": "unverified"
   },
   "swr.de": {
-    "checked": 1797780603.433819,
+    "checked": 1798411951.464038,
     "status": "unverified"
   },
   "hessenschau.de": {
-    "checked": 1797780582.1043682,
+    "checked": 1798411905.6173453,
     "status": "unverified"
   },
   "radiobremen.de": {
-    "checked": 1797780589.9705305,
+    "checked": 1798411936.614997,
     "status": "unverified"
   },
   "mainpost.de": {
-    "checked": 1797780590.3964763,
+    "checked": 1798411943.9846184,
     "status": "unverified"
   },
   "infranken.de": {
-    "checked": 1797780609.4071088,
+    "checked": 1798411965.810396,
     "status": "unverified"
   },
   "donaukurier.de": {
-    "checked": 1797780599.5034518,
+    "checked": 1798411944.0627096,
     "status": "unverified"
   },
   "mittelbayerische.de": {
-    "checked": 1797780600.1552856,
+    "checked": 1798411945.3538337,
     "status": "unverified"
   },
   "braunschweiger-zeitung.de": {
-    "checked": 1797780590.7747543,
+    "checked": 1798411934.2298534,
     "status": "unverified"
   },
   "haz.de": {
-    "checked": 1797780595.5908473,
+    "checked": 1798411937.6090665,
     "status": "unverified"
   },
   "neuepresse.de": {
-    "checked": 1797780597.396416,
+    "checked": 1798411938.9784036,
     "status": "unverified"
   },
   "kn-online.de": {
-    "checked": 1797780600.4161437,
+    "checked": 1798411941.7919152,
     "status": "unverified"
   },
   "shz.de": {
-    "checked": 1797780606.1807616,
+    "checked": 1798411955.6750543,
     "status": "unverified"
   },
   "noz.de": {
-    "checked": 1797780606.9952369,
-    "status": "unverified"
+    "checked": 1798411933.6343899,
+    "feed": [
+      "noz.de",
+      "German",
+      "https://noz.de/rss"
+    ],
+    "status": "validated"
   },
   "wn.de": {
-    "checked": 1797780617.3776622,
-    "status": "unverified"
+    "checked": 1798411932.36054,
+    "feed": [
+      "wn.de",
+      "German",
+      "https://www.wn.de/rss/feed"
+    ],
+    "status": "validated"
   },
   "die-glocke.de": {
-    "checked": 1797780620.1850421,
+    "checked": 1798411965.827004,
     "status": "unverified"
   },
   "corrieredellosport.it": {
@@ -3868,11 +3883,16 @@
     "status": "validated"
   },
   "tuttocalciocatania.com": {
-    "checked": 1797780621.9421628,
-    "status": "unverified"
+    "checked": 1798411931.252835,
+    "feed": [
+      "tuttocalciocatania.com",
+      "Italian",
+      "https://www.tuttocalciocatania.com/feed/"
+    ],
+    "status": "validated"
   },
   "tuttoc.com": {
-    "checked": 1797780622.444322,
+    "checked": 1798411966.6633992,
     "status": "unverified"
   },
   "extra:theguardian.com": {
@@ -3985,7 +4005,7 @@
     "status": "unverified"
   },
   "tuttopisa.com": {
-    "checked": 1797780871.6113584,
+    "checked": 1798411958.1100533,
     "status": "unverified"
   },
   "tuttoreggiana.com": {
@@ -3998,48 +4018,63 @@
     "status": "validated"
   },
   "tuttob.com": {
-    "checked": 1797780902.9785728,
-    "status": "unverified"
+    "checked": 1798411959.4937518,
+    "feed": [
+      "tuttob.com",
+      "Italian",
+      "https://www.tuttob.com/rss/?s=esclusiva"
+    ],
+    "status": "validated"
   },
   "calciofere.it": {
-    "checked": 1797780868.7628329,
+    "checked": 1798411933.9747317,
     "status": "unverified"
   },
   "calciocremonese.it": {
-    "checked": 1797780906.1143186,
+    "checked": 1798411991.335173,
     "status": "unverified"
   },
   "calciolecce.it": {
-    "checked": 1797780906.381074,
-    "status": "unverified"
+    "checked": 1798411960.3992167,
+    "feed": [
+      "calciolecce.it",
+      "Italian",
+      "https://www.calciolecce.it/feed/"
+    ],
+    "status": "validated"
   },
   "calciogrifo.it": {
-    "checked": 1797780906.3992517,
+    "checked": 1798411994.0281248,
     "status": "unverified"
   },
   "calcioascoli.it": {
-    "checked": 1797780911.7526505,
+    "checked": 1798412002.930249,
     "status": "unverified"
   },
   "calciobresciano.it": {
-    "checked": 1797780902.5844223,
+    "checked": 1798411988.8286085,
     "status": "unverified"
   },
   "bresciaoggi.it": {
-    "checked": 1797780901.5749893,
+    "checked": 1798411987.6573186,
     "status": "unverified"
   },
   "larena.it": {
-    "checked": 1797780901.65994,
+    "checked": 1798411983.859296,
     "status": "unverified"
   },
   "ilgazzettino.it": {
-    "checked": 1797780891.8831952,
+    "checked": 1798411986.668042,
     "status": "unverified"
   },
   "ilrestodelcarlino.it": {
-    "checked": 1797780881.33087,
-    "status": "unverified"
+    "checked": 1798411940.9360046,
+    "feed": [
+      "ilrestodelcarlino.it",
+      "Italian",
+      "https://ilrestodelcarlino.it/feed/"
+    ],
+    "status": "validated"
   },
   "lanazione.it": {
     "checked": 1797780868.5172224,
@@ -4051,39 +4086,39 @@
     "status": "validated"
   },
   "iltirreno.it": {
-    "checked": 1797780877.1889894,
+    "checked": 1798411953.8575997,
     "status": "unverified"
   },
   "ilsecoloxix.it": {
-    "checked": 1797780869.463014,
+    "checked": 1798411948.0375736,
     "status": "unverified"
   },
   "ilpiccolo.it": {
-    "checked": 1797780882.7400687,
+    "checked": 1798411964.4931915,
     "status": "unverified"
   },
   "messaggeroveneto.it": {
-    "checked": 1797780878.9757059,
+    "checked": 1798411961.6020443,
     "status": "unverified"
   },
   "gazzettadimodena.it": {
-    "checked": 1797780876.4779701,
+    "checked": 1798411954.2840426,
     "status": "unverified"
   },
   "gazzettadiparma.it": {
-    "checked": 1797780879.0689762,
+    "checked": 1798411971.9456935,
     "status": "unverified"
   },
   "quotidianodipuglia.it": {
-    "checked": 1797780893.731812,
+    "checked": 1798411981.1509721,
     "status": "unverified"
   },
   "ilbianconero.com": {
-    "checked": 1797780887.908331,
+    "checked": 1798411973.0064743,
     "status": "unverified"
   },
   "sportbild.bild.de": {
-    "checked": 1797780887.1108198,
+    "checked": 1798411974.9588933,
     "status": "unverified"
   },
   "inews.co.uk": {
@@ -4123,11 +4158,11 @@
     "status": "validated"
   },
   "getfootballnewsbene.com": {
-    "checked": 1797780886.33526,
+    "checked": 1798411965.3505597,
     "status": "unverified"
   },
   "glasgowlive.co.uk": {
-    "checked": 1797780905.3400187,
+    "checked": 1798411986.8170795,
     "status": "unverified"
   },
   "ibroxnews.com": {
@@ -4149,23 +4184,28 @@
     "status": "validated"
   },
   "heartsstandard.co.uk": {
-    "checked": 1797780896.680713,
+    "checked": 1798411979.5757773,
     "status": "unverified"
   },
   "hibsobserver.co.uk": {
-    "checked": 1797780897.638385,
+    "checked": 1798411979.8309662,
     "status": "unverified"
   },
   "edinburghlive.co.uk": {
-    "checked": 1797780908.5572495,
+    "checked": 1798411995.4185352,
     "status": "unverified"
   },
   "blackpoolgazette.co.uk": {
-    "checked": 1797780895.0791855,
-    "status": "unverified"
+    "checked": 1798411945.0585482,
+    "feed": [
+      "blackpoolgazette.co.uk",
+      "English",
+      "https://www.blackpoolgazette.co.uk/rss"
+    ],
+    "status": "validated"
   },
   "burnleyexpress.net": {
-    "checked": 1797780895.8893464,
+    "checked": 1798411970.2623715,
     "status": "unverified"
   },
   "lep.co.uk": {
@@ -4187,15 +4227,15 @@
     "status": "validated"
   },
   "wigantoday.net": {
-    "checked": 1797780899.0529401,
+    "checked": 1798411971.7076457,
     "status": "unverified"
   },
   "sthelensstar.co.uk": {
-    "checked": 1797780908.084981,
+    "checked": 1798411993.203344,
     "status": "unverified"
   },
   "warringtonguardian.co.uk": {
-    "checked": 1797780908.990678,
+    "checked": 1798411996.6196346,
     "status": "unverified"
   },
   "stockportcounty.com": {
@@ -4208,11 +4248,11 @@
     "status": "validated"
   },
   "chesterstandard.co.uk": {
-    "checked": 1797780911.5901423,
+    "checked": 1798412000.5073273,
     "status": "unverified"
   },
   "leaderlive.co.uk": {
-    "checked": 1797780912.0921807,
+    "checked": 1798412001.2073677,
     "status": "unverified"
   },
   "shropshirestar.com": {
@@ -4247,15 +4287,15 @@
     "status": "validated"
   },
   "derbyshirelive.co.uk": {
-    "checked": 1797780908.7017446,
+    "checked": 1798411986.8342907,
     "status": "unverified"
   },
   "stokesentinel.co.uk": {
-    "checked": 1797780926.992359,
+    "checked": 1798412013.3771417,
     "status": "unverified"
   },
   "portsmouth.co.uk": {
-    "checked": 1797780911.0682573,
+    "checked": 1798411989.744544,
     "status": "unverified"
   },
   "dailyecho.co.uk": {
@@ -4286,7 +4326,7 @@
     "status": "validated"
   },
   "sussexexpress.co.uk": {
-    "checked": 1797780916.0934231,
+    "checked": 1798411991.4757955,
     "status": "unverified"
   },
   "eadt.co.uk": {
@@ -4294,39 +4334,39 @@
     "status": "unverified"
   },
   "pinkun.com": {
-    "checked": 1797780925.996674,
+    "checked": 1798412010.259143,
     "status": "unverified"
   },
   "edp24.co.uk": {
-    "checked": 1797780927.5974405,
+    "checked": 1798412015.07366,
     "status": "unverified"
   },
   "cambridge-news.co.uk": {
-    "checked": 1797780936.8404896,
+    "checked": 1798412025.066063,
     "status": "unverified"
   },
   "peterboroughtoday.co.uk": {
-    "checked": 1797780921.7096574,
+    "checked": 1798411997.8549056,
     "status": "unverified"
   },
   "northamptonchron.co.uk": {
-    "checked": 1797780921.5261998,
+    "checked": 1798411995.7936337,
     "status": "unverified"
   },
   "lutontoday.co.uk": {
-    "checked": 1797780922.331783,
+    "checked": 1798412000.8420663,
     "status": "unverified"
   },
   "bucksfreepress.co.uk": {
-    "checked": 1797780932.042047,
+    "checked": 1798412017.6079068,
     "status": "unverified"
   },
   "watfordobserver.co.uk": {
-    "checked": 1797780933.2464828,
+    "checked": 1798412022.182649,
     "status": "unverified"
   },
   "oxfordmail.co.uk": {
-    "checked": 1797780933.465163,
+    "checked": 1798412021.878219,
     "status": "unverified"
   },
   "swindonadvertiser.co.uk": {
@@ -4339,7 +4379,7 @@
     "status": "validated"
   },
   "gloucestershirelive.co.uk": {
-    "checked": 1797780941.4193428,
+    "checked": 1798412033.8572578,
     "status": "unverified"
   },
   "somersetlive.co.uk": {
@@ -4381,15 +4421,15 @@
     "status": "validated"
   },
   "hull-live.co.uk": {
-    "checked": 1797780929.8435943,
+    "checked": 1798412006.8699777,
     "status": "unverified"
   },
   "doncasterfreepress.co.uk": {
-    "checked": 1797780932.1270654,
+    "checked": 1798412009.4337358,
     "status": "unverified"
   },
   "thestar.co.uk": {
-    "checked": 1797780933.8748703,
+    "checked": 1798412011.9212773,
     "status": "unverified"
   },
   "examinerlive.co.uk": {
@@ -4397,7 +4437,7 @@
     "status": "unverified"
   },
   "harrogateadvertiser.co.uk": {
-    "checked": 1797780935.5280392,
+    "checked": 1798412014.4305735,
     "status": "unverified"
   },
   "thenorthernecho.co.uk": {
@@ -4410,7 +4450,7 @@
     "status": "validated"
   },
   "hartlepoolmail.co.uk": {
-    "checked": 1797780940.471772,
+    "checked": 1798412021.112501,
     "status": "unverified"
   },
   "newsandstar.co.uk": {
@@ -4423,11 +4463,11 @@
     "status": "validated"
   },
   "newsandjournal.co.uk": {
-    "checked": 1797780921.822439,
+    "checked": 1798411976.2687168,
     "status": "unverified"
   },
   "breakingnews.ie": {
-    "checked": 1797780934.9498556,
+    "checked": 1798412008.2646341,
     "status": "unverified"
   },
   "sportsjoe.ie": {
@@ -4447,7 +4487,7 @@
     "status": "unverified"
   },
   "kerryman.ie": {
-    "checked": 1797780929.2091522,
+    "checked": 1798411982.3892512,
     "status": "unverified"
   },
   "irishpost.com": {
@@ -4463,23 +4503,23 @@
     "status": "unverified"
   },
   "at5.nl": {
-    "checked": 1797780937.7518911,
+    "checked": 1798412000.1762104,
     "status": "unverified"
   },
   "nhnieuws.nl": {
-    "checked": 1797780939.189212,
+    "checked": 1798412001.2424743,
     "status": "unverified"
   },
   "gelderlander.nl": {
-    "checked": 1797780941.1027417,
+    "checked": 1798412004.1527777,
     "status": "unverified"
   },
   "destentor.nl": {
-    "checked": 1797780941.2564132,
+    "checked": 1798412002.7644987,
     "status": "unverified"
   },
   "tubantia.nl": {
-    "checked": 1797780938.4575694,
+    "checked": 1798411997.2617724,
     "status": "unverified"
   },
   "pzc.nl": {
@@ -4617,59 +4657,59 @@
     "status": "checked"
   },
   "extra:socceramerica.com": {
-    "checked": 1798215766.6647618,
+    "checked": 1798412063.827379,
     "status": "checked"
   },
   "extra:soccer-king.jp": {
-    "checked": 1798215766.664765,
+    "checked": 1798412063.8273864,
     "status": "checked"
   },
   "extra:friendsoffootballnz.com": {
-    "checked": 1798221389.4145818,
+    "checked": 1798412103.9539137,
     "status": "checked"
   },
   "extra:sportksa.net": {
-    "checked": 1798215766.6647687,
+    "checked": 1798412068.6185877,
     "status": "checked"
   },
   "extra:hihi2.com": {
-    "checked": 1798215766.6647725,
+    "checked": 1798412087.0957227,
     "status": "checked"
   },
   "extra:teamtalk.com": {
-    "checked": 1798215766.6647766,
+    "checked": 1798412087.0957298,
     "status": "checked"
   },
   "extra:skysports.com": {
-    "checked": 1798215766.6647801,
+    "checked": 1798412087.0957341,
     "status": "checked"
   },
   "extra:scotsman.com": {
-    "checked": 1798215766.6647828,
+    "checked": 1798412087.095739,
     "status": "checked"
   },
   "extra:worldsoccertalk.com": {
-    "checked": 1798215766.6647854,
+    "checked": 1798412087.095742,
     "status": "checked"
   },
   "extra:soccernews.com": {
-    "checked": 1798215766.6647885,
+    "checked": 1798412087.0957456,
     "status": "checked"
   },
   "extra:netflu.com.br": {
-    "checked": 1798215779.7793872,
+    "checked": 1798412101.557086,
     "status": "checked"
   },
   "extra:racingdealma.com.ar": {
-    "checked": 1798215779.7793949,
+    "checked": 1798412101.5570958,
     "status": "checked"
   },
   "extra:soydelrojo.com": {
-    "checked": 1798221389.4145913,
+    "checked": 1798412103.953921,
     "status": "checked"
   },
   "extra:kick442.com": {
-    "checked": 1798221389.4145956,
+    "checked": 1798412103.953925,
     "status": "checked"
   },
   "feed:https://les-transferts.com/feed": {
@@ -12889,6 +12929,73 @@
       "napolicalciolive.com",
       "Italian",
       "https://napolicalciolive.com/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:sport.ro": {
+    "checked": 1798412054.9475043,
+    "status": "checked"
+  },
+  "feed:https://sportnewsafrica.com/category/transfer-news/feed/": {
+    "checked": 1798412036.5331216,
+    "feed": [
+      "sportnewsafrica.com",
+      "French",
+      "https://sportnewsafrica.com/category/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:sportnewsafrica.com": {
+    "checked": 1798412054.9475145,
+    "status": "checked"
+  },
+  "extra:the42.ie": {
+    "checked": 1798412058.6586044,
+    "status": "checked"
+  },
+  "extra:trivela.com.br": {
+    "checked": 1798412058.65861,
+    "status": "checked"
+  },
+  "extra:tuttoudinese.it": {
+    "checked": 1798412058.6725893,
+    "status": "checked"
+  },
+  "extra:tuttoveneziasport.it": {
+    "checked": 1798412058.6725945,
+    "status": "checked"
+  },
+  "extra:vermouth-deportivo.com.ar": {
+    "checked": 1798412058.6725972,
+    "status": "checked"
+  },
+  "extra:waz.de": {
+    "checked": 1798412058.6726,
+    "status": "checked"
+  },
+  "extra:wz.de": {
+    "checked": 1798412058.6726027,
+    "status": "checked"
+  },
+  "extra:sunderlandecho.com": {
+    "checked": 1798412062.415056,
+    "status": "checked"
+  },
+  "feed:https://soccer-king.jp/transfers/feed/": {
+    "checked": 1798412060.7755969,
+    "feed": [
+      "soccer-king.jp",
+      "Japanese",
+      "https://soccer-king.jp/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://scotsman.com/sport/football/rss": {
+    "checked": 1798412069.54133,
+    "feed": [
+      "scotsman.com",
+      "English",
+      "https://scotsman.com/sport/football/rss"
     ],
     "status": "validated"
   }
