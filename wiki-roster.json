@@ -12464,7 +12464,7 @@
     "league": "English additional clubs",
     "club": "Ipswich Town F.C.",
     "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
-    "observed_at": "2026-12-26T16:53:24.170244+00:00",
+    "observed_at": "2026-12-27T17:10:12.406083+00:00",
     "players": [
       "Abdoul Ouattara",
       "Abdul Fatawu",
@@ -12609,13 +12609,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Leicester City F.C.": {
     "league": "English additional clubs",
     "club": "Leicester City F.C.",
     "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
-    "observed_at": "2026-12-26T16:53:24.912969+00:00",
+    "observed_at": "2026-12-27T17:10:13.550522+00:00",
     "players": [
       "Admir Bristrić",
       "Alex McCarthy",
@@ -12761,13 +12761,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Middlesbrough F.C.": {
     "league": "English additional clubs",
     "club": "Middlesbrough F.C.",
     "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-    "observed_at": "2026-12-26T16:53:25.631513+00:00",
+    "observed_at": "2026-12-27T17:10:14.326727+00:00",
     "players": [
       "Adilson Malanda",
       "Aidan Morris",
@@ -12907,13 +12907,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Millwall F.C.": {
     "league": "English additional clubs",
     "club": "Millwall F.C.",
     "source": "https://en.wikipedia.org/wiki/Millwall_F.C.",
-    "observed_at": "2026-12-26T16:53:26.438545+00:00",
+    "observed_at": "2026-12-27T17:10:15.452526+00:00",
     "players": [
       "Alfie Doughty",
       "Caleb Taylor",
@@ -12927,7 +12927,6 @@
       "George Evans",
       "Jake Cooper",
       "Jenson Metcalfe",
-      "Joel Coleman",
       "Jordi Osei-Tutu",
       "Josh Coburn",
       "Kyrell Lisbie",
@@ -12995,10 +12994,6 @@
       "Jenson Metcalfe": {
         "source_url": "https://en.wikipedia.org/wiki/Jenson_Metcalfe",
         "position": "MF"
-      },
-      "Joel Coleman": {
-        "source_url": "https://en.wikipedia.org/wiki/Joel_Coleman",
-        "position": "GK"
       },
       "Jordi Osei-Tutu": {
         "source_url": "https://en.wikipedia.org/wiki/Jordi_Osei-Tutu",
@@ -13073,7 +13068,7 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Norwich City F.C.": {
     "league": "English additional clubs",
@@ -26032,7 +26027,7 @@
     "league": "Additional first teams",
     "club": "Arsenal F.C.",
     "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
-    "observed_at": "2026-12-26T16:53:09.714352+00:00",
+    "observed_at": "2026-12-27T17:09:54.088438+00:00",
     "players": [
       "Ben White",
       "Bruno Guimarães",
@@ -26162,13 +26157,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Fulham F.C.": {
     "league": "Additional first teams",
     "club": "Fulham F.C.",
     "source": "https://en.wikipedia.org/wiki/Fulham_F.C.",
-    "observed_at": "2026-12-26T16:53:10.401149+00:00",
+    "observed_at": "2026-12-27T17:09:54.859296+00:00",
     "players": [
       "Alex Borto",
       "Alex Iwobi",
@@ -26299,13 +26294,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Chelsea F.C.": {
     "league": "Additional first teams",
     "club": "Chelsea F.C.",
     "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
-    "observed_at": "2026-12-26T16:53:11.214579+00:00",
+    "observed_at": "2026-12-27T17:09:55.720000+00:00",
     "players": [
       "Aarón Anselmino",
       "Cole Palmer",
@@ -26460,13 +26455,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Manchester City F.C.": {
     "league": "Additional first teams",
     "club": "Manchester City F.C.",
     "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
-    "observed_at": "2026-12-26T16:53:12.022782+00:00",
+    "observed_at": "2026-12-27T17:09:56.577782+00:00",
     "players": [
       "Abdukodir Khusanov",
       "Allan",
@@ -26641,13 +26636,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Liverpool F.C.": {
     "league": "Additional first teams",
     "club": "Liverpool F.C.",
     "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
-    "observed_at": "2026-12-26T16:53:12.771348+00:00",
+    "observed_at": "2026-12-27T17:09:57.390121+00:00",
     "players": [
       "Alexander Isak",
       "Alexis Mac Allister",
@@ -26827,13 +26822,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Crystal Palace F.C.": {
     "league": "Additional first teams",
     "club": "Crystal Palace F.C.",
     "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
-    "observed_at": "2026-12-26T16:53:13.479999+00:00",
+    "observed_at": "2026-12-27T17:09:58.179829+00:00",
     "players": [
       "Adam Wharton",
       "Anan Khalaili",
@@ -26978,13 +26973,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Tottenham Hotspur F.C.": {
     "league": "Additional first teams",
     "club": "Tottenham Hotspur F.C.",
     "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
-    "observed_at": "2026-12-26T16:53:14.262140+00:00",
+    "observed_at": "2026-12-27T17:09:59.273091+00:00",
     "players": [
       "Andy Robertson",
       "Antonín Kinský",
@@ -27179,13 +27174,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Newcastle United F.C.": {
     "league": "Additional first teams",
     "club": "Newcastle United F.C.",
     "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
-    "observed_at": "2026-12-26T16:53:14.970841+00:00",
+    "observed_at": "2026-12-27T17:10:00.410266+00:00",
     "players": [
       "Aidan Harris",
       "Aladji Bamba",
@@ -27316,13 +27311,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Aston Villa F.C.": {
     "league": "Additional first teams",
     "club": "Aston Villa F.C.",
     "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
-    "observed_at": "2026-12-26T16:53:15.732901+00:00",
+    "observed_at": "2026-12-27T17:10:01.480938+00:00",
     "players": [
       "Aaron Wan-Bissaka",
       "Alejandro Garnacho",
@@ -27467,13 +27462,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Nottingham Forest F.C.": {
     "league": "Additional first teams",
     "club": "Nottingham Forest F.C.",
     "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
-    "observed_at": "2026-12-26T16:53:16.493468+00:00",
+    "observed_at": "2026-12-27T17:10:02.308939+00:00",
     "players": [
       "Aaron Bott",
       "Archie Whitehall",
@@ -27629,13 +27624,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "West Ham United F.C.": {
     "league": "Additional first teams",
     "club": "West Ham United F.C.",
     "source": "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
-    "observed_at": "2026-12-26T16:53:17.269877+00:00",
+    "observed_at": "2026-12-27T17:10:03.385203+00:00",
     "players": [
       "Adama Boiro",
       "Airidas Golambeckis",
@@ -27780,13 +27775,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Brentford F.C.": {
     "league": "Additional first teams",
     "club": "Brentford F.C.",
     "source": "https://en.wikipedia.org/wiki/Brentford_F.C.",
-    "observed_at": "2026-12-26T16:53:17.953480+00:00",
+    "observed_at": "2026-12-27T17:10:04.152290+00:00",
     "players": [
       "Aaron Hickey",
       "Antoni Milambo",
@@ -27936,13 +27931,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Everton F.C.": {
     "league": "Additional first teams",
     "club": "Everton F.C.",
     "source": "https://en.wikipedia.org/wiki/Everton_F.C.",
-    "observed_at": "2026-12-26T16:53:18.659820+00:00",
+    "observed_at": "2026-12-27T17:10:05.258191+00:00",
     "players": [
       "Ainsley Maitland-Niles",
       "Brennan Johnson",
@@ -28052,13 +28047,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Brighton & Hove Albion F.C.": {
     "league": "Additional first teams",
     "club": "Brighton & Hove Albion F.C.",
     "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
-    "observed_at": "2026-12-26T16:53:19.318259+00:00",
+    "observed_at": "2026-12-27T17:10:06.004677+00:00",
     "players": [
       "Bart Verbruggen",
       "Charalampos Kostoulas",
@@ -28213,13 +28208,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Leeds United F.C.": {
     "league": "Additional first teams",
     "club": "Leeds United F.C.",
     "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
-    "observed_at": "2026-12-26T16:53:20.016982+00:00",
+    "observed_at": "2026-12-27T17:10:07.173323+00:00",
     "players": [
       "Alex Cairns",
       "Anton Stach",
@@ -28344,13 +28339,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Wolverhampton Wanderers F.C.": {
     "league": "Additional first teams",
     "club": "Wolverhampton Wanderers F.C.",
     "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
-    "observed_at": "2026-12-26T16:53:20.724907+00:00",
+    "observed_at": "2026-12-27T17:10:07.958312+00:00",
     "players": [
       "Adam Armstrong",
       "André",
@@ -28495,13 +28490,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "AFC Bournemouth": {
     "league": "Additional first teams",
     "club": "AFC Bournemouth",
     "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
-    "observed_at": "2026-12-26T16:53:21.403853+00:00",
+    "observed_at": "2026-12-27T17:10:08.927996+00:00",
     "players": [
       "Adam Smith",
       "Adrien Truffert",
@@ -28646,13 +28641,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Sunderland A.F.C.": {
     "league": "Additional first teams",
     "club": "Sunderland A.F.C.",
     "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-    "observed_at": "2026-12-26T16:53:22.124458+00:00",
+    "observed_at": "2026-12-27T17:10:09.808594+00:00",
     "players": [
       "Abdoullah Ba",
       "Alan Browne",
@@ -28802,13 +28797,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Al-Ittihad Club (Jeddah)": {
     "league": "Additional first teams",
     "club": "Al-Ittihad Club (Jeddah)",
     "source": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_%28Jeddah%29",
-    "observed_at": "2026-12-26T16:53:22.844835+00:00",
+    "observed_at": "2026-12-27T17:10:10.899293+00:00",
     "players": [
       "Ahmed Al-Ghamdi",
       "Ahmed Al-Julaydan",
@@ -28970,13 +28965,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Al Qadsiah FC": {
     "league": "Additional first teams",
     "club": "Al Qadsiah FC",
     "source": "https://en.wikipedia.org/wiki/Al_Qadsiah_FC",
-    "observed_at": "2026-12-26T16:53:23.469336+00:00",
+    "observed_at": "2026-12-27T17:10:11.622443+00:00",
     "players": [
       "Abdulaziz Al-Aliwa",
       "Abdulaziz Al-Qarawi",
@@ -29132,7 +29127,7 @@
         "position": "DF"
       }
     },
-    "attempted": 1798303989.4322848
+    "attempted": 1798391393.7810867
   },
   "Celtic F.C.": {
     "league": "Scottish clubs",

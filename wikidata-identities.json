@@ -143891,5 +143891,106 @@
       "Q41"
     ],
     "position_ids": []
+  },
+  "Dereck Kutesa": {
+    "image_filename": null,
+    "qid": "Q19960240",
+    "name": "Dereck Kutesa",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q19960240",
+    "checked": 1798391439.483009,
+    "birth_dates": [
+      {
+        "time": "+1997-12-06T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ]
+  },
+  "Dimitris Kaloskamis": {
+    "image_filename": null,
+    "qid": "Q114271272",
+    "name": "Dimitris Kaloskamis",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q114271272",
+    "checked": 1798391439.4830253,
+    "birth_dates": [
+      {
+        "time": "+2005-03-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": []
+  },
+  "Domagoj Vida": {
+    "image_filename": "Vida 2018 2.jpg",
+    "qid": "Q314227",
+    "name": "Domagoj Vida",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q314227",
+    "checked": 1798391439.4830382,
+    "birth_dates": [
+      {
+        "time": "+1989-04-29T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q268258"
+    ],
+    "photo_checked": 1798391440.831633
+  },
+  "Filipe Relvas": {
+    "image_filename": null,
+    "qid": "Q108332550",
+    "name": "Filipe Relvas",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q108332550",
+    "checked": 1798391439.4830484,
+    "birth_dates": [
+      {
+        "time": "+1999-01-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 9,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      {
+        "time": "+1999-09-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q45"
+    ],
+    "position_ids": []
   }
 }
