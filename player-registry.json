@@ -302208,6 +302208,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:04.184167+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q114314882",
+      "club": "AEK Athens F.C.",
+      "date": "2026-12-26T20:38:04.184167+00:00"
     }
   },
   "harold moukoudi": {
@@ -302260,6 +302265,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:04.184167+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q28077976",
+      "club": "AEK Athens F.C.",
+      "date": "2026-12-26T20:38:04.184167+00:00"
     }
   },
   "kaan kairinen": {
@@ -302308,6 +302318,208 @@
         ],
         "photo_checked": 1798398811.0144408,
         "player_id": "wikidata:Q18632885",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q18632885",
+      "club": "AEK Athens F.C.",
+      "date": "2026-12-26T20:38:04.184167+00:00"
+    }
+  },
+  "kervin arriaga": {
+    "aliases": [
+      "Kervin Arriaga"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Kervin Arriaga",
+    "candidate_key": "kervin arriaga",
+    "wiki_memberships": {
+      "AEK Athens F.C.": {
+        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kervin_Arriaga",
+        "position": "MF"
+      }
+    },
+    "current_club": "AEK Athens F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q55590317": {
+        "image_filename": null,
+        "qid": "Q55590317",
+        "name": "Kervin Arriaga",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q55590317",
+        "checked": 1798400722.7055268,
+        "birth_dates": [
+          {
+            "time": "+1998-01-05T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q783"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q55590317",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00"
+      }
+    }
+  },
+  "lazaros rota": {
+    "aliases": [
+      "Lazaros Rota"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lazaros Rota",
+    "candidate_key": "lazaros rota",
+    "wiki_memberships": {
+      "AEK Athens F.C.": {
+        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lazaros_Rota",
+        "position": "DF"
+      }
+    },
+    "current_club": "AEK Athens F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q56043421": {
+        "image_filename": "Lazaros Rota - Romania vs Greece, 25 March 2022 (cropped).jpg",
+        "qid": "Q56043421",
+        "name": "Lazaros Rota",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q56043421",
+        "checked": 1798400722.7055411,
+        "birth_dates": [
+          {
+            "time": "+1997-08-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q41"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "photo_checked": 1798400723.9600208,
+        "player_id": "wikidata:Q56043421",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00"
+      }
+    }
+  },
+  "lovro majer": {
+    "aliases": [
+      "Lovro Majer"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Lovro Majer",
+    "candidate_key": "lovro majer",
+    "wiki_memberships": {
+      "AEK Athens F.C.": {
+        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lovro_Majer",
+        "position": "MF"
+      }
+    },
+    "current_club": "AEK Athens F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q28137504": {
+        "image_filename": "Lovro-Majer.png",
+        "qid": "Q28137504",
+        "name": "Lovro Majer",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q28137504",
+        "checked": 1798400722.7055492,
+        "birth_dates": [
+          {
+            "time": "+1998-01-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q224"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "photo_checked": 1798400724.6112437,
+        "player_id": "wikidata:Q28137504",
+        "source": "wikidata",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00"
+      }
+    }
+  },
+  "luka jovic": {
+    "aliases": [
+      "Luka Jović"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Luka Jović",
+    "candidate_key": "luka jovic",
+    "wiki_memberships": {
+      "AEK Athens F.C.": {
+        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+        "observed_at": "2026-12-26T20:38:04.184167+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Luka_Jović",
+        "position": "FW"
+      }
+    },
+    "current_club": "AEK Athens F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q16979983": {
+        "image_filename": "FWC 2018 - Group E - SRB v BRA - Photo 113 (cropped).jpg",
+        "qid": "Q16979983",
+        "name": "Luka Jović",
+        "aliases": [
+          "Luka Jovic"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q16979983",
+        "checked": 1798400722.7055588,
+        "birth_dates": [
+          {
+            "time": "+1997-12-23T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q403"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "photo_checked": 1798400725.250291,
+        "player_id": "wikidata:Q16979983",
         "source": "wikidata",
         "observed_at": "2026-12-26T20:38:04.184167+00:00"
       }
@@ -340041,82 +340253,6 @@
       "AEK Athens F.C.": {
         "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
         "observed_at": "2026-12-26T20:38:04.184167+00:00"
-      }
-    },
-    "current_club": "AEK Athens F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "kervin arriaga": {
-    "aliases": [
-      "Kervin Arriaga"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Kervin Arriaga",
-    "candidate_key": "kervin arriaga",
-    "wiki_memberships": {
-      "AEK Athens F.C.": {
-        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
-        "observed_at": "2026-12-26T20:38:04.184167+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kervin_Arriaga",
-        "position": "MF"
-      }
-    },
-    "current_club": "AEK Athens F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "lazaros rota": {
-    "aliases": [
-      "Lazaros Rota"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lazaros Rota",
-    "candidate_key": "lazaros rota",
-    "wiki_memberships": {
-      "AEK Athens F.C.": {
-        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
-        "observed_at": "2026-12-26T20:38:04.184167+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lazaros_Rota",
-        "position": "DF"
-      }
-    },
-    "current_club": "AEK Athens F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "lovro majer": {
-    "aliases": [
-      "Lovro Majer"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Lovro Majer",
-    "candidate_key": "lovro majer",
-    "wiki_memberships": {
-      "AEK Athens F.C.": {
-        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
-        "observed_at": "2026-12-26T20:38:04.184167+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lovro_Majer",
-        "position": "MF"
-      }
-    },
-    "current_club": "AEK Athens F.C.",
-    "membership_source": "wikipedia_squad"
-  },
-  "luka jovic": {
-    "aliases": [
-      "Luka Jović"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Luka Jović",
-    "candidate_key": "luka jovic",
-    "wiki_memberships": {
-      "AEK Athens F.C.": {
-        "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
-        "observed_at": "2026-12-26T20:38:04.184167+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Luka_Jović",
-        "position": "FW"
       }
     },
     "current_club": "AEK Athens F.C.",

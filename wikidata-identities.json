@@ -144099,5 +144099,106 @@
       "Q193592"
     ],
     "photo_checked": 1798398811.0144408
+  },
+  "Kervin Arriaga": {
+    "image_filename": null,
+    "qid": "Q55590317",
+    "name": "Kervin Arriaga",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q55590317",
+    "checked": 1798400722.7055268,
+    "birth_dates": [
+      {
+        "time": "+1998-01-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q783"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Lazaros Rota": {
+    "image_filename": "Lazaros Rota - Romania vs Greece, 25 March 2022 (cropped).jpg",
+    "qid": "Q56043421",
+    "name": "Lazaros Rota",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q56043421",
+    "checked": 1798400722.7055411,
+    "birth_dates": [
+      {
+        "time": "+1997-08-23T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798400723.9600208
+  },
+  "Lovro Majer": {
+    "image_filename": "Lovro-Majer.png",
+    "qid": "Q28137504",
+    "name": "Lovro Majer",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q28137504",
+    "checked": 1798400722.7055492,
+    "birth_dates": [
+      {
+        "time": "+1998-01-17T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798400724.6112437
+  },
+  "Luka Jović": {
+    "image_filename": "FWC 2018 - Group E - SRB v BRA - Photo 113 (cropped).jpg",
+    "qid": "Q16979983",
+    "name": "Luka Jović",
+    "aliases": [
+      "Luka Jovic"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16979983",
+    "checked": 1798400722.7055588,
+    "birth_dates": [
+      {
+        "time": "+1997-12-23T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798400725.250291
   }
 }
