@@ -86,3 +86,7 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(clubs["2023-summer"]["west-ham-united"]["spending"]["known"]["EUR"], 81000000)
         self.assertFalse(any(r["player"] in ("Andre Onana", "Jadon Sancho") and r["window"] == "2026-summer" for r in rows))
         self.assertIsNone(next(r for r in rows if r["player"] == "Mika Godts")["base_fee"])
+        from transfer_ledger import dashboard
+        page = dashboard(ledger(rows))
+        self.assertNotIn("GBP 0", page)
+        self.assertIn("Free transfer", page)

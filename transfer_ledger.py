@@ -80,7 +80,7 @@ def dashboard(data):
     def amounts(row):
         if not row:
             return "—"
-        values = [f"{c} {v:,}" for c,v in sorted(row["known"].items())]
+        values = [f"{c} {v:,}" for c,v in sorted(row["known"].items()) if v or not row["undisclosed"]]
         if row["undisclosed"]:
             values.append(f'{row["undisclosed"]} undisclosed')
         return "<br>".join(values)
