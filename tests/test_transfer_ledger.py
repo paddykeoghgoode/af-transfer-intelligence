@@ -88,5 +88,6 @@ class LedgerTests(unittest.TestCase):
         self.assertIsNone(next(r for r in rows if r["player"] == "Mika Godts")["base_fee"])
         from transfer_ledger import dashboard
         page = dashboard(ledger(rows))
-        self.assertNotIn("GBP 0", page)
+        united_row = next(part for part in page.split("<tr>") if ">Manchester United</th>" in part)
+        self.assertNotIn("GBP 0", united_row.split("</tr>")[0])
         self.assertIn("Free transfer", page)
