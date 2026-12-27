@@ -37,6 +37,9 @@ class LedgerTests(unittest.TestCase):
         from transfer_ledger import publish
         with tempfile.TemporaryDirectory() as folder:
             publish(Path(folder))
+            snapshot = json.loads((Path(folder)/"ledger.json").read_text())
+            self.assertGreater(snapshot["generated_at"], 0)
+            self.assertIn("Dashboard generated", (Path(folder)/"index.html").read_text())
             self.assertEqual(json.loads((Path(folder)/"ledger.json").read_text())["coverage"], "partial")
 
     def test_dashboard(self):
@@ -49,6 +52,19 @@ class LedgerTests(unittest.TestCase):
         self.assertIn("1 undisclosed", page)
         self.assertNotIn("<unsafe>", page)
         self.assertEqual(page.count('href="https://'), 7)
+
+    def test_window_balance(self):
+        from transfer_ledger import dashboard
+        rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
+        summer = rows[0]
+        winter = dict(rows[2], window="2022-winter")
+        page = dashboard(ledger([winter, summer]))
+        self.assertLess(page.index("2022 Summer"), page.index("2022 Winter"))
+        self.assertIn("Net spend EUR 95,000,000", page)
+        self.assertIn("Net income EUR 95,000,000", page)
+        for changes in (dict(currency="GBP"), dict(currency=None, base_fee=None)):
+            page = dashboard(ledger([summer, dict(rows[2], **changes)]))
+            self.assertEqual(page.count("<td>Unavailable</td>"), 2)
 
     def test_roundup(self):
         rows = json.loads(Path("reviewed_moves.json").read_text())["moves"]
