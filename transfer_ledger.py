@@ -4,6 +4,7 @@ import math
 import re
 from datetime import date
 from pathlib import Path
+from html import escape
 from urllib.parse import urlsplit
 
 OFFICIAL = {"www.manutd.com": "manchester-united", "english.ajax.nl": "ajax"}
@@ -65,6 +66,47 @@ def likelihood(history, as_of, band):
     return result
 
 
+def dashboard(data):
+    def name(slug):
+        return escape(slug.replace("-", " ").title())
+
+    def amounts(row):
+        if not row:
+            return "—"
+        values = [f"{c} {v:,}" for c,v in sorted(row["known"].items())]
+        if row["undisclosed"]:
+            values.append(f'{row["undisclosed"]} undisclosed')
+        return "<br>".join(values)
+
+    page = ['''<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirmed transfers | Attacking Football</title>
+<style>body{font:1rem/1.5 system-ui;color:#12243a;max-width:52rem;margin:auto;padding:1rem}
+header{border-top:5px solid #08795c}a{color:#05664f}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.6rem;border-bottom:1px solid #dfe6ee}thead{background:#10263b;color:white}
+li{margin:.75rem 0}section{margin:2rem 0}div{overflow:auto}summary{cursor:pointer;font-weight:700}
+@media(max-width:500px){table{font-size:.83rem}th,td{padding:.35rem}}</style>
+<body><header><a href="../../">Attacking Football</a><h1>Confirmed transfers</h1>
+<p>Selected permanent moves only. These figures cover the deals listed here.
+Fees exclude conditional add-ons. A dash means no recorded deal on that side.
+Undisclosed amounts are excluded from totals.</p></header>''']
+    for window in sorted(data["clubs"],reverse=True):
+        page.append(f'<section><h2>{name(window)}</h2><div><table><thead><tr><th>Club</th>'
+                    '<th>Spending</th><th>Income</th></tr></thead><tbody>')
+        for club, row in sorted(data["clubs"][window].items()):
+            page.append(f'<tr><th scope="row">{name(club)}</th><td>{amounts(row.get("spending"))}</td>'
+                        f'<td>{amounts(row.get("income"))}</td></tr>')
+        page.append('</tbody></table></div><details open><summary>Deals and club announcements</summary><ul>')
+        for r in data["transfers"]:
+            if r["window"] != window:
+                continue
+            fee = "Undisclosed" if r["base_fee"] is None else f'{r["currency"]} {r["base_fee"]:,}'
+            page.append(f'<li><a href="{escape(r["announcement"])}">{escape(r["player"])}</a>'
+                        f' · {name(r["seller"])} → {name(r["buyer"])} · {fee}</li>')
+        page.append('</ul></details></section>')
+    return "".join(page) + '</body></html>'
+
+
 def publish(dest):
     data = json.loads(Path(__file__).with_name("reviewed_moves.json").read_text())
     output = ledger(data["moves"])
@@ -74,3 +116,5 @@ def publish(dest):
     tmp = dest/"ledger.tmp"
     tmp.write_text(json.dumps(output, allow_nan=False))
     tmp.replace(dest/"ledger.json")
+    tmp.write_text(dashboard(output), encoding="utf-8")
+    tmp.replace(dest/"index.html")
