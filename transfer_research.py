@@ -48,6 +48,42 @@ def scorecards(observations, reviews, now):
     return output
 
 
+def calibrated_links(observations, reviews, now):
+    """Calibrate first-publisher estimates on later, disjoint reviewed moves.
+
+    Each estimate uses only reviews available before the observation. Group raw
+    rates in fixed 20-point bands, then use the observed completion rate of
+    earlier out-of-time forecasts in that band. No future cases in either step.
+    """
+    import heapq
+    pending=[]
+    domains=defaultdict(Counter)
+    buckets=defaultdict(list)
+    forecasts={}
+    for key,row in sorted(observations.items(),key=lambda item:(datetime.fromisoformat(item[1]["observed"]),item[0])):
+        at=datetime.fromisoformat(row["observed"])
+        if at>now:
+            continue
+        while pending and pending[0][0]<at:
+            _,old,domain,band=heapq.heappop(pending)
+            result=reviews[old]["completed"]
+            domains[domain][result]+=1
+            if band is not None:
+                buckets[band].append(dict(deal=old,band=band,completed=result,
+                    observed=observations[old]["observed"][:10],settled=reviews[old]["reviewed_at"][:10]))
+        domain=host(row["source"])
+        counts=domains[domain]
+        n=sum(counts.values())
+        band=min(4,(5*counts[True])//n) if n>=30 else None
+        if key in reviews:
+            heapq.heappush(pending,(datetime.fromisoformat(reviews[key]["reviewed_at"]),key,domain,band))
+        elif band is not None and at<=now<at+timedelta(days=60):
+            report=likelihood(buckets[band],at.date(),band)
+            if report["percent"] is not None:
+                forecasts[key]=dict(report,as_of=row["observed"],source_n=n,expires=row["review_after"])
+    return forecasts
+
+
 def depth(registry, now, club_key):
     counts=defaultdict(Counter)
     for record in registry.values():
@@ -69,6 +105,7 @@ def depth(registry, now, club_key):
 
 def attach(feeds, registry, observations, reviews, now, club_key, profile_ids):
     stats=scorecards(observations,reviews,now)
+    forecasts={} if stats['all']['status']=='review_overdue' else calibrated_links(observations,reviews,now)
     squads=depth(registry,now,club_key)
     for club,feed in feeds.items():
         counts=squads.get(club,{})
@@ -76,6 +113,10 @@ def attach(feeds, registry, observations, reviews, now, club_key, profile_ids):
         candidates=defaultdict(dict)
         for row in rows:
             pid=row.get("player_id","")
+            if pid and row.get("direction")=="arrival" and row.get("from_club"):
+                key=pid+"|"+club_key(row["from_club"])+"|"+club
+                if key in forecasts and observations[key]["source"]==urlsplit(row["url"])._replace(query="",fragment="").geturl():
+                    row["transfer_forecast"]=forecasts[key]
             if pid in profile_ids:
                 row["archive_profile"]=pid
             if (pid and row.get("direction")=="arrival" and row.get("player_name")

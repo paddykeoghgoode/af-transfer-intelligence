@@ -47,3 +47,21 @@ class Research(unittest.TestCase):
             old,new=[json.loads((Path(d)/p).read_text()) for p in ('ledger.json','ledger-expanded.json')]
             self.assertGreater(len(new['transfers']),len(old['transfers']))
             self.assertGreaterEqual(new['clubs']['2026-summer']['arsenal']['spending']['undisclosed'],1)
+
+    def test_out_of_time_calibration(self):
+        from transfer_research import calibrated_links
+        now=datetime(2026,12,27,tzinfo=timezone.utc)
+        rows,reviews={},{}
+        for wave in range(3):
+            at=now-timedelta(days=70*(2-wave))
+            for i in range(30 if wave<2 else 1):
+                key=f"{wave}-{i}"
+                rows[key]=dict(observed=at.isoformat(),review_after=(at+timedelta(days=60)).isoformat(),
+                               source="https://news.test/story")
+                if wave<2:
+                    reviews[key]=dict(completed=i<(13 if wave==0 else 15),reviewed_at=(at+timedelta(days=61)).isoformat())
+        result=calibrated_links(rows,reviews,now)
+        self.assertEqual(result["2-0"]["percent"],50)
+        self.assertEqual(result["2-0"]["n"],30)
+        reviews["1-1"]["reviewed_at"]=now.isoformat()
+        self.assertFalse(calibrated_links(rows,reviews,now))
