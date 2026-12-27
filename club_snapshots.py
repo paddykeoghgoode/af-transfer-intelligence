@@ -1511,6 +1511,8 @@ def main():
     publish_history_indexes(data['items'],registry=registry)
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
+    from transfer_ledger import publish
+    publish(dest/'verified')
     for club,feed in feeds.items():
         p=dest/(club+'.json'); tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(feed,ensure_ascii=False)); tmp.replace(p)
     for p in dest.glob('*.json'):

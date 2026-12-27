@@ -1,0 +1,25 @@
+{
+  "moves": [
+    {
+      "player": "Antony",
+      "window": "2022-summer",
+      "seller": "ajax",
+      "buyer": "manchester-united",
+      "base_fee": 95000000,
+      "currency": "EUR",
+      "status": "completed",
+      "announcement": "https://english.ajax.nl/articles/transfer-antony-matheus-dos-santos-completed/"
+    },
+    {
+      "player": "Matheus Cunha",
+      "window": "2025-summer",
+      "seller": "wolves",
+      "buyer": "manchester-united",
+      "base_fee": null,
+      "currency": null,
+      "status": "completed",
+      "announcement": "https://www.manutd.com/en/news/matheus-cunha-signs-for-man-utd-from-wolves"
+    }
+  ],
+  "outcomes": []
+}
