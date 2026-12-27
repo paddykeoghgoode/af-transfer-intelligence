@@ -1435,7 +1435,8 @@ def update_registry(rows, path=Path('player-registry.json')):
         reason=invalid_identity(entry.get('display_name',''))
         if reason:
             entry.update(identity_status='quarantined',quarantine_reason=reason,learning_status='quarantined')
-    registry=dict(sorted(registry.items(),key=lambda x:(bool(x[1].get('authoritative_identities') or x[1].get('curated_seed')),x[1].get('last_report','')),reverse=True)[:10000])
+    # Limit public feeds separately. Quiet players must retain their aliases and evidence.
+    registry=dict(sorted(registry.items(),key=lambda x:(bool(x[1].get('authoritative_identities') or x[1].get('curated_seed')),x[1].get('last_report','')),reverse=True))
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
     tmp.replace(path)
