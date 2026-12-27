@@ -1,5 +1,11 @@
 # AF | Transfer Intelligence
 
+**AF-07.01 / AF-07.04 / AF-07.05 / AF-07.08 · 2026-12-27T09:54:41Z**
+
+RSS collection now records attempts, error type on failure, and the newest usable entry time per endpoint. Existing status and report counts are unchanged. Freshness describes the first 80 entries at collection time, before football filters. A titled HTTPS entry dated within three days (allowing ten minutes of clock skew) counts as recent. Older entries are stale. Missing usable dates give unknown. These fields do not establish live coverage or publisher reliability.
+
+One retry after one second is allowed for transient connection failures and HTTP 408/502/503/504 without Retry-After. If no feed has a recent entry, collection exits unsuccessfully and preserves the previous edition. Successful collections replace data.json atomically. Run python3 -m unittest discover -s tests offline. To roll back, revert the collector change and rerun collection. There is no migration.
+
 **Updated 2026-12-27T05:01:09Z UTC**
 
 Player matching reads up to 12 qualifying article paragraphs. The public snippet limit stays at 25 words. Family references and split club headlines have additional checks. Run python -m unittest discover -s tests to check the examples.

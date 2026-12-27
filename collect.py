@@ -5,7 +5,11 @@ import hashlib
 import html
 import json
 import re
+import socket
+import time
+import urllib.error
 import urllib.request
+from tempfile import NamedTemporaryFile
 import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -139,23 +143,48 @@ def feed_excerpt(item, title):
     return body if len(body) <= 200 else body[:199].rsplit(" ", 1)[0].rstrip(".,") + "…"
 
 
+def transient_error(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in (408, 502, 503, 504) and not (error.headers or {}).get("Retry-After")
+    reason = getattr(error, "reason", error)
+    return (isinstance(reason, (TimeoutError, ConnectionResetError, ConnectionAbortedError))
+            or isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
+
+
 def fetch(feed):
     name,lang,url=feed
+    source = dict(title=name, language=lang, url=url, status="failed", reports=0,
+                  attempts=0, freshness="unknown", latest_entry=None)
     try:
         req=urllib.request.Request(url,headers={"User-Agent":"AFTransferPrototype/0.2 (RSS reader)"})
-        with urllib.request.urlopen(req,timeout=12) as r: raw=r.read(2000001)
+        for attempt in (1, 2):
+            source["attempts"] = attempt
+            try:
+                with urllib.request.urlopen(req, timeout=12) as response:
+                    raw = response.read(2000001)
+                break
+            except OSError as error:
+                if attempt == 2 or not transient_error(error):
+                    raise
+                time.sleep(1)
         if len(raw)>2000000 or b"<!DOCTYPE" in raw.upper(): raise ValueError("unsafe or oversized XML")
         root=ET.fromstring(raw)
         if root.tag.split('}')[-1] not in ('rss','feed','RDF'): raise ValueError('not a feed')
         for e in root.iter(): e.tag=e.tag.split("}")[-1]
         rows=[]
+        latest = None
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
             title=" ".join(html.unescape(e.findtext("title") or "").split())
             author=" ".join(html.unescape(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").split())[:160]
             if "@" in author or "<" in author: author=""
             link=article_link(e, url)
             d=article_date(e)
-            if not title or not link.startswith("https://") or not d or not NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): continue
+            if not title or not link or not d or d > NOW + dt.timedelta(minutes=10):
+                continue
+            if latest is None or d > latest:
+                latest = d
+            if d < NOW - dt.timedelta(days=3):
+                continue
             if excluded(title,link): continue
             transfer=is_transfer(title,link,url)
             clubs=story_clubs(title,url,transfer)
@@ -169,10 +198,13 @@ def fetch(feed):
                 rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if transfer else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
                 if excerpt:
                     rows[-1].update(snippet=excerpt, snippet_type="publisher_description")
-        return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
+        if latest:
+            source["latest_entry"] = latest.isoformat()
+            source["freshness"] = "recent" if latest >= NOW - dt.timedelta(days=3) else "stale"
+        return rows, dict(source, status="reachable", reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
-        return [],dict(title=name,language=lang,url=url,status="failed",reports=0)
+        return [], dict(source, error_type=type(e).__name__)
 # Targeted coverage for underserved clubs; RSS Monitor records unreachable candidates.
 CLUBS.update({"Southampton":"\\bsouthampton\\b","Leicester City":"\\bleicester(?: city)?\\b","Wrexham":"\\bwrexham\\b","Birmingham City":"\\bbirmingham city\\b","Bournemouth":"\\bbournemouth\\b","Burnley":"\\bburnley\\b","Sunderland":"\\bsunderland\\b","Hull City":"\\bhull city\\b","Coventry City":"\\bcoventry city\\b","Ipswich Town":"\\bipswich(?: town)?\\b","England":"\\b(?:england squad|england national team|three lions|england international team)\\b","Ireland":"\\b(?:republic of ireland|ireland squad|ireland national team|boys in green)\\b"})
 FEEDS.extend([["BBC Sport Southampton","English","https://feeds.bbci.co.uk/sport/football/teams/southampton/rss.xml"],["BBC Sport Leicester City","English","https://feeds.bbci.co.uk/sport/football/teams/leicester-city/rss.xml"],["BBC Sport Wrexham","English","https://feeds.bbci.co.uk/sport/football/teams/wrexham/rss.xml"],["BBC Sport Birmingham City","English","https://feeds.bbci.co.uk/sport/football/teams/birmingham-city/rss.xml"],["BBC Sport Bournemouth","English","https://feeds.bbci.co.uk/sport/football/teams/afc-bournemouth/rss.xml"],["BBC Sport Burnley","English","https://feeds.bbci.co.uk/sport/football/teams/burnley/rss.xml"],["BBC Sport Sunderland","English","https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml"],["BBC Sport Hull City","English","https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml"],["BBC Sport Coventry City","English","https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml"],["BBC Sport Ipswich Town","English","https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml"],["BBC Sport Brentford","English","https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml"],["BBC Sport Crystal Palace","English","https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml"],["BBC Sport Fulham","English","https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml"],["BBC Sport Brighton","English","https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml"],["BBC Sport Nottingham Forest","English","https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml"],["BBC Sport Leeds United","English","https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml"],["BBC Sport England","English","https://feeds.bbci.co.uk/sport/football/teams/england/rss.xml"],["BBC Sport Ireland","English","https://feeds.bbci.co.uk/sport/football/teams/republic-of-ireland/rss.xml"],["TWTD","English","https://www.twtd.co.uk/rss"],["Paris Team","French","https://www.paristeam.fr/feed"],["Le Parisien PSG","French","https://feeds.leparisien.fr/leparisien/rss/sports/football/psg"]])
@@ -411,8 +443,11 @@ def article_link(entry,feed):
         value=value.strip()
         if value.startswith("/") and not value.startswith("//"):
             value=urllib.parse.urljoin(feed,value)
-        if value.startswith("https://") and urllib.parse.urlsplit(value).hostname:
-            return value
+        try:
+            if value.startswith("https://") and urllib.parse.urlsplit(value).hostname:
+                return value
+        except ValueError:
+            continue
     return ""
 
 def merge_report(previous,current):
@@ -453,6 +488,19 @@ def unique_feeds(feeds):
     return list(unique.values())
 
 
+def write_snapshot(path, snapshot):
+    # A failed serialization or interrupted write must leave the last edition intact.
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as out:
+        temporary = Path(out.name)
+        try:
+            json.dump(snapshot, out, ensure_ascii=False, indent=2)
+            out.close()
+            temporary.chmod(0o644)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
 def main():
     state=Path('discovery-state.json')
     if state.exists():
@@ -465,6 +513,10 @@ def main():
         source['transfer_reports']=len({x['url'] for x in batch if x['kind']=='transfer'})
         source['unique_reports']=len({x['url'] for x in batch})
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
+    print("Feed freshness:", {state: sum(s["freshness"] == state for s in sources)
+                              for state in ("recent", "stale", "unknown")})
+    if not any(s["freshness"] == "recent" for s in sources):
+        raise SystemExit("No recent feed entries; preserving existing data")
     path=Path("data.json")
     old=json.loads(path.read_text()) if path.exists() else {}
     rows={} 
@@ -476,6 +528,6 @@ def main():
     snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources)
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
         if meta_key in old: snapshot[meta_key]=old[meta_key]
-    path.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2))
+    write_snapshot(path, snapshot)
     print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
 if __name__=="__main__": main()
