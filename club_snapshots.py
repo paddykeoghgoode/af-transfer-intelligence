@@ -1513,6 +1513,8 @@ def main():
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
     from transfer_ledger import publish
     publish(dest/'verified')
+    from transfer_observations import capture
+    capture(feeds,route_hubs,datetime.now(timezone.utc))
     for club,feed in feeds.items():
         p=dest/(club+'.json'); tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(feed,ensure_ascii=False)); tmp.replace(p)
     for p in dest.glob('*.json'):
