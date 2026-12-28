@@ -146187,5 +146187,52 @@
     "position_ids": [
       "Q8025128"
     ]
+  },
+  "Luka Ilić": {
+    "image_filename": "Luka Ilić (2022).jpg",
+    "qid": "Q34718751",
+    "name": "Luka Ilić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q34718751",
+    "checked": 1798480011.6079333,
+    "birth_dates": [
+      {
+        "time": "+1999-07-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798480012.7626953
+  },
+  "Mahmudu Bajo": {
+    "image_filename": null,
+    "qid": "Q124329306",
+    "name": "Mahmudu Bajo",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q124329306",
+    "checked": 1798480011.6079516,
+    "birth_dates": [
+      {
+        "time": "+2004-08-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1005"
+    ],
+    "position_ids": []
   }
 }
