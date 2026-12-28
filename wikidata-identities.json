@@ -145214,5 +145214,75 @@
     "position_ids": [
       "Q280658"
     ]
+  },
+  "Bruno Goda": {
+    "image_filename": null,
+    "qid": "Q62019133",
+    "name": "Bruno Goda",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q62019133",
+    "checked": 1798421141.0452845,
+    "birth_dates": [
+      {
+        "time": "+1998-04-17T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Dani Rodríguez (footballer, born 2005)": {
+    "image_filename": null,
+    "qid": "Q114834401",
+    "name": "Dani Rodríguez",
+    "aliases": [
+      "Daniel Rodríguez Crespo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q114834401",
+    "checked": 1798421141.0453043,
+    "birth_dates": [
+      {
+        "time": "+2005-08-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
+  },
+  "Danijel Zagorac": {
+    "image_filename": null,
+    "qid": "Q5219542",
+    "name": "Danijel Zagorac",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q5219542",
+    "checked": 1798421141.045317,
+    "birth_dates": [
+      {
+        "time": "+1987-02-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q201330"
+    ]
   }
 }
