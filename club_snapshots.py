@@ -776,7 +776,7 @@ def learned_membership(entry, as_of):
     return {'club':claims[0][1]['club'],'sources':sorted({c['url'] for _,c in claims}), 'status':'corroborated_publisher_claim'}
 
 def roster_key(value):
-    return ' '.join(re.findall(r"[^\W_]+", norm(value)))
+    return ' '.join(re.findall(r"[^\W_]+", norm(value).replace("ı","i")))
 
 def roster_lookup(registry, now):
     """Build a bounded full-name index. A surname by itself never establishes identity."""
@@ -801,16 +801,54 @@ def roster_lookup(registry, now):
             if 2<=len(alias.split())<=6:index.setdefault(alias,set()).add(name)
     return index
 
-def roster_match(row,index):
-    if not index or row.get('player_identity') or row.get('player_evidence'): return ''
-    words=roster_key(row['title']).split()[:90]
+def roster_names(text,index):
+    words=roster_key(text).split()[:90]
     matches=set()
     for i in range(len(words)):
         for end in range(i+2,min(len(words),i+6)+1):
             matches.update(index.get(' '.join(words[i:end]),()))
+    return matches
+
+
+def roster_match(row,index):
+    if not index or row.get('player_identity') or row.get('player_evidence'): return ''
+    matches=roster_names(row['title'],index)
     if len(matches)!=1:return ''
     name=matches.pop()
     return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
+
+
+def summary_subject(row,index):
+    # A single fresh roster match must be the object of a transfer phrase
+    # or be independently named in the article slug. Ignore bylines and comparisons.
+    if (not index or row.get('snippet_type')!='publisher_description'
+            or (row.get('language') or '').lower() not in ('en','english','en-gb','en-us')):return row
+    summary=row.get('snippet') or ''
+    names=roster_names(summary,index)
+    if len(names)!=1:return row
+    name=names.pop()
+    key=roster_key(name)
+    title=row.get('title','')
+    if (key==roster_key(row.get('author') or '') or family_reference(name,summary)
+            or roster_names(title,index) or unrelated_clause(row,name)):return row
+    old=row.get('player_identity') or {}
+    previous=[old.get('name')]+(old.get('aliases') or [])+(row.get('possible_players') or [])
+    path=roster_key(unquote(urlsplit(row.get('url','')).path))
+    text=' '+roster_key(summary)+' '
+    context=' '+roster_key(title)+' '+path+' '+text
+    for alias in previous:
+        if not isinstance(alias,str) or not alias:continue
+        other=roster_key(alias)
+        if key==other and old.get('name'):return row
+        if key!=other and ' '+other+' ' in context:return row
+    prefix=text.partition(' '+key+' ')[0]
+    if re.search(r'\b(?:instead of|compared to|replacement for|rather than|according to|like|alongside)\b',prefix[-70:]):return row
+    direct=re.search(r'\b(?:sign|signing|pursuit of|race for|enquiries for|enquired about|bid for|interest in|contact with \w+ over) (?:[\w]+ ){0,3}(?:star|teenager|youngster|superstar|forward|attacker|midfielder|defender|winger|goalkeeper|striker|linked)$',prefix)
+    if not direct and ' '+key+' ' not in ' '+path+' ':return row
+    clean={k:v for k,v in row.items() if k not in ('player_identity','identity_evidence','player_evidence',
+           'article_direction','article_report_type','story_key','related_reports','related_publishers',
+           'earliest_detected_source','earliest_detected_url','earliest_detected_at')}
+    return dict(clean,possible_players=[name],player_evidence=['squad_description'])
 
 def unrelated_clause(row, candidate):
     """Separate two distinct club stories joined by 'as' in one headline."""
@@ -1059,6 +1097,11 @@ def build(data, registry=None):
                     out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
             if len(title)>=45 and len(excerpt)>=90 and r.get('snippet_type')=='publisher_description':
                 copies[fingerprint]=(date,out[-1])
+            r=summary_subject(r,index)
+            if r.get('player_evidence')==['squad_description']:
+                out[-1]['possible_players']=r['possible_players']
+                for field in ('related_reports','related_publishers','earliest_detected_source','earliest_detected_url','earliest_detected_at'):
+                    out[-1].pop(field,None)
             candidate=player_name(r)
             match=roster_match(r,index)
             if match and (not candidate or roster_key(candidate)==roster_key(match)):
@@ -1341,7 +1384,9 @@ def build(data, registry=None):
 def update_registry(rows, path=Path('player-registry.json')):
     """Persistent candidate index, not a verified identity database."""
     registry=json.loads(path.read_text()) if path.exists() else {}
+    roster=roster_lookup(registry,datetime.now(timezone.utc))
     for row in rows:
+        row=summary_subject(row,roster)
         names=row.get('possible_players') or []
         if row.get('kind')!='transfer': continue
         name=player_name(row)
@@ -1527,6 +1572,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     groups={}
     group_names={}
     fpl={}
+    roster=roster_lookup(registry,datetime.now(timezone.utc))
     fpl_seen=set()
     seen=set()
     for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
@@ -1541,12 +1587,12 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
                 row[text_field]=' '.join(html.unescape(row[text_field]).split())
         if off_topic_transfer(row):continue
         seen.add((club,key))
-        row=archive_subject(row,registry)
+        row=summary_subject(archive_subject(row,registry),roster)
         groups.setdefault(('clubs',club),[]).append(row)
         names=row.get('possible_players') or []
         ev=tuple(row.get('player_evidence') or ())
         iev=row.get('identity_evidence')
-        trusted_ev=ev in {('structured_article',),('official_roster_article',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
+        trusted_ev=ev in {('squad_description',),('structured_article',),('official_roster_article',),('learned_registry_article',)} or iev in ('official_roster_name_match','wikipedia_squad_match')
         identity_name=(row.get('player_identity') or {}).get('name') if iev in ('official_roster_name_match','wikipedia_squad_match') else None
         candidate=identity_name.strip() if isinstance(identity_name,str) and identity_name.strip() else (names[0].strip() if len(names)==1 and isinstance(names[0],str) else '')
         identity=row.get('player_identity') or {}
