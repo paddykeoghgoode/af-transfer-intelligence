@@ -7440,6 +7440,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-27T22:43:05.916217+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96356030",
+      "club": "GNK Dinamo Zagreb",
+      "date": "2026-12-27T22:43:05.916217+00:00"
     }
   },
   "sebastiano esposito": {
@@ -305295,6 +305300,11 @@
         "source": "wikidata",
         "observed_at": "2026-12-27T22:43:05.916217+00:00"
       }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q51159914",
+      "club": "GNK Dinamo Zagreb",
+      "date": "2026-12-27T22:43:05.916217+00:00"
     }
   },
   "fran topic": {
@@ -305340,6 +305350,152 @@
           "Q11681748"
         ],
         "player_id": "wikidata:Q118113031",
+        "source": "wikidata",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q118113031",
+      "club": "GNK Dinamo Zagreb",
+      "date": "2026-12-27T22:43:05.916217+00:00"
+    }
+  },
+  "iker almena": {
+    "aliases": [
+      "Iker Almena"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Iker Almena",
+    "candidate_key": "iker almena",
+    "wiki_memberships": {
+      "GNK Dinamo Zagreb": {
+        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Iker_Almena",
+        "position": "FW"
+      }
+    },
+    "current_club": "GNK Dinamo Zagreb",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q129176573": {
+        "image_filename": null,
+        "qid": "Q129176573",
+        "name": "Iker Almena",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q129176573",
+        "checked": 1798439215.9480627,
+        "birth_dates": [
+          {
+            "time": "+2004-05-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q129176573",
+        "source": "wikidata",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00"
+      }
+    }
+  },
+  "ivan filipovic": {
+    "aliases": [
+      "Ivan Filipović"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ivan Filipović",
+    "candidate_key": "ivan filipovic",
+    "wiki_memberships": {
+      "GNK Dinamo Zagreb": {
+        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ivan_Filipović_(footballer)",
+        "position": "GK"
+      }
+    },
+    "current_club": "GNK Dinamo Zagreb",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q65768313": {
+        "image_filename": null,
+        "qid": "Q65768313",
+        "name": "Ivan Filipović",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q65768313",
+        "checked": 1798439215.9480832,
+        "birth_dates": [
+          {
+            "time": "+1994-11-13T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q224"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q65768313",
+        "source": "wikidata",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00"
+      }
+    }
+  },
+  "ivan nevistic": {
+    "aliases": [
+      "Ivan Nevistić"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Ivan Nevistić",
+    "candidate_key": "ivan nevistic",
+    "wiki_memberships": {
+      "GNK Dinamo Zagreb": {
+        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+        "observed_at": "2026-12-27T22:43:05.916217+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ivan_Nevistić",
+        "position": "GK"
+      }
+    },
+    "current_club": "GNK Dinamo Zagreb",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q87623308": {
+        "image_filename": "Ivan Nevistić.png",
+        "qid": "Q87623308",
+        "name": "Ivan Nevistić",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q87623308",
+        "checked": 1798439215.948099,
+        "birth_dates": [
+          {
+            "time": "+1998-07-31T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q224"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "photo_checked": 1798439217.0732841,
+        "player_id": "wikidata:Q87623308",
         "source": "wikidata",
         "observed_at": "2026-12-27T22:43:05.916217+00:00"
       }
@@ -344926,63 +345082,6 @@
         "observed_at": "2026-12-27T22:43:05.916217+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Aleks_Stojaković",
         "position": "FW"
-      }
-    },
-    "current_club": "GNK Dinamo Zagreb",
-    "membership_source": "wikipedia_squad"
-  },
-  "iker almena": {
-    "aliases": [
-      "Iker Almena"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Iker Almena",
-    "candidate_key": "iker almena",
-    "wiki_memberships": {
-      "GNK Dinamo Zagreb": {
-        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
-        "observed_at": "2026-12-27T22:43:05.916217+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Iker_Almena",
-        "position": "FW"
-      }
-    },
-    "current_club": "GNK Dinamo Zagreb",
-    "membership_source": "wikipedia_squad"
-  },
-  "ivan filipovic": {
-    "aliases": [
-      "Ivan Filipović"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ivan Filipović",
-    "candidate_key": "ivan filipovic",
-    "wiki_memberships": {
-      "GNK Dinamo Zagreb": {
-        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
-        "observed_at": "2026-12-27T22:43:05.916217+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ivan_Filipović_(footballer)",
-        "position": "GK"
-      }
-    },
-    "current_club": "GNK Dinamo Zagreb",
-    "membership_source": "wikipedia_squad"
-  },
-  "ivan nevistic": {
-    "aliases": [
-      "Ivan Nevistić"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Ivan Nevistić",
-    "candidate_key": "ivan nevistic",
-    "wiki_memberships": {
-      "GNK Dinamo Zagreb": {
-        "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
-        "observed_at": "2026-12-27T22:43:05.916217+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ivan_Nevistić",
-        "position": "GK"
       }
     },
     "current_club": "GNK Dinamo Zagreb",
