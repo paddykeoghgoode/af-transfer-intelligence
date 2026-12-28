@@ -2,7 +2,8 @@ import json,re,unicodedata
 from pathlib import Path
 from collections import defaultdict
 from urllib.parse import urlsplit
-from collect import CLUBS
+from collect import CLUBS, date
+from article_url import article_key
 COUNTRIES={"ie":"Ireland","ca":"Canada","ke":"Kenya","au":"Australia","nz":"New Zealand","in":"India","id":"Indonesia","vn":"Vietnam","my":"Malaysia","sg":"Singapore","th":"Thailand","lk":"Sri Lanka","np":"Nepal","uy":"Uruguay","py":"Paraguay","ec":"Ecuador","hn":"Honduras","ni":"Nicaragua","us":"United States","kr":"South Korea","uk":"United Kingdom","it":"Italy","es":"Spain","fr":"France","de":"Germany","pt":"Portugal","br":"Brazil","ar":"Argentina","nl":"Netherlands","be":"Belgium","tr":"Turkey","jp":"Japan","kr":"South Korea","mx":"Mexico","co":"Colombia","cl":"Chile","pl":"Poland","hr":"Croatia","rs":"Serbia","se":"Sweden","no":"Norway","dk":"Denmark","gr":"Greece","ro":"Romania","cz":"Czechia","ng":"Nigeria","gh":"Ghana","za":"South Africa"}
 DOMAIN_COUNTRIES = {
     "northerntribune.ca": "Canada", "pepeta.co.ke": "Kenya", "extratime.com": "Ireland",
@@ -72,6 +73,23 @@ def names(s):
             add(run); run=[]
     add(run)
     return list(dict.fromkeys(out))[:8]
+def attribute_group(club, player, rows):
+    """Earliest observed publication in this group, not proof of authorship."""
+    valid = [(date(x.get('date')), article_key(x.get('url')), x) for x in rows]
+    valid = [(when,key,x) for when,key,x in valid if when and key]
+    if not valid:
+        return
+    when, _, first = min(valid, key=lambda entry: (entry[0],entry[1]))
+    urls = {key for _,key,_ in valid}
+    publishers = {urlsplit(x['url']).hostname.removeprefix('www.') for _,_,x in valid}
+    english = any(x.get('language')=='English' for _,_,x in valid)
+    for _,_,x in valid:
+        x.update(related_reports=len(urls), related_publishers=len(publishers),
+                 earliest_detected_source=first['source'], earliest_detected_url=first['url'],
+                 earliest_detected_at=when.isoformat(), english_match_detected=english,
+                 story_key=club+'|'+player)
+
+
 def main():
     p=Path("data.json"); d=json.loads(p.read_text()); groups=defaultdict(list)
     state=Path("discovery-state.json")
@@ -95,15 +113,12 @@ def main():
             for field in ("player_evidence","article_direction","article_report_type"):
                 x.pop(field,None)
         # Collection merges fields from the previous snapshot, so remove stale grouping results.
-        for field in ("related_reports","related_publishers","earliest_detected_source","english_match_detected","story_key"):
+        for field in ("related_reports","related_publishers","earliest_detected_source","earliest_detected_url","earliest_detected_at","english_match_detected","story_key"):
             x.pop(field,None)
         if x["club"]!="Other clubs" and len(x["possible_players"])==1:
             groups[(x["club"],norm(x["possible_players"][0]))].append(x)
     for (club,player),rows in groups.items():
-        urls={x["url"] for x in rows}; pubs={x.get("publisher_domain") or x["source"] for x in rows}
-        earliest=min(rows,key=lambda x:x["date"])
-        for x in rows:
-            x.update(related_reports=len(urls),related_publishers=len(pubs),earliest_detected_source=earliest["source"],english_match_detected=any(y["language"]=="English" for y in rows),story_key=club+"|"+player)
+        attribute_group(club,player,rows)
     d["discovery_summary"]={"tested":len(discovery),"validated":sum(bool(v.get("feed")) for v in discovery.values())}
     p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
 if __name__=="__main__": main()

@@ -1026,10 +1026,10 @@ def build(data, registry=None):
                 fingerprint=(title,excerpt)
                 original=copies.get(fingerprint)
                 if original and original[0]-date<=timedelta(hours=36):
-                    original[1].setdefault('matching_copies',[]).append({'source':r['source'],'url':r['url']})
+                    original[1].setdefault('matching_copies',[]).append({'source':r['source'],'url':r['url'],'date':r['date']})
                     continue
 
-            out.append({k:r[k] for k in ('id','title','url','source','author','language','kind','date','related_reports','related_publishers','earliest_detected_source','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
+            out.append({k:r[k] for k in ('id','title','url','source','author','language','kind','date','related_reports','related_publishers','earliest_detected_source','earliest_detected_url','earliest_detected_at','possible_players','publisher_domain','first_seen','snippet','snippet_type') if k in r})
             for text_field in ('title','snippet','author'):
                 if isinstance(out[-1].get(text_field),str):
                     out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
@@ -1248,8 +1248,14 @@ def build(data, registry=None):
             canonical=items[0]["player_candidate"]
             for item in items:
                 item.update(player_candidate=canonical, player=canonical, player_name=canonical)
+            # Keep copies visible as evidence, without counting them as corroboration.
+            evidence = [r for item in items for r in (item, *item.get('matching_copies', []))]
+            first = min(evidence, key=lambda r: (parse_date(r['date']), r['url']))
+            publishers = {urlsplit(x['url']).hostname.lower().removeprefix('www.') for x in items}
             for item in items:
-                item.update(related_reports=len(items),related_publishers=len({x.get('publisher_domain') or x['source'] for x in items}),earliest_detected_source=items[-1]['source'])
+                item.update(related_reports=len(items), related_publishers=len(publishers),
+                            earliest_detected_source=first['source'], earliest_detected_url=first['url'],
+                            earliest_detected_at=parse_date(first['date']).isoformat())
         result[club]={'schema':1,'club':club,'generated_at':datetime.now(timezone.utc).isoformat(),'items':out,'retention_days':7,'report_count':len(out)}
         # Keep well below the WordPress two MiB download ceiling. English
         # records and feed counts retain their original meaning for old clients.
@@ -1609,4 +1615,3 @@ def main():
     for p in dest.glob('*.json'):
         if p.stem not in feeds: p.unlink()
 if __name__=='__main__': main()
-
