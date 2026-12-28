@@ -15,6 +15,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from article_url import article_key
+from source_recovery import ALTERNATIVES, RETIRED, active_feeds
 
 FEEDS = [
 ("BBC Sport","English","https://feeds.bbci.co.uk/sport/football/rss.xml"),
@@ -116,7 +117,18 @@ def is_transfer(title,url="",feed_url=""):
 
 MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
 MATCH_EXTRA = re.compile(r"\b(?:en vivo|en directo|ao vivo|em direto|liv(e|e) ticker|liveticker|liveblog|live stream|live streaming|today live|free transmission|where to watch|d[oó]nde ver|onde assistir|diretta live|in diretta|en direct|live verslag|VI live)\b|,\s*live\s*:|^\w+\s+live\s*:|\b(?:defeats?|thrashes?|beats?|edges?|draws with|verslaat|besiegt|golea|derrota|vence)\b|\b\d+\s*[-:]\s*\d+\b",re.I)
+# A general news publisher serves the same catalogue on its transfer-tag URL.
+# Require football context on the article itself, including on retained editions.
+WELSH_FOOTBALL = re.compile(
+    r"\b(?:football|footballer|soccer|cymru premier|premier league|wrexham (?:afc|fc)|"
+    r"swansea city|cardiff city|newport county|welsh fa|faw|goalkeeper|midfielder|striker)\b", re.I)
+
+
 def excluded(title,url):
+    parsed = urllib.parse.urlsplit(url)
+    if (title and (parsed.hostname or '').removeprefix('www.') == 'nation.cymru'
+            and not WELSH_FOOTBALL.search(title + ' ' + parsed.path.replace('-', ' '))):
+        return True
     return bool(MATCH_NOISE.search(title) or (MATCH_EXTRA.search(title) and not is_transfer(title,url)) or re.search(r"/(?:liveblog|live-blog|live-score|match-report)(?:/|$)|/report/\d+(?:/|$)",urllib.parse.urlsplit(url).path,re.I))
 NOW = dt.datetime.now(dt.timezone.utc)
 def date(s):
@@ -421,6 +433,11 @@ FEED_CLUB_CONTEXT={url:CANONICAL_TEAMS.get(team,team) for url,team in FEED_CLUB_
 CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
 
 DESK_KEYS={feed_key(url) for _,url,_ in CLUB_DESKS}
+# Carry the desk only to its reviewed replacement, never to the entire host.
+for old_url, replacement in ALTERNATIVES.items():
+    if old_url in FEED_CLUB_CONTEXT:
+        CONTEXT[feed_key(replacement)] = FEED_CLUB_CONTEXT[old_url]
+        DESK_KEYS.add(feed_key(replacement))
 
 
 def story_clubs(title,url,transfer):
@@ -485,7 +502,18 @@ def retain_reports(rows, limit=3500):
             articles[identity] = row
         elif row["kind"] == "transfer" and "/reactions/" not in urllib.parse.urlsplit(articles[identity]["url"]).path:
             articles[identity] = dict(articles[identity], kind="transfer")
-    retained=sorted(articles.values(),key=lambda x:x["kind"]!="transfer")[:limit]
+    ranked=sorted(articles.values(),key=lambda x:x["kind"]!="transfer")
+    # Keep one transfer per named club before filling a saturated edition.
+    # Never displace a transfer with general news or exceed the caller's cap.
+    if len(ranked)>limit:
+        first={}
+        for i,row in enumerate(ranked):
+            if row["kind"]=="transfer" and row["club"] in CLUBS:
+                first.setdefault(row["club"],i)
+        if len(first)<=limit:
+            reserved=set(first.values())
+            ranked=[ranked[i] for i in first.values()]+[r for i,r in enumerate(ranked) if i not in reserved]
+    retained=ranked[:limit]
     retained.sort(key=lambda x:date(x["date"]),reverse=True)
     return retained
 
@@ -497,6 +525,10 @@ def unique_feeds(feeds):
         if '/comments/feed' in path: continue
         unique.setdefault(feed_key(feed[2]),feed)
     return list(unique.values())
+
+
+FEEDS = unique_feeds(active_feeds(FEEDS, feed_key))
+RETIRED_KEYS = {feed_key(url) for url in RETIRED}
 
 
 def write_snapshot(path, snapshot):
@@ -562,7 +594,7 @@ def main(publish_health=False):
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
     # Do not request a publisher twice for www or trailing-slash aliases.
-    FEEDS[:]=unique_feeds(FEEDS)
+    FEEDS[:]=unique_feeds(f for f in FEEDS if feed_key(f[2]) not in RETIRED_KEYS)
     with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
     sources=[s for _,s in results]
     for batch,source in results:

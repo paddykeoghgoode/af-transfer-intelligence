@@ -29,7 +29,7 @@ class Links(HTMLParser):
         if tag=="a" and a.get("href") and re.search(r"(?:rss|atom|/feed)(?:[/?._-]|$)",a["href"],re.I): self.urls.append(a["href"])
 LANG={"en":"English","fr":"French","es":"Spanish","it":"Italian","de":"German","pt":"Portuguese","nl":"Dutch","tr":"Turkish","pl":"Polish","ar":"Arabic","ja":"Japanese","ru":"Russian","sv":"Swedish","no":"Norwegian","da":"Danish","el":"Greek","cs":"Czech","ro":"Romanian","fi":"Finnish","hr":"Croatian","sr":"Serbian","id":"Indonesian","ko":"Korean","vi":"Vietnamese","th":"Thai","zh":"Chinese"}
 def probe(domain, existing=(), language=None, extra=False):
-    from collect import is_transfer,article_date,article_link,NOW,CLUB_SOURCES
+    from collect import is_transfer,article_date,article_link,NOW,CLUB_SOURCES,excluded
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
     deadline=time.monotonic()+35
@@ -69,8 +69,8 @@ def probe(domain, existing=(), language=None, extra=False):
                     title=e.findtext("title") or ""
                     d=article_date(e)
                     link=article_link(e,url)
-                    if not link.startswith("https://") or host(link)!=domain: continue
-                    if d and 0<=(NOW-d).total_seconds()<14*86400 and (is_transfer(title,link,url) or (specialist and transfer_words.search(title))):
+                    if not link.startswith("https://") or host(link)!=domain or excluded(title,link): continue
+                    if d and 0<=(NOW-d).total_seconds()<14*86400 and (is_transfer(title,link) or (specialist and transfer_words.search(title))):
                         recent.add(title.lower())
                         if (NOW-d).total_seconds()<7*86400: fresh=True
                 if len(recent)>=2 and fresh: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
