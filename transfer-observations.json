@@ -21,6 +21,17 @@
     "source": "https://football-italia.net/report-roma-renew-interest-in-chelsea-garnacho/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:367|liverpool|tottenham-hotspur": {
+    "buyer": "tottenham-hotspur",
+    "byline": "keshav awasty",
+    "observed": "2026-12-28T09:36:17.673826+00:00",
+    "player_id": "fpl:2026-27:367",
+    "reported_at": "2026-12-28T07:56:32+00:00",
+    "review_after": "2027-02-26T09:36:17.673826+00:00",
+    "seller": "liverpool",
+    "source": "https://thehardtackle.com/transfer-news/2026/12/28/tottenham-rekindle-cody-gakpo-interest-ready-to-launch-winter-bid/",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:369|liverpool|bayern-munich": {
     "buyer": "bayern-munich",
     "byline": "tom adams",
@@ -30,6 +41,17 @@
     "review_after": "2027-02-25T11:58:50.491130+00:00",
     "seller": "liverpool",
     "source": "https://www.bavarianfootballworks.com/bayern-munich-transfer-news-rumors/298130/liverpool-manager-andoni-iraola-plays-coy-on-rio-ngumoha-bayern-munich-links",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:384|manchester-city|inter-milan": {
+    "buyer": "inter-milan",
+    "byline": "daniel ochei",
+    "observed": "2026-12-28T09:36:17.673826+00:00",
+    "player_id": "fpl:2026-27:384",
+    "reported_at": "2026-12-28T07:00:00+00:00",
+    "review_after": "2027-02-26T09:36:17.673826+00:00",
+    "seller": "manchester-city",
+    "source": "https://footballtoday.com/2026/12/28/inter-considering-summer-move-for-man-city-goalkeeper-gianluigi-donnarumma/",
     "status": "awaiting_review"
   },
   "fpl:2026-27:392|manchester-city|marseille": {

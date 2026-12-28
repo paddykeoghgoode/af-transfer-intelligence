@@ -145576,5 +145576,81 @@
     "position_ids": [
       "Q280658"
     ]
+  },
+  "Matteo Pérez Vinlöf": {
+    "image_filename": "FC RB Salzburg vs. FK Austria Wien (2024-09-28-) 81 (Matteo Pérez Vinlöf).jpg",
+    "qid": "Q121279864",
+    "name": "Matteo Pérez Vinlöf",
+    "aliases": [
+      "Matteo Perez Vinlöf"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q121279864",
+    "checked": 1798450475.1771529,
+    "birth_dates": [
+      {
+        "time": "+2005-12-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q34",
+      "Q419"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798450476.4732103
+  },
+  "Miha Zajc": {
+    "image_filename": "Miha Zajc (2021-22 Süper Lig) - Resim1.png",
+    "qid": "Q16901322",
+    "name": "Miha Zajc",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16901322",
+    "checked": 1798450475.1771722,
+    "birth_dates": [
+      {
+        "time": "+1994-07-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q215"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798450477.0383039
+  },
+  "Mislav Oršić": {
+    "image_filename": "Mislav Oršić.jpg",
+    "qid": "Q16234878",
+    "name": "Mislav Oršić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16234878",
+    "checked": 1798450475.1771877,
+    "birth_dates": [
+      {
+        "time": "+1992-12-29T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ],
+    "photo_checked": 1798450477.6186562
   }
 }
