@@ -3,6 +3,7 @@ import datetime as dt
 import email.utils
 import hashlib
 import html
+import os
 import json
 import re
 import socket
@@ -471,11 +472,14 @@ def retain_reports(rows, limit=3500):
     for row in sorted(rows,key=lambda x:date(x["date"]),reverse=True):
         key=(row["club"],re.sub(r"\W+"," ",row["title"].lower()).strip())
         url_key = article_key(row["url"])
-        if not url_key or key in seen: continue
+        if not url_key: continue
+        identity = (row["club"], url_key)
+        # A newer duplicate title must not hide an older transfer classification
+        # on the very same URL. Keep different clubs as separate associations.
+        if identity not in articles and key in seen: continue
         seen.add(key)
         if row["kind"]=="news" and is_transfer(row["title"],row["url"]):
             row=dict(row,kind="transfer")
-        identity = (row["club"], url_key)
         if identity not in articles:
             articles[identity] = row
         elif row["kind"] == "transfer" and "/reactions/" not in urllib.parse.urlsplit(articles[identity]["url"]).path:
@@ -507,6 +511,40 @@ def write_snapshot(path, snapshot):
             temporary.unlink(missing_ok=True)
 
 
+def source_health(sources, previous, now):
+    """Feed health survives partial outages without advancing the source clock."""
+    prior = {feed_key(s['url']): s for s in previous
+             if isinstance(s, dict) and isinstance(s.get('url'), str)}
+    counts = dict(total=len(sources), recent=0, stale=0, unknown=0, failed=0,
+                  recovered=0, repeated_failures=0, retries=0)
+    for source in sources:
+        old = prior.get(feed_key(source['url']), {})
+        streak = old.get('consecutive_failures', 0)
+        if type(streak) is not int or streak < 0:
+            streak = 0
+        ok = source['status'] == 'reachable'
+        last = date(old.get('last_success'))
+        source['last_success'] = (now.isoformat() if ok else
+                                  last.isoformat() if last and last <= now else None)
+        source['consecutive_failures'] = 0 if ok else min(streak + 1, 1000000)
+        counts[source['freshness'] if ok else 'failed'] += 1
+        counts['retries'] += int(source.get('attempts', 1) > 1)
+        counts['recovered'] += int(ok and streak > 0)
+        counts['repeated_failures'] += int(not ok and streak >= 2)
+    return counts
+
+
+def report_health(counts):
+    line = ' · '.join(f"{key.replace('_', ' ')} {value}" for key, value in counts.items())
+    print('RSS health:', line)
+    if counts['recent'] == 0 or counts['failed'] * 2 >= counts['total']:
+        print('::warning::RSS collection degraded. Check the source health summary.')
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as out:
+            out.write('### RSS collection health\\n\\n' + line + '\\n')
+
+
 def main():
     state=Path('discovery-state.json')
     if state.exists():
@@ -518,20 +556,24 @@ def main():
     for batch,source in results:
         source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})
         source['unique_reports']=len({key for x in batch if (key:=article_key(x['url']))})
+    path=Path("data.json")
+    old=json.loads(path.read_text()) if path.exists() else {}
+    health=source_health(sources, old.get('sources') or [], NOW)
+    report_health(health)
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
     print("Feed freshness:", {state: sum(s["freshness"] == state for s in sources)
                               for state in ("recent", "stale", "unknown")})
     if not any(s["freshness"] == "recent" for s in sources):
         raise SystemExit("No recent feed entries; preserving existing data")
-    path=Path("data.json")
-    old=json.loads(path.read_text()) if path.exists() else {}
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
         d=date(x.get("date",""))
         if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
     retained=retain_reports(rows.values())
-    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources)
+    if not retained or not any(batch for batch,_ in results):
+        raise SystemExit('No usable RSS reports; preserving existing data')
+    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources,source_health=health)
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
         if meta_key in old: snapshot[meta_key]=old[meta_key]
     write_snapshot(path, snapshot)
