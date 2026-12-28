@@ -63,7 +63,7 @@ def audit(snapshot):
         for rows,state in pool.map(fetch,feeds):
             unique = {article_key(r['url']) for r in rows if r['kind']=='transfer'}
             print('Source audit',state['url'],state['status'],state['freshness'],
-                  state.get('http_status',state.get('error_type','-')),len(unique))
+                  state.get('http_status') or state.get('failure_detail') or state.get('error_type','-'),len(unique))
             batches.extend(rows)
     print('Retired routes in saved edition:',sum(url in sources for url in RETIRED))
     trace(snapshot,batches)

@@ -16,7 +16,8 @@ ALTERNATIVES = {
     'https://www.areanapoli.it/rss/rss.xml': 'https://www.areanapoli.it/rss/feed/Calciomercato.xml',
 }
 
-# Retire only repeated 404/410 routes. Keep transient and parser failures visible.
+# Both samples failed, with 404/410 in the second. Pin only alternatives that
+# passed both live checks. Fichajes failed XML validation on the second check.
 # The alternatives were already in discovery. Pin them even if discovery rotates.
 RETIRED = {
     'https://www.foot-national.com/rss': ('foot-national.com', 'French'),
@@ -26,7 +27,6 @@ RETIRED = {
     'https://www.gazzetta.gr/rss.xml': ('gazzetta.gr', 'Greek'),
     'https://westhamworld.co.uk/feed': ('West Ham World', 'English'),
     'https://cityxtra.co.uk/feed/': ('City Xtra', 'English'),
-    'https://www.fichajes.net/rss/inglaterra': ('Fichajes.net', 'Spanish'),
 }
 
 

@@ -66,3 +66,17 @@ class Recovery(unittest.TestCase):
         self.assertIsNone(broken['last_success'])
         fresh=dict(url=new,status='reachable',freshness='recent')
         self.assertEqual(collect.source_health([fresh],[broken],collect.NOW)['recovered'],1)
+
+    def test_bad_documents_preserve_guards(self):
+        from unittest.mock import patch
+        from io import BytesIO
+        for payload, reason in [(b'x'*2000001,'size_limit'), (b'<!DOCTYPE html><html/>','doctype'),
+                                (b'<html/>','not_feed')]:
+            with patch('collect.urllib.request.urlopen',return_value=BytesIO(payload)):
+                rows,state=collect.fetch(('Test','English','https://example.test/feed'))
+                self.assertEqual((rows,state['status'],state['failure_detail']),([], 'failed',reason))
+
+    def test_unstable_alternative_stays_under_review(self):
+        self.assertNotIn('https://www.fichajes.net/rss/inglaterra', RETIRED)
+        self.assertTrue(all(collect.feed_key(old)[0] == collect.feed_key(ALTERNATIVES[old])[0]
+                            for old in RETIRED))

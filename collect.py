@@ -181,9 +181,16 @@ def fetch(feed):
                 if attempt == 2 or not transient_error(error):
                     raise
                 time.sleep(1)
-        if len(raw)>2000000 or b"<!DOCTYPE" in raw.upper(): raise ValueError("unsafe or oversized XML")
+        if len(raw)>2000000:
+            source['failure_detail']='size_limit'
+            raise ValueError('oversized XML')
+        if b"<!DOCTYPE" in raw.upper():
+            source['failure_detail']='doctype'
+            raise ValueError('unsafe XML')
         root=ET.fromstring(raw)
-        if root.tag.split('}')[-1] not in ('rss','feed','RDF'): raise ValueError('not a feed')
+        if root.tag.split('}')[-1] not in ('rss','feed','RDF'):
+            source['failure_detail']='not_feed'
+            raise ValueError('not a feed')
         for e in root.iter(): e.tag=e.tag.split("}")[-1]
         rows=[]
         latest = None
@@ -575,7 +582,7 @@ def report_health(counts, sources):
         if source['status'] != 'failed':
             continue
         reason = ('HTTP ' + str(source['http_status']) if 'http_status' in source
-                  else source.get('error_type', 'Unknown'))
+                  else source.get('failure_detail') or source.get('error_type', 'Unknown'))
         failures[reason] = failures.get(reason, 0) + 1
     if failures:
         breakdown = ' · '.join(f'{key} {count}' for key, count in sorted(failures.items()))
