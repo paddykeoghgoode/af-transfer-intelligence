@@ -145652,5 +145652,76 @@
       "Q8025128"
     ],
     "photo_checked": 1798450477.6186562
+  },
+  "Moris Valinčić": {
+    "image_filename": null,
+    "qid": "Q135093678",
+    "name": "Moris Valinčić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q135093678",
+    "checked": 1798450968.1166415,
+    "birth_dates": [
+      {
+        "time": "+2002-11-17T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": []
+  },
+  "Niko Galešić": {
+    "image_filename": "Niko Galešić.png",
+    "qid": "Q100287544",
+    "name": "Niko Galešić",
+    "aliases": [
+      "Niko Galesic"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q100287544",
+    "checked": 1798450968.1166556,
+    "birth_dates": [
+      {
+        "time": "+2001-03-26T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [],
+    "photo_checked": 1798450969.3899887
+  },
+  "Noah Nsoki": {
+    "image_filename": null,
+    "qid": "Q137528370",
+    "name": "Noah Nsoki",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q137528370",
+    "checked": 1798450968.1166625,
+    "birth_dates": [
+      {
+        "time": "+2007-02-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q142"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
   }
 }

@@ -8028,11 +8028,11 @@
     "status": "checked"
   },
   "extra:voetbalnieuws.be": {
-    "checked": 1798240398.491798,
+    "checked": 1798450817.8357818,
     "status": "checked"
   },
   "extra:walfoot.be": {
-    "checked": 1798255384.2108905,
+    "checked": 1798450835.5474179,
     "status": "checked"
   },
   "extra:yenisafak.com": {
@@ -8130,19 +8130,19 @@
     "status": "validated"
   },
   "extra:heraldscotland.com": {
-    "checked": 1798240414.315692,
+    "checked": 1798450817.8357852,
     "status": "checked"
   },
   "extra:walesonline.co.uk": {
-    "checked": 1798240414.3156955,
+    "checked": 1798450817.8357882,
     "status": "checked"
   },
   "extra:nation.cymru": {
-    "checked": 1798240414.315716,
+    "checked": 1798450817.835792,
     "status": "checked"
   },
   "extra:independent.ie": {
-    "checked": 1798240414.315722,
+    "checked": 1798450817.8357954,
     "status": "checked"
   },
   "footballchannel.jp": {
@@ -8680,23 +8680,23 @@
     "status": "validated"
   },
   "extra:corrieredellosport.it": {
-    "checked": 1798240417.3447485,
+    "checked": 1798450828.5253122,
     "status": "checked"
   },
   "extra:tuttohellasverona.it": {
-    "checked": 1798240418.885645,
+    "checked": 1798450828.5253158,
     "status": "checked"
   },
   "extra:tuttoreggiana.com": {
-    "checked": 1798240418.8856566,
+    "checked": 1798450828.5253186,
     "status": "checked"
   },
   "extra:lanazione.it": {
-    "checked": 1798255384.2109108,
+    "checked": 1798450839.6075816,
     "status": "checked"
   },
   "extra:inews.co.uk": {
-    "checked": 1798255384.2109168,
+    "checked": 1798450839.6075861,
     "status": "checked"
   },
   "extra:givemesport.com": {
@@ -11920,11 +11920,11 @@
     "status": "validated"
   },
   "extra:justarsenal.com": {
-    "checked": 1798240414.3157253,
+    "checked": 1798450817.835798,
     "status": "checked"
   },
   "extra:mancitynews.com": {
-    "checked": 1798240417.3447042,
+    "checked": 1798450817.8358016,
     "status": "checked"
   },
   "feed:https://footballshoot.com/feed/": {
@@ -11937,7 +11937,7 @@
     "status": "validated"
   },
   "extra:footballshoot.com": {
-    "checked": 1798255384.2109044,
+    "checked": 1798450839.6075752,
     "status": "checked"
   },
   "feed:https://thesun.co.uk/football/rss": {
@@ -11950,15 +11950,15 @@
     "status": "validated"
   },
   "extra:thesun.co.uk": {
-    "checked": 1798240417.3447187,
+    "checked": 1798450817.8358057,
     "status": "checked"
   },
   "extra:sportbible.com": {
-    "checked": 1798240417.344723,
+    "checked": 1798450828.525298,
     "status": "checked"
   },
   "extra:marca.com": {
-    "checked": 1798240417.3447263,
+    "checked": 1798450828.5253046,
     "status": "checked"
   },
   "feed:https://footballwhispers.com/feed/": {
@@ -11971,7 +11971,7 @@
     "status": "validated"
   },
   "extra:footballwhispers.com": {
-    "checked": 1798240417.344744,
+    "checked": 1798450828.5253088,
     "status": "checked"
   },
   "feed:https://www.corrieredellosport.it/rss/calcio/serie-a": {
@@ -13578,5 +13578,105 @@
   "extra:toronews.net": {
     "checked": 1798450275.554768,
     "status": "checked"
+  },
+  "footballghana.com": {
+    "checked": 1798450778.3380322,
+    "status": "unverified"
+  },
+  "extra:pianetabari.com": {
+    "checked": 1798450810.650433,
+    "status": "checked"
+  },
+  "feed:https://stadionews.it/calciomercato/feed/": {
+    "checked": 1798450789.4663463,
+    "feed": [
+      "stadionews.it",
+      "Italian",
+      "https://stadionews.it/calciomercato/feed/"
+    ],
+    "status": "validated"
+  },
+  "extra:stadionews.it": {
+    "checked": 1798450810.650441,
+    "status": "checked"
+  },
+  "extra:sestaporta.news": {
+    "checked": 1798450817.835766,
+    "status": "checked"
+  },
+  "extra:olympique-et-lyonnais.com": {
+    "checked": 1798450817.8357732,
+    "status": "checked"
+  },
+  "extra:peuple-vert.fr": {
+    "checked": 1798450817.8357766,
+    "status": "checked"
+  },
+  "extra:tribunenantaise.fr": {
+    "checked": 1798450817.8357792,
+    "status": "checked"
+  },
+  "feed:https://nation.cymru/tag/transfer-news/feed/": {
+    "checked": 1798450791.5870576,
+    "feed": [
+      "nation.cymru",
+      "English",
+      "https://nation.cymru/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://mancitynews.com/category/transfer-news/feed/": {
+    "checked": 1798450797.551383,
+    "feed": [
+      "mancitynews.com",
+      "English",
+      "https://mancitynews.com/category/transfer-news/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.thesun.co.uk/category/football/feed/": {
+    "checked": 1798450815.3050916,
+    "feed": [
+      "thesun.co.uk",
+      "English",
+      "https://www.thesun.co.uk/category/football/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.footballwhispers.com/feed/": {
+    "checked": 1798450814.4276175,
+    "feed": [
+      "footballwhispers.com",
+      "English",
+      "https://www.footballwhispers.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.footballshoot.com/rss": {
+    "checked": 1798450839.6075165,
+    "feed": [
+      "footballshoot.com",
+      "English",
+      "https://www.footballshoot.com/rss"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.lanazione.it/rss/football": {
+    "checked": 1798450829.56282,
+    "feed": [
+      "lanazione.it",
+      "Italian",
+      "https://www.lanazione.it/rss/football"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.inews.co.uk/category/football/feed/": {
+    "checked": 1798450827.3974156,
+    "feed": [
+      "inews.co.uk",
+      "English",
+      "https://www.inews.co.uk/category/football/feed/"
+    ],
+    "status": "validated"
   }
 }
