@@ -146234,5 +146234,54 @@
       "Q1005"
     ],
     "position_ids": []
+  },
+  "João Klauss": {
+    "image_filename": "Klauss LASK 2020.jpg",
+    "qid": "Q51754954",
+    "name": "João Klauss",
+    "aliases": [
+      "João Klauss de Mello",
+      "Klauss",
+      "Joao Klauss"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q51754954",
+    "checked": 1798485499.6591723,
+    "birth_dates": [
+      {
+        "time": "+1997-03-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q155"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798485505.746428
+  },
+  "Melk (footballer)": {
+    "image_filename": null,
+    "qid": "Q140390549",
+    "name": "Melk",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q140390549",
+    "checked": 1798485499.6592057,
+    "birth_dates": [
+      {
+        "time": "+2006-07-28T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
   }
 }
