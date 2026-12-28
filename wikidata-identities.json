@@ -146038,5 +146038,84 @@
       "Q336286"
     ],
     "photo_checked": 1798470638.6041715
+  },
+  "Dimitrije Šarić": {
+    "image_filename": null,
+    "qid": "Q137613383",
+    "name": "Dimitrije Šarić",
+    "aliases": [
+      "Dimitrije Saric"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q137613383",
+    "checked": 1798472387.5337372,
+    "birth_dates": [
+      {
+        "time": "+2008-11-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Franklin Tebo Uchenna": {
+    "image_filename": null,
+    "qid": "Q108878029",
+    "name": "Franklin Tebo Uchenna",
+    "aliases": [
+      "Franklin Tebo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q108878029",
+    "checked": 1798472387.5337534,
+    "birth_dates": [
+      {
+        "time": "+2000-01-15T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1033"
+    ],
+    "position_ids": []
+  },
+  "Ivan Guteša": {
+    "image_filename": "Ivan Guteša.jpg",
+    "qid": "Q107337714",
+    "name": "Ivan Guteša",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q107337714",
+    "checked": 1798472387.5337677,
+    "birth_dates": [
+      {
+        "time": "+2002-04-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": [],
+    "photo": {
+      "filename": "Ivan Guteša.jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ivan_Gute%C5%A1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Gute%C5%A1a.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Анна Мейер",
+      "attribution_required": "true",
+      "checked": 1798472388.8330898
+    },
+    "photo_checked": 1798472388.8330958
   }
 }
