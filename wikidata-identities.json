@@ -146117,5 +146117,75 @@
       "checked": 1798472388.8330898
     },
     "photo_checked": 1798472388.8330958
+  },
+  "Kim Ye-geon": {
+    "image_filename": null,
+    "qid": "Q136449108",
+    "name": "Kim Ye-geon",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q136449108",
+    "checked": 1798479158.3526008,
+    "birth_dates": [
+      {
+        "time": "+2008-08-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q884"
+    ],
+    "position_ids": []
+  },
+  "Kristiyan Balov": {
+    "image_filename": null,
+    "qid": "Q136024315",
+    "name": "Kristiyan Balov",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q136024315",
+    "checked": 1798479158.3526165,
+    "birth_dates": [
+      {
+        "time": "+2006-07-26T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q219"
+    ],
+    "position_ids": []
+  },
+  "Loizos Loizou": {
+    "image_filename": null,
+    "qid": "Q65963174",
+    "name": "Loizos Loizou",
+    "aliases": [
+      "Λοΐζος Λοΐζου"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q65963174",
+    "checked": 1798479158.3526287,
+    "birth_dates": [
+      {
+        "time": "+2003-07-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q229"
+    ],
+    "position_ids": [
+      "Q8025128"
+    ]
   }
 }
