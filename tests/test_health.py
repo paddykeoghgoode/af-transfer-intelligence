@@ -37,3 +37,21 @@ class SourceHealth(unittest.TestCase):
         with patch('collect.urllib.request.urlopen',side_effect=error) as get:
             self.assertEqual(collect.fetch(feed)[1]['attempts'],1)
             get.assert_called_once()
+
+    def test_server_retry_and_status(self):
+        feed=('Example','English','https://example.org/feed')
+        for headers, expected in [({},2),({'Retry-After':'60'},1)]:
+            error=collect.urllib.error.HTTPError(feed[-1],500,'Temporary',headers,None)
+            with patch('collect.time.sleep'), patch('collect.urllib.request.urlopen',side_effect=error) as get:
+                report=collect.fetch(feed)[1]
+                self.assertEqual(report['http_status'],500)
+                self.assertEqual(get.call_count,expected)
+
+    def test_live_summary(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        with TemporaryDirectory() as folder:
+            output=Path(folder)/'summary'
+            with patch.dict(collect.os.environ,{'GITHUB_STEP_SUMMARY':str(output)}):
+                collect.report_health(dict(total=3,recent=2,failed=1),[dict(status='failed',http_status=404)])
+            self.assertIn('HTTP 404 1',output.read_text())
