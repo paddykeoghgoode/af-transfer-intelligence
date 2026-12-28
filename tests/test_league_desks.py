@@ -39,3 +39,34 @@ class PremierDesks(unittest.TestCase):
                  snippet_type='publisher_description',snippet='Leeds join the race for Leicester City teenager Louis Page.')
         self.assertEqual(summary_subject(row,{'louis page':{'Louis Page'}})['possible_players'],['Louis Page'])
         self.assertEqual(summary_subject(row,{'louis page':{'Louis Page','Louis Page II'}}),row)
+
+    def test_lead_player_and_secondary_mentions(self):
+        from club_snapshots import summary_subject, roster_key
+        players=['Ollie Watkins','Marcus Rashford','Brajan Gruda','Florian Wirtz']
+        idx={roster_key(n):{n} for n in players}
+        row=dict(title='Man Utd consider striker',language='English',url='https://example.org/a',
+                 snippet_type='publisher_description',snippet='Man Utd could sign ex-Aston Villa striker Ollie Watkins in January if a deal for Marcus Rashford fails.')
+        self.assertEqual(summary_subject(row,idx)['possible_players'],['Ollie Watkins'])
+        for text in ['Man Utd consider Ollie Watkins and Marcus Rashford','Man Utd deny interest in Ollie Watkins and Marcus Rashford']:
+            self.assertNotIn('possible_players',summary_subject(dict(row,snippet=text),idx))
+        row.update(title='Brajan Gruda keen on joining Liverpool alongside Florian Wirtz',
+                   snippet='Brajan Gruda wants to play alongside Florian Wirtz.')
+        self.assertEqual(summary_subject(row,idx)['possible_players'],['Brajan Gruda'])
+
+    def test_unrelated_guides(self):
+        from collect import off_topic_transfer
+        for title in ['Transfer Tiers: our experts pick 9 options','Transfer news LIVE: Man Utd and Chelsea']:
+            self.assertTrue(off_topic_transfer(dict(title=title,club='Fulham')))
+
+    def test_player_history_counts_one_article_across_clubs(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from club_snapshots import publish_history_indexes
+        row=dict(kind='transfer',title='Chelsea to sign Alex Example from Arsenal',url='https://news.example/sign',
+                 possible_players=['Alex Example'],player_evidence=['structured_article'],language='English')
+        with TemporaryDirectory() as tmp:
+            publish_history_indexes([dict(row,club=c) for c in ('Chelsea','Arsenal')],Path(tmp))
+            info=next(iter(json.loads((Path(tmp)/'index.json').read_text())['players'].values()))
+            self.assertEqual((info['reports'],info['english_reports'],info['english_domains']),(1,1,1))
+            self.assertEqual(info['linked_clubs'],['arsenal','chelsea'])
