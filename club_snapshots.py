@@ -1489,6 +1489,36 @@ def update_registry(rows, path=Path('player-registry.json')):
     tmp.write_text(json.dumps(registry,ensure_ascii=False,indent=2))
     tmp.replace(path)
 
+def archive_subject(row, registry):
+    """Repair conflicting article metadata in the public index without rewriting history."""
+    old=row.get('player_identity') or {}
+    if not old.get('name') or not row.get('snippet'):return row
+    if (row.get('language') or '').lower() not in ('en','english','en-gb','en-us'):return row
+    if row.get('snippet_type')!='publisher_description':return row
+    name=seed_player(row)
+    if not name or norm(name)==norm(row.get('author') or ''):return row
+    aliases=[old['name']]+(old.get('aliases') or [])
+    if any(roster_key(name)==roster_key(a) for a in aliases if isinstance(a,str)):return row
+    # Require the same full name in both publisher fields. Never replace
+    # an explicit headline subject on the strength of a secondary reference.
+    if roster_key(old['name']) in roster_key(row.get('title','')):return row
+    key=' '+roster_key(name)+' '
+    path=unquote(urlsplit(row['url']).path)
+    if not all(key in ' '+roster_key(v)+' ' for v in (path,row['snippet'])):return row
+    corrected={k:v for k,v in row.items() if k not in (
+        'player_identity','identity_evidence','player_evidence','article_direction','article_report_type','story_key')}
+    corrected['possible_players']=[name]
+    entry=registry.get(norm(name),{})
+    identities=entry.get('authoritative_identities',{})
+    if entry.get('identity_status')=='verified' and len(identities)==1:
+        pid,claim=next(iter(identities.items()))
+        if (claim.get('source')=='official_fpl' and claim.get('player_id')==pid
+                and norm(claim.get('name') or '')==norm(name)):
+            corrected.update(player_identity=claim,identity_evidence='official_roster_name_match')
+            return corrected
+    return row
+
+
 def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     """Preserve provisional archive keys and publish verified identity aliases."""
     registry=registry or {}
@@ -1505,11 +1535,13 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         key=article_key(row.get('url',''))
         club=slug(row.get('club',''))
         if not key or not club or (club,key) in seen: continue
-        seen.add((club,key))
         row=dict(row)
         for text_field in ('title','title_en','snippet','author'):
             if isinstance(row.get(text_field),str):
                 row[text_field]=' '.join(html.unescape(row[text_field]).split())
+        if off_topic_transfer(row):continue
+        seen.add((club,key))
+        row=archive_subject(row,registry)
         groups.setdefault(('clubs',club),[]).append(row)
         names=row.get('possible_players') or []
         ev=tuple(row.get('player_evidence') or ())

@@ -128,3 +128,26 @@ class ClubLinks(TestCase):
         for summary in ['Plus Premier League Round-up and all the latest updates.',
                         'An update on several transfer stories including the latest on Simakan.']:
             self.assertTrue(collect.off_topic_transfer(dict(row,club='Tottenham',snippet=summary)))
+
+    def test_public_history_filters_digests_and_repairs_conflicting_ids(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from club_snapshots import publish_history_indexes
+        row=self.row('West Ham keen on Arsenal starlet','Arsenal',
+                     url='https://example.org/sign-ethan-nwaneri/',
+                     possible_players=[], identity_evidence='official_roster_name_match',
+                     player_identity=dict(name='Ayden Heaven',source='official_fpl',player_code=10,player_id='fpl:2026-27:1'),
+                     snippet_type='publisher_description',snippet='West Ham have enquired about Arsenal youngster Ethan Nwaneri.')
+        pid='fpl:2026-27:2'
+        claim=dict(name='Ethan Nwaneri',player_id=pid,player_code=20,source='official_fpl')
+        registry={'ethan nwaneri':dict(identity_status='verified',authoritative_identities={pid:claim})}
+        digest=self.row('Arsenal and Chelsea transfer news','Arsenal',snippet='Plus Premier League Round-up and all the latest updates.')
+        with TemporaryDirectory() as tmp:
+            dest=Path(tmp)
+            publish_history_indexes([row,digest],dest,registry)
+            index=json.loads((dest/'index.json').read_text())
+            self.assertEqual(index['clubs']['arsenal']['reports'],1)
+            self.assertEqual(set(index['fpl_codes']),{'20'})
+            self.assertNotIn('Heaven',(dest/'clubs/arsenal/1.json').read_text())
+            self.assertEqual(row['player_identity']['name'],'Ayden Heaven')
