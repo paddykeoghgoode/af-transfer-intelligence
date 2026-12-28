@@ -6301,7 +6301,7 @@
     "status": "unverified"
   },
   "skybluestalk.co.uk": {
-    "checked": 1797995118.0631313,
+    "checked": 1798469292.1170185,
     "feed": [
       "skybluestalk.co.uk",
       "English",
@@ -6638,7 +6638,7 @@
     "status": "unverified"
   },
   "extra:kingfut.com": {
-    "checked": 1798223632.4045322,
+    "checked": 1798469355.3439977,
     "status": "checked"
   },
   "extra:voetbalkrant.com": {
@@ -9901,7 +9901,7 @@
     "status": "checked"
   },
   "extra:gremionews.com.br": {
-    "checked": 1798281464.980657,
+    "checked": 1798469355.3440025,
     "status": "checked"
   },
   "extra:futebolbaiano.com.br": {
@@ -9909,35 +9909,35 @@
     "status": "checked"
   },
   "extra:oliberal.com": {
-    "checked": 1798281472.5942318,
+    "checked": 1798469362.8462584,
     "status": "checked"
   },
   "extra:agazeta.com.br": {
-    "checked": 1798281472.5942385,
+    "checked": 1798469362.8462665,
     "status": "checked"
   },
   "extra:gazetaweb.com": {
-    "checked": 1798281472.594242,
+    "checked": 1798469362.846271,
     "status": "checked"
   },
   "extra:ilmilanista.it": {
-    "checked": 1798281472.5942452,
+    "checked": 1798469362.846275,
     "status": "checked"
   },
   "extra:linterista.it": {
-    "checked": 1798281472.5942483,
+    "checked": 1798469362.8462787,
     "status": "checked"
   },
   "extra:spaziointer.it": {
-    "checked": 1798281477.365541,
+    "checked": 1798469374.0835211,
     "status": "checked"
   },
   "extra:labaroviola.com": {
-    "checked": 1798281477.365549,
+    "checked": 1798469374.0835316,
     "status": "checked"
   },
   "extra:fiorentinanews.com": {
-    "checked": 1798281477.3655536,
+    "checked": 1798469374.0835357,
     "status": "checked"
   },
   "feed:https://www.toro.it/calciomercato/feed/": {
@@ -9950,11 +9950,11 @@
     "status": "validated"
   },
   "extra:toro.it": {
-    "checked": 1798281477.3655577,
+    "checked": 1798469385.0527363,
     "status": "checked"
   },
   "extra:clubdoria46.it": {
-    "checked": 1798281486.5664258,
+    "checked": 1798469387.8046799,
     "status": "checked"
   },
   "feed:https://www.barcawelt.de/category/transfers/feed/": {
@@ -9967,11 +9967,11 @@
     "status": "validated"
   },
   "extra:barcawelt.de": {
-    "checked": 1798281486.5664332,
+    "checked": 1798469397.3167539,
     "status": "checked"
   },
   "extra:allezparis.fr": {
-    "checked": 1798281486.5664377,
+    "checked": 1798469397.316766,
     "status": "checked"
   },
   "feed:https://footballclubdemarseille.fr/rss": {
@@ -9984,7 +9984,7 @@
     "status": "validated"
   },
   "extra:footballclubdemarseille.fr": {
-    "checked": 1798281486.5664413,
+    "checked": 1798469397.3167703,
     "status": "checked"
   },
   "feed:https://www.schalketotal.de/category/transfers/feed/": {
@@ -9997,7 +9997,7 @@
     "status": "validated"
   },
   "extra:schalketotal.de": {
-    "checked": 1798281486.5664454,
+    "checked": 1798469397.3167741,
     "status": "checked"
   },
   "feed:https://www.herthaimmer.de/category/transfers/feed/": {
@@ -10010,11 +10010,11 @@
     "status": "validated"
   },
   "extra:herthaimmer.de": {
-    "checked": 1798281501.2298295,
+    "checked": 1798469399.4526885,
     "status": "checked"
   },
   "extra:twenteinsite.nl": {
-    "checked": 1798281501.229838,
+    "checked": 1798469399.4526975,
     "status": "checked"
   },
   "tochigisc.jp": {
@@ -12100,7 +12100,7 @@
     "status": "validated"
   },
   "extra:gazzetta.gr": {
-    "checked": 1798281501.2298448,
+    "checked": 1798469399.4527018,
     "status": "checked"
   },
   "westhamworld.co.uk": {
@@ -12113,11 +12113,11 @@
     "status": "validated"
   },
   "extra:geordiebootboys.com": {
-    "checked": 1798281501.229849,
+    "checked": 1798469399.4527073,
     "status": "checked"
   },
   "extra:toffeeweb.com": {
-    "checked": 1798284047.8597171,
+    "checked": 1798469413.6208286,
     "status": "checked"
   },
   "extra:avillafan.com": {
@@ -13696,5 +13696,29 @@
       "https://anfieldindex.com/tag/transfer-news/feed/"
     ],
     "status": "validated"
+  },
+  "arsenal-mania.com": {
+    "checked": 1798469327.360554,
+    "status": "unverified"
+  },
+  "futebolinterior.com.br": {
+    "checked": 1798469292.921752,
+    "status": "unverified"
+  },
+  "ghanasoccernet.com": {
+    "checked": 1798469325.173929,
+    "status": "unverified"
+  },
+  "extra:arseblog.com": {
+    "checked": 1798469350.722913,
+    "status": "checked"
+  },
+  "extra:fresharsenal.com": {
+    "checked": 1798469350.722925,
+    "status": "checked"
+  },
+  "extra:goonernews.com": {
+    "checked": 1798469355.343989,
+    "status": "checked"
   }
 }
