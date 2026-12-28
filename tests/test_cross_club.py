@@ -84,3 +84,47 @@ class ClubLinks(TestCase):
         team=('Club','English','https://example.org/feed?club=2')
         self.assertEqual(collect.unique_feeds([first,alias,comments,team]),[first,team])
         self.assertEqual(collect.FEEDS,collect.unique_feeds(collect.FEEDS))
+
+    def test_former_club_needs_an_active_link(self):
+        title='West Ham now in talks to sign incredible ex-Arsenal star'
+        row=self.row(title, 'West Ham', possible_players=['Aaron Ramsdale'],
+                     url='https://example.org/west-ham-now-in-talks-to-sign-aaron-ramsdale/',
+                     snippet='West Ham are in contact with a former Arsenal player',
+                     identity_evidence='wikipedia_squad_match',
+                     player_identity=dict(name='Aaron Ramsdale',current_club='Southampton F.C.',
+                         player_id='wiki:aaron',source='wikipedia_squad',observed_at=datetime.now(timezone.utc).isoformat()))
+        feeds=build({'items':[row,dict(row,club='Arsenal')]})
+        self.assertFalse(feeds['arsenal']['items'])
+        self.assertEqual(feeds['southampton']['items'][0]['direction'],'departure')
+        self.assertEqual(feeds['west-ham-united']['items'][0]['direction'],'arrival')
+        self.assertFalse(collect.off_topic_transfer(dict(row,club='Arsenal',snippet='Arsenal want to re-sign him')))
+        self.assertFalse(build({'items':[dict(row,url='https://example.org/someone-else')]})['southampton']['items'])
+
+    def test_summary_and_slug_correct_article_role(self):
+        row=self.row('West Ham handed opening to sign Arsenal starlet', 'Arsenal',
+                     url='https://example.org/sign-ethan-nwaneri/',
+                     possible_players=['Ayden Heaven'],player_evidence=['article_role'],
+                     player_identity=dict(name='Ayden Heaven',player_id='wrong'),
+                     snippet_type='publisher_description',
+                     snippet='West Ham have enquired about Arsenal youngster Ethan Nwaneri.')
+        item=build({'items':[row]})['arsenal']['items'][0]
+        self.assertEqual(item['player_name'],'Ethan Nwaneri')
+        self.assertNotIn('Ayden Heaven',str(item))
+        self.assertEqual(item['to_clubs'],['West Ham'])
+
+    def test_summary_alias(self):
+        row=self.row('Arsenal approached over loan for Real Madrid megastar','Arsenal',
+                     possible_players=[],snippet_type='publisher_description',
+                     snippet='Arsenal have been approached by intermediaries to explore the possibility of signing Vinicius Jr. on loan.')
+        item=build({'items':[row]})['arsenal']['items'][0]
+        self.assertEqual(item['player_name'],'Vinícius Júnior')
+        self.assertEqual(item['to_clubs'],['Arsenal'])
+
+    def test_unrelated_tag_and_digests(self):
+        row=self.row('Man Utd make shock move to sign Tottenham star','Arsenal')
+        self.assertTrue(collect.off_topic_transfer(row))
+        self.assertFalse(collect.off_topic_transfer(dict(row,club='Tottenham')))
+        self.assertFalse(collect.off_topic_transfer(dict(row,snippet='Arsenal have also made an offer')))
+        for summary in ['Plus Premier League Round-up and all the latest updates.',
+                        'An update on several transfer stories including the latest on Simakan.']:
+            self.assertTrue(collect.off_topic_transfer(dict(row,club='Tottenham',snippet=summary)))

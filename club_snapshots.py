@@ -6,7 +6,7 @@ from datetime import datetime, timezone, timedelta
 from article_extract import family_reference
 from history import read_archive, article_key, parse_date
 from enrich import norm
-from collect import CLUBS, is_transfer, WINDOW_INTEREST
+from collect import CLUBS, is_transfer, WINDOW_INTEREST, off_topic_transfer
 from urllib.parse import urlsplit, unquote
 
 def verified_portrait(card,entry,now):
@@ -155,6 +155,7 @@ def incidental_club(row):
         if any(re.search(r"\b(?:wants? to leave|asks? to leave|set to leave)\s+(?:"+p+r")\b",title,re.I)
                for team,p in CLUBS.items() if team!=club and team!='Other clubs'):
             if not re.search(pattern,row.get('snippet') or '',re.I):return True
+    if off_topic_transfer(row):return True
     if '/reactions/' in urlsplit(row.get('url','')).path and not is_transfer(title,row['url']):
         return True
     if re.search(r"\b(?:ignore (?:the )?transfer rumou?rs?|ignore (?:the )?transfer speculation|year in review|20\d\d review|season in review|transfer flop who signed|on this day|where are they now|ranking .*transfer deals|best (?:ever |january |summer )?transfer deals|under his .*christmas tree|will want for christmas|refusal to sign .* sparked .*feud)\b",title):
@@ -192,6 +193,7 @@ def invalid_identity(name):
 
 # Curated identity seeds; membership is not assumed from a name.
 SEED_PLAYERS = [
+    ['Vinícius Júnior', 'Vinicius Jr', 'Vini Jr'], ['Ethan Nwaneri'],
     ['Marcus Rashford'], ['Alejandro Garnacho'],
     ['Morgan Gibbs-White', 'Gibbs-White'], ['Nico Schlotterbeck'],
     ['Sven Botman'], ['Manuel Neuer'], ['Luis Díaz'], ['Hamza Abdelkarim'],
@@ -459,6 +461,13 @@ def primary_name(row):
                     and re.search(r'(?<!\w)'+re.escape(norm(alias))+r'(?!\w)',title)):
                 return identity['name']
     seeded=seed_player(row)
+    # An article sidebar can supply the wrong player. Require a second
+    # independent field before overriding an article-only identification.
+    if seeded and row.get('player_evidence') and norm(seeded)!=author_key:
+        path=roster_key(unquote(urlsplit(row.get('url','')).path))
+        summary=roster_key(row.get('snippet') or '')
+        if all(' '+roster_key(seeded)+' ' in ' '+text+' ' for text in (path,summary)):
+            return seeded
     if seeded and not row.get('player_evidence') and (not author_key or norm(seeded)!=author_key): return seeded
     # Reject verbs, clubs and commentators before forming a story key.
     candidates={}
@@ -569,6 +578,8 @@ def explicit_named_targets(row,name):
     verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
     prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
+        r'(?P<clubs>'+club+r') (?:have |has )?been approached (?:by intermediaries )?to explore the possibility of signing '+player,
+        r'(?P<clubs>'+club+r') (?:have |has )?enquired about '+club+r"(?:'s)? youngster "+player,
         r'(?P<clubs>'+group+r')\s+(?:optimistic of beating|confident of beating)\s+'+club+r'\s+in\s+'+player+r'\s+(?:transfer )?race\b',
         r'(?P<clubs>'+group+r')\s+join(?:s|ed)? (?:[\w-]+ ){1,4}clubs in '+player+r' (?:transfer )?race\b',
         player+r'\s+(?:(?:has been|is|was|reportedly)\s+){0,2}(?:offered to|prepared to join|closing in on a move to|agrees? (?:a )?move to|agrees? personal terms with|joins|signs for)\s+(?P<clubs>'+club+r')',
@@ -710,11 +721,24 @@ def transfer_relationship(row, item):
             for club,pattern in clubs:
                 if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
     named_targets=explicit_named_targets(row,name)
+    # Some headlines describe only a former club. Require the same buying
+    # phrase in the headline and slug, plus the squad player's full name.
+    identity=row.get('player_identity') or {}
+    if (not named_targets and item.get('direction')=='arrival'
+            and identity.get('source') in ('official_fpl','wikipedia_squad')
+            and roster_key(identity.get('name') or '')==roster_key(name)
+            and len(name.split())>=2 and re.search(r'\b(?:ex-|former )',title)):
+        path=roster_key(unquote(urlsplit(row.get('url','')).path))
+        for team in named:
+            for alias in club_headline_aliases(team):
+                phrase=r'\b'+re.escape(alias)+r' (?:now )?in talks to sign '
+                if re.search(phrase,title) and re.search(phrase+re.escape(roster_key(name))+r'\b',path):
+                    named_targets[team]='headline_and_slug'
     interested.update(named_targets)
     if result['to_club']: interested.add(result['to_club'])
     interested={club for club in interested if route_club_key(club)!=route_club_key(result['from_club'])}
     if named_targets and not result['relationship_evidence']:
-        result['relationship_evidence']='headline_explicit' if 'headline_explicit' in named_targets.values() else 'publisher_description'
+        result['relationship_evidence']='headline_explicit' if 'headline_explicit' in named_targets.values() else next(iter(named_targets.values()))
     if len(interested)==1 and not result['to_club']:result['to_club']=next(iter(interested))
     result['interested_clubs']=sorted(interested)
     result['to_clubs']=sorted(interested)
@@ -855,7 +879,7 @@ def route_hubs(item, now):
     name=item.get('player_name')
     if (not name or len(name.split())<2 or item.get('report_type') in ('contract','pundit_suggestion')
             or item.get('evidence_type')=='opinion' or not item.get('to_clubs')
-            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description')):
+            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description','headline_and_slug')):
         return {}
     title=norm(html.unescape(item['title']))
     if '?' in title or ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return {}
@@ -1048,7 +1072,9 @@ def build(data, registry=None):
             if candidate and identity.get('name') and roster_key(candidate) not in {
                     roster_key(alias) for alias in [identity['name']]+(identity.get('aliases') or []) if isinstance(alias,str)}:
                 # A curated title match cannot inherit someone else's ID or club.
-                r={k:v for k,v in r.items() if k not in ('player_identity','identity_evidence','player_evidence')}
+                r={k:v for k,v in r.items() if k not in ('player_identity','identity_evidence','player_evidence','article_direction','article_report_type')}
+                r['possible_players']=[candidate]
+                out[-1]['possible_players']=[candidate]
             candidates=[candidate]
             # Re-evaluate archived reports against the current authoritative registry.
             # Exact, unambiguous names only; never promote quarantined candidates.
@@ -1313,8 +1339,7 @@ def update_registry(rows, path=Path('player-registry.json')):
         names=row.get('possible_players') or []
         if row.get('kind')!='transfer': continue
         name=player_name(row)
-        if not name: continue
-        if not name: continue
+        if not name or off_topic_transfer(row): continue
         key=norm(name)
         entry=registry.setdefault(key,{'aliases':[],'clubs_linked':[],'identity_status':'unverified'})
         entry['candidate_key']=key
