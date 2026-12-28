@@ -144932,5 +144932,98 @@
     "position_ids": [
       "Q201330"
     ]
+  },
+  "Pavlos Pantelidis": {
+    "image_filename": null,
+    "qid": "Q136448309",
+    "name": "Pavlos Pantelidis",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q136448309",
+    "checked": 1798415970.4554276,
+    "birth_dates": [
+      {
+        "time": "+2002-09-16T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Pedro Chirivella": {
+    "image_filename": "Chirivella asse fcn 2425.png",
+    "qid": "Q20988104",
+    "name": "Pedro Chirivella",
+    "aliases": [
+      "Pedro Chirivella Burgos"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q20988104",
+    "checked": 1798415970.455448,
+    "birth_dates": [
+      {
+        "time": "+1997-05-23T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798415971.8289542
+  },
+  "Rick van Drongelen": {
+    "image_filename": "Rick van Drongelen (cropped).jpg",
+    "qid": "Q22001769",
+    "name": "Rick van Drongelen",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q22001769",
+    "checked": 1798415970.4554608,
+    "birth_dates": [
+      {
+        "time": "+1998-12-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29999"
+    ],
+    "position_ids": [
+      "Q268258"
+    ],
+    "photo_checked": 1798415972.5143642
+  },
+  "Santino Andino": {
+    "image_filename": "Santino Andino.jpg",
+    "qid": "Q130564892",
+    "name": "Santino Andino",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q130564892",
+    "checked": 1798415970.4554718,
+    "birth_dates": [
+      {
+        "time": "+2005-10-25T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": [],
+    "photo_checked": 1798415973.18828
   }
 }
