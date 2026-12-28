@@ -145506,5 +145506,75 @@
       "Q193592"
     ],
     "photo_checked": 1798441198.148275
+  },
+  "Luka Stojković": {
+    "image_filename": null,
+    "qid": "Q109517316",
+    "name": "Luka Stojković",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q109517316",
+    "checked": 1798446296.4542093,
+    "birth_dates": [
+      {
+        "time": "+2003-10-28T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": []
+  },
+  "Lukas Kačavenda": {
+    "image_filename": null,
+    "qid": "Q106823113",
+    "name": "Lukas Kačavenda",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q106823113",
+    "checked": 1798446296.4542282,
+    "birth_dates": [
+      {
+        "time": "+2003-03-02T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Mateo Lisica": {
+    "image_filename": null,
+    "qid": "Q106512424",
+    "name": "Mateo Lisica",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q106512424",
+    "checked": 1798446296.4542413,
+    "birth_dates": [
+      {
+        "time": "+2003-07-09T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q280658"
+    ]
   }
 }
