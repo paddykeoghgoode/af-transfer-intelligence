@@ -145429,5 +145429,82 @@
       "Q201330"
     ],
     "photo_checked": 1798439217.0732841
+  },
+  "Josip Mišić (footballer, born 1994)": {
+    "image_filename": "FC Salzburg gegen GNK Dinamo Zagreb (2024-10-23 Championsleague Dritte Runde) 69.jpg",
+    "qid": "Q6290914",
+    "name": "Josip Mišić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q6290914",
+    "checked": 1798441195.7614975,
+    "birth_dates": [
+      {
+        "time": "+1994-06-28T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798441197.007937
+  },
+  "Kirill Kravtsov": {
+    "image_filename": "Kirill Kravtsov 2021.jpg",
+    "qid": "Q105945708",
+    "name": "Kirill Kravtsov",
+    "aliases": [
+      "Kirill Kravcov"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q105945708",
+    "checked": 1798441195.761514,
+    "birth_dates": [
+      {
+        "time": "+2002-06-14T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q159"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798441197.5913756
+  },
+  "Luka Ivanušec": {
+    "image_filename": "Luka Ivanušec 2021.jpg",
+    "qid": "Q28325065",
+    "name": "Luka Ivanušec",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q28325065",
+    "checked": 1798441195.7615254,
+    "birth_dates": [
+      {
+        "time": "+1998-11-26T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798441198.148275
   }
 }
