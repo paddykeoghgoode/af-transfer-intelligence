@@ -25,9 +25,35 @@ SECTIONS = (
 
 
 def league_desks():
+    for team, label, host in INDEPENDENTS:
+        yield label, 'https://' + host + '/feed/', team
     for team, mirror, tag, local in SECTIONS:
         yield 'Mirror Football', f'https://www.mirror.co.uk/all-about/{mirror}?service=rss', team
         if tag:
             yield 'CaughtOffside', f'https://www.caughtoffside.com/tags/premier-league/{tag}/feed/', team
         if local:
             yield local.split('/')[0].removeprefix('www.'), 'https://' + local, team
+
+
+# Club publications with recent usable items in the independent publisher audit.
+# A common network is one editorial family when assessing corroboration.
+INDEPENDENTS = (
+    ('Arsenal','Le Grove','le-grove.co.uk'),
+    ('Arsenal','Now Arsenal','www.nowarsenal.com'),
+    ('Aston Villa','Vital Villa','astonvilla.vitalfootball.co.uk'),
+    ('Brentford',"Nick Bruzon’s Last Word",'nickbruzonslastword.wordpress.com'),
+    ('Brentford','Vital Brentford','brentford.vitalfootball.co.uk'),
+    ('Chelsea','Chelsea News Blog','www.chelseanews.com/blog'),
+    ('Coventry City','Sideways Sammy','sidewayssammy.com'),
+    ('Crystal Palace','The Eagles Beak','theeaglesbeak.com'),
+    ('Crystal Palace','Vital Palace','palace.vitalfootball.co.uk'),
+    ('Everton','The Toffee Blues','www.thetoffeeblues.com'),
+    ('Everton','Vital Everton','everton.vitalfootball.co.uk'),
+    ('Everton','Everton News','www.everton.news'),
+    ('Fulham','I Love Fulham','www.ilovefulham.net'),
+    ('Ipswich Town','Vital Ipswich','ipswich.vitalfootball.co.uk'),
+    ('Leeds United','Vital Leeds','leeds.vitalfootball.co.uk'),
+    ('Manchester City','Man City Square','mancitysquare.com'),
+    ('Tottenham','Vital Spurs','spurs.vitalfootball.co.uk'),
+    ('Tottenham','Hotspur HQ','hotspurhq.com'),
+)

@@ -463,6 +463,13 @@ def off_topic_transfer(row):
     summary=html.unescape(row.get('snippet') or '')
     if re.search(r'\b(?:plus (?:the )?premier league round[- ]?up and all the latest updates|several transfer stories including|round[- ]?up of (?:all )?the latest transfer)',summary,re.I):
         return True
+    # Shared league guides and rolling live blogs can be syndicated to every desk.
+    if re.search(r"\btransfer tiers\b",title,re.I) and re.search(r"\b(?:experts?|top \d+ options|introducing)\b",title,re.I):
+        return True
+    if re.search(r"^(?:breaking\s+)?transfer (?:news|updates) live\s*:",title,re.I):
+        return True
+    if re.search(r"\b(?:runs through the biggest transfer headlines|this week.s transfer round[- ]?up)\b",summary,re.I):
+        return True
     if title.count(',')>=2 and re.search(r'(?:&|and) more[.!…]*$',title,re.I):
         return True
     club=row.get('club')

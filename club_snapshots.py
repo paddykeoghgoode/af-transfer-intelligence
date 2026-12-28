@@ -818,6 +818,33 @@ def roster_match(row,index):
     return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
 
 
+def lead_subject(row,index):
+    """Separate an explicit target from a teammate or a conditional second deal."""
+    if row.get('player_identity') or row.get('player_evidence'):return ''
+    title=norm(row.get('title') or '')
+    summary=norm(row.get('snippet') or '')
+    if '?' in title or ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return ''
+    # Only use a complete, unambiguous full name immediately tied to the action.
+    lead=re.split(r'\b(?:alongside|especially with|if a |as |while |whilst |instead of )',title,maxsplit=1)[0]
+    intro=re.split(r'\b(?:especially with|if a |alongside|instead of )|[.!?]',summary,maxsplit=1)[0]
+    for part in (lead,intro):
+        matches=roster_names(part,index)
+        if len(matches)!=1:continue
+        name=matches.pop()
+        key=roster_key(name)
+        if key==roster_key(row.get('author') or '') or family_reference(name,title+' '+summary):continue
+        if key not in roster_key(part) or unrelated_clause(row,name):continue
+        if part==intro and (roster_names(title,index) or ROUTE_NEGATIVE.search(intro) or ROUTE_OPINION.search(intro)):continue
+        words=roster_key(part)
+        person=r'\b'+re.escape(key)+r'\b'
+        if re.search(r'\b(?:not|never|against|deny|denies|replacement for|compared to|brother of)\b',words):continue
+        if (re.search(person+r' (?:keen on joining|wants to join|agrees terms with|set to join)\b',words)
+            or re.search(r'\b(?:eye|eyes|target|targeting|offered|in talks to sign|contact with \w+ over) '+person+r'(?: loan| deal| transfer|$)',words)
+            or re.search(r'\b(?:sign|signing|bid for|pursuit of) (?:\w+ ){0,3}(?:striker|midfielder|defender|winger|goalkeeper|forward) '+person+r'(?: in january| this summer)?$',words)):
+            return name
+    return ''
+
+
 def summary_subject(row,index):
     # A single fresh roster match must be the object of a transfer phrase
     # or be independently named in the article slug. Ignore bylines and comparisons.
@@ -825,6 +852,10 @@ def summary_subject(row,index):
             or (row.get('language') or '').lower() not in ('en','english','en-gb','en-us')):return row
     summary=row.get('snippet') or ''
     names=roster_names(summary,index)
+    if len(names)>1 or len(roster_names(row.get('title',''),index))>1:
+        target=lead_subject(row,index)
+        if not target:return row
+        return dict(row,possible_players=[target],player_evidence=['squad_description'])
     if len(names)!=1:return row
     name=names.pop()
     key=roster_key(name)
@@ -844,6 +875,7 @@ def summary_subject(row,index):
     prefix=text.partition(' '+key+' ')[0]
     if re.search(r'\b(?:instead of|compared to|replacement for|rather than|according to|like|alongside)\b',prefix[-70:]):return row
     direct=re.search(r'\b(?:sign|signing|pursuit of|race for|enquiries for|enquired about|bid for|interest in|contact with \w+ over) (?:[\w]+ ){0,3}(?:star|teenager|youngster|superstar|forward|attacker|midfielder|defender|winger|goalkeeper|striker|linked)$',prefix)
+    direct=direct or re.search(r'\b(?:made |make )?(?:first |initial )?contact with \w+ over$',prefix)
     if not direct and ' '+key+' ' not in ' '+path+' ':return row
     clean={k:v for k,v in row.items() if k not in ('player_identity','identity_evidence','player_evidence',
            'article_direction','article_report_type','story_key','related_reports','related_publishers',
@@ -1570,10 +1602,12 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     import hashlib
     from history import atomic_write
     groups={}
+    linked={}
     group_names={}
     fpl={}
     roster=roster_lookup(registry,datetime.now(timezone.utc))
     fpl_seen=set()
+    name_seen=set()
     seen=set()
     for row in sorted(rows,key=lambda r:r.get('date',''),reverse=True):
         if row.get('kind')!='transfer': continue
@@ -1601,17 +1635,22 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
                 and re.fullmatch(r'fpl:20[0-9]{2}-[0-9]{2}:[1-9][0-9]*',identity.get('player_id') or '')
                 and identity.get('name') and norm(identity['name'])!=norm(row.get('author') or '')
                 and not invalid_identity(identity['name']) and not unrelated_clause(row,identity['name'])
-                and (code,key) not in fpl_seen):
+                ):
             archive_key=hashlib.sha256(f'fpl-code:{code}'.encode()).hexdigest()[:24]
-            fpl_seen.add((code,key))
-            fpl[archive_key]=code
-            groups.setdefault(('players',archive_key),[]).append(row)
-            group_names.setdefault(archive_key,identity['name'])
+            linked.setdefault(archive_key,set()).add(club)
+            if (code,key) not in fpl_seen:
+                fpl_seen.add((code,key))
+                fpl[archive_key]=code
+                groups.setdefault(('players',archive_key),[]).append(row)
+                group_names.setdefault(archive_key,identity['name'])
         if trusted_ev and candidate and not unrelated_clause(row,candidate):
             name=norm(candidate)
             author_key=norm(row.get('author') or '')
             if name and (not author_key or name!=author_key) and not invalid_identity(candidate) and len((registry or {}).get(name,{}).get('authoritative_identities',{}))<=1 and (registry or {}).get(name,{}).get('identity_status') not in ('ambiguous','quarantined'):
                 pid=hashlib.sha256(name.encode()).hexdigest()[:24]
+                linked.setdefault(pid,set()).add(club)
+                if (pid,key) in name_seen:continue
+                name_seen.add((pid,key))
                 groups.setdefault(('players',pid),[]).append(row)
                 group_names.setdefault(pid,candidate)
     indexes={'clubs':{},'players':{}}
@@ -1626,7 +1665,10 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
         if kind=='players':
             info.update(name=group_names[key],identity_status='unverified')
-            info['linked_clubs']=sorted({slug(item.get('club','')) for item in items if slug(item.get('club','')) not in ('','other-clubs')})
+            info['linked_clubs']=sorted(linked.get(key,set())-{'','other-clubs'})
+            originals=[item for item in items if (item.get('language') or '').lower() in ('english','en','en-gb','en-us')]
+            info['english_reports']=len(originals)
+            info['english_domains']=len({urlsplit(item['url']).hostname.lower().removeprefix('www.') for item in originals if urlsplit(item['url']).hostname})
             info['publishers']=len({item.get('publisher_domain') or item.get('source') for item in items if item.get('publisher_domain') or item.get('source')})
         atomic_write(folder/'index.json',json.dumps(info,ensure_ascii=False).encode())
         indexes[kind][key]=info
