@@ -2,6 +2,7 @@ import concurrent.futures as cf
 import datetime as dt
 import email.utils
 import hashlib
+from league_desks import league_desks
 import html
 import os
 import json
@@ -207,7 +208,8 @@ def fetch(feed):
             if d < NOW - dt.timedelta(days=3):
                 continue
             if excluded(title,link): continue
-            transfer=is_transfer(title,link,url)
+            # A section name alone cannot make an article transfer news.
+            transfer=is_transfer(title,link,'' if feed_key(url) in EXTRA_KEYS else url)
             clubs=story_clubs(title,url,transfer)
             if not clubs and transfer: clubs=["Other clubs"]
             if not clubs: continue
@@ -431,18 +433,22 @@ CLUB_DESKS = [
     ('CaughtOffside','https://www.caughtoffside.com/tags/premier-league/manchester-united/feed/','Manchester United'),
     ('The Athletic','https://www.nytimes.com/athletic/rss/football/fc-barcelona/','Barcelona'),
 ]
-for label, endpoint, team in CLUB_DESKS:
-    FEEDS.append((label,'English',endpoint))
-    if team: FEED_CLUB_CONTEXT[endpoint]=team
-
 def feed_key(url):
     u=urllib.parse.urlsplit(url)
     return (u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),u.query)
+
+_existing_keys={feed_key(url) for _,_,url in FEEDS} | {feed_key(url) for _,url,_ in CLUB_DESKS}
+EXTRA_DESKS=[desk for desk in league_desks() if feed_key(desk[1]) not in _existing_keys]
+CLUB_DESKS.extend(EXTRA_DESKS)
+for label, endpoint, team in CLUB_DESKS:
+    FEEDS.append((label,'English',endpoint))
+    if team: FEED_CLUB_CONTEXT[endpoint]=team
 
 CANONICAL_TEAMS={"Tottenham Hotspur":"Tottenham","West Ham United":"West Ham"}
 FEED_CLUB_CONTEXT={url:CANONICAL_TEAMS.get(team,team) for url,team in FEED_CLUB_CONTEXT.items()}
 CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
 
+EXTRA_KEYS={feed_key(url) for _,url,_ in EXTRA_DESKS}
 DESK_KEYS={feed_key(url) for _,url,_ in CLUB_DESKS}
 # Carry the desk only to its reviewed replacement, never to the entire host.
 for old_url, replacement in ALTERNATIVES.items():
