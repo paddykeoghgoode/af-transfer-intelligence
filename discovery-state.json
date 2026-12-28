@@ -9294,7 +9294,7 @@
     "status": "checked"
   },
   "extra:iamsport.ro": {
-    "checked": 1798273863.7820647,
+    "checked": 1798468907.0547993,
     "status": "checked"
   },
   "feed:https://football-talk.co.uk/rss": {
@@ -9307,43 +9307,43 @@
     "status": "validated"
   },
   "extra:football-talk.co.uk": {
-    "checked": 1798273863.78207,
+    "checked": 1798468922.1813562,
     "status": "checked"
   },
   "extra:anfieldindex.com": {
-    "checked": 1798273863.782076,
+    "checked": 1798468922.181365,
     "status": "checked"
   },
   "extra:westhamzone.com": {
-    "checked": 1798273863.78208,
+    "checked": 1798468922.1813688,
     "status": "checked"
   },
   "extra:cominghomenewcastle.sbnation.com": {
-    "checked": 1798273863.782083,
+    "checked": 1798468922.1813724,
     "status": "checked"
   },
   "extra:motleedsnews.com": {
-    "checked": 1798273863.7820864,
+    "checked": 1798468922.1813753,
     "status": "checked"
   },
   "extra:leedsallover.com": {
-    "checked": 1798273863.7820907,
+    "checked": 1798468922.1813784,
     "status": "checked"
   },
   "extra:canaries.co.uk": {
-    "checked": 1798273863.7820942,
+    "checked": 1798468922.1813812,
     "status": "checked"
   },
   "extra:cafc.co.uk": {
-    "checked": 1798273863.7820978,
+    "checked": 1798468922.1813836,
     "status": "checked"
   },
   "extra:wba.co.uk": {
-    "checked": 1798273863.782101,
+    "checked": 1798468922.1813867,
     "status": "checked"
   },
   "extra:skybluestalk.co.uk": {
-    "checked": 1798273863.7821043,
+    "checked": 1798468922.1813893,
     "status": "checked"
   },
   "extra:lutontown.co.uk": {
@@ -9351,31 +9351,31 @@
     "status": "checked"
   },
   "extra:barnsleyfc.co.uk": {
-    "checked": 1798273863.7821112,
+    "checked": 1798468922.1813922,
     "status": "checked"
   },
   "extra:harrogatetownafc.com": {
-    "checked": 1798273863.7821143,
+    "checked": 1798468922.1813943,
     "status": "checked"
   },
   "extra:bromleyfc.co.uk": {
-    "checked": 1798273863.7821178,
+    "checked": 1798468922.1813967,
     "status": "checked"
   },
   "extra:cnnportugal.iol.pt": {
-    "checked": 1798273863.78212,
+    "checked": 1798468922.1813993,
     "status": "checked"
   },
   "extra:esporte.ig.com.br": {
-    "checked": 1798273886.4427779,
+    "checked": 1798468948.5648441,
     "status": "checked"
   },
   "extra:odia.ig.com.br": {
-    "checked": 1798273886.4427881,
+    "checked": 1798468948.5648537,
     "status": "checked"
   },
   "extra:aratuon.com.br": {
-    "checked": 1798273886.4427924,
+    "checked": 1798468948.5648575,
     "status": "checked"
   },
   "claretandhugh.info": {
@@ -9877,27 +9877,27 @@
     "status": "unverified"
   },
   "extra:ajaxshowtime.com": {
-    "checked": 1798273886.4427962,
+    "checked": 1798468948.5648608,
     "status": "checked"
   },
   "extra:fr12.nl": {
-    "checked": 1798281454.593545,
+    "checked": 1798468948.5648642,
     "status": "checked"
   },
   "extra:foot-national.com": {
-    "checked": 1798281464.980638,
+    "checked": 1798468948.5648675,
     "status": "checked"
   },
   "extra:spfc.net": {
-    "checked": 1798281464.9806461,
+    "checked": 1798468948.56487,
     "status": "checked"
   },
   "extra:vasconoticias.com.br": {
-    "checked": 1798281464.9806504,
+    "checked": 1798468948.564872,
     "status": "checked"
   },
   "extra:portaldogremista.com.br": {
-    "checked": 1798281464.9806542,
+    "checked": 1798468948.5648754,
     "status": "checked"
   },
   "extra:gremionews.com.br": {
@@ -13685,6 +13685,15 @@
       "thefootballfaithful.com",
       "English",
       "https://thefootballfaithful.com/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://anfieldindex.com/tag/transfer-news/feed/": {
+    "checked": 1798468899.1653287,
+    "feed": [
+      "anfieldindex.com",
+      "English",
+      "https://anfieldindex.com/tag/transfer-news/feed/"
     ],
     "status": "validated"
   }
