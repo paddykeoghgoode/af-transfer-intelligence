@@ -147,7 +147,7 @@ def feed_excerpt(item, title):
 
 def transient_error(error):
     if isinstance(error, urllib.error.HTTPError):
-        return error.code in (408, 502, 503, 504) and not (error.headers or {}).get("Retry-After")
+        return error.code in (408, 500, 502, 503, 504) and not (error.headers or {}).get("Retry-After")
     reason = getattr(error, "reason", error)
     return (isinstance(reason, (TimeoutError, ConnectionResetError, ConnectionAbortedError))
             or isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
@@ -206,6 +206,7 @@ def fetch(feed):
         return rows, dict(source, status="reachable", reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
+        if isinstance(e, urllib.error.HTTPError): source["http_status"] = e.code
         return [], dict(source, error_type=type(e).__name__)
 # Targeted coverage for underserved clubs; RSS Monitor records unreachable candidates.
 CLUBS.update({"Southampton":"\\bsouthampton\\b","Leicester City":"\\bleicester(?: city)?\\b","Wrexham":"\\bwrexham\\b","Birmingham City":"\\bbirmingham city\\b","Bournemouth":"\\bbournemouth\\b","Burnley":"\\bburnley\\b","Sunderland":"\\bsunderland\\b","Hull City":"\\bhull city\\b","Coventry City":"\\bcoventry city\\b","Ipswich Town":"\\bipswich(?: town)?\\b","England":"\\b(?:england squad|england national team|three lions|england international team)\\b","Ireland":"\\b(?:republic of ireland|ireland squad|ireland national team|boys in green)\\b"})
@@ -534,9 +535,20 @@ def source_health(sources, previous, now):
     return counts
 
 
-def report_health(counts):
+def report_health(counts, sources):
     line = ' · '.join(f"{key.replace('_', ' ')} {value}" for key, value in counts.items())
     print('RSS health:', line)
+    failures = {}
+    for source in sources:
+        if source['status'] != 'failed':
+            continue
+        reason = ('HTTP ' + str(source['http_status']) if 'http_status' in source
+                  else source.get('error_type', 'Unknown'))
+        failures[reason] = failures.get(reason, 0) + 1
+    if failures:
+        breakdown = ' · '.join(f'{key} {count}' for key, count in sorted(failures.items()))
+        print('Failure breakdown:', breakdown)
+        line += '\n\n' + breakdown
     if counts['recent'] == 0 or counts['failed'] * 2 >= counts['total']:
         print('::warning::RSS collection degraded. Check the source health summary.')
     summary = os.environ.get('GITHUB_STEP_SUMMARY')
@@ -545,7 +557,7 @@ def report_health(counts):
             out.write('### RSS collection health\\n\\n' + line + '\\n')
 
 
-def main():
+def main(publish_health=False):
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
@@ -559,7 +571,8 @@ def main():
     path=Path("data.json")
     old=json.loads(path.read_text()) if path.exists() else {}
     health=source_health(sources, old.get('sources') or [], NOW)
-    report_health(health)
+    if publish_health:
+        report_health(health, sources)
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
     print("Feed freshness:", {state: sum(s["freshness"] == state for s in sources)
                               for state in ("recent", "stale", "unknown")})
@@ -578,4 +591,4 @@ def main():
         if meta_key in old: snapshot[meta_key]=old[meta_key]
     write_snapshot(path, snapshot)
     print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
-if __name__=="__main__": main()
+if __name__=="__main__": main(publish_health=True)
