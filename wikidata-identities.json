@@ -145284,5 +145284,81 @@
     "position_ids": [
       "Q201330"
     ]
+  },
+  "Dion Drena Beljo": {
+    "image_filename": "FC RB Salzburg vs. SK Rapid Wien (7. Dezember 2024) 41 (Dion Drena Beljo).jpg",
+    "qid": "Q96356030",
+    "name": "Dion Drena Beljo",
+    "aliases": [
+      "Dion Beljo"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q96356030",
+    "checked": 1798428143.1073558,
+    "birth_dates": [
+      {
+        "time": "+2002-03-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798428144.335492
+  },
+  "Dominik Kotarski": {
+    "image_filename": "Dominik Kotarski Croatia v Portugal 2 July 2026-012.jpg",
+    "qid": "Q51159914",
+    "name": "Dominik Kotarski",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q51159914",
+    "checked": 1798428143.1073723,
+    "birth_dates": [
+      {
+        "time": "+2000-02-10T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q201330"
+    ],
+    "photo_checked": 1798428144.892737
+  },
+  "Fran Topić": {
+    "image_filename": null,
+    "qid": "Q118113031",
+    "name": "Fran Topić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q118113031",
+    "checked": 1798428143.1073835,
+    "birth_dates": [
+      {
+        "time": "+2004-03-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q224"
+    ],
+    "position_ids": [
+      "Q11681748"
+    ]
   }
 }
