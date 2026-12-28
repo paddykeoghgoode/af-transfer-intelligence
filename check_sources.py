@@ -20,7 +20,7 @@ def check(desk):
     rows,status=fetch((label,'English',url))
     reports={r['url'] for r in rows if r['kind']=='transfer'}
     domains={urlsplit(r['url']).hostname for r in rows}
-    return url,status['status'],len({r['url'] for r in rows}),len(reports),len(domains)
+    return url,status['status'],status['freshness'],len({r['url'] for r in rows}),len(reports),len(domains)
 
 
 def trace(snapshot, batches):
@@ -70,7 +70,7 @@ def audit(snapshot):
 
 
 if __name__=='__main__':
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=6) as pool:
         for record in pool.map(check,CLUB_DESKS):
             print('Feed check', *record)
     audit(json.loads(Path('data.json').read_text()))
