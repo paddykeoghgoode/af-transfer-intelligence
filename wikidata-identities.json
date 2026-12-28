@@ -145954,5 +145954,89 @@
       "Q403"
     ],
     "position_ids": []
+  },
+  "Bamba Dieng": {
+    "image_filename": "Bamba Dieng France v Senegal 16 June 2026-233 (cropped).jpg",
+    "qid": "Q105426667",
+    "name": "Bamba Dieng",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q105426667",
+    "checked": 1798470636.1081548,
+    "birth_dates": [
+      {
+        "time": "+2000-09-01T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      {
+        "time": "+2000-03-23T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1041"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798470637.3989336
+  },
+  "Chukwubuikem Ikwuemesi": {
+    "image_filename": "FC Liefering gegen SK Vorwärts Steyr (29.Oktober 2021) 81.jpg",
+    "qid": "Q108588659",
+    "name": "Chukwubuikem Ikwuemesi",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q108588659",
+    "checked": 1798470636.1081674,
+    "birth_dates": [
+      {
+        "time": "+2001-08-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q1033"
+    ],
+    "position_ids": [
+      "Q9731197"
+    ],
+    "photo_checked": 1798470638.0137258
+  },
+  "Derrick Luckassen": {
+    "image_filename": "Derrick Luckassen England v Ghana 23 June 2026-229 (cropped).jpg",
+    "qid": "Q18046760",
+    "name": "Derrick Luckassen",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q18046760",
+    "checked": 1798470636.1081753,
+    "birth_dates": [
+      {
+        "time": "+1995-07-03T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q117",
+      "Q29999"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798470638.6041715
   }
 }
