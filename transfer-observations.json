@@ -1,6 +1,7 @@
 {
   "fpl:2026-27:122|brighton|liverpool": {
     "buyer": "liverpool",
+    "byline": "saikat mandal",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:122",
     "reported_at": "2026-12-26T16:29:45+00:00",
@@ -11,6 +12,7 @@
   },
   "fpl:2026-27:160|aston-villa|roma": {
     "buyer": "roma",
+    "byline": "sam wilson",
     "observed": "2026-12-27T20:56:34.184542+00:00",
     "player_id": "fpl:2026-27:160",
     "reported_at": "2026-12-27T19:35:00+00:00",
@@ -21,6 +23,7 @@
   },
   "fpl:2026-27:369|liverpool|bayern-munich": {
     "buyer": "bayern-munich",
+    "byline": "tom adams",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:369",
     "reported_at": "2026-12-26T09:00:00+00:00",
@@ -31,6 +34,7 @@
   },
   "fpl:2026-27:392|manchester-city|marseille": {
     "buyer": "marseille",
+    "byline": "luke entwistle",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:392",
     "reported_at": "2026-12-27T11:28:26+00:00",
@@ -51,6 +55,7 @@
   },
   "fpl:2026-27:415|manchester-united|juventus": {
     "buyer": "juventus",
+    "byline": "vishal singh",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:415",
     "reported_at": "2026-12-25T18:43:23+00:00",
@@ -61,6 +66,7 @@
   },
   "fpl:2026-27:41|aston-villa|atletico-madrid": {
     "buyer": "atletico-madrid",
+    "byline": "pranav",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:41",
     "reported_at": "2026-12-26T08:58:16+00:00",
@@ -71,6 +77,7 @@
   },
   "fpl:2026-27:422|manchester-united|galatasaray": {
     "buyer": "galatasaray",
+    "byline": "sean lunt",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:422",
     "reported_at": "2026-12-26T15:59:19+00:00",
@@ -101,6 +108,7 @@
   },
   "fpl:2026-27:55|aston-villa|newcastle-united": {
     "buyer": "newcastle-united",
+    "byline": "matthew guyett",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:55",
     "reported_at": "2026-12-25T19:15:13+00:00",
@@ -111,6 +119,7 @@
   },
   "fpl:2026-27:78|bournemouth|manchester-city": {
     "buyer": "manchester-city",
+    "byline": "david tully",
     "observed": "2026-12-27T11:58:50.491130+00:00",
     "player_id": "fpl:2026-27:78",
     "reported_at": "2026-12-27T07:00:05+00:00",

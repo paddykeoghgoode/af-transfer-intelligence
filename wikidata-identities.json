@@ -145025,5 +145025,115 @@
     "nationality_ids": [],
     "position_ids": [],
     "photo_checked": 1798415973.18828
+  },
+  "Sotiris Kontouris": {
+    "image_filename": null,
+    "qid": "Q138118269",
+    "name": "Sotiris Kontouris",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q138118269",
+    "checked": 1798416386.4958527,
+    "birth_dates": [
+      {
+        "time": "+2005-02-24T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Stefan de Vrij": {
+    "image_filename": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 67 - Stefan de Vrij (cropped).jpg",
+    "qid": "Q195953",
+    "name": "Stefan de Vrij",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q195953",
+    "checked": 1798416386.495875,
+    "birth_dates": [
+      {
+        "time": "+1992-02-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q29999"
+    ],
+    "position_ids": [
+      "Q268258"
+    ],
+    "photo_checked": 1798416387.7996533
+  },
+  "Sverrir Ingi Ingason": {
+    "image_filename": "Iceland national football team World Cup 2018 (cropped) Ingason.jpg",
+    "qid": "Q16235064",
+    "name": "Sverrir Ingi Ingason",
+    "aliases": [
+      "Sverrir Ingason"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q16235064",
+    "checked": 1798416386.4958906,
+    "birth_dates": [
+      {
+        "time": "+1993-08-05T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q189"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo": {
+      "filename": "Iceland national football team World Cup 2018 (cropped) Ingason.jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Iceland_national_football_team_World_Cup_2018_%28cropped%29_Ingason.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iceland_national_football_team_World_Cup_2018_(cropped)_Ingason.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Светлана Бекетова",
+      "attribution_required": "true",
+      "checked": 1798416388.3931391
+    },
+    "photo_checked": 1798416388.393145
+  },
+  "Triantafyllos Tsapras": {
+    "image_filename": null,
+    "qid": "Q88486385",
+    "name": "Triantafyllos Tsapras",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q88486385",
+    "checked": 1798416386.4959035,
+    "birth_dates": [
+      {
+        "time": "+2001-10-22T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q41"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
   }
 }
