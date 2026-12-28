@@ -335,6 +335,10 @@ FEED_CLUB_CONTEXT["https://www.nytimes.com/athletic/rss/football/manchester-unit
 for team, publisher, section in [
     ("Manchester United", "utdreport", "utdreport.co.uk/category/transfers/feed/"),
     ("Manchester United", "utdreport", "utdreport.co.uk/feed/"),
+    ("Arsenal", "Arseblog", "arseblog.com/feed/"),
+    ("Arsenal", "Arsenal Mania", "arsenal-mania.com/feed/"),
+    ("Arsenal", "Fresh Arsenal", "fresharsenal.com/feed/"),
+    ("Arsenal", "Gooner News", "goonernews.com/blog/feed/"),
     ("Arsenal", "Arsenal News", "arsenalnews.co.uk/category/transfers/feed/"),
     ("Leeds United", "LeedsAllOver", "leedsallover.com/category/transfers/feed/"),
     ("Arsenal", "football.london", "www.football.london/arsenal-fc/?service=rss"),
@@ -446,6 +450,28 @@ for old_url, replacement in ALTERNATIVES.items():
         CONTEXT[feed_key(replacement)] = FEED_CLUB_CONTEXT[old_url]
         DESK_KEYS.add(feed_key(replacement))
 
+
+def off_topic_transfer(row):
+    """Apply the same checks to incoming, retained and historical feed rows."""
+    title=html.unescape(row.get('title') or '')
+    summary=html.unescape(row.get('snippet') or '')
+    if re.search(r'\b(?:plus (?:the )?premier league round[- ]?up and all the latest updates|several transfer stories including|round[- ]?up of (?:all )?the latest transfer)',summary,re.I):
+        return True
+    if title.count(',')>=2 and re.search(r'(?:&|and) more[.!…]*$',title,re.I):
+        return True
+    club=row.get('club')
+    pattern=CLUBS.get(club)
+    if not pattern or club=='Other clubs':return False
+    text=title+' '+summary
+    former=r'\b(?:ex|former|one[- ]time)[\s‑–-]+(?:'+pattern+r')\b'
+    active=re.sub(former,'',text,flags=re.I)
+    if re.search(pattern,active,re.I):return False
+    if active!=text:return True
+    # Feed tags alone cannot add a third club to a two-club story.
+    if row.get('article_direction') in ('arrival','departure'):return False
+    return sum(bool(m.search(title)) for m in STORY_TEAMS)>=2
+
+STORY_TEAMS=[re.compile(p,re.I) for c,p in CLUBS.items() if c!='Other clubs']
 
 def story_clubs(title,url,transfer):
     clubs=[club for club,pattern in CLUBS.items() if re.search(pattern,title,re.I)]
@@ -620,6 +646,7 @@ def main(publish_health=False):
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
+        if x.get("kind")=="transfer" and off_topic_transfer(x): continue
         d=date(x.get("date",""))
         if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
     retained=retain_reports(rows.values())
