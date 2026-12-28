@@ -1579,6 +1579,10 @@ def main():
     data['items']=data['items']+historical
     update_registry(data['items'])
     registry=json.loads(Path('player-registry.json').read_text())
+    collected=parse_date(data.get('updated'))
+    now=datetime.now(timezone.utc)
+    if not collected or collected>now+timedelta(minutes=5) or collected<now-timedelta(days=1):
+        raise ValueError('RSS snapshot missing, stale or in the future')
     feeds=build(data,registry)
     publish_history_indexes(data['items'],registry=registry)
     if not feeds: raise ValueError('No valid club feeds')
@@ -1597,6 +1601,10 @@ def main():
            lambda c: FEED_BY_CLUB.get(route_club_key(c),slug(c)),
            {pid for pid,keys in aliases.items() if len(keys)==1})
     for club,feed in feeds.items():
+        # Translation and enrichment runs must not renew old article collections.
+        feed['built_at']=feed['generated_at']
+        feed['generated_at']=collected.isoformat()
+        feed['source_health']=data.get('source_health',{})
         p=dest/(club+'.json'); tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(feed,ensure_ascii=False)); tmp.replace(p)
     for p in dest.glob('*.json'):
         if p.stem not in feeds: p.unlink()
