@@ -74,3 +74,35 @@ if __name__=='__main__':
         for record in pool.map(check,CLUB_DESKS):
             print('Feed check', *record)
     audit(json.loads(Path('data.json').read_text()))
+
+# Read-only candidate checks. Do not opt publishers into collection here.
+CANDIDATES={
+    'Arsenal':'shewore.com le-grove.co.uk arsenaltruefans.com goonerholic.com www.nowarsenal.com',
+    'Aston Villa':'www.myoldmansaid.com astonvilla.vitalfootball.co.uk villaunderground.com www.astonvillalife.com',
+    'Bournemouth':'www.afcbpodcast.com www.backofthenet.club',
+    'Brentford':'www.theamericanbee.com nickbruzonslastword.wordpress.com brentford.vitalfootball.co.uk',
+    'Brighton':'everythingbhafc.com thebrightonbase.counterpress.media brighton.vitalfootball.co.uk',
+    'Chelsea':'chelsea-news.co www.chelseafcblog.com www.chelseanews.com/blog www.chelseasupporterstrust.com',
+    'Coventry City':'www.skybluefans.tv www.theskyblues.online www.ccfcnation.co.uk sidewayssammy.com coventry.vitalfootball.co.uk',
+    'Crystal Palace':'theeaglesbeak.com hltco.org www.fiveyearplanfanzine.co.uk palace.vitalfootball.co.uk',
+    'Everton':'www.thetoffeeblues.com everton.vitalfootball.co.uk www.everton.news www.toffeeweb.com',
+    'Fulham':'www.ilovefulham.net readfulham.com everythingfulhamfc.com fulham.vitalfootball.co.uk www.fulhamfocus.com',
+    'Hull City':'www.tigerstalk.co.uk www.hullcity.blog tigerontheterrace.wordpress.com hull.vitalfootball.co.uk',
+    'Ipswich Town':'www.itfcnation.co.uk www.bobbysvision.co.uk ipswich.vitalfootball.co.uk',
+    'Leeds United':'www.thesquareball.net www.leedsunitedblog.com roblufc.org leeds.vitalfootball.co.uk',
+    'Liverpool':'www.empireofthekop.com www.theanfieldwrap.com www.anfieldcentral.co.uk www.thekopite.org',
+    'Manchester City':'www.cityreport.news mancitysquare.com bitterandblue.sbnation.com mancity.vitalfootball.co.uk',
+    'Manchester United':'strettynews.com theuniteddevils.co.uk www.unitedinfocus.com weallfollowunited.com',
+    'Newcastle United':'www.nufcblog.com www.nufcfeed.com www.nufcblog.co.uk www.nufcblog.co.uk/category/transfers www.newcastleunited.news',
+    'Nottingham Forest':'www.forestfocus.co.uk forest.vitalfootball.co.uk www.forestfans.net',
+    'Sunderland':'rokerreport.com www.safcblog.com www.a-love-supreme.com wisemensay.co.uk',
+    'Tottenham':'www.spurs-wiki.com spurs.vitalfootball.co.uk hotspurhq.com tottenhamblog.com www.spursnews.co.uk',
+}
+if __name__=='__main__':
+    from collect import feed_key
+    known={feed_key(s['url']) for s in json.loads(Path('data.json').read_text())['sources']}
+    probes=[(host,'https://'+host+'/feed/',team) for team,hosts in CANDIDATES.items() for host in hosts.split()
+            if feed_key('https://'+host+'/feed/') not in known]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for record in pool.map(check,probes):
+            print('Independent desk',*record)
