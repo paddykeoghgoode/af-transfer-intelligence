@@ -5,8 +5,8 @@ on:
     branches: [main]
     paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'transfer_ledger.py', 'reviewed_moves.json', 'transfer_observations.py', 'transfer_research.py', 'transfer-reviews.json', 'article_extract.py', 'article_enrich.py', 'wiki_roster.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
-    - cron: '2-57/5 * * * *'
-    - cron: '9,19,29,39,49,59 * * * *'
+    - cron: '2,7,17,22,32,37,47,52 * * * *'
+    - cron: '12,27,42,57 * * * *'
     - cron: '43 * * * *'
 permissions:
   contents: write
@@ -34,18 +34,18 @@ jobs:
         timeout-minutes: 7
         continue-on-error: true
         env:
-          AF_DISCOVERY_BATCH: '120'
-          AF_EXTRA_BATCH: '24'
+          AF_DISCOVERY_BATCH: '30'
+          AF_EXTRA_BATCH: '6'
         run: python3 discover.py
       - name: Collect RSS reports
-        if: github.event_name != 'schedule' || github.event.schedule == '2-57/5 * * * *'
+        if: github.event_name != 'schedule' || github.event.schedule != '43 * * * *'
         run: python3 collect.py
       - uses: actions/setup-python@v5
-        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
+        if: github.event_name == 'workflow_dispatch'
         with:
           python-version: '3.11'
       - uses: actions/cache@v4
-        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
+        if: github.event_name == 'workflow_dispatch'
         with:
           path: |
             ~/.local/share/argos-translate
@@ -54,12 +54,12 @@ jobs:
           key: argos-v2-${{ runner.os }}-${{ github.run_id }}
           restore-keys: argos-v2-${{ runner.os }}-
       - name: Install offline translator
-        if: (github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *')
+        if: (github.event_name == 'workflow_dispatch')
         continue-on-error: true
         timeout-minutes: 6
         run: python -m pip install 'torch==2.5.1' --index-url https://download.pytorch.org/whl/cpu && python -m pip install argostranslate==1.9.6
       - name: Translate headlines
-        if: github.event_name != 'schedule' || github.event.schedule == '9,19,29,39,49,59 * * * *'
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         timeout-minutes: 6
         env:
@@ -68,11 +68,8 @@ jobs:
         run: python3 translate.py
       - name: Enrich transfer intelligence
         run: python3 enrich.py
-      - name: Import Wikipedia squads
-        timeout-minutes: 5
-        continue-on-error: true
-        run: python3 wiki_roster.py
       - name: Enrich article player metadata
+        if: github.event_name != 'schedule' || github.event.schedule == '12,27,42,57 * * * *'
         timeout-minutes: 4
         continue-on-error: true
         run: python3 article_enrich.py
@@ -133,3 +130,4 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
