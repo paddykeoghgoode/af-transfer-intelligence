@@ -11936,6 +11936,69 @@
       "date": "2026-12-28T23:03:12.937402+00:00"
     }
   },
+  "vasilije kostov": {
+    "aliases": [
+      "Vasilije Kostov"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "display_name": "Vasilije Kostov",
+    "candidate_key": "vasilije kostov",
+    "wiki_memberships": {
+      "Red Star Belgrade": {
+        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Vasilije_Kostov",
+        "position": "MF"
+      }
+    },
+    "current_club": "Red Star Belgrade",
+    "membership_source": "wikipedia_squad",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-28T13:31:42+00:00",
+    "authoritative_identities": {
+      "wikidata:Q132181085": {
+        "image_filename": "Vasilije Kostov (cropped).jpg",
+        "qid": "Q132181085",
+        "name": "Vasilije Kostov",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q132181085",
+        "checked": 1798536753.40735,
+        "birth_dates": [
+          {
+            "time": "+2008-05-11T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q403"
+        ],
+        "position_ids": [],
+        "photo": {
+          "filename": "Vasilije Kostov (cropped).jpg",
+          "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vasilije_Kostov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vasilije_Kostov_(cropped).jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author_html": "Вячеслав Евдокимов",
+          "attribution_required": "true",
+          "checked": 1798536754.804609
+        },
+        "photo_checked": 1798536754.8046136,
+        "player_id": "wikidata:Q132181085",
+        "source": "wikidata",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00"
+      }
+    }
+  },
   "ernest poku": {
     "aliases": [
       "Ernest Poku"
@@ -308954,6 +309017,104 @@
       "date": "2026-12-29T05:01:01.515095+00:00"
     }
   },
+  "tomas handel": {
+    "aliases": [
+      "Tomás Händel"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Tomás Händel",
+    "candidate_key": "tomas handel",
+    "wiki_memberships": {
+      "Red Star Belgrade": {
+        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Tomás_Händel",
+        "position": "MF"
+      }
+    },
+    "current_club": "Red Star Belgrade",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108336193": {
+        "image_filename": null,
+        "qid": "Q108336193",
+        "name": "Tomás Händel",
+        "aliases": [
+          "Tomás Romano Pereira dos Santos Händel"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q108336193",
+        "checked": 1798536753.4073348,
+        "birth_dates": [
+          {
+            "time": "+2000-11-27T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q40",
+          "Q45"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q108336193",
+        "source": "wikidata",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00"
+      }
+    }
+  },
+  "vladimir lucic": {
+    "aliases": [
+      "Vladimir Lučić"
+    ],
+    "clubs_linked": [],
+    "identity_status": "verified",
+    "display_name": "Vladimir Lučić",
+    "candidate_key": "vladimir lucic",
+    "wiki_memberships": {
+      "Red Star Belgrade": {
+        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Vladimir_Lučić_(footballer)",
+        "position": "MF"
+      }
+    },
+    "current_club": "Red Star Belgrade",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q108272185": {
+        "image_filename": "Vladimir Lučić vs Zenit in 2023.jpg",
+        "qid": "Q108272185",
+        "name": "Vladimir Lučić",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q108272185",
+        "checked": 1798536753.4073598,
+        "birth_dates": [
+          {
+            "time": "+2002-06-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q403"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "photo_checked": 1798536755.3577256,
+        "player_id": "wikidata:Q108272185",
+        "source": "wikidata",
+        "observed_at": "2026-12-29T05:01:01.515095+00:00"
+      }
+    }
+  },
   "di nardo": {
     "aliases": [
       "Di Nardo"
@@ -312802,31 +312963,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-28T13:35:23+00:00"
-  },
-  "vasilije kostov": {
-    "aliases": [
-      "Vasilije Kostov"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "display_name": "Vasilije Kostov",
-    "candidate_key": "vasilije kostov",
-    "wiki_memberships": {
-      "Red Star Belgrade": {
-        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
-        "observed_at": "2026-12-29T05:01:01.515095+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Vasilije_Kostov",
-        "position": "MF"
-      }
-    },
-    "current_club": "Red Star Belgrade",
-    "membership_source": "wikipedia_squad",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-28T13:31:42+00:00"
   },
   "pague menos": {
     "aliases": [
@@ -353781,44 +353917,6 @@
         "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
         "observed_at": "2026-12-29T05:01:01.515095+00:00",
         "player_source_url": "https://en.wikipedia.org/wiki/Mohammad_Abu_Fani",
-        "position": "MF"
-      }
-    },
-    "current_club": "Red Star Belgrade",
-    "membership_source": "wikipedia_squad"
-  },
-  "tomas handel": {
-    "aliases": [
-      "Tomás Händel"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Tomás Händel",
-    "candidate_key": "tomas handel",
-    "wiki_memberships": {
-      "Red Star Belgrade": {
-        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
-        "observed_at": "2026-12-29T05:01:01.515095+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Tomás_Händel",
-        "position": "MF"
-      }
-    },
-    "current_club": "Red Star Belgrade",
-    "membership_source": "wikipedia_squad"
-  },
-  "vladimir lucic": {
-    "aliases": [
-      "Vladimir Lučić"
-    ],
-    "clubs_linked": [],
-    "identity_status": "unverified",
-    "display_name": "Vladimir Lučić",
-    "candidate_key": "vladimir lucic",
-    "wiki_memberships": {
-      "Red Star Belgrade": {
-        "source": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
-        "observed_at": "2026-12-29T05:01:01.515095+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Vladimir_Lučić_(footballer)",
         "position": "MF"
       }
     },

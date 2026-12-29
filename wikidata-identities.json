@@ -146634,5 +146634,88 @@
       "Q193592"
     ],
     "photo_checked": 1798520481.3350859
+  },
+  "Tomás Händel": {
+    "image_filename": null,
+    "qid": "Q108336193",
+    "name": "Tomás Händel",
+    "aliases": [
+      "Tomás Romano Pereira dos Santos Händel"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q108336193",
+    "checked": 1798536753.4073348,
+    "birth_dates": [
+      {
+        "time": "+2000-11-27T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q40",
+      "Q45"
+    ],
+    "position_ids": []
+  },
+  "Vasilije Kostov": {
+    "image_filename": "Vasilije Kostov (cropped).jpg",
+    "qid": "Q132181085",
+    "name": "Vasilije Kostov",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q132181085",
+    "checked": 1798536753.40735,
+    "birth_dates": [
+      {
+        "time": "+2008-05-11T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": [],
+    "photo": {
+      "filename": "Vasilije Kostov (cropped).jpg",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vasilije_Kostov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vasilije_Kostov_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Вячеслав Евдокимов",
+      "attribution_required": "true",
+      "checked": 1798536754.804609
+    },
+    "photo_checked": 1798536754.8046136
+  },
+  "Vladimir Lučić (footballer)": {
+    "image_filename": "Vladimir Lučić vs Zenit in 2023.jpg",
+    "qid": "Q108272185",
+    "name": "Vladimir Lučić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q108272185",
+    "checked": 1798536753.4073598,
+    "birth_dates": [
+      {
+        "time": "+2002-06-28T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": [
+      "Q280658"
+    ],
+    "photo_checked": 1798536755.3577256
   }
 }
