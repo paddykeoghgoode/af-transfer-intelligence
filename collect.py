@@ -635,13 +635,33 @@ def report_health(counts, sources):
             out.write('### RSS collection health\\n\\n' + line + '\\n')
 
 
+PRIORITY_CLUBS = ('Manchester United','Chelsea','Arsenal','Liverpool','Barcelona','Real Madrid')
+
+
+def priority_hosts():
+    return {domain for club in PRIORITY_CLUBS for domain in CLUB_SOURCES.get(club, ())}
+
+
+def priority_order(feeds):
+    hosts=priority_hosts()
+    def tier(i):
+        key=feed_key(feeds[i][2])
+        return not (key[0] in hosts or CONTEXT.get(key) in PRIORITY_CLUBS)
+    return sorted(range(len(feeds)),key=tier)
+
+
 def main(publish_health=False):
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
     # Do not request a publisher twice for www or trailing-slash aliases.
     FEEDS[:]=unique_feeds(f for f in FEEDS if feed_key(f[2]) not in RETIRED_KEYS)
-    with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
+    # Dispatch specialists first, preserve canonical merge order and source identity.
+    order=priority_order(FEEDS)
+    results=[None]*len(order)
+    with cf.ThreadPoolExecutor(max_workers=16) as pool:
+        for i,result in zip(order,pool.map(fetch,[FEEDS[i] for i in order])):
+            results[i]=result
     sources=[s for _,s in results]
     for batch,source in results:
         source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})

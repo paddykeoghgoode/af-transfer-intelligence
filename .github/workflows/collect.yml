@@ -5,9 +5,9 @@ on:
     branches: [main]
     paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'transfer_ledger.py', 'reviewed_moves.json', 'transfer_observations.py', 'transfer_research.py', 'transfer-reviews.json', 'article_extract.py', 'article_enrich.py', 'wiki_roster.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
-    - cron: '2,7,17,22,32,37,47,52 * * * *'
+    - cron: '2,17,32,47 * * * *'
     - cron: '12,27,42,57 * * * *'
-    - cron: '43 * * * *'
+    - cron: '7,22,37,52 * * * *'
 permissions:
   contents: write
   pages: write
@@ -30,15 +30,14 @@ jobs:
           python3 -m unittest discover -s tests
           node --test tests/*.js
       - name: Validate publisher candidates
-        if: github.event_name != 'schedule' || github.event.schedule == '43 * * * *'
-        timeout-minutes: 7
+        if: github.event_name != 'schedule' || github.event.schedule == '7,22,37,52 * * * *'
+        timeout-minutes: 2
         continue-on-error: true
         env:
-          AF_DISCOVERY_BATCH: '30'
-          AF_EXTRA_BATCH: '6'
+          AF_DISCOVERY_BATCH: '10'
+          AF_EXTRA_BATCH: '3'
         run: python3 discover.py
       - name: Collect RSS reports
-        if: github.event_name != 'schedule' || github.event.schedule != '43 * * * *'
         run: python3 collect.py
       - uses: actions/setup-python@v5
         if: github.event_name == 'workflow_dispatch'
