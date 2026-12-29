@@ -273,11 +273,11 @@
     "status": "validated"
   },
   "manutd.com": {
-    "checked": 1798460875.9611995,
+    "checked": 1798547490.6632369,
     "status": "unverified"
   },
   "unitedrant.co.uk": {
-    "checked": 1798460856.4079318,
+    "checked": 1798547475.2677279,
     "status": "unverified"
   },
   "calciomercato.com": {
@@ -297,7 +297,7 @@
     "status": "unverified"
   },
   "espn.com": {
-    "checked": 1798460855.868992,
+    "checked": 1798547465.565503,
     "status": "unverified"
   },
   "estadiodeportivo.com": {
@@ -323,7 +323,7 @@
     "status": "validated"
   },
   "foot01.com": {
-    "checked": 1798460857.3102014,
+    "checked": 1798547469.372783,
     "status": "unverified"
   },
   "footballtoday.com": {
@@ -349,7 +349,7 @@
     "status": "validated"
   },
   "futbolred.com": {
-    "checked": 1798460859.5112772,
+    "checked": 1798547467.4929914,
     "status": "unverified"
   },
   "gazzetta.gr": {
@@ -370,7 +370,7 @@
     "status": "unverified"
   },
   "ojogo.pt": {
-    "checked": 1798460853.2734764,
+    "checked": 1798547465.7856493,
     "status": "unverified"
   },
   "reviersport.de": {
@@ -386,11 +386,11 @@
     "status": "unverified"
   },
   "ua-football.com": {
-    "checked": 1798460853.641224,
+    "checked": 1798547466.294732,
     "status": "unverified"
   },
   "zerozero.pt": {
-    "checked": 1798460855.315458,
+    "checked": 1798547468.2094262,
     "status": "unverified"
   },
   "ajax1.nl": {
@@ -1465,7 +1465,7 @@
     "status": "checked"
   },
   "extra:arriyadiyah.com": {
-    "checked": 1798329947.8188684,
+    "checked": 1798547502.4953969,
     "status": "checked"
   },
   "extra:arseblog.news": {
@@ -1473,7 +1473,7 @@
     "status": "checked"
   },
   "extra:aspor.com.tr": {
-    "checked": 1798329950.0345638,
+    "checked": 1798547504.5838096,
     "status": "checked"
   },
   "extra:balls.ie": {
@@ -2376,7 +2376,7 @@
     "status": "checked"
   },
   "extra:empireofthekop.com": {
-    "checked": 1798346865.5770714,
+    "checked": 1798547502.4953892,
     "status": "checked"
   },
   "extra:eplindex.com": {
@@ -7572,7 +7572,7 @@
     "status": "unverified"
   },
   "futebolbaiano.com.br": {
-    "checked": 1798460853.4591591,
+    "checked": 1798547466.6893022,
     "feed": [
       "futebolbaiano.com.br",
       "Portuguese",
@@ -8857,7 +8857,7 @@
     "status": "checked"
   },
   "les-transferts.com": {
-    "checked": 1798460853.7567332,
+    "checked": 1798547466.3722343,
     "status": "unverified"
   },
   "sochaux.fr": {
@@ -13934,5 +13934,14 @@
   "extra:uragi.com": {
     "checked": 1798546544.482406,
     "status": "checked"
+  },
+  "feed:https://www.empireofthekop.com/category/transfer-rumours/feed/": {
+    "checked": 1798547502.4952466,
+    "feed": [
+      "empireofthekop.com",
+      "English",
+      "https://www.empireofthekop.com/category/transfer-rumours/feed/"
+    ],
+    "status": "validated"
   }
 }
