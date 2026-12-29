@@ -51,6 +51,71 @@
       "date": "2026-12-28T19:18:04.157944+00:00"
     }
   },
+  "kevin de bruyne": {
+    "aliases": [
+      "Kevin De Bruyne",
+      "Kevin de Bruyne"
+    ],
+    "clubs_linked": [
+      "Besiktas",
+      "Napoli",
+      "Other clubs",
+      "PSV",
+      "Palmeiras",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "kevin de bruyne",
+    "display_name": "Kevin De Bruyne",
+    "current_club": "SSC Napoli",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-29T20:01:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "SSC Napoli": {
+        "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
+        "observed_at": "2026-12-28T17:46:19.405257+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q357984": {
+        "qid": "Q357984",
+        "name": "Kevin De Bruyne",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q357984",
+        "checked": 1798107436.0215445,
+        "birth_dates": [
+          {
+            "time": "+1991-06-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q31"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q357984",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:23.191567+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q357984",
+      "club": "SSC Napoli",
+      "date": "2026-12-28T17:46:19.405257+00:00"
+    }
+  },
   "amad diallo": {
     "aliases": [
       "Amad",
@@ -593,71 +658,6 @@
       "date": "2026-12-28T17:32:14.641429+00:00"
     }
   },
-  "kevin de bruyne": {
-    "aliases": [
-      "Kevin De Bruyne",
-      "Kevin de Bruyne"
-    ],
-    "clubs_linked": [
-      "Besiktas",
-      "Napoli",
-      "Other clubs",
-      "PSV",
-      "Palmeiras",
-      "Paris Saint-Germain"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "kevin de bruyne",
-    "display_name": "Kevin De Bruyne",
-    "current_club": "SSC Napoli",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-29T19:40:34+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "SSC Napoli": {
-        "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
-        "observed_at": "2026-12-28T17:46:19.405257+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q357984": {
-        "qid": "Q357984",
-        "name": "Kevin De Bruyne",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q357984",
-        "checked": 1798107436.0215445,
-        "birth_dates": [
-          {
-            "time": "+1991-06-28T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q31"
-        ],
-        "position_ids": [
-          "Q193592"
-        ],
-        "player_id": "wikidata:Q357984",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:23.191567+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q357984",
-      "club": "SSC Napoli",
-      "date": "2026-12-28T17:46:19.405257+00:00"
-    }
-  },
   "unai gomez": {
     "aliases": [
       "Unai Gomez",
@@ -892,6 +892,96 @@
       "id": "wikidata:Q102399064",
       "club": "SC Freiburg",
       "date": "2026-12-28T14:45:20.276670+00:00"
+    }
+  },
+  "marcus rashford": {
+    "aliases": [
+      "Marcus Rashford",
+      "Rashford"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Manchester United",
+      "Monaco",
+      "Nottingham Forest",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marcus Rashford",
+    "candidate_key": "marcus rashford",
+    "authoritative_identities": {
+      "fpl:2026-27:429": {
+        "player_id": "fpl:2026-27:429",
+        "player_code": 176297,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Marcus Rashford",
+        "aliases": [
+          "Marcus Rashford",
+          "Rashford"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2026-12-29T15:45:11.919887+00:00"
+      }
+    },
+    "current_club": "Man Utd",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-29T15:45:11.919887+00:00",
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-28T19:17:44.647468+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
+        "position": "FW"
+      }
+    },
+    "evidence_status": "article_inferred",
+    "article_sources": {
+      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
+    },
+    "learning_status": "provisional",
+    "last_report": "2026-12-29T19:15:00+00:00",
+    "membership_claims": {
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T03:18:41+00:00",
+        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T14:01:44+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+        "evidence": "publisher_description"
+      },
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T05:00:00+00:00",
+        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
+        "evidence": "publisher_description"
+      },
+      "eplindex.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T21:50:00+00:00",
+        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T05:52:10+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true,
+    "portrait_claim": {
+      "id": "wikidata:Q22951255",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-28T19:17:44.647468+00:00"
     }
   },
   "alex scott": {
@@ -3278,96 +3368,6 @@
       }
     },
     "membership_source": "wikipedia_squad"
-  },
-  "marcus rashford": {
-    "aliases": [
-      "Marcus Rashford",
-      "Rashford"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Manchester United",
-      "Monaco",
-      "Nottingham Forest",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "display_name": "Marcus Rashford",
-    "candidate_key": "marcus rashford",
-    "authoritative_identities": {
-      "fpl:2026-27:429": {
-        "player_id": "fpl:2026-27:429",
-        "player_code": 176297,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Marcus Rashford",
-        "aliases": [
-          "Marcus Rashford",
-          "Rashford"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2026-12-29T15:45:11.919887+00:00"
-      }
-    },
-    "current_club": "Man Utd",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-29T15:45:11.919887+00:00",
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-28T19:17:44.647468+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
-        "position": "FW"
-      }
-    },
-    "evidence_status": "article_inferred",
-    "article_sources": {
-      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
-    },
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T17:30:00+00:00",
-    "membership_claims": {
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T03:18:41+00:00",
-        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T14:01:44+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-        "evidence": "publisher_description"
-      },
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T05:00:00+00:00",
-        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
-        "evidence": "publisher_description"
-      },
-      "eplindex.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T21:50:00+00:00",
-        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T05:52:10+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true,
-    "portrait_claim": {
-      "id": "wikidata:Q22951255",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-28T19:17:44.647468+00:00"
-    }
   },
   "david raum": {
     "aliases": [
@@ -12229,6 +12229,72 @@
       "date": "2026-12-28T23:03:15.954710+00:00"
     }
   },
+  "jean-philippe mateta": {
+    "aliases": [
+      "Jean-Philippe Mateta",
+      "Mateta"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Barcelona",
+      "Bayern Munich",
+      "Crystal Palace",
+      "Everton",
+      "Juventus",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jean-philippe mateta",
+    "display_name": "Jean-Philippe Mateta",
+    "current_club": "Crystal Palace",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-29T09:57:21+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:223": {
+        "player_id": "fpl:2026-27:223",
+        "player_code": 231747,
+        "club_id": "fpl:2026-27:team:8",
+        "club_code": 31,
+        "name": "Jean-Philippe Mateta",
+        "aliases": [
+          "Jean-Philippe Mateta",
+          "Mateta"
+        ],
+        "current_club": "Crystal Palace",
+        "position": "Forward",
+        "source": "official_fpl",
+        "observed_at": "2026-12-29T15:45:11.919887+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-29T15:45:11.919887+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Crystal Palace F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+        "observed_at": "2026-12-28T23:03:13.668120+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "manchestereveningnews.co.uk": {
+        "club": "Crystal Palace",
+        "date": "2026-12-26T13:28:42+00:00",
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jean-philippe-mateta-35106507",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26964668",
+      "club": "Crystal Palace F.C.",
+      "date": "2026-12-28T23:03:13.668120+00:00"
+    }
+  },
   "edson alvarez": {
     "aliases": [
       "Edson Alvarez",
@@ -13304,72 +13370,6 @@
       "id": "wikidata:Q103312425",
       "club": "Aston Villa F.C.",
       "date": "2026-12-28T23:03:16.721580+00:00"
-    }
-  },
-  "jean-philippe mateta": {
-    "aliases": [
-      "Jean-Philippe Mateta",
-      "Mateta"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Barcelona",
-      "Bayern Munich",
-      "Crystal Palace",
-      "Everton",
-      "Juventus",
-      "Manchester United",
-      "Other clubs",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jean-philippe mateta",
-    "display_name": "Jean-Philippe Mateta",
-    "current_club": "Crystal Palace",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-29T08:01:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:223": {
-        "player_id": "fpl:2026-27:223",
-        "player_code": 231747,
-        "club_id": "fpl:2026-27:team:8",
-        "club_code": 31,
-        "name": "Jean-Philippe Mateta",
-        "aliases": [
-          "Jean-Philippe Mateta",
-          "Mateta"
-        ],
-        "current_club": "Crystal Palace",
-        "position": "Forward",
-        "source": "official_fpl",
-        "observed_at": "2026-12-29T15:45:11.919887+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-29T15:45:11.919887+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Crystal Palace F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
-        "observed_at": "2026-12-28T23:03:13.668120+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "manchestereveningnews.co.uk": {
-        "club": "Crystal Palace",
-        "date": "2026-12-26T13:28:42+00:00",
-        "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jean-philippe-mateta-35106507",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q26964668",
-      "club": "Crystal Palace F.C.",
-      "date": "2026-12-28T23:03:13.668120+00:00"
     }
   },
   "wilfried singo": {
@@ -309930,6 +309930,22 @@
       "date": "2026-12-29T17:59:12.475361+00:00"
     }
   },
+  "uswnt's cooper": {
+    "aliases": [
+      "USWNT's Cooper"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "uswnt's cooper",
+    "display_name": "USWNT's Cooper",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-29T20:08:35+00:00"
+  },
   "bruna biancardi": {
     "aliases": [
       "Bruna Biancardi"
@@ -310781,6 +310797,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T18:00:50+00:00"
+  },
+  "newcastle's matthias jaissle sends": {
+    "aliases": [
+      "Newcastle’s Matthias Jaissle Sends"
+    ],
+    "clubs_linked": [
+      "Newcastle United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "newcastle's matthias jaissle sends",
+    "display_name": "Newcastle’s Matthias Jaissle Sends",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-29T18:00:00+00:00"
   },
   "museu de historia natural": {
     "aliases": [
@@ -311634,6 +311666,23 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T16:00:08+00:00"
+  },
+  "million nick woltemade": {
+    "aliases": [
+      "Million Nick Woltemade"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Newcastle United"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "million nick woltemade",
+    "display_name": "Million Nick Woltemade",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-29T16:00:00+00:00"
   },
   "pacome zouzoua": {
     "aliases": [
@@ -331646,22 +331695,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-24T09:08:35+00:00"
-  },
-  "uswnt's cooper": {
-    "aliases": [
-      "USWNT's Cooper"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "uswnt's cooper",
-    "display_name": "USWNT's Cooper",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-24T09:04:07+00:00"
   },
   "gamba osaka": {
     "aliases": [
