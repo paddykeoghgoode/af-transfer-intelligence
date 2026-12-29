@@ -54,6 +54,25 @@ def season_record(player,team):
     return dict(record,team=team['short_name'])
 
 
+def pending_articles(rows,cache,now):
+    from collect import PRIORITY_CLUBS
+    from itertools import zip_longest
+    queues=[[],[]]
+    seen=set()
+    for row in rows:
+        url=row.get('url')
+        if not url or row.get('kind')!='transfer' or url in seen:
+            continue
+        seen.add(url)
+        entry=cache.get(url)
+        if entry and (now-entry['checked']<=86400 or
+                      (entry.get('player') and 'headings' in entry and 'snippet' in entry)):
+            continue
+        queues[int(row.get('club') not in PRIORITY_CLUBS)].append(row)
+    for pair in zip_longest(*queues):
+        yield from (row for row in pair if row is not None)
+
+
 def main():
     started=time.monotonic()
     p=Path('data.json')
@@ -105,8 +124,7 @@ def main():
     rows=[r for pair in zip_longest(live,recent) for r in pair if r is not None]
     rows.sort(key=lambda r: (bool(cache.get(r.get('url',''),{}).get('player')), cache.get(r.get('url',''),{}).get('checked',0), bool(r.get('possible_players'))))
     robots={}; attempted=0; hosts=set()
-    for row in rows:
-        if row.get('kind')!='transfer': continue
+    for row in pending_articles(rows,cache,now):
         url=row.get('url','')
         entry=cache.get(url)
         if not entry or ((not entry.get('player') or 'headings' not in entry or 'snippet' not in entry) and now-entry['checked']>86400):
@@ -129,6 +147,7 @@ def main():
                     time.sleep(1)
                     author=row.get('author') or ''
                     result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else ())
+                    entry['byline']=result.get('byline','')
                     entry['snippet']=result.get('snippet','')
                     entry['extraction_status']='player_found' if result.get('player') else 'no_player'
                     entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
@@ -169,6 +188,9 @@ def main():
     # Apply cached evidence to all copies, including those skipped by the request budget.
     for row in rows:
         entry=cache.get(row.get('url',''),{})
+        if not row.get('author') and entry.get('byline'):
+            row['author']=entry['byline']
+            row['author_source']='publisher_article'
         author=row.get('author') or ''
         author_key=normalise(author)
         if entry.get('player') and author_key and normalise(entry['player'])==author_key:
@@ -245,6 +267,8 @@ def main():
             matches=found
         if len(matches)==1:
             identity=next(iter(matches.values()))
+            if normalise(row.get('author') or '') in {normalise(n) for n in [identity['name'],*identity.get('aliases',[])] if n}:
+                continue
             row['player_identity']=identity
             row['possible_players']=[identity['name']]
             row['identity_evidence']='official_roster_name_match' if identity.get('source')=='official_fpl' else 'wikipedia_squad_match'

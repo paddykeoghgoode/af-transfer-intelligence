@@ -116,4 +116,9 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     if len(role_names)>1 or len(hits)>1:
         matched=[]
         role_player=learned_player=identity=None
-    return {'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    # Only propagate a single explicit personal byline, never contact data or profile URLs.
+    names={' '.join(a.split()) for a in parser.authors if re.fullmatch(r"[A-ZÀ-Þ][^\W\d_’']*(?:[’'.-][^\W\d_]+)*(?: [A-ZÀ-Þ][^\W\d_]*(?:[’'.-][^\W\d_]+)*){1,3}",a.strip())}
+    byline=next(iter(names)) if len(names)==1 else ''
+    if re.search(r'\b(team|desk|staff|editor|news|sport|football|transfers|media|admin|by)\b',byline,re.I):
+        byline=''
+    return {'byline':byline,'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
