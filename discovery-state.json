@@ -1469,7 +1469,7 @@
     "status": "checked"
   },
   "extra:arseblog.news": {
-    "checked": 1798329950.034558,
+    "checked": 1798546529.1742241,
     "status": "checked"
   },
   "extra:aspor.com.tr": {
@@ -1834,7 +1834,7 @@
     "status": "unverified"
   },
   "extra:barcauniversal.com": {
-    "checked": 1798329969.0790358,
+    "checked": 1798546529.1742356,
     "status": "checked"
   },
   "feed:https://bavarianfootballworks.com/rss/index.xml": {
@@ -10166,7 +10166,7 @@
     "status": "unverified"
   },
   "daegufc.co.kr": {
-    "checked": 1797910535.579851,
+    "checked": 1798546508.4491322,
     "status": "unverified"
   },
   "gwangjufc.com": {
@@ -10190,7 +10190,7 @@
     "status": "unverified"
   },
   "suwonfc.com": {
-    "checked": 1797910536.6292305,
+    "checked": 1798546501.0766222,
     "status": "unverified"
   },
   "jeju-utd.com": {
@@ -10230,11 +10230,11 @@
     "status": "unverified"
   },
   "starnewskorea.com": {
-    "checked": 1797910536.8074594,
+    "checked": 1798546481.9214518,
     "status": "unverified"
   },
   "ligamx.net": {
-    "checked": 1797910535.3475983,
+    "checked": 1798546475.4991388,
     "status": "unverified"
   },
   "clubamerica.com.mx": {
@@ -10242,7 +10242,7 @@
     "status": "unverified"
   },
   "chivasdecorazon.com.mx": {
-    "checked": 1797910535.1252177,
+    "checked": 1798546476.1776989,
     "status": "unverified"
   },
   "cruzazulfc.com": {
@@ -10250,7 +10250,7 @@
     "status": "unverified"
   },
   "pumas.mx": {
-    "checked": 1797910535.6960018,
+    "checked": 1798546501.2831807,
     "status": "unverified"
   },
   "tigres.com.mx": {
@@ -10290,15 +10290,15 @@
     "status": "unverified"
   },
   "queretarofc.com": {
-    "checked": 1797910533.734098,
+    "checked": 1798546467.7317176,
     "status": "unverified"
   },
   "necaxa.com": {
-    "checked": 1797910537.9437628,
+    "checked": 1798546475.7130728,
     "status": "unverified"
   },
   "atleticosanluis.mx": {
-    "checked": 1797910534.8073652,
+    "checked": 1798546468.9107203,
     "status": "unverified"
   },
   "fcjuarez.com": {
@@ -10341,7 +10341,7 @@
     "status": "validated"
   },
   "daleazul.com": {
-    "checked": 1797910537.6548688,
+    "checked": 1798546467.1709335,
     "status": "unverified"
   },
   "somosinvictos.com": {
@@ -13930,5 +13930,9 @@
       "https://www.alfredopedulla.com/mercato/feed/"
     ],
     "status": "validated"
+  },
+  "extra:uragi.com": {
+    "checked": 1798546544.482406,
+    "status": "checked"
   }
 }
