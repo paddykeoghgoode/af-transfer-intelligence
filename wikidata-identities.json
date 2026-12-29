@@ -146490,5 +146490,82 @@
       "Q193592"
     ],
     "photo_checked": 1798509193.8119068
+  },
+  "Muhammed Cham": {
+    "image_filename": null,
+    "qid": "Q66712649",
+    "name": "Muhammed Cham",
+    "aliases": [
+      "Muhammed Cham Saračević"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q66712649",
+    "checked": 1798511273.965582,
+    "birth_dates": [
+      {
+        "time": "+2000-09-26T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q40"
+    ],
+    "position_ids": [
+      "Q193592"
+    ]
+  },
+  "Osman Bukari": {
+    "image_filename": "Osman Bukari.jpg",
+    "qid": "Q55997480",
+    "name": "Osman Bukari",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q55997480",
+    "checked": 1798511273.9655979,
+    "birth_dates": [
+      {
+        "time": "+1998-12-13T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q117"
+    ],
+    "position_ids": [
+      "Q193592",
+      "Q280658"
+    ],
+    "photo_checked": 1798511275.2781913
+  },
+  "Rade Krunić": {
+    "image_filename": "20140905 U21 AUT BIH BIH23 1045.jpg",
+    "qid": "Q16235543",
+    "name": "Rade Krunić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16235543",
+    "checked": 1798511273.9656131,
+    "birth_dates": [
+      {
+        "time": "+1993-10-07T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q225"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798511275.8802092
   }
 }
