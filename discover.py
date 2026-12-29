@@ -76,8 +76,18 @@ def probe(domain, existing=(), language=None, extra=False):
                 if len(recent)>=2 and fresh: return {"checked":time.time(),"feed":[domain,LANG[lang],url],"status":"validated"}
             except Exception: pass
     return {"checked":time.time(),"status":"unverified"}
+def priority_batch(ordered, preferred, limit):
+    """Prefer specialist hosts while reserving capacity for general publishers."""
+    if limit<=0:
+        return []
+    first=[d for d in ordered if d in preferred][:(limit+1)//2]
+    rest=[d for d in ordered if d not in preferred]
+    return (first+rest+[d for d in ordered if d in preferred and d not in first])[:limit]
+
+
 def main():
-    from collect import FEEDS, CLUB_SOURCES
+    from collect import FEEDS, CLUB_SOURCES, priority_hosts
+    preferred=priority_hosts()
     path=Path("discovery-state.json")
     state=json.loads(path.read_text()) if path.exists() else {}
     domains=list(dict.fromkeys(Path("discovery-domains.txt").read_text().split()))
@@ -86,13 +96,13 @@ def main():
     known={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='reachable'}
     failed={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='failed'}-known
     specialists={d for ds in CLUB_SOURCES.values() for d in ds}
-    domains=list(dict.fromkeys(sorted(failed)+domains))
+    domains=list(dict.fromkeys(sorted(failed)+domains+sorted(preferred)))
     failed_lang={host(f["url"]):f.get("language") for f in previous.get("sources",[]) if f.get("status")=="failed"}
     candidates=[d for d in domains if d not in known and re.fullmatch(r"[a-z0-9.-]+",d) and (d in failed or not state.get(d,{}).get("feed")) and time.time()-state.get(d,{}).get("checked",0)>(86400 if d in failed else 7*86400)]
     ordered=sorted(candidates,key=lambda d:state.get(d,{}).get("checked",0))
     priority=([d for d in ordered if d in failed]+[d for d in ordered if d in specialists and d not in failed])[:48]
     limit=int(os.environ.get("AF_DISCOVERY_BATCH","120"))
-    batch=(priority+[d for d in ordered if d not in priority])[:limit]
+    batch=priority_batch(priority+[d for d in ordered if d not in priority],preferred,limit)
     with ThreadPoolExecutor(max_workers=24) as pool:
         for d,result in zip(batch,pool.map(lambda d:probe(d,language=failed_lang.get(d)),batch)):
             if result.get("feed") or not state.get(d,{}).get("feed"): state[d]=result
@@ -101,7 +111,7 @@ def main():
     byhost={}
     for f in previous.get("sources",[]):
         if f.get("status")=="reachable": byhost.setdefault(host(f["url"]),[]).append(f)
-    extra_domains=[d for d in sorted(byhost,key=lambda d:state.get("extra:"+d,{}).get("checked",0)) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>2*86400  ][:int(os.environ.get("AF_EXTRA_BATCH","24"))]
+    extra_domains=priority_batch([d for d in sorted(byhost,key=lambda d:state.get("extra:"+d,{}).get("checked",0)) if d and time.time()-state.get("extra:"+d,{}).get("checked",0)>2*86400],preferred,int(os.environ.get("AF_EXTRA_BATCH","24")))
     def extra_probe(d):
         urls=[f["url"] for f in byhost[d]]+[f[2] for f in FEEDS if host(f[2])==d]+[v["feed"][2] for v in state.values() if v.get("feed") and host(v["feed"][2])==d]
         return probe(d,urls,byhost[d][0].get("language"),True)
@@ -110,6 +120,9 @@ def main():
             if result.get("feed"):
                 state["feed:"+result["feed"][2]]=result
             state["extra:"+d]={"checked":time.time(),"status":"checked"}
-    path.write_text(json.dumps(state,indent=2))
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state,indent=2))
+    tmp.replace(path)
+    print("Priority publishers checked",len(preferred.intersection(batch+extra_domains)), "of",len(batch)+len(extra_domains))
     print("Candidates",len(domains),"tested",len(state),"validated",sum(bool(v.get("feed")) for v in state.values()))
 if __name__=="__main__": main()
