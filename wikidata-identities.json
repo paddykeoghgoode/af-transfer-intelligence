@@ -146567,5 +146567,72 @@
       "Q193592"
     ],
     "photo_checked": 1798511275.8802092
+  },
+  "Savo Radanović": {
+    "image_filename": null,
+    "qid": "Q132435032",
+    "name": "Savo Radanović",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q132435032",
+    "checked": 1798520480.0721185,
+    "birth_dates": [
+      {
+        "time": "+2009-02-28T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q403"
+    ],
+    "position_ids": []
+  },
+  "Stefan Gudelj": {
+    "image_filename": null,
+    "qid": "Q135840837",
+    "name": "Stefan Gudelj",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q135840837",
+    "checked": 1798520480.0721316,
+    "birth_dates": [
+      {
+        "time": "+2006-05-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": []
+  },
+  "Timi Max Elšnik": {
+    "image_filename": "Timi Max Elšnik 2025.png",
+    "qid": "Q26837688",
+    "name": "Timi Max Elšnik",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q26837688",
+    "checked": 1798520480.0721424,
+    "birth_dates": [
+      {
+        "time": "+1998-04-29T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q215"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798520481.3350859
   }
 }
