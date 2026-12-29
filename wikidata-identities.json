@@ -146404,5 +146404,91 @@
       "Q193592"
     ],
     "photo_checked": 1798506914.4598231
+  },
+  "Miloš Veljković": {
+    "image_filename": "Miloš Veljković.jpg",
+    "qid": "Q16237064",
+    "name": "Miloš Veljković",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16237064",
+    "checked": 1798509191.3725307,
+    "birth_dates": [
+      {
+        "time": "+1995-09-26T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q39",
+      "Q403"
+    ],
+    "position_ids": [
+      "Q336286"
+    ],
+    "photo_checked": 1798509192.5979705
+  },
+  "Mirko Ivanić": {
+    "image_filename": "Marko ivanic.jpg",
+    "qid": "Q16235465",
+    "name": "Mirko Ivanić",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q16235465",
+    "checked": 1798509191.3725467,
+    "birth_dates": [
+      {
+        "time": "+1993-09-13T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q236",
+      "Q403"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798509193.22127
+  },
+  "Mohammad Abu Fani": {
+    "image_filename": "Mohammad Abu Fani, June 2023 (GPOABG145038) (cropped).jpeg",
+    "qid": "Q30080367",
+    "name": "Mohammad Abu Ichsa",
+    "aliases": [
+      "Abu Fani, Mohammad",
+      "Mohammad Abo-Fani",
+      "Mohammad Abu-Fani",
+      "Mohamad Abu Fani",
+      "Mohamad Abo Fani",
+      "Mohammed Abu Fani",
+      "Mohamed Abo Fani",
+      "Mohamed Abu Fani"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q30080367",
+    "checked": 1798509191.3725626,
+    "birth_dates": [
+      {
+        "time": "+1998-04-27T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q801"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798509193.8119068
   }
 }
