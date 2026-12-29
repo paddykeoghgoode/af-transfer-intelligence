@@ -37,7 +37,16 @@ jobs:
           AF_DISCOVERY_BATCH: '10'
           AF_EXTRA_BATCH: '3'
         run: python3 discover.py
+      - name: Restore parsed feed cache
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: .af-rss
+          key: rss-v1-${{ hashFiles('collect.py', 'article_url.py', 'source_recovery.py', 'league_desks.py') }}-${{ github.run_id }}
+          restore-keys: rss-v1-${{ hashFiles('collect.py', 'article_url.py', 'source_recovery.py', 'league_desks.py') }}-
       - name: Collect RSS reports
+        env:
+          AF_RSS_CACHE: '1'
         run: python3 collect.py
       - uses: actions/setup-python@v5
         if: github.event_name == 'workflow_dispatch'

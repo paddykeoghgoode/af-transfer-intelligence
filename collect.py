@@ -166,6 +166,28 @@ def transient_error(error):
             or isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
 
 
+def cached_feed(path, digest, now):
+    """Reuse only an identical response. Re-evaluate the rolling publication boundary."""
+    try:
+        if path.stat().st_size>4000000:
+            return None
+        entry=json.loads(path.read_text())
+        if entry['digest']!=digest or not now-dt.timedelta(hours=6)<date(entry['at'])<=now:
+            return None
+        latest=date(entry['latest'])
+        if latest is None or latest>now+dt.timedelta(minutes=10):
+            return None
+        rows=[]
+        for row in entry['items']:
+            if not isinstance(row,dict) or not all(isinstance(row[k],str) for k in ('id','title','url','club','date','kind','source','language')):
+                return None
+            if now-dt.timedelta(days=3)<=date(row['date'])<=now+dt.timedelta(minutes=10):
+                rows.append(row)
+        return rows,latest
+    except (OSError,ValueError,TypeError,KeyError,AttributeError):
+        return None
+
+
 def fetch(feed):
     name,lang,url=feed
     source = dict(title=name, language=lang, url=url, status="failed", reports=0,
@@ -188,6 +210,16 @@ def fetch(feed):
         if b"<!DOCTYPE" in raw.upper():
             source['failure_detail']='doctype'
             raise ValueError('unsafe XML')
+        cache_path=None
+        if os.getenv('AF_RSS_CACHE')=='1':
+            cache_path=Path('.af-rss')/(hashlib.sha256(json.dumps(list(feed)).encode()).hexdigest()+'.json')
+            digest=hashlib.sha256(raw).hexdigest()
+            cached=cached_feed(cache_path,digest,NOW)
+            if cached is not None:
+                rows,latest=cached
+                return rows,dict(source,status='reachable',reports=len(rows),latest_entry=latest.isoformat(),
+                                 freshness='recent' if latest>=NOW-dt.timedelta(days=3) else 'stale',reused=True)
+        cacheable=True
         root=ET.fromstring(raw)
         if root.tag.split('}')[-1] not in ('rss','feed','RDF'):
             source['failure_detail']='not_feed'
@@ -201,6 +233,8 @@ def fetch(feed):
             if "@" in author or "<" in author: author=""
             link=article_link(e, url)
             d=article_date(e)
+            if d and d>NOW+dt.timedelta(minutes=10):
+                cacheable=False
             if not title or not link or not d or d > NOW + dt.timedelta(minutes=10):
                 continue
             if latest is None or d > latest:
@@ -224,6 +258,12 @@ def fetch(feed):
         if latest:
             source["latest_entry"] = latest.isoformat()
             source["freshness"] = "recent" if latest >= NOW - dt.timedelta(days=3) else "stale"
+        if cache_path and latest and cacheable:
+            try:
+                cache_path.parent.mkdir(exist_ok=True)
+                write_snapshot(cache_path,dict(digest=digest,at=NOW.isoformat(),latest=latest.isoformat(),items=rows))
+            except OSError:
+                pass
         return rows, dict(source, status="reachable", reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
@@ -663,6 +703,7 @@ def main(publish_health=False):
         for i,result in zip(order,pool.map(fetch,[FEEDS[i] for i in order])):
             results[i]=result
     sources=[s for _,s in results]
+    print('Unchanged feeds reused:',sum(bool(s.pop('reused',False)) for s in sources))
     for batch,source in results:
         source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})
         source['unique_reports']=len({key for x in batch if (key:=article_key(x['url']))})
