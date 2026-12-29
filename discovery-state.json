@@ -1428,7 +1428,7 @@
     "status": "validated"
   },
   "extra:afrik-foot.com": {
-    "checked": 1798329946.130245,
+    "checked": 1798527486.5567985,
     "status": "checked"
   },
   "feed:https://ajansspor.com/rss/football": {
@@ -1441,23 +1441,23 @@
     "status": "validated"
   },
   "extra:ajansspor.com": {
-    "checked": 1798329947.8188493,
+    "checked": 1798527521.923608,
     "status": "checked"
   },
   "extra:aleagues.com.au": {
-    "checked": 1798329947.8188553,
+    "checked": 1798527521.9236195,
     "status": "checked"
   },
   "extra:alfredopedulla.com": {
-    "checked": 1798329947.818859,
+    "checked": 1798527521.9236262,
     "status": "checked"
   },
   "extra:allnigeriasoccer.com": {
-    "checked": 1798329947.8188617,
+    "checked": 1798527521.9236305,
     "status": "checked"
   },
   "extra:anfieldwatch.co.uk": {
-    "checked": 1798329947.8188646,
+    "checked": 1798527521.9236338,
     "status": "checked"
   },
   "extra:antenadosnofutebol.com.br": {
@@ -10048,7 +10048,7 @@
     "status": "checked"
   },
   "tochigisc.jp": {
-    "checked": 1797910511.0364902,
+    "checked": 1798527472.834053,
     "status": "unverified"
   },
   "thespakusatsu.jp": {
@@ -10060,15 +10060,15 @@
     "status": "unverified"
   },
   "ardija.co.jp": {
-    "checked": 1797910525.3707738,
+    "checked": 1798527474.8066306,
     "status": "unverified"
   },
   "verdy.co.jp": {
-    "checked": 1797910522.789862,
+    "checked": 1798527475.311568,
     "status": "unverified"
   },
   "zelvia.co.jp": {
-    "checked": 1797910522.6293416,
+    "checked": 1798527474.5928447,
     "status": "unverified"
   },
   "yokohamafc.com": {
@@ -10084,27 +10084,27 @@
     "status": "unverified"
   },
   "kataller.co.jp": {
-    "checked": 1797910522.5182555,
+    "checked": 1798527476.5180326,
     "status": "unverified"
   },
   "zweigen-kanazawa.jp": {
-    "checked": 1797910510.011591,
+    "checked": 1798527469.658832,
     "status": "unverified"
   },
   "renofa.com": {
-    "checked": 1797910525.1824133,
+    "checked": 1798527474.9943442,
     "status": "unverified"
   },
   "v-varen.com": {
-    "checked": 1797910507.82891,
+    "checked": 1798527468.5455499,
     "status": "unverified"
   },
   "oita-trinita.co.jp": {
-    "checked": 1797910527.3744528,
+    "checked": 1798527476.4027877,
     "status": "unverified"
   },
   "roasso-k.com": {
-    "checked": 1797910522.7229335,
+    "checked": 1798527475.297525,
     "status": "unverified"
   },
   "fc-ryukyu.com": {
@@ -10112,11 +10112,11 @@
     "status": "unverified"
   },
   "japan-football.net": {
-    "checked": 1797910512.8299785,
+    "checked": 1798527473.4074125,
     "status": "unverified"
   },
   "jsgoal.jp": {
-    "checked": 1797910530.434711,
+    "checked": 1798527485.016804,
     "status": "unverified"
   },
   "blog.domesoccer.jp": {
@@ -10129,35 +10129,40 @@
     "status": "validated"
   },
   "uragi.com": {
-    "checked": 1797910523.6195178,
-    "status": "unverified"
+    "checked": 1798527444.0270534,
+    "feed": [
+      "uragi.com",
+      "Japanese",
+      "https://uragi.com/feed"
+    ],
+    "status": "validated"
   },
   "kleague.com": {
-    "checked": 1797910520.3928475,
+    "checked": 1798527475.2589235,
     "status": "unverified"
   },
   "fcseoul.com": {
-    "checked": 1797910514.108115,
+    "checked": 1798527474.5258126,
     "status": "unverified"
   },
   "uhdfc.com": {
-    "checked": 1797910522.7410023,
+    "checked": 1798527474.5941207,
     "status": "unverified"
   },
   "hyundai-motorsfc.com": {
-    "checked": 1797910507.803156,
+    "checked": 1798527467.2642813,
     "status": "unverified"
   },
   "bluewings.kr": {
-    "checked": 1797910511.991097,
+    "checked": 1798527470.8535914,
     "status": "unverified"
   },
   "steelers.co.kr": {
-    "checked": 1797910524.266037,
+    "checked": 1798527474.3696089,
     "status": "unverified"
   },
   "incheonutd.com": {
-    "checked": 1797910516.853254,
+    "checked": 1798527474.3737721,
     "status": "unverified"
   },
   "daegufc.co.kr": {
@@ -10169,15 +10174,15 @@
     "status": "unverified"
   },
   "gangwon-fc.com": {
-    "checked": 1797910531.7863688,
+    "checked": 1798527479.1596942,
     "status": "unverified"
   },
   "dcfc.co.kr": {
-    "checked": 1797910527.1078258,
+    "checked": 1798527470.2858293,
     "status": "unverified"
   },
   "seongnamfc.com": {
-    "checked": 1797910527.5160906,
+    "checked": 1798527463.8330176,
     "status": "unverified"
   },
   "busanipark.com": {
@@ -10189,7 +10194,7 @@
     "status": "unverified"
   },
   "jeju-utd.com": {
-    "checked": 1797910533.2850807,
+    "checked": 1798527476.8993118,
     "status": "unverified"
   },
   "fc-anyang.com": {
@@ -10197,11 +10202,11 @@
     "status": "unverified"
   },
   "ansangreeners.com": {
-    "checked": 1797910519.2777078,
+    "checked": 1798527445.1527352,
     "status": "unverified"
   },
   "bucheonfc.com": {
-    "checked": 1797910515.62308,
+    "checked": 1798527440.47095,
     "status": "unverified"
   },
   "seoulelandfc.com": {
@@ -10241,7 +10246,7 @@
     "status": "unverified"
   },
   "cruzazulfc.com": {
-    "checked": 1797910528.2433884,
+    "checked": 1798527441.826349,
     "status": "unverified"
   },
   "pumas.mx": {
@@ -10253,11 +10258,11 @@
     "status": "unverified"
   },
   "rayados.com": {
-    "checked": 1797910531.6651645,
+    "checked": 1798527447.9645383,
     "status": "unverified"
   },
   "pachucafutbol.com": {
-    "checked": 1797910528.306279,
+    "checked": 1798527441.8877451,
     "status": "unverified"
   },
   "clubleon.mx": {
@@ -10277,7 +10282,7 @@
     "status": "unverified"
   },
   "club-tijuana.com": {
-    "checked": 1797910531.8065164,
+    "checked": 1798527446.7397916,
     "status": "unverified"
   },
   "clubpuebla.com": {
@@ -13905,6 +13910,24 @@
       "africatopsports.com",
       "French",
       "https://africatopsports.com/category/transfer-rumours/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://afrik-foot.com/category/transfer-rumours/feed/": {
+    "checked": 1798527486.556668,
+    "feed": [
+      "afrik-foot.com",
+      "French",
+      "https://afrik-foot.com/category/transfer-rumours/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.alfredopedulla.com/mercato/feed/": {
+    "checked": 1798527496.4870872,
+    "feed": [
+      "alfredopedulla.com",
+      "Italian",
+      "https://www.alfredopedulla.com/mercato/feed/"
     ],
     "status": "validated"
   }
