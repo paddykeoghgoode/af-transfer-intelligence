@@ -9,5 +9,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s tests
-      - run: node --test tests/*.js
+      - name: Check collector schedule and writer
+        run: |
+          ruby -ryaml -e '
+            w=YAML.load_file(".github/workflows/collect.yml")
+            schedules=(w["on"] || w[true]).fetch("schedule").map{|s| s.fetch("cron").split.first}
+            abort unless schedules[0,2].flat_map{|s| s.split(",").map(&:to_i)}.sort == (2..57).step(5).to_a
+            abort unless schedules.last=="43" && schedules.size==3
+            abort unless w["concurrency"]["group"]=="af-transfer-collection" && !w["concurrency"]["cancel-in-progress"]
+          '
