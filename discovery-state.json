@@ -323,7 +323,7 @@
     "status": "validated"
   },
   "foot01.com": {
-    "checked": 1798547469.372783,
+    "checked": 1798652638.984705,
     "status": "unverified"
   },
   "footballtoday.com": {
@@ -1890,7 +1890,7 @@
     "status": "validated"
   },
   "extra:cagliarinews24.com": {
-    "checked": 1798329983.6512163,
+    "checked": 1798652745.604079,
     "status": "checked"
   },
   "feed:https://calcioline.com/feed/": {
@@ -10198,7 +10198,7 @@
     "status": "unverified"
   },
   "fc-anyang.com": {
-    "checked": 1797910547.4301367,
+    "checked": 1798652673.4560816,
     "status": "unverified"
   },
   "ansangreeners.com": {
@@ -10266,7 +10266,7 @@
     "status": "unverified"
   },
   "clubleon.mx": {
-    "checked": 1797910548.9150748,
+    "checked": 1798652663.801557,
     "status": "unverified"
   },
   "tolucafc.com": {
@@ -10278,7 +10278,7 @@
     "status": "unverified"
   },
   "clubsantos.mx": {
-    "checked": 1797910546.3684413,
+    "checked": 1798652657.3357596,
     "status": "unverified"
   },
   "club-tijuana.com": {
@@ -10345,7 +10345,7 @@
     "status": "unverified"
   },
   "somosinvictos.com": {
-    "checked": 1797910550.1635828,
+    "checked": 1798652652.2826593,
     "status": "unverified"
   },
   "multimedios.com": {
@@ -10357,7 +10357,7 @@
     "status": "unverified"
   },
   "excelsior.com.mx": {
-    "checked": 1797910547.6535137,
+    "checked": 1798652644.9041774,
     "status": "unverified"
   },
   "milenio.com": {
@@ -10373,7 +10373,7 @@
     "status": "unverified"
   },
   "elsoldepuebla.com.mx": {
-    "checked": 1797910544.7340853,
+    "checked": 1798652640.445579,
     "status": "unverified"
   },
   "elsoldehermosillo.com.mx": {
@@ -10393,7 +10393,7 @@
     "status": "unverified"
   },
   "eldiariodechihuahua.mx": {
-    "checked": 1797910549.6555014,
+    "checked": 1798652647.430366,
     "status": "unverified"
   },
   "eldiario.mx": {
@@ -10410,7 +10410,7 @@
     "status": "validated"
   },
   "elsiglodetorreon.com.mx": {
-    "checked": 1797910546.1643388,
+    "checked": 1798652634.646205,
     "status": "unverified"
   },
   "elhorizonte.mx": {
@@ -10442,7 +10442,7 @@
     "status": "unverified"
   },
   "independiente-medellin.com": {
-    "checked": 1797910549.1272054,
+    "checked": 1798652633.1112382,
     "status": "unverified"
   },
   "independiente-santafe.com": {
@@ -12376,11 +12376,11 @@
     "status": "checked"
   },
   "extra:manchesterunitedlatestnews.com": {
-    "checked": 1798389934.9653769,
+    "checked": 1798652745.6040623,
     "status": "checked"
   },
   "extra:thebusbybabe.sbnation.com": {
-    "checked": 1798389934.9653869,
+    "checked": 1798652745.6040745,
     "status": "checked"
   },
   "extra:reddevilarmada.com": {
@@ -13956,5 +13956,162 @@
       "https://www.manutdnews.com/tag/transfer-news/feed/"
     ],
     "status": "validated"
+  },
+  "supplied:https://feeds.bbci.co.uk/sport/football/rss.xml": {
+    "checked": 1798652686.8498707,
+    "status": "unverified"
+  },
+  "supplied:https://www.theguardian.com/football/transfer-window/rss": {
+    "checked": 1798652673.9426503,
+    "feed": [
+      "theguardian.com",
+      "English",
+      "https://www.theguardian.com/football/transfer-window/rss"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://talksport.com/football/transfers/feed/": {
+    "checked": 1798652688.8063183,
+    "status": "unverified"
+  },
+  "supplied:https://www.caughtoffside.com/tags/transfer-news/feed/": {
+    "checked": 1798652678.839631,
+    "feed": [
+      "caughtoffside.com",
+      "English",
+      "https://www.caughtoffside.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.football365.com/transfer-gossip/feed": {
+    "checked": 1798652674.9206119,
+    "feed": [
+      "football365.com",
+      "English",
+      "https://football365.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.teamtalk.com/feed": {
+    "checked": 1798652674.694753,
+    "feed": [
+      "teamtalk.com",
+      "English",
+      "https://www.teamtalk.com/feed"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.90min.com/posts.rss": {
+    "checked": 1798652678.6240978,
+    "status": "unverified"
+  },
+  "supplied:https://www.skysports.com/rss/12040": {
+    "checked": 1798652700.5566485,
+    "status": "unverified"
+  },
+  "supplied:https://www.eyefootball.com/rss": {
+    "checked": 1798652707.9752483,
+    "feed": [
+      "eyefootball.com",
+      "English",
+      "https://www.eyefootball.com/rss_news_main.xml"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.sportsmole.co.uk/football/transfer-talk/rss.xml": {
+    "checked": 1798652675.121369,
+    "feed": [
+      "sportsmole.co.uk",
+      "English",
+      "https://sportsmole.co.uk/rss.xml"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.justarsenal.com/category/arsenal-transfer-rumours/feed": {
+    "checked": 1798652678.3240702,
+    "feed": [
+      "justarsenal.com",
+      "English",
+      "https://www.justarsenal.com/feed"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.thisisanfield.com/liverpool-fc-transfer-rumours/feed/": {
+    "checked": 1798652674.1427262,
+    "feed": [
+      "thisisanfield.com",
+      "English",
+      "https://thisisanfield.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://thepeoplesperson.com/feed/": {
+    "checked": 1798652674.8663404,
+    "feed": [
+      "thepeoplesperson.com",
+      "English",
+      "https://thepeoplesperson.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://strettynews.com/feed/": {
+    "checked": 1798652709.1902187,
+    "status": "unverified"
+  },
+  "supplied:https://cityxtra.co.uk/feed/": {
+    "checked": 1798652675.6154118,
+    "feed": [
+      "cityxtra.co.uk",
+      "English",
+      "https://cityxtra.co.uk/rss/CITYXTRA/full"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.chelsea-news.co/feed/": {
+    "checked": 1798652688.1517353,
+    "status": "unverified"
+  },
+  "supplied:https://www.spurs-web.com/feed/": {
+    "checked": 1798652675.3655002,
+    "feed": [
+      "spurs-web.com",
+      "English",
+      "https://www.spurs-web.com/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.themag.co.uk/feed/": {
+    "checked": 1798652699.5403097,
+    "status": "unverified"
+  },
+  "supplied:https://www.football-espana.net/feed": {
+    "checked": 1798652676.9829493,
+    "feed": [
+      "football-espana.net",
+      "English",
+      "https://www.football-espana.net/feed"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://football-italia.net/feed/": {
+    "checked": 1798652679.1362007,
+    "feed": [
+      "football-italia.net",
+      "English",
+      "https://football-italia.net/feed/"
+    ],
+    "status": "validated"
+  },
+  "supplied:https://www.getfootballnewsfrance.com/feed/": {
+    "checked": 1798652704.0955663,
+    "status": "unverified"
+  },
+  "supplied:https://www.getfootballnewsitaly.com/feed/": {
+    "checked": 1798652704.5087717,
+    "status": "unverified"
+  },
+  "supplied:https://www.getfootballnewsgermany.com/feed/": {
+    "checked": 1798652710.0338557,
+    "status": "unverified"
   }
 }
