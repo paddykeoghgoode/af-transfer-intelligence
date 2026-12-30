@@ -1,4 +1,68 @@
 {
+  "luis henrique": {
+    "aliases": [
+      "Luis Henrique"
+    ],
+    "clubs_linked": [
+      "Inter Milan",
+      "Juventus",
+      "Marseille",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "luis henrique",
+    "display_name": "Luis Henrique",
+    "current_club": "Inter Milan",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T08:31:39+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Inter Milan": {
+        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+        "observed_at": "2026-12-28T17:46:18.779870+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Luis_Henrique_(footballer,_born_2001)",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q85782624": {
+        "qid": "Q85782624",
+        "name": "Luis Henrique",
+        "aliases": [
+          "Luis Henrique Tomaz de Lima"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q85782624",
+        "checked": 1798107434.2035093,
+        "birth_dates": [
+          {
+            "time": "+2001-12-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q155"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q85782624",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:22.398321+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q85782624",
+      "club": "Inter Milan",
+      "date": "2026-12-28T17:46:18.779870+00:00"
+    }
+  },
   "john stones": {
     "aliases": [
       "John Stones"
@@ -233,6 +297,175 @@
       "date": "2026-12-29T23:35:44.233005+00:00"
     }
   },
+  "ruben van bommel": {
+    "aliases": [
+      "Ruben van Bommel"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "PSV"
+    ],
+    "identity_status": "verified",
+    "display_name": "Ruben van Bommel",
+    "candidate_key": "ruben van bommel",
+    "wiki_memberships": {
+      "PSV Eindhoven": {
+        "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+        "observed_at": "2026-12-28T17:46:26.294755+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ruben_van_Bommel",
+        "position": "FW"
+      }
+    },
+    "current_club": "PSV Eindhoven",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113472436": {
+        "qid": "Q113472436",
+        "name": "Ruben van Bommel",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113472436",
+        "checked": 1798107750.5663898,
+        "birth_dates": [
+          {
+            "time": "+2004-08-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29999"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q113472436",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:31.823695+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T08:15:00+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q113472436",
+      "club": "PSV Eindhoven",
+      "date": "2026-12-28T17:46:26.294755+00:00"
+    }
+  },
+  "jonathan tah": {
+    "aliases": [
+      "Jonathan Tah"
+    ],
+    "clubs_linked": [
+      "Bayern Munich"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jonathan tah",
+    "display_name": "Jonathan Tah",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T08:15:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jonathan_Tah",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q14640027": {
+        "qid": "Q14640027",
+        "name": "Jonathan Tah",
+        "aliases": [
+          "Jonathan Glao Tah"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q14640027",
+        "checked": 1798106969.1119053,
+        "birth_dates": [
+          {
+            "time": "+1996-02-11T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183"
+        ],
+        "position_ids": [
+          "Q268258",
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q14640027",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q14640027",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
+    }
+  },
+  "enzo fernandez": {
+    "aliases": [
+      "Enzo",
+      "Enzo Fernandez",
+      "Enzo Fernández"
+    ],
+    "clubs_linked": [
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "display_name": "Enzo Fernández",
+    "candidate_key": "enzo fernandez",
+    "authoritative_identities": {
+      "fpl:2026-27:155": {
+        "player_id": "fpl:2026-27:155",
+        "player_code": 448047,
+        "club_id": "fpl:2026-27:team:15",
+        "club_code": 43,
+        "name": "Enzo Fernández",
+        "aliases": [
+          "Enzo",
+          "Enzo Fernández"
+        ],
+        "current_club": "Man City",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2026-12-30T02:24:35.770453+00:00"
+      }
+    },
+    "current_club": "Man City",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-30T02:24:35.770453+00:00",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T08:04:30+00:00",
+    "wiki_memberships": {
+      "Manchester City F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+        "observed_at": "2026-12-28T23:03:12.180043+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Enzo_Fernández",
+        "position": "MF"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96105248",
+      "club": "Manchester City F.C.",
+      "date": "2026-12-28T23:03:12.180043+00:00"
+    }
+  },
   "amin chiakha": {
     "aliases": [
       "Amin Chiakha"
@@ -297,6 +530,66 @@
       "id": "wikidata:Q126082751",
       "club": "Rosenborg BK",
       "date": "2026-12-29T05:00:53.335219+00:00"
+    }
+  },
+  "jamal musiala": {
+    "aliases": [
+      "Jamal Musiala"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Chelsea"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jamal musiala",
+    "display_name": "Jamal Musiala",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T08:00:00+00:00",
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jamal_Musiala",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q96072055": {
+        "qid": "Q96072055",
+        "name": "Jamal Musiala",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q96072055",
+        "checked": 1798106969.1118839,
+        "birth_dates": [
+          {
+            "time": "+2003-02-26T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145",
+          "Q183"
+        ],
+        "position_ids": [
+          "Q90326494"
+        ],
+        "player_id": "wikidata:Q96072055",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96072055",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "ilias akhomach": {
@@ -1839,70 +2132,6 @@
       "id": "wikidata:Q65675442",
       "club": "Manchester United F.C.",
       "date": "2026-12-28T19:17:44.647468+00:00"
-    }
-  },
-  "luis henrique": {
-    "aliases": [
-      "Luis Henrique"
-    ],
-    "clubs_linked": [
-      "Inter Milan",
-      "Juventus",
-      "Marseille",
-      "Other clubs",
-      "Roma"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "luis henrique",
-    "display_name": "Luis Henrique",
-    "current_club": "Inter Milan",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T06:33:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Inter Milan": {
-        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
-        "observed_at": "2026-12-28T17:46:18.779870+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Luis_Henrique_(footballer,_born_2001)",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q85782624": {
-        "qid": "Q85782624",
-        "name": "Luis Henrique",
-        "aliases": [
-          "Luis Henrique Tomaz de Lima"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q85782624",
-        "checked": 1798107434.2035093,
-        "birth_dates": [
-          {
-            "time": "+2001-12-14T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q155"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q85782624",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:22.398321+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q85782624",
-      "club": "Inter Milan",
-      "date": "2026-12-28T17:46:18.779870+00:00"
     }
   },
   "jarell quansah": {
@@ -5509,63 +5738,6 @@
       "date": "2026-12-28T19:18:00.637640+00:00"
     }
   },
-  "ruben van bommel": {
-    "aliases": [
-      "Ruben van Bommel"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "PSV"
-    ],
-    "identity_status": "verified",
-    "display_name": "Ruben van Bommel",
-    "candidate_key": "ruben van bommel",
-    "wiki_memberships": {
-      "PSV Eindhoven": {
-        "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
-        "observed_at": "2026-12-28T17:46:26.294755+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ruben_van_Bommel",
-        "position": "FW"
-      }
-    },
-    "current_club": "PSV Eindhoven",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q113472436": {
-        "qid": "Q113472436",
-        "name": "Ruben van Bommel",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q113472436",
-        "checked": 1798107750.5663898,
-        "birth_dates": [
-          {
-            "time": "+2004-08-03T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29999"
-        ],
-        "position_ids": [],
-        "player_id": "wikidata:Q113472436",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:31.823695+00:00"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T20:15:00+00:00",
-    "portrait_claim": {
-      "id": "wikidata:Q113472436",
-      "club": "PSV Eindhoven",
-      "date": "2026-12-28T17:46:26.294755+00:00"
-    }
-  },
   "yanis massolin": {
     "aliases": [
       "Yanis Massolin"
@@ -7216,67 +7388,6 @@
       "id": "wikidata:Q131638263",
       "club": "Stade Brestois 29",
       "date": "2026-12-30T06:21:30.486660+00:00"
-    }
-  },
-  "jonathan tah": {
-    "aliases": [
-      "Jonathan Tah"
-    ],
-    "clubs_linked": [
-      "Bayern Munich"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jonathan tah",
-    "display_name": "Jonathan Tah",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-29T18:45:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jonathan_Tah",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q14640027": {
-        "qid": "Q14640027",
-        "name": "Jonathan Tah",
-        "aliases": [
-          "Jonathan Glao Tah"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q14640027",
-        "checked": 1798106969.1119053,
-        "birth_dates": [
-          {
-            "time": "+1996-02-11T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q183"
-        ],
-        "position_ids": [
-          "Q268258",
-          "Q336286"
-        ],
-        "player_id": "wikidata:Q14640027",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q14640027",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "fabian rieder": {
@@ -26306,66 +26417,6 @@
       "date": "2026-12-28T23:03:14.856490+00:00"
     }
   },
-  "jamal musiala": {
-    "aliases": [
-      "Jamal Musiala"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Chelsea"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jamal musiala",
-    "display_name": "Jamal Musiala",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-28T07:00:29+00:00",
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jamal_Musiala",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q96072055": {
-        "qid": "Q96072055",
-        "name": "Jamal Musiala",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q96072055",
-        "checked": 1798106969.1118839,
-        "birth_dates": [
-          {
-            "time": "+2003-02-26T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q145",
-          "Q183"
-        ],
-        "position_ids": [
-          "Q90326494"
-        ],
-        "player_id": "wikidata:Q96072055",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q96072055",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
-    }
-  },
   "noussair mazraoui": {
     "aliases": [
       "Mazraoui",
@@ -35678,57 +35729,6 @@
       "id": "wikidata:Q44963860",
       "club": "Wrexham A.F.C.",
       "date": "2026-12-29T05:00:55.219650+00:00"
-    }
-  },
-  "enzo fernandez": {
-    "aliases": [
-      "Enzo",
-      "Enzo Fernandez",
-      "Enzo Fernández"
-    ],
-    "clubs_linked": [
-      "Chelsea",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "display_name": "Enzo Fernández",
-    "candidate_key": "enzo fernandez",
-    "authoritative_identities": {
-      "fpl:2026-27:155": {
-        "player_id": "fpl:2026-27:155",
-        "player_code": 448047,
-        "club_id": "fpl:2026-27:team:15",
-        "club_code": 43,
-        "name": "Enzo Fernández",
-        "aliases": [
-          "Enzo",
-          "Enzo Fernández"
-        ],
-        "current_club": "Man City",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2026-12-30T02:24:35.770453+00:00"
-      }
-    },
-    "current_club": "Man City",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-30T02:24:35.770453+00:00",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-26T08:58:13+00:00",
-    "wiki_memberships": {
-      "Manchester City F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
-        "observed_at": "2026-12-28T23:03:12.180043+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Enzo_Fernández",
-        "position": "MF"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q96105248",
-      "club": "Manchester City F.C.",
-      "date": "2026-12-28T23:03:12.180043+00:00"
     }
   },
   "dies janse": {
@@ -310234,6 +310234,22 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-30T02:24:35.770453+00:00"
   },
+  "rinnovo bastoni": {
+    "aliases": [
+      "Rinnovo Bastoni"
+    ],
+    "clubs_linked": [
+      "Inter Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "rinnovo bastoni",
+    "display_name": "Rinnovo Bastoni",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T08:31:45+00:00"
+  },
   "fenerbahce'den galatasaray'a": {
     "aliases": [
       "Fenerbahçe'den Galatasaray'a"
@@ -311162,6 +311178,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T04:07:56+00:00"
+  },
+  "uswnt's cooper": {
+    "aliases": [
+      "USWNT's Cooper"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "uswnt's cooper",
+    "display_name": "USWNT's Cooper",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T03:44:04+00:00"
   },
   "trabzonspor'a gallagher": {
     "aliases": [
@@ -312335,22 +312367,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T20:15:24+00:00"
-  },
-  "uswnt's cooper": {
-    "aliases": [
-      "USWNT's Cooper"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "uswnt's cooper",
-    "display_name": "USWNT's Cooper",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T20:08:35+00:00"
   },
   "bruna biancardi": {
     "aliases": [

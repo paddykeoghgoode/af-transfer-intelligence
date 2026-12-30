@@ -1860,7 +1860,7 @@
     "status": "validated"
   },
   "extra:belfasttelegraph.co.uk": {
-    "checked": 1798329969.079042,
+    "checked": 1798619795.3580613,
     "status": "checked"
   },
   "extra:bernabeudigital.com": {
@@ -2431,11 +2431,11 @@
     "status": "unverified"
   },
   "kingfut.com": {
-    "checked": 1798498771.0919402,
+    "checked": 1798619755.3085368,
     "status": "unverified"
   },
   "madriduniversal.com": {
-    "checked": 1798498781.0477543,
+    "checked": 1798619768.2206023,
     "status": "unverified"
   },
   "record.pt": {
@@ -2473,7 +2473,7 @@
     "status": "unverified"
   },
   "portugoal.net": {
-    "checked": 1798498798.1103797,
+    "checked": 1798619790.3731446,
     "status": "unverified"
   },
   "prensafutbol.cl": {
@@ -6310,7 +6310,7 @@
     "status": "validated"
   },
   "lutontown.co.uk": {
-    "checked": 1798498777.3009584,
+    "checked": 1798619766.3187566,
     "feed": [
       "lutontown.co.uk",
       "English",
@@ -10361,15 +10361,15 @@
     "status": "unverified"
   },
   "milenio.com": {
-    "checked": 1797910543.7348893,
+    "checked": 1798619757.1506703,
     "status": "unverified"
   },
   "elsoldelcentro.com.mx": {
-    "checked": 1797910544.5215998,
+    "checked": 1798619757.1356997,
     "status": "unverified"
   },
   "elsoldetoluca.com.mx": {
-    "checked": 1797910544.687074,
+    "checked": 1798619757.2057376,
     "status": "unverified"
   },
   "elsoldepuebla.com.mx": {
@@ -10377,7 +10377,7 @@
     "status": "unverified"
   },
   "elsoldehermosillo.com.mx": {
-    "checked": 1797910544.2662275,
+    "checked": 1798619756.9245145,
     "status": "unverified"
   },
   "elimparcial.com": {
@@ -12364,7 +12364,7 @@
     "status": "validated"
   },
   "extra:utddistrict.co.uk": {
-    "checked": 1798389926.604959,
+    "checked": 1798619795.3580525,
     "status": "checked"
   },
   "extra:therepublikofmancunia.com": {
@@ -12672,7 +12672,7 @@
     "status": "unverified"
   },
   "spurscommunity.co.uk": {
-    "checked": 1798498764.2049308,
+    "checked": 1798619755.6763072,
     "status": "unverified"
   },
   "extra:centredevils.co.uk": {
@@ -13005,7 +13005,7 @@
     "status": "checked"
   },
   "extra:managingmadrid.com": {
-    "checked": 1798389915.9943345,
+    "checked": 1798619793.0244663,
     "status": "checked"
   },
   "extra:canal-supporters.com": {
@@ -13943,5 +13943,9 @@
       "https://www.empireofthekop.com/category/transfer-rumours/feed/"
     ],
     "status": "validated"
+  },
+  "celticquicknews.co.uk": {
+    "checked": 1798619789.6125114,
+    "status": "unverified"
   }
 }
