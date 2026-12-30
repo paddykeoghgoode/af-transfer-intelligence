@@ -1,4 +1,73 @@
 {
+  "nico paz": {
+    "aliases": [
+      "Nico Paz"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Bayern Munich",
+      "Chelsea",
+      "Inter Milan",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "nico paz",
+    "display_name": "Nico Paz",
+    "current_club": "Como 1907",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T16:32:51+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Como 1907": {
+        "source": "https://en.wikipedia.org/wiki/Como_1907",
+        "observed_at": "2026-12-30T15:06:57.231134+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nico_Paz",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q111336539": {
+        "qid": "Q111336539",
+        "name": "Nico Paz",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q111336539",
+        "checked": 1798107440.793078,
+        "birth_dates": [
+          {
+            "time": "+2004-09-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29",
+          "Q414"
+        ],
+        "position_ids": [
+          "Q193592",
+          "Q6037916"
+        ],
+        "player_id": "wikidata:Q111336539",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:27.144420+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q111336539",
+      "club": "Como 1907",
+      "date": "2026-12-30T15:06:57.231134+00:00"
+    }
+  },
   "nico schlotterbeck": {
     "aliases": [
       "Nico Schlotterbeck"
@@ -3815,74 +3884,6 @@
       "id": "wikidata:Q85782624",
       "club": "Inter Milan",
       "date": "2026-12-30T15:06:53.119586+00:00"
-    }
-  },
-  "nico paz": {
-    "aliases": [
-      "Nico Paz"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Bayern Munich",
-      "Chelsea",
-      "Liverpool",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "nico paz",
-    "display_name": "Nico Paz",
-    "current_club": "Como 1907",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T12:24:32+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Como 1907": {
-        "source": "https://en.wikipedia.org/wiki/Como_1907",
-        "observed_at": "2026-12-30T15:06:57.231134+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nico_Paz",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q111336539": {
-        "qid": "Q111336539",
-        "name": "Nico Paz",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q111336539",
-        "checked": 1798107440.793078,
-        "birth_dates": [
-          {
-            "time": "+2004-09-08T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29",
-          "Q414"
-        ],
-        "position_ids": [
-          "Q193592",
-          "Q6037916"
-        ],
-        "player_id": "wikidata:Q111336539",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:27.144420+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q111336539",
-      "club": "Como 1907",
-      "date": "2026-12-30T15:06:57.231134+00:00"
     }
   },
   "tony strata": {
@@ -310495,6 +310496,38 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-30T09:38:34.741238+00:00"
   },
+  "rafa yuste": {
+    "aliases": [
+      "Rafa Yuste"
+    ],
+    "clubs_linked": [
+      "Barcelona"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "rafa yuste",
+    "display_name": "Rafa Yuste",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T16:31:42+00:00"
+  },
+  "tobias lauritsen": {
+    "aliases": [
+      "Tobias Lauritsen"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tobias lauritsen",
+    "display_name": "Tobias Lauritsen",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T16:30:20+00:00"
+  },
   "de rossi": {
     "aliases": [
       "De Rossi"
@@ -310577,6 +310610,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T16:26:39+00:00"
+  },
+  "chris sutton": {
+    "aliases": [
+      "Chris Sutton"
+    ],
+    "clubs_linked": [
+      "Celtic"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "chris sutton",
+    "display_name": "Chris Sutton",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T16:25:59+00:00"
   },
   "maxi araujo": {
     "aliases": [

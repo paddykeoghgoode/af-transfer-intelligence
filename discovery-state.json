@@ -273,11 +273,11 @@
     "status": "validated"
   },
   "manutd.com": {
-    "checked": 1798547490.6632369,
+    "checked": 1798648401.4344702,
     "status": "unverified"
   },
   "unitedrant.co.uk": {
-    "checked": 1798547475.2677279,
+    "checked": 1798648381.371521,
     "status": "unverified"
   },
   "calciomercato.com": {
@@ -297,7 +297,7 @@
     "status": "unverified"
   },
   "espn.com": {
-    "checked": 1798547465.565503,
+    "checked": 1798648370.1966186,
     "status": "unverified"
   },
   "estadiodeportivo.com": {
@@ -349,7 +349,7 @@
     "status": "validated"
   },
   "futbolred.com": {
-    "checked": 1798547467.4929914,
+    "checked": 1798648374.7221713,
     "status": "unverified"
   },
   "gazzetta.gr": {
@@ -370,7 +370,7 @@
     "status": "unverified"
   },
   "ojogo.pt": {
-    "checked": 1798547465.7856493,
+    "checked": 1798648371.2275975,
     "status": "unverified"
   },
   "reviersport.de": {
@@ -386,11 +386,11 @@
     "status": "unverified"
   },
   "ua-football.com": {
-    "checked": 1798547466.294732,
+    "checked": 1798648370.4666903,
     "status": "unverified"
   },
   "zerozero.pt": {
-    "checked": 1798547468.2094262,
+    "checked": 1798648372.8382363,
     "status": "unverified"
   },
   "ajax1.nl": {
@@ -1680,7 +1680,7 @@
     "status": "validated"
   },
   "hotsport.rs": {
-    "checked": 1798547245.417378,
+    "checked": 1798648404.0138068,
     "feed": [
       "hotsport.rs",
       "Serbian",
@@ -1877,7 +1877,7 @@
     "status": "validated"
   },
   "extra:butfootballclub.fr": {
-    "checked": 1798329983.6512098,
+    "checked": 1798648439.1866474,
     "status": "checked"
   },
   "feed:https://cagliarinews24.com/calciomercato/feed/": {
@@ -7572,7 +7572,7 @@
     "status": "unverified"
   },
   "futebolbaiano.com.br": {
-    "checked": 1798547466.6893022,
+    "checked": 1798648372.2223847,
     "feed": [
       "futebolbaiano.com.br",
       "Portuguese",
@@ -8857,7 +8857,7 @@
     "status": "checked"
   },
   "les-transferts.com": {
-    "checked": 1798547466.3722343,
+    "checked": 1798648371.8687239,
     "status": "unverified"
   },
   "sochaux.fr": {
@@ -12368,11 +12368,11 @@
     "status": "checked"
   },
   "extra:therepublikofmancunia.com": {
-    "checked": 1798389926.6049645,
+    "checked": 1798648422.9273524,
     "status": "checked"
   },
   "extra:manutdnews.com": {
-    "checked": 1798389926.6049695,
+    "checked": 1798648428.6895928,
     "status": "checked"
   },
   "extra:manchesterunitedlatestnews.com": {
@@ -13947,5 +13947,14 @@
   "celticquicknews.co.uk": {
     "checked": 1798619789.6125114,
     "status": "unverified"
+  },
+  "feed:https://www.manutdnews.com/tag/transfer-news/feed/": {
+    "checked": 1798648428.6895053,
+    "feed": [
+      "manutdnews.com",
+      "English",
+      "https://www.manutdnews.com/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
   }
 }
