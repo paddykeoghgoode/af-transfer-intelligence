@@ -7,6 +7,7 @@ export const feeds = [
   ['barcauniversal.com','https://barcauniversal.com/feed/','Barcelona'],
   ['madriduniversal.com','https://madriduniversal.com/feed/','Real Madrid'],
   ['The Guardian Transfer Window','https://www.theguardian.com/football/transfer-window/rss'],
+  ['BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml','Manchester United'],
   ['Sport Witness','https://sportwitness.co.uk/feed/']
 ].map(([title,url,club]) => ({title,url,club,interval:club ? 5 : 15}))
 
@@ -41,6 +42,7 @@ async function reportId(value) {
 
 // Limited RSS 2 / Atom subset. Ignore article bodies and never resolve entities.
 export async function parse(xml,feed,now) {
+  xml = xml.replace(/<!--[\s\S]*?-->/g, "")
   if (/<!DOCTYPE|<!ENTITY/i.test(xml) || !/<(rss|feed)\b/i.test(xml) ||
       !/<\/(rss|feed)>\s*$/i.test(xml)) throw Error('invalid feed')
   const rows = new Map()
