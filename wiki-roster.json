@@ -11927,7 +11927,7 @@
     "league": "English additional clubs",
     "club": "Charlton Athletic F.C.",
     "source": "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C.",
-    "observed_at": "2026-12-28T17:46:33.425480+00:00",
+    "observed_at": "2026-12-30T21:22:33.858373+00:00",
     "players": [
       "Alan Mwamba",
       "Amari'i Bell",
@@ -12087,13 +12087,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798479978.560562
+    "attempted": 1798665753.7504697
   },
   "Coventry City F.C.": {
     "league": "English additional clubs",
     "club": "Coventry City F.C.",
     "source": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
-    "observed_at": "2026-12-28T19:18:02.592239+00:00",
+    "observed_at": "2026-12-30T21:22:48.060375+00:00",
     "players": [
       "Aurèle Amenda",
       "Ben Wilson",
@@ -12248,13 +12248,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Derby County F.C.": {
     "league": "English additional clubs",
     "club": "Derby County F.C.",
     "source": "https://en.wikipedia.org/wiki/Derby_County_F.C.",
-    "observed_at": "2026-12-28T19:18:03.316662+00:00",
+    "observed_at": "2026-12-30T21:22:48.653037+00:00",
     "players": [
       "Alex Mowatt",
       "Bobby Clark",
@@ -12420,7 +12420,7 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Hull City A.F.C.": {
     "league": "English additional clubs",
@@ -22815,7 +22815,7 @@
     "league": "Brazilian clubs",
     "club": "Cruzeiro Esporte Clube",
     "source": "https://en.wikipedia.org/wiki/Cruzeiro_Esporte_Clube",
-    "observed_at": "2026-12-28T19:17:45.701038+00:00",
+    "observed_at": "2026-12-30T21:22:35.168656+00:00",
     "players": [
       "Cássio",
       "Fabrício Bruno",
@@ -22839,7 +22839,6 @@
       "Marquinhos",
       "Matheus Henrique",
       "Matheus Pereira",
-      "Matías Viña",
       "Néiser Villarreal",
       "Otávio",
       "Rayan Lelis",
@@ -22939,10 +22938,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Matheus_Pereira_(footballer,_born_1996)",
         "position": "MF"
       },
-      "Matías Viña": {
-        "source_url": "https://en.wikipedia.org/wiki/Matías_Viña",
-        "position": "DF"
-      },
       "Néiser Villarreal": {
         "source_url": "https://en.wikipedia.org/wiki/Néiser_Villarreal",
         "position": "FW"
@@ -22980,13 +22975,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Clube de Regatas do Flamengo": {
     "league": "Brazilian clubs",
     "club": "Clube de Regatas do Flamengo",
     "source": "https://en.wikipedia.org/wiki/Clube_de_Regatas_do_Flamengo",
-    "observed_at": "2026-12-28T19:17:46.530388+00:00",
+    "observed_at": "2026-12-30T21:22:36.057320+00:00",
     "players": [
       "Agustín Rossi",
       "Alex Sandro",
@@ -23126,13 +23121,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Sociedade Esportiva Palmeiras": {
     "league": "Brazilian clubs",
     "club": "Sociedade Esportiva Palmeiras",
     "source": "https://en.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
-    "observed_at": "2026-12-28T19:17:47.394553+00:00",
+    "observed_at": "2026-12-30T21:22:36.924001+00:00",
     "players": [
       "Agustín Giay",
       "Alexander Barboza",
@@ -23262,24 +23257,22 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Santos FC": {
     "league": "Brazilian clubs",
     "club": "Santos FC",
     "source": "https://en.wikipedia.org/wiki/Santos_FC",
-    "observed_at": "2026-12-28T19:17:48.171707+00:00",
+    "observed_at": "2026-12-30T21:22:37.545925+00:00",
     "players": [
       "Arthur",
       "Benjamín Rollheiser",
       "Christian Oliva",
       "Davizinho",
-      "Diógenes",
       "Everton Cebolinha",
       "Gabriel Barbosa",
       "Gabriel Bontempo",
       "Gabriel Brazão",
-      "Gabriel Menino",
       "Gonzalo Escobar",
       "Gustavo Caballero",
       "Gustavo Henrique",
@@ -23289,7 +23282,6 @@
       "João Paulo",
       "João Pedro",
       "João Schmidt",
-      "Lima",
       "Luan Peres",
       "Lucas Veríssimo",
       "Miguel Terceros",
@@ -23325,10 +23317,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Davi_Fernandes",
         "position": "DF"
       },
-      "Diógenes": {
-        "source_url": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)",
-        "position": "GK"
-      },
       "Everton Cebolinha": {
         "source_url": "https://en.wikipedia.org/wiki/Everton_Soares",
         "position": "FW"
@@ -23344,10 +23332,6 @@
       "Gabriel Brazão": {
         "source_url": "https://en.wikipedia.org/wiki/Gabriel_Brazão",
         "position": "GK"
-      },
-      "Gabriel Menino": {
-        "source_url": "https://en.wikipedia.org/wiki/Gabriel_Menino",
-        "position": "DF"
       },
       "Gonzalo Escobar": {
         "source_url": "https://en.wikipedia.org/wiki/Gonzalo_Escobar_(footballer)",
@@ -23383,10 +23367,6 @@
       },
       "João Schmidt": {
         "source_url": "https://en.wikipedia.org/wiki/João_Schmidt",
-        "position": "MF"
-      },
-      "Lima": {
-        "source_url": "https://en.wikipedia.org/wiki/Lima_(footballer,_born_1996)",
         "position": "MF"
       },
       "Luan Peres": {
@@ -23458,18 +23438,17 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Sport Club Corinthians Paulista": {
     "league": "Brazilian clubs",
     "club": "Sport Club Corinthians Paulista",
     "source": "https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista",
-    "observed_at": "2026-12-28T19:17:48.889012+00:00",
+    "observed_at": "2026-12-30T21:22:38.129773+00:00",
     "players": [
       "Alex Santana",
       "Allan",
       "André",
-      "André Carrillo",
       "André Ramalho",
       "Breno Bidon",
       "Charles",
@@ -23510,10 +23489,6 @@
       },
       "André": {
         "source_url": "https://en.wikipedia.org/wiki/André_Luiz_(footballer,_born_2006)",
-        "position": "MF"
-      },
-      "André Carrillo": {
-        "source_url": "https://en.wikipedia.org/wiki/André_Carrillo",
         "position": "MF"
       },
       "André Ramalho": {
@@ -23629,13 +23604,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "São Paulo FC": {
     "league": "Brazilian clubs",
     "club": "São Paulo FC",
     "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_FC",
-    "observed_at": "2026-12-28T19:17:49.839382+00:00",
+    "observed_at": "2026-12-30T21:22:38.744534+00:00",
     "players": [
       "Alisson",
       "André Silva",
@@ -23646,7 +23621,6 @@
       "Danielzinho",
       "Djhordney",
       "Domingos Duarte",
-      "Enzo Díaz",
       "Felipe Negrucci",
       "Felipe Preis",
       "Ferreira",
@@ -23713,10 +23687,6 @@
       },
       "Domingos Duarte": {
         "source_url": "https://en.wikipedia.org/wiki/Domingos_Duarte",
-        "position": "DF"
-      },
-      "Enzo Díaz": {
-        "source_url": "https://en.wikipedia.org/wiki/Enzo_Díaz_(footballer,_born_1995)",
         "position": "DF"
       },
       "Felipe Negrucci": {
@@ -23832,16 +23802,15 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Botafogo de Futebol e Regatas": {
     "league": "Brazilian clubs",
     "club": "Botafogo de Futebol e Regatas",
     "source": "https://en.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
-    "observed_at": "2026-12-28T19:17:50.680525+00:00",
+    "observed_at": "2026-12-30T21:22:39.325253+00:00",
     "players": [
       "Alex Telles",
-      "Allan",
       "Anthony",
       "Arthur Cabral",
       "Arthur Chaves",
@@ -23868,7 +23837,6 @@
       "Matheus Martins",
       "Nahuel Ferraresi",
       "Paulinho",
-      "Tiquinho Soares",
       "Vitinho",
       "Warleson",
       "Álvaro Montoro"
@@ -23877,10 +23845,6 @@
       "Alex Telles": {
         "source_url": "https://en.wikipedia.org/wiki/Alex_Telles",
         "position": "DF"
-      },
-      "Allan": {
-        "source_url": "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1991)",
-        "position": "MF"
       },
       "Anthony": {
         "source_url": "https://en.wikipedia.org/wiki/Anthony_Wesley_Ciriano_Oliveira",
@@ -23982,10 +23946,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_1995)",
         "position": "DF"
       },
-      "Tiquinho Soares": {
-        "source_url": "https://en.wikipedia.org/wiki/Tiquinho_Soares",
-        "position": "FW"
-      },
       "Vitinho": {
         "source_url": "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_July_1999)",
         "position": "DF"
@@ -23999,13 +23959,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Fluminense FC": {
     "league": "Brazilian clubs",
     "club": "Fluminense FC",
     "source": "https://en.wikipedia.org/wiki/Fluminense_FC",
-    "observed_at": "2026-12-28T19:17:51.459963+00:00",
+    "observed_at": "2026-12-30T21:22:39.926669+00:00",
     "players": [
       "Agustín Canobbio",
       "Alisson",
@@ -24155,13 +24115,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "CR Vasco da Gama": {
     "league": "Brazilian clubs",
     "club": "CR Vasco da Gama",
     "source": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama",
-    "observed_at": "2026-12-28T19:17:52.186762+00:00",
+    "observed_at": "2026-12-30T21:22:40.724375+00:00",
     "players": [
       "Adson",
       "Alan Lescano",
@@ -24312,13 +24272,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Grêmio FBPA": {
     "league": "Brazilian clubs",
     "club": "Grêmio FBPA",
     "source": "https://en.wikipedia.org/wiki/Gr%C3%AAmio_FBPA",
-    "observed_at": "2026-12-28T19:17:53.133008+00:00",
+    "observed_at": "2026-12-30T21:22:41.341763+00:00",
     "players": [
       "Athos",
       "Bruno Rodrigues",
@@ -24475,13 +24435,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Sport Club Internacional": {
     "league": "Brazilian clubs",
     "club": "Sport Club Internacional",
     "source": "https://en.wikipedia.org/wiki/Sport_Club_Internacional",
-    "observed_at": "2026-12-28T19:17:53.883467+00:00",
+    "observed_at": "2026-12-30T21:22:41.968881+00:00",
     "players": [
       "Alan Patrick",
       "Alexandro Bernabei",
@@ -24581,13 +24541,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Esporte Clube Bahia": {
     "league": "Brazilian clubs",
     "club": "Esporte Clube Bahia",
     "source": "https://en.wikipedia.org/wiki/Esporte_Clube_Bahia",
-    "observed_at": "2026-12-28T19:17:54.678853+00:00",
+    "observed_at": "2026-12-30T21:22:42.534103+00:00",
     "players": [
       "Ademir",
       "Alejo Véliz",
@@ -24601,7 +24561,6 @@
       "Jean Lucas",
       "Kanu",
       "Kauê Furquim",
-      "Kike Olivera",
       "Lautaro López",
       "Luciano Juba",
       "Luiz Gustavo",
@@ -24733,13 +24692,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Clube Atlético Mineiro": {
     "league": "Brazilian clubs",
     "club": "Clube Atlético Mineiro",
     "source": "https://en.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
-    "observed_at": "2026-12-28T19:17:55.647969+00:00",
+    "observed_at": "2026-12-30T21:22:43.152272+00:00",
     "players": [
       "Alan Franco",
       "Alan Minda",
@@ -24904,13 +24863,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Club Atlético River Plate": {
     "league": "Argentine clubs",
     "club": "Club Atlético River Plate",
     "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
-    "observed_at": "2026-12-28T19:17:56.406310+00:00",
+    "observed_at": "2026-12-30T21:22:43.774411+00:00",
     "players": [
       "Agustín Ruberto",
       "Aníbal Moreno",
@@ -25050,13 +25009,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Boca Juniors": {
     "league": "Argentine clubs",
     "club": "Boca Juniors",
     "source": "https://en.wikipedia.org/wiki/Boca_Juniors",
-    "observed_at": "2026-12-28T19:17:57.328272+00:00",
+    "observed_at": "2026-12-30T21:22:44.427975+00:00",
     "players": [
       "Adam Bareiro",
       "Alan Velasco",
@@ -25206,13 +25165,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Racing Club de Avellaneda": {
     "league": "Argentine clubs",
     "club": "Racing Club de Avellaneda",
     "source": "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
-    "observed_at": "2026-12-28T19:17:58.192892+00:00",
+    "observed_at": "2026-12-30T21:22:45.012217+00:00",
     "players": [
       "Adrián Fernández",
       "Adrián Martínez",
@@ -25341,13 +25300,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Club Atlético Independiente": {
     "league": "Argentine clubs",
     "club": "Club Atlético Independiente",
     "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
-    "observed_at": "2026-12-28T19:17:59.030059+00:00",
+    "observed_at": "2026-12-30T21:22:45.620324+00:00",
     "players": [
       "Chimy Ávila",
       "David Martínez",
@@ -25455,13 +25414,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Club Atlético Vélez Sarsfield": {
     "league": "Argentine clubs",
     "club": "Club Atlético Vélez Sarsfield",
     "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
-    "observed_at": "2026-12-28T19:17:59.878580+00:00",
+    "observed_at": "2026-12-30T21:22:46.217343+00:00",
     "players": [
       "Claudio Baeza",
       "Dilan Godoy",
@@ -25542,7 +25501,7 @@
         "position": "GK"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Beşiktaş J.K. (football)": {
     "league": "Turkish clubs",
@@ -25698,7 +25657,7 @@
     "league": "Turkish clubs",
     "club": "Trabzonspor",
     "source": "https://en.wikipedia.org/wiki/Trabzonspor",
-    "observed_at": "2026-12-28T19:18:00.637640+00:00",
+    "observed_at": "2026-12-30T21:22:46.810686+00:00",
     "players": [
       "Ahmet Doğan Yıldırım",
       "Ali Habeşoğlu",
@@ -25715,7 +25674,6 @@
       "Fabinho",
       "Franculino",
       "Melih Kabasakal",
-      "Metehan Mimaroğlu",
       "Mohamed Salah",
       "Mustafa Eskihellaç",
       "Noah Saviolo",
@@ -25743,7 +25701,7 @@
       },
       "Aral Şimşir": {
         "source_url": "https://en.wikipedia.org/wiki/Aral_Şimşir",
-        "position": "FW"
+        "position": "MF"
       },
       "Arseniy Batahov": {
         "source_url": "https://en.wikipedia.org/wiki/Arseniy_Batahov",
@@ -25785,21 +25743,17 @@
         "source_url": "https://en.wikipedia.org/wiki/Melih_Kabasakal",
         "position": "MF"
       },
-      "Metehan Mimaroğlu": {
-        "source_url": "https://en.wikipedia.org/wiki/Metehan_Mimaroğlu",
-        "position": "MF"
-      },
       "Mohamed Salah": {
         "source_url": "https://en.wikipedia.org/wiki/Mohamed_Salah",
         "position": "FW"
       },
       "Mustafa Eskihellaç": {
         "source_url": "https://en.wikipedia.org/wiki/Mustafa_Eskihellaç",
-        "position": "MF"
+        "position": "DF"
       },
       "Noah Saviolo": {
         "source_url": "https://en.wikipedia.org/wiki/Noah_Saviolo",
-        "position": "FW"
+        "position": "MF"
       },
       "Okay Yokuşlu": {
         "source_url": "https://en.wikipedia.org/wiki/Okay_Yokuşlu",
@@ -25850,13 +25804,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "İstanbul Başakşehir F.K.": {
     "league": "Turkish clubs",
     "club": "İstanbul Başakşehir F.K.",
     "source": "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.",
-    "observed_at": "2026-12-28T19:18:01.578290+00:00",
+    "observed_at": "2026-12-30T21:22:47.403421+00:00",
     "players": [
       "Abbosbek Fayzullaev",
       "Andreas Skov Olsen",
@@ -26003,13 +25957,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Manchester United F.C.": {
     "league": "Additional first teams",
     "club": "Manchester United F.C.",
     "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-    "observed_at": "2026-12-28T19:17:44.647468+00:00",
+    "observed_at": "2026-12-30T21:22:34.522077+00:00",
     "players": [
       "Amad Diallo",
       "Andrey Santos",
@@ -26164,7 +26118,7 @@
         "position": "MF"
       }
     },
-    "attempted": 1798485464.328066
+    "attempted": 1798665753.7504697
   },
   "Arsenal F.C.": {
     "league": "Additional first teams",
