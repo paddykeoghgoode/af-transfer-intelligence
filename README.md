@@ -1,5 +1,22 @@
 # AF | Transfer Intelligence
 
+## Transfer Intelligence roadmap · 30 December 2026
+
+[Shared priorities](https://github.com/paddykeoghgoode/FPL-plugins/issues/45) · [Engine compatibility](https://github.com/paddykeoghgoode/af-processing-engine/issues/37)
+
+**On main.** [#91](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/91) separated collection and maintenance work. [#92](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/92) and [#93](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/93) prioritised six club desks and improved bylines. [#94](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/94) reuses parsed RSS when the response is unchanged. Measure fresh reporting separately from successful requests.
+
+### P0 · Prove coverage and profile continuity
+
+- [ ] **P0-04 · Audit two scheduled [collections](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml).** Record run URLs, UTC observation times and counts by club and publisher. Separate failed, stale, undated and recent feeds from distinct accepted articles. Compare the six priority desks with the other clubs. Trace a failed feed through recovery and confirm Club Hubs shows the correct last good edition while stale.
+- [ ] **P0-07 · Reconcile [open PR #2](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/2) with main.** Main already tests [10,001 registry entries](tests/test_registry_retention.py) and [permanent paginated history](tests/test_permanent_archive.py). Replay arrivals, departures and unclassified reports across club and player pages. Confirm aliases resolve to the same player in Club Hubs, including a club change. Isolate any missing behaviour before deciding what to keep from the PR.
+- [ ] Run the [Python and Node suites](#tests) and supply current and previous snapshots to the WordPress tests. Include a conflicting player ID and a truncated page. Verify rejection preserves the last valid timeline and a valid retry restores it.
+
+### P1 · Publish repeatable coverage figures
+
+- [ ] Reconcile [open PR #54](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/54) with this checklist. Keep its 24 December baseline dated. Generate counts after collection and [verification](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) with source revision, UTC time and denominators. Separate verified identities from current squad membership, ambiguous names, stale squads, licensed photos and published files.
+- [ ] Prioritise gaps by missing club coverage and unresolved reports. Check loan and parent club separately. Before indexing profiles, verify canonical links, attribution, photos and mobile timelines on an approved installation.
+
 **2026-12-27T09:58:49Z · AF-07.02 / AF-07.03 — Deduplicate articles and align FPL roster IDs**
 
 Live reports and archive shards share an HTTPS article key. Tracking parameters, fragments, www and trailing slashes are ignored. Club coverage and meaningful query values remain separate. Existing archive collisions keep the earliest observation. Headline filtering still applies. Syndication across unrelated domains is not evidence of independence.
@@ -44,7 +61,7 @@ AF Transfer Intelligence is a multilingual football news and transfer-reporting 
 | Transfer wire | Browse breaking transfer reports, latest headlines, transfer rumours and general club news. |
 | Manchester United | Dedicated coverage alongside searchable club and player profiles across football. |
 | Player reporting profiles | Ranked directory, unique report and publisher counts, clubs mentioned, languages, earliest/latest dated coverage, monthly activity and a filterable historical reporting timeline. Follow a player or open profiles directly from a transfer headline. |
-| Transfer history | Retains up to 180 days or 30,000 report records in monthly archive files, independently of the three-day live wire. |
+| Transfer history | Retains eligible reports without a default age or row limit in monthly archive files, independently of the three-day live wire. |
 | Underground rumours & Uncovered | Explore international transfer reporting and stories for which no English-language match has been detected. |
 | Search & filters | Find reports by headline, player or club; filter by language, publisher, country and league. |
 | Translation | Read available English headline translations or switch to the original language. |
@@ -83,7 +100,7 @@ The collector retains reports from the previous three days, up to 3,500 report r
 | --- | --- |
 | [`index.html`](index.html) | Frontend dashboard using HTML, CSS and vanilla JavaScript. |
 | [`profiles.js`](profiles.js) | Builds player reporting profiles and deduplicated timelines from reporting data in the browser. |
-| [`history.py`](history.py) | Maintains a bounded, deduplicated transfer archive and optionally recovers real historical snapshots from Git. |
+| [`history.py`](history.py) | Maintains a deduplicated transfer archive and optionally recovers real historical snapshots from Git. |
 | [`history.js`](history.js) | Loads monthly archive files on demand, merges them with the current live reports and filters by time window. |
 | [`history/index.json`](history/index.json) | Archive manifest, coverage dates, article counts and content hashes for the monthly data files. |
 | [`history/`](history/) | Monthly public report-metadata files, generated by the collection workflow. |
@@ -164,7 +181,7 @@ Profiles use exact known-name matches and possible names extracted from original
 
 ## Long-term transfer history
 
-The live news wire still retains up to three days of reports. The separate historical archive keeps **up to 180 days or 30,000 report records**, whichever limit is reached first. Multiple club tags for one article are retained but do not inflate its distinct article count. Profiles lazily load monthly shards and merge current articles with matching historical records, rather than downloading a large archive on every live refresh.
+The live news wire still retains up to three days of reports. The separate historical archive has no default age or row limit. Multiple club tags for one article are retained but do not inflate its distinct article count. Profiles lazily load monthly shards and merge current articles with matching historical records, rather than downloading a large archive on every live refresh.
 
 The initial archive was seeded from 18 real collection snapshots in this repository's Git history on 20 December 2026. After rechecking eligible transfer classification, that backfill recovered 623 distinct articles (762 club-tagged records) with publication dates from 17 to 20 December 2026. The newest available snapshot was also merged before rollout; current counts and coverage are recorded in [the archive manifest](history/index.json). No earlier months were invented; the archive will grow with subsequent successful collection runs.
 
@@ -174,7 +191,7 @@ To refresh the archive from a collected snapshot:
 python3 history.py
 ```
 
-If rebuilding an archive, the optional `--backfill` flag revisits up to 350 available historical `data.json` revisions within the retention period, excluding illustrative/demo data:
+If rebuilding an archive, the optional `--backfill` flag revisits up to 350 available historical `data.json` revisions, excluding illustrative/demo data:
 
 ```bash
 python3 history.py --backfill
