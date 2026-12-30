@@ -121,4 +121,4 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     byline=next(iter(names)) if len(names)==1 else ''
     if re.search(r'\b(team|desk|staff|editor|news|sport|football|transfers|media|admin|by)\b',byline,re.I):
         byline=''
-    return {'byline':byline,'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    return {'byline':byline,'matched_players':[v['name'] for v in matched],'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}

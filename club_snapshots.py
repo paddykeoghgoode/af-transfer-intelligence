@@ -1016,6 +1016,29 @@ def link_club_reports(groups, now):
         groups[club].sort(key=lambda row:parse_date(row['date']),reverse=True)
 
 
+def player_links(row, registry):
+    """Conservative provisional associations, not verified football identities."""
+    import hashlib
+    if row.get('player_evidence') != ['structured_article']:
+        return []
+    result={}
+    for raw in row.get('possible_players') or []:
+        if not isinstance(raw,str): continue
+        name=re.sub(r"^(?:United|USMNT)[’']s\s+", "", raw.strip(), flags=re.I)
+        name=re.sub(r"[’']s$", "", name)
+        key=norm(name)
+        if key in {'old trafford','paul scholes','julien laurens','mauricio pochettino'} or len(key.split())<2:
+            continue
+        entry=registry.get(key,{})
+        if (key==norm(row.get('author') or '') or invalid_identity(name)
+                or unrelated_clause(row,name) or entry.get('identity_status') in ('ambiguous','quarantined')
+                or len(entry.get('authoritative_identities',{}))>1):
+            continue
+        if key:
+            pid=hashlib.sha256(key.encode()).hexdigest()[:24]
+            result[pid]={'id':pid,'name':name,'identity_status':'unverified'}
+    return list(result.values())
+
 def build(data, registry=None):
     registry=registry or {}
     # Some FPL first or second names include additional given names and surnames.
@@ -1183,6 +1206,7 @@ def build(data, registry=None):
                 profile=player_profiles.get(norm(candidates[0]))
                 if profile:
                     out[-1].update(player_current_club=profile['current_club'],player_position=profile['position'],player_crest_url=profile.get('crest_url',''),player_metadata_source='official_fpl')
+            out[-1]['players']=player_links(r,registry)
             out[-1]['direction'],out[-1]['report_type']=classify(r)
             if (out[-1]['direction'],out[-1]['report_type'])==('unclassified','unclassified') and r.get('player_evidence')==['structured_article'] and (r.get('article_direction'),r.get('article_report_type')) in {('arrival','reported_interest'),('departure','reported_exit'),('unclassified','contract'),('unclassified','pundit_suggestion')}:
                 out[-1]['direction']=r['article_direction']
@@ -1622,7 +1646,17 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         if off_topic_transfer(row):continue
         seen.add((club,key))
         row=summary_subject(archive_subject(row,registry),roster)
+        row['direction'],row['report_type']=classify(row)
+        row['players']=player_links(row,registry)
         groups.setdefault(('clubs',club),[]).append(row)
+        if len(row.get('possible_players') or [])>1 and not row.get('player_identity'):
+            for player in row['players']:
+                pid=player['id']
+                linked.setdefault(pid,set()).add(club)
+                if (pid,key) not in name_seen:
+                    name_seen.add((pid,key))
+                    groups.setdefault(('players',pid),[]).append(row)
+                    group_names.setdefault(pid,player['name'])
         names=row.get('possible_players') or []
         ev=tuple(row.get('player_evidence') or ())
         iev=row.get('identity_evidence')
