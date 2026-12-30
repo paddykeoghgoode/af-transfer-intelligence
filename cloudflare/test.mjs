@@ -1,0 +1,101 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {DatabaseSync} from 'node:sqlite'
+import {readFileSync} from 'node:fs'
+import {spawnSync} from 'node:child_process'
+import {createHash} from 'node:crypto'
+import worker,{tick,feeds,parse} from './worker.mjs'
+
+const now = Date.now(), minute = 60000
+function fixture() {
+  const sql = new DatabaseSync(':memory:')
+  sql.exec(readFileSync(new URL('schema.sql',import.meta.url),'utf8'))
+  const DB = {
+    prepare(query) {
+      const stmt = sql.prepare(query)
+      let params = []
+      return {
+        bind(...args) { params=args; return this },
+        run:()=>({meta:stmt.run(...params)}),
+        all:()=>({results:stmt.all(...params)})
+      }
+    },
+    batch(stmts) {
+      sql.exec('BEGIN')
+      try { stmts.forEach(s=>s.run()); sql.exec('COMMIT') }
+      catch(e) { sql.exec('ROLLBACK'); throw e }
+    }
+  }
+  return {sql,DB,ENABLED:'true',EXPORT_TOKEN:'test'}
+}
+const feed = (n=1,title='Manchester United interested in signing a striker') =>
+  '<rss><channel>'+Array.from({length:n},(_,i)=>'<item><title><![CDATA['+title+
+  ']]></title><link>https://example.org/'+i+'?utm_source=abc#top</link><pubDate>'+
+  new Date(now-i*minute).toUTCString()+'</pubDate></item>').join('')+'</channel></rss>'
+const get = env=>worker.fetch(new Request('https://pilot.example/data.json',{headers:{Authorization:'Bearer test'}}),env)
+
+test('disabled by default, two priority sources, duplicate minute ignored, retry isolated',async()=>{
+  const env = fixture(), seen=[]
+  const request = async url=>{
+    seen.push(url)
+    return url===feeds[0].url ? new Response('',{status:503}) : new Response(feed())
+  }
+  await tick({},now,request)
+  await Promise.all([tick(env,now,request),tick(env,now,request)])
+  assert.deepEqual(seen,feeds.slice(0,2).map(f=>f.url))
+  const data = await (await get(env)).json()
+  assert.equal(data.sources[0].status,'failed')
+  assert.equal(data.sources[1].status,'reachable')
+  assert.equal(env.sql.prepare('SELECT due FROM pilot_sources WHERE failures=1').get().due,now+10*minute)
+  for(let i=1;i<=3;i++) await tick(env,now+i*minute,request)
+  assert.equal(new Set(seen).size,8)
+})
+
+test('backlog, validators, 304, corrections, expiry and protected export',async()=>{
+  const env=fixture()
+  env.sql.exec('UPDATE pilot_clock SET minute=0')
+  const ask = async (time,handler)=>{
+    await tick(env,time,async(url,options)=>url===feeds[0].url ? handler(options.headers) : new Response('',{status:503}))
+    return (await (await get(env)).json()).items
+  }
+  const reply=()=>new Response(feed(6),{headers:{etag:'v1'}})
+  assert.equal((await ask(now,reply)).length,4)
+  // Keep the focus on one publisher after the first poll.
+  for(const f of feeds.slice(1)) env.sql.prepare('INSERT OR REPLACE INTO pilot_sources(url,due) VALUES(?,?)').run(f.url,now+5e8)
+  let headers
+  assert.equal((await ask(now+5*minute,h=>{headers=h;return reply()})).length,6)
+  assert.equal(headers['If-None-Match'],undefined)
+  const rows=await ask(now+10*minute,h=>{headers=h;return new Response(null,{status:304})})
+  assert.equal(headers['If-None-Match'],'v1')
+  assert.equal(rows.length,6)
+  assert.equal(rows[0].id,createHash('sha256').update('https://example.org/0Manchester United').digest('hex').slice(0,20))
+  const corrected=await ask(now+15*minute,()=>new Response(feed(1,'Manchester United sign striker')))
+  assert.equal(corrected[0].title,'Manchester United sign striker')
+  assert.equal(corrected.length,6)
+  assert.equal((await worker.fetch(new Request('https://pilot.example/data.json'),env)).status,401)
+  assert.equal((await ask(now+4*86400000,()=>new Response('bad'))).length,0)
+})
+
+test('Atom, related clubs, unsafe and oversized feeds',async()=>{
+  const atom='<feed><entry><link href="https://example.org/test"/><title>Arsenal bid for Chelsea striker</title><updated>'+new Date(now).toISOString()+'</updated></entry></feed>'
+  assert.deepEqual((await parse(atom,feeds[6],now)).rows.map(x=>x.club),['Arsenal','Chelsea'])
+  await assert.rejects(parse('<!DOCTYPE rss>'+atom,feeds[0],now))
+  await assert.rejects(parse(atom.replace('https://example.org/test','javascript:test'),feeds[0],now))
+  const env=fixture()
+  await tick(env,now,async()=>new Response('x'.repeat(524289)))
+  assert.equal((await (await get(env)).json()).sources[0].failure_detail,'oversize')
+})
+
+test('existing Python snapshot builder consumes the Worker output',async()=>{
+  const env=fixture()
+  await tick(env,now,async()=>new Response(feed()))
+  const result=spawnSync('python3',['-c',`
+import tempfile, json, sys
+from pathlib import Path
+from cloudflare.export import export
+with tempfile.TemporaryDirectory() as d:
+    export(json.load(sys.stdin),Path(d))
+    assert json.loads((Path(d)/'clubs/manchester-united.json').read_text())['items']
+`],{input:await (await get(env)).text(),cwd:new URL('../',import.meta.url),encoding:'utf8'})
+  assert.equal(result.status,0,result.stderr)
+})
