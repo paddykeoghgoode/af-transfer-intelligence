@@ -194,6 +194,17 @@
     "source": "https://www.football365.com/news/man-utd-transfer-romano-gallagher-update-tottenham",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:53|aston-villa|arsenal": {
+    "buyer": "arsenal",
+    "byline": "keshav awasty",
+    "observed": "2026-12-30T08:31:53.093501+00:00",
+    "player_id": "fpl:2026-27:53",
+    "reported_at": "2026-12-30T07:06:32+00:00",
+    "review_after": "2027-02-28T08:31:53.093501+00:00",
+    "seller": "aston-villa",
+    "source": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi/",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:55|aston-villa|newcastle-united": {
     "buyer": "newcastle-united",
     "byline": "matthew guyett",
@@ -224,6 +235,28 @@
     "review_after": "2027-02-25T11:58:50.491130+00:00",
     "seller": "brentford",
     "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q121946144|feyenoord|newcastle-united": {
+    "buyer": "newcastle-united",
+    "byline": "keshav awasty",
+    "observed": "2026-12-30T08:31:53.093501+00:00",
+    "player_id": "wikidata:Q121946144",
+    "reported_at": "2026-12-30T07:06:34+00:00",
+    "review_after": "2027-02-28T08:31:53.093501+00:00",
+    "seller": "feyenoord",
+    "source": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q24068577|ac-milan|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "matt smith",
+    "observed": "2026-12-30T08:31:53.093501+00:00",
+    "player_id": "wikidata:Q24068577",
+    "reported_at": "2026-12-30T07:15:19+00:00",
+    "review_after": "2027-02-28T08:31:53.093501+00:00",
+    "seller": "ac-milan",
+    "source": "https://www.givemesport.com/man-utd-offered-fikayo-tomori-romano-transfer-update/",
     "status": "awaiting_review"
   }
 }
