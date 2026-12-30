@@ -165,7 +165,7 @@ export default {
   async fetch(request,env) {
     if (!env.EXPORT_TOKEN || request.headers.get('Authorization') !== 'Bearer '+env.EXPORT_TOKEN)
       return new Response('Unauthorised',{status:401})
-    if (request.method !== 'GET' || new URL(request.url).pathname !== '/data.json')
+    if (request.method !== 'GET' || new URL(request.url).pathname !== '/pilot/data.json')
       return new Response('Not found',{status:404})
     const now = Date.now(), states = await sources(env.DB)
     const {results} = await env.DB.prepare(`SELECT payload FROM pilot_items WHERE published>=?

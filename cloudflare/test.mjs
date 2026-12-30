@@ -32,7 +32,7 @@ const feed = (n=1,title='Manchester United interested in signing a striker') =>
   '<rss><channel>'+Array.from({length:n},(_,i)=>'<item><title><![CDATA['+title+
   ']]></title><link>https://example.org/'+i+'?utm_source=abc#top</link><pubDate>'+
   new Date(now-i*minute).toUTCString()+'</pubDate></item>').join('')+'</channel></rss>'
-const get = env=>worker.fetch(new Request('https://pilot.example/data.json',{headers:{Authorization:'Bearer test'}}),env)
+const get = env=>worker.fetch(new Request('https://pilot.example/pilot/data.json',{headers:{Authorization:'Bearer test'}}),env)
 
 test('disabled by default, two priority sources, duplicate minute ignored, retry isolated',async()=>{
   const env = fixture(), seen=[]
@@ -72,7 +72,7 @@ test('backlog, validators, 304, corrections, expiry and protected export',async(
   const corrected=await ask(now+15*minute,()=>new Response(feed(1,'Manchester United sign striker')))
   assert.equal(corrected[0].title,'Manchester United sign striker')
   assert.equal(corrected.length,6)
-  assert.equal((await worker.fetch(new Request('https://pilot.example/data.json'),env)).status,401)
+  assert.equal((await worker.fetch(new Request('https://pilot.example/pilot/data.json'),env)).status,401)
   assert.equal((await ask(now+4*86400000,()=>new Response('bad'))).length,0)
 })
 
