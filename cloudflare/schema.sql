@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS pilot_sources (
+ url TEXT PRIMARY KEY, due INTEGER NOT NULL DEFAULT 0, checked INTEGER,
+ ok INTEGER, failures INTEGER NOT NULL DEFAULT 0, error TEXT,
+ etag TEXT, modified TEXT, latest INTEGER
+);
+CREATE TABLE IF NOT EXISTS pilot_items (
+ id TEXT PRIMARY KEY, published INTEGER NOT NULL, payload TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS pilot_recent ON pilot_items(published);
+CREATE TABLE IF NOT EXISTS pilot_clock (
+ id INTEGER PRIMARY KEY CHECK(id=1), minute INTEGER NOT NULL
+);
+INSERT OR IGNORE INTO pilot_clock VALUES(1,0);

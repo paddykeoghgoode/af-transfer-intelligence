@@ -1,0 +1,15 @@
+{
+  "name": "af-transfer-intelligence",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "build": { "command": "node cloudflare/assets.mjs" },
+  "assets": { "directory": "./cloudflare/out/static" },
+  "vars": { "ENABLED": "true" },
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "af-transfer-intelligence",
+    "database_id": "3421559f-3744-4742-88f0-d63f23ecd88c"
+  }],
+  "previews": { "vars": { "ENABLED": "false" } }
+}
