@@ -8,8 +8,59 @@ export const feeds = [
   ['madriduniversal.com','https://madriduniversal.com/feed/','Real Madrid'],
   ['The Guardian Transfer Window','https://www.theguardian.com/football/transfer-window/rss'],
   ['BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml','Manchester United'],
-  ['Sport Witness','https://sportwitness.co.uk/feed/']
-].map(([title,url,club]) => ({title,url,club,interval:club ? 5 : 15}))
+  ['Sport Witness','https://sportwitness.co.uk/feed/'],
+  ["BBC Sport Aston Villa", "https://feeds.bbci.co.uk/sport/football/teams/aston-villa/rss.xml", "Aston Villa", 18],
+  ["BBC Sport Bournemouth", "https://feeds.bbci.co.uk/sport/football/teams/afc-bournemouth/rss.xml", "Bournemouth", 18],
+  ["BBC Sport Brentford", "https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml", "Brentford", 18],
+  ["BBC Sport Brighton", "https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml", "Brighton", 18],
+  ["BBC Sport Coventry City", "https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml", "Coventry City", 18],
+  ["BBC Sport Crystal Palace", "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml", "Crystal Palace", 18],
+  ["BBC Sport Everton", "https://feeds.bbci.co.uk/sport/football/teams/everton/rss.xml", "Everton", 18],
+  ["BBC Sport Fulham", "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml", "Fulham", 18],
+  ["BBC Sport Hull City", "https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml", "Hull City", 18],
+  ["BBC Sport Ipswich Town", "https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml", "Ipswich Town", 18],
+  ["BBC Sport Leeds United", "https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml", "Leeds United", 18],
+  ["BBC Sport Manchester City", "https://feeds.bbci.co.uk/sport/football/teams/manchester-city/rss.xml", "Manchester City", 18],
+  ["BBC Sport Newcastle United", "https://feeds.bbci.co.uk/sport/football/teams/newcastle-united/rss.xml", "Newcastle United", 18],
+  ["BBC Sport Nottingham Forest", "https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml", "Nottingham Forest", 18],
+  ["BBC Sport Sunderland", "https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml", "Sunderland", 18],
+  ["BBC Sport Tottenham", "https://feeds.bbci.co.uk/sport/football/teams/tottenham-hotspur/rss.xml", "Tottenham", 18],
+  ["Football Italia", "https://football-italia.net/feed/", null, 45, "English"],
+  ["Get French Football News Transfers", "https://www.getfootballnewsfrance.com/category/transfers/feed/", null, 45, "English"],
+  ["Get German Football News Transfers", "https://www.getfootballnewsgermany.com/category/transfers/feed/", null, 45, "English"],
+  ["Get Italian Football News Transfers", "https://www.getfootballnewsitaly.com/category/transfers/feed/", null, 45, "English"],
+  ["getfootballnewsspain.com", "https://www.getfootballnewsspain.com/category/transfers/feed/", null, 45, "English"],
+  ["Fichajes", "https://www.fichajes.net/rss.xml", null, 45, "Spanish"],
+  ["TuttoMercatoWeb", "https://www.tuttomercatoweb.com/rss/", null, 45, "Italian"],
+  ["Voetbal Primeur", "https://www.voetbalprimeur.nl/rss.xml", null, 45, "Dutch"],
+  ["Turkish Football", "https://turkish-football.com/feed/", null, 45, "English"],
+  ["Voetbalprimeur Belgium", "https://www.voetbalprimeur.be/rss.xml", null, 45, "Dutch"],
+  ["Maisfutebol", "https://maisfutebol.iol.pt/rss.xml", null, 45, "Portuguese"],
+  ["Foot Mercato", "https://www.footmercato.net/flux-rss", null, 45, "French"],
+  ["FCB Inside", "https://fcbinside.de/feed/", "Bayern Munich", 45, "German"],
+  ["Football Espana", "https://www.football-espana.net/feed", null, 45, "English"],
+  ["footballscotland.co.uk", "https://www.footballscotland.co.uk/?service=rss", null, 45, "English"],
+  ["Kicker", "https://newsfeed.kicker.de/news/fussball", null, 45, "German"],
+  ["Transfermarkt de", "https://www.transfermarkt.de/rss/news", null, 45, "German"],
+  ["Transfermarkt it", "https://www.transfermarkt.it/rss/news", null, 45, "Italian"],
+  ["Transfermarkt es", "https://www.transfermarkt.es/rss/news", null, 45, "Spanish"],
+  ["Transfermarkt pt", "https://www.transfermarkt.pt/rss/news", null, 45, "Portuguese"]
+].map(([title,url,club,interval=club ? 5 : 15,language='English']) => ({title,url,club,interval,language}))
+
+const clubNames = [...new Set(feeds.map(f=>f.club).filter(Boolean).concat([
+  'Juventus','Inter Milan','AC Milan','Roma','Napoli','Lazio','Atalanta','Borussia Dortmund',
+  'Bayer Leverkusen','RB Leipzig','Atletico Madrid','Sevilla','Valencia','Villarreal','Real Sociedad',
+  'Paris Saint-Germain','Marseille','Lyon','Monaco','Benfica','Porto','Sporting CP','Ajax','PSV',
+  'Feyenoord','Celtic','Rangers','Galatasaray','Fenerbahce'
+]))]
+const aliases = new Map(clubNames.map(c=>[c.toLowerCase(),c]))
+for (const [alias,club] of Object.entries({
+  'man city':'Manchester City',spurs:'Tottenham',newcastle:'Newcastle United',leeds:'Leeds United',
+  ipswich:'Ipswich Town',coventry:'Coventry City',psg:'Paris Saint-Germain',bayern:'Bayern Munich',
+  dortmund:'Borussia Dortmund','atlético madrid':'Atletico Madrid','fenerbahçe':'Fenerbahce'
+})) aliases.set(alias,club)
+const clubsPattern = new RegExp('\\b('+[...aliases.keys()].sort((a,b)=>b.length-a.length).join('|')+')\\b','gi')
+const foreignMove = /\b(?:fichaj\w*|traspaso\w*|cedido|mercato|transfert\w*|prêt|calciomercato|prestito|cessione|ingaggio|wechsel\w*|verpflicht\w*|leihe|overstap|huurtransfer|transferência|contrata\w*|empréstimo|bonservis|kiralık)\b/iu
 
 const minute = 60000, windowMs = 4320 * minute, maxBytes = 524288
 const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '}
@@ -57,8 +108,8 @@ export async function parse(xml,feed,now) {
     if (!url || !title || !Number.isFinite(published) || published > now + 10*minute) continue
     latest = Math.max(latest,published)
     if (published < now-windowMs || /\b(live blog|match report|match preview|highlights)\b/i.test(title)) continue
-    const transfer = /\b(transfers?|signs?|signing|signed|bid|loan|contract|linked with|in talks|move for|targeting|monitoring|interested in|set to join)\b/i.test(title)
-    const clubs = feeds.filter(f=>f.club && title.toLowerCase().includes(f.club.toLowerCase())).map(f=>f.club)
+    const transfer = foreignMove.test(title) || /\b(transfers?|signs?|signing|signed|bid|loan|contract|linked with|in talks|move for|targeting|monitoring|interested in|set to join)\b/i.test(title)
+    const clubs = Array.from(title.matchAll(clubsPattern),m=>aliases.get(m[0].toLowerCase()))
     if (/\bman (utd|united)\b/i.test(title)) clubs.push('Manchester United')
     if (/\bbarça\b/i.test(title)) clubs.push('Barcelona')
     if (feed.club && (!clubs.length || transfer)) clubs.push(feed.club)
@@ -66,7 +117,7 @@ export async function parse(xml,feed,now) {
     for (const club of new Set(clubs)) {
       const id = await reportId(url+club)
       const row = {id,title,url,club,date:new Date(published).toISOString(),source:feed.title,
-        language:'English',publisher_domain:new URL(url).hostname.replace(/^www\./,''),
+        language:feed.language,publisher_domain:new URL(url).hostname.replace(/^www\./,''),
         author:field(block,'dc:creator|author').slice(0,100),kind:transfer?'transfer':'news'}
       const snippet = field(block,'description|summary').slice(0,320)
       if (transfer && snippet && snippet !== title)
@@ -93,7 +144,7 @@ async function readFeed(response) {
   }
 }
 
-async function poll(db,feed,now,request) {
+async function poll(db,feed,now,request,limit) {
   const headers = {'User-Agent':'AFTransferPilot/1.0 (RSS reader)'}
   if (feed.etag) headers['If-None-Match'] = feed.etag
   if (feed.modified) headers['If-Modified-Since'] = feed.modified
@@ -127,11 +178,11 @@ async function poll(db,feed,now,request) {
     return !old || (old !== payload && JSON.parse(old).source === feed.title)
   })
   // Hold validators until the entire backlog is durable. A 304 must never hide pending rows.
-  const statements = changes.slice(0,4).map(values=>db.prepare(`INSERT INTO pilot_items VALUES(?,?,?)
+  const statements = changes.slice(0,limit).map(values=>db.prepare(`INSERT INTO pilot_items VALUES(?,?,?)
     ON CONFLICT(id) DO UPDATE SET published=excluded.published,payload=excluded.payload
     WHERE json_extract(payload,'$.source')=json_extract(excluded.payload,'$.source')
     AND payload<>excluded.payload`).bind(...values))
-  const validator = (key,old)=>changes.length>4 ? null :
+  const validator = (key,old)=>changes.length>limit ? null :
     response.status===304 ? old : response.headers.get(key)?.slice(0,512) || null
   statements.push(db.prepare(`INSERT INTO pilot_sources(url,due,checked,ok,latest,etag,modified)
     VALUES(?,?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET due=excluded.due,checked=excluded.checked,
@@ -156,7 +207,10 @@ export async function tick(env,now,request=fetch) {
     (SELECT rowid FROM pilot_items WHERE published<? ORDER BY published LIMIT 8)`).bind(now-windowMs).run()
   const due = (await sources(db)).filter(f=>!f.due || f.due<=now)
     .sort((a,b)=>(a.due||0)-(b.due||0) || a.interval-b.interval)
-  await Promise.all(due.slice(0,2).map(feed=>poll(db,feed,now,request)))
+  // Three parallel requests, at most eight item mutations in total.
+  const batch = due.slice(0,3)
+  await Promise.all(batch.map((feed,i)=>poll(db,feed,now,request,
+    batch.length < 3 ? 4 : i === slot%3 ? 2 : 3)))
 }
 
 const iso = value=>value ? new Date(value).toISOString() : null
@@ -174,7 +228,7 @@ export default {
       ORDER BY published DESC LIMIT 300`).bind(now-windowMs).all()
     const items = results.map(row=>JSON.parse(row.payload))
     const updated = iso(Math.max(...states.map(f=>f.ok||0)))
-    const status = states.map(f=>({title:f.title,url:f.url,language:'English',
+    const status = states.map(f=>({title:f.title,url:f.url,language:f.language,
       status:f.failures?'failed':f.ok?'reachable':'pending',latest_entry:iso(f.latest),
       freshness:!f.latest?'unknown':f.latest>=now-windowMs?'recent':'stale',
       reports:items.filter(i=>i.source===f.title).length,last_checked:iso(f.checked),
