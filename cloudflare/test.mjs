@@ -47,8 +47,8 @@ test('disabled by default, two priority sources, duplicate minute ignored, retry
   assert.equal(data.sources[0].status,'failed')
   assert.equal(data.sources[1].status,'reachable')
   assert.equal(env.sql.prepare('SELECT due FROM pilot_sources WHERE failures=1').get().due,now+10*minute)
-  for(let i=1;i<=3;i++) await tick(env,now+i*minute,request)
-  assert.equal(new Set(seen).size,8)
+  for(let i=1;i<=4;i++) await tick(env,now+i*minute,request)
+  assert.equal(new Set(seen).size,9)
 })
 
 test('backlog, validators, 304, corrections, expiry and protected export',async()=>{
@@ -98,4 +98,11 @@ with tempfile.TemporaryDirectory() as d:
     assert json.loads((Path(d)/'clubs/manchester-united.json').read_text())['items']
 `],{input:await (await get(env)).text(),cwd:new URL('../',import.meta.url),encoding:'utf8'})
   assert.equal(result.status,0,result.stderr)
+})
+
+test('United backup still produces a report when the main source fails and XML ends with a cache comment', async()=>{
+  const backup = feeds.find(f=>f.title==='BBC Sport')
+  const parsed = await parse(feed(1,'Striker linked with January move')+'<!-- cached -->',backup,now)
+  assert.equal(parsed.rows[0].club,'Manchester United')
+  assert.equal(backup.interval,5)
 })
