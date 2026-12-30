@@ -34,7 +34,7 @@ const feed = (n=1,title='Manchester United interested in signing a striker') =>
   new Date(now-i*minute).toUTCString()+'</pubDate></item>').join('')+'</channel></rss>'
 const get = env=>worker.fetch(new Request('https://pilot.example/pilot/data.json',{headers:{Authorization:'Bearer test'}}),env)
 
-test('disabled by default, two priority sources, duplicate minute ignored, retry isolated',async()=>{
+test('disabled by default, three priority sources, duplicate minute ignored, retry isolated',async()=>{
   const env = fixture(), seen=[]
   const request = async url=>{
     seen.push(url)
@@ -42,13 +42,13 @@ test('disabled by default, two priority sources, duplicate minute ignored, retry
   }
   await tick({},now,request)
   await Promise.all([tick(env,now,request),tick(env,now,request)])
-  assert.deepEqual(seen,feeds.slice(0,2).map(f=>f.url))
+  assert.deepEqual(seen,feeds.slice(0,3).map(f=>f.url))
   const data = await (await get(env)).json()
   assert.equal(data.sources[0].status,'failed')
   assert.equal(data.sources[1].status,'reachable')
   assert.equal(env.sql.prepare('SELECT due FROM pilot_sources WHERE failures=1').get().due,now+10*minute)
-  for(let i=1;i<=4;i++) await tick(env,now+i*minute,request)
-  assert.equal(new Set(seen).size,9)
+  for(let i=1;i<=15;i++) await tick(env,now+i*minute,request)
+  assert.equal(new Set(seen).size,feeds.length)
 })
 
 test('backlog, validators, 304, corrections, expiry and protected export',async()=>{
@@ -58,6 +58,7 @@ test('backlog, validators, 304, corrections, expiry and protected export',async(
     await tick(env,time,async(url,options)=>url===feeds[0].url ? handler(options.headers) : new Response('',{status:503}))
     return (await (await get(env)).json()).items
   }
+  for(const f of feeds.slice(1)) env.sql.prepare('INSERT OR REPLACE INTO pilot_sources(url,due) VALUES(?,?)').run(f.url,now+5e8)
   const reply=()=>new Response(feed(6),{headers:{etag:'v1'}})
   assert.equal((await ask(now,reply)).length,4)
   // Keep the focus on one publisher after the first poll.
@@ -105,4 +106,19 @@ test('United backup still produces a report when the main source fails and XML e
   const parsed = await parse(feed(1,'Striker linked with January move')+'<!-- cached -->',backup,now)
   assert.equal(parsed.rows[0].club,'Manchester United')
   assert.equal(backup.interval,5)
+})
+
+test('all league desks, European language labels, cross-club aliases and bounded schedule',async()=>{
+  const teams=JSON.parse(spawnSync('python3',['-c','import json,league_desks;print(json.dumps([r[0] for r in league_desks.SECTIONS]))'],{cwd:new URL('../',import.meta.url),encoding:'utf8'}).stdout)
+  assert.equal(teams.length,20)
+  for(const name of teams) assert.ok(feeds.some(f=>f.club===name),name)
+  assert.equal(new Set(feeds.map(f=>f.url)).size,feeds.length)
+  assert.ok(feeds.reduce((sum,f)=>sum+1/f.interval,0)<3)
+  const spanish=feeds.find(f=>f.title==='Fichajes')
+  const {rows}=await parse(feed(1,'Fichaje de Man City y Spurs'),spanish,now)
+  assert.deepEqual(rows.map(x=>x.club),['Manchester City','Tottenham'])
+  assert.ok(rows.every(r=>r.kind==='transfer' && r.language==='Spanish'))
+  const env=fixture()
+  await tick(env,now,async url=>new Response(feed(10).replaceAll('example.org',new URL(url).hostname)))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,8)
 })

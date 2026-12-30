@@ -43,13 +43,21 @@ try {
 }
 ```
 
-Inspect out/data.json and out/clubs/manchester-united.json. Empty or stale inputs fail before export. A 401 means the secret is missing or incorrect. A 3xx publisher error means the fixed URL needs reviewing. Large or malformed feeds are skipped. The pilot recognises common RSS and Atom fields, uses simple English headline rules and only matches the six priority clubs by name. Existing Python logic builds the club files. Full enrichment, player history and article extraction remain on GitHub.
+Inspect out/data.json and out/clubs/manchester-united.json. Empty or stale inputs fail before export. A 401 means the secret is missing or incorrect. A 3xx publisher error means the fixed URL needs reviewing. Large or malformed feeds are skipped. The pilot recognises common RSS and Atom fields, uses multilingual keyword rules and covers the 20 Premier League desks plus selected European clubs. Existing Python logic builds the club files. Full enrichment, player history and article extraction remain on GitHub.
 
 ## Limits and rollback
 
-- One D1 clock update admits one scheduled run per minute. At most two feeds per run, five-minute priority and fifteen-minute general intervals, oldest due first. Failed feeds back off up to six hours. Each request has eight seconds and 512 KiB. Up to 40 entries are considered per feed and four changed club rows saved per poll. A busy feed may lose older entries before catch-up.
+- One D1 clock update admits one scheduled run per minute. At most three feeds per run, five-minute priority, fifteen-minute general, eighteen-minute additional Premier League and forty-five-minute European intervals, oldest due first. Failed feeds back off up to six hours. Each request has eight seconds and 512 KiB. Up to 40 entries are considered per feed and up to eight changed club rows saved across the batch. A busy feed may lose older entries before catch-up.
 - At most 11,520 article inserts or updates and 11,520 expired article deletions per day, plus clock and checkpoint writes. Index writes count separately. D1 usage is shared across the account. Exports read up to 300 recent rows, so use them sparingly. The clock limits scheduled work only. This is not an account spending cap.
 - Watch Workers metrics for CPU errors and D1 usage for at least 24 hours. Free cron CPU is 10 ms. Local tests use Node and SQLite, so only live metrics establish fit. Check each publisher succeeds, compare URLs, dates, duplicates and multi-club stories with GitHub. Keep production unchanged during validation.
 - To pause, set ENABLED to the string "false" in the root wrangler.jsonc and redeploy. Remove the trigger as well by setting crons = [] if desired. Keep D1 for diagnosis. No WordPress rollback is needed.
 
 [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) · [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/) · [Cron triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/)
+
+## AttackingFootball.com integration
+
+GitHub hosts the source. Cloudflare Builds deploys the main branch. The scheduled Worker reads RSS directly from publishers, writes D1 and serves an authenticated rolling snapshot at https://af-transfer-intelligence.attackingfootball.workers.dev/pilot/data.json. The public /data.json is a different file packaged from GitHub during builds. The pilot has 45 configured sources including 20 added European feeds, not the complete GitHub catalogue.
+
+Keep the production club feeds in place. For a shadow comparison, run the private fetch described above on a trusted server. In WordPress use a background job with wp_remote_get, a fixed HTTPS endpoint, zero redirects and Authorization set to Bearer followed by the secret from a server environment variable. Never embed the token in the theme, JavaScript, query string or a public settings page. Check for HTTP 200, pilot=true, updated within 15 minutes, nonempty items and recent successful source timestamps. Compare canonical URLs by club and date with GitHub in a separate cache. Never overwrite live snapshots on failure.
+
+The 300-row raw export is a sample. Before public use, add pagination or per-club exports, run the normal Python enrichment and club snapshot builder and compare player IDs, classifications and coverage. Switch the plugin only to validated club JSON with a last-good GitHub fallback. No automatic cutover is configured.
