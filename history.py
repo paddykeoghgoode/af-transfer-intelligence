@@ -6,13 +6,15 @@ publication month so unchanged months do not need to be rewritten or fetched.
 import argparse
 import datetime as dt
 import hashlib
+import html
 import json
 import re
 import subprocess
 from collections import defaultdict
 from itertools import chain
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit
+from urllib.parse import urlsplit
+from article_url import article_key
 
 from collect import FEEDS, excluded, is_transfer
 from enrich import names, norm, publisher_country, report_league
@@ -36,22 +38,6 @@ def parse_date(value):
 
 def iso(value):
     return value.isoformat()
-
-
-def article_key(url):
-    try:
-        u = urlsplit(url)
-        if u.scheme != "https" or not u.hostname or u.username or u.password:
-            return ""
-        host = u.hostname.lower().removeprefix("www.")
-        query = urlencode(sorted(
-            ((k, v) for k, v in parse_qsl(u.query, keep_blank_values=True)
-             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid")),
-            key=lambda p: p[0],
-        ))
-        return host + u.path.rstrip("/") + ("?" + query if query else "")
-    except (ValueError, TypeError):
-        return ""
 
 
 def row_key(row):
@@ -94,6 +80,9 @@ def clean_row(row, observed, now, feeds=None):
     ):
         return None
     result = {f: row[f] for f in TEXT_FIELDS if isinstance(row.get(f), str) and row[f]}
+    for field in ("title", "title_en", "snippet", "author"):
+        if field in result:
+            result[field] = " ".join(html.unescape(result[field]).split())
     result["kind"] = "transfer"
     result["club"] = club
     result["date"] = iso(published)
@@ -106,8 +95,9 @@ def clean_row(row, observed, now, feeds=None):
         first_seen = observed
     if first_seen:
         result["first_seen"] = iso(first_seen)
-    result["possible_players"] = extracted_names(result["title"], result.get("title_en", ""))
-    if row.get("player_evidence") == ["structured_article"] and len(row.get("possible_players", [])) == 1 and isinstance(row["possible_players"][0], str):
+    author_key = norm(result.get("author", ""))
+    result["possible_players"] = [n for n in extracted_names(result["title"], result.get("title_en", "")) if not author_key or norm(n) != author_key]
+    if row.get("player_evidence") == ["structured_article"] and len(row.get("possible_players", [])) == 1 and isinstance(row["possible_players"][0], str) and (not author_key or norm(row["possible_players"][0]) != author_key):
         result["possible_players"] = row["possible_players"][:1]
         result["player_evidence"] = ["structured_article"]
         if (row.get("article_direction"), row.get("article_report_type")) in {("arrival","reported_interest"),("departure","reported_exit"),("unclassified","contract"),("unclassified","pundit_suggestion")}:
@@ -126,17 +116,22 @@ def merge_row(old, new):
     # A missing translation or byline must not erase information we've retained.
     merged = dict(old)
     merged.update({k: v for k, v in new.items() if v not in (None, "", [])})
+    for field in ("title", "title_en", "snippet", "author"):
+        if isinstance(merged.get(field), str) and merged[field]:
+            merged[field] = " ".join(html.unescape(merged[field]).split())
     for field in ("date", "first_seen"):
         dates = [d for v in (old.get(field), new.get(field)) if (d := parse_date(v))]
         if dates:
             merged[field] = iso(min(dates))
     # Recompute rather than perpetuating old, incorrect heuristic names.
-    trusted = next((r for r in (new, old) if r.get("player_evidence") == ["structured_article"] and len(r.get("possible_players", [])) == 1), None)
+    author_key = norm(merged.get("author", ""))
+    trusted = next((r for r in (new, old) if r.get("player_evidence") == ["structured_article"] and len(r.get("possible_players", [])) == 1 and isinstance(r["possible_players"][0], str) and (not author_key or norm(r["possible_players"][0]) != author_key)), None)
     if trusted:
         merged["possible_players"] = trusted["possible_players"][:1]
         merged["player_evidence"] = ["structured_article"]
     else:
-        merged["possible_players"] = extracted_names(merged["title"], merged.get("title_en", ""))
+        merged.pop("player_evidence", None)
+        merged["possible_players"] = [n for n in extracted_names(merged["title"], merged.get("title_en", "")) if not author_key or norm(n) != author_key]
     return merged
 
 
@@ -148,7 +143,7 @@ def merge_archive(existing, snapshots, now, *, max_rows=MAX_ROWS):
         if raw.get("kind") == "transfer" and key[0] and published and published <= now + dt.timedelta(minutes=10):
             # Previous shards were validated when written. Do not run name
             # extraction over the entire archive on every collection.
-            rows[key] = dict(raw)
+            rows[key] = merge_row(rows[key], raw) if key in rows else dict(raw)
     for snapshot, reclassify in snapshots:
         if snapshot.get("demo") is not False:
             continue

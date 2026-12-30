@@ -2,12 +2,21 @@ import concurrent.futures as cf
 import datetime as dt
 import email.utils
 import hashlib
+from league_desks import league_desks
+import html
+import os
 import json
 import re
+import socket
+import time
+import urllib.error
 import urllib.request
+from tempfile import NamedTemporaryFile
 import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from article_url import article_key
+from source_recovery import ALTERNATIVES, RETIRED, active_feeds
 
 FEEDS = [
 ("BBC Sport","English","https://feeds.bbci.co.uk/sport/football/rss.xml"),
@@ -71,16 +80,56 @@ CLUBS.update({
     "Kerala Blasters": r"kerala blasters", "Mohun Bagan": r"mohun bagan", "Mumbai City": r"mumbai city",
     "Bengaluru FC": r"bengaluru fc", "Vissel Kobe": r"vissel kobe", "Urawa Red Diamonds": r"urawa red diamonds"
 })
-TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b|\bloan(?:ed|s)?\b|\bbid\b|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
+TRANSFER = re.compile(r"transfer|\bsign(?:ing|ed|s)?\b(?! of\b| off\b| autographs?\b)|\bloan(?:ed|s)?\b|\bbid\b(?! to (?:win|avoid|keep|reach|save|end|beat|lift|stay|return|secure victory)\b)|\bcontract extension\b|\bfree agent\b|\b(?:agrees?|agreed) (?:a )?deal\b|mercato|transfert|fichaj|traspas|calciomercato|cessione|prestito|wechsel|verpflicht|contrata|empréstimo|negotiat|\btransfer target\b|transferência|contratação|overgang|overstap|transferts|transfery|fichaje|mercado|انتقال|移籍|трансфер|transferi|bonservis|kiralık|přestup|μεταγραφ|värvning|övergång|siirto",re.I)
 TRANSFER_PATH = re.compile(r"(?:^|[/_-])(?:transfers?|transfer[-_]window|calciomercato|mercato|fichajes?|traspasos?|transferencias?|transfermarkt|transferts?|wechsel|transfery|transfernews)(?:[/_.-]|$)",re.I)
 TRANSFER_PHRASES = re.compile(r"\b(?:linked (?:with|to)|in talks (?:with|to sign)|contract (?:renewal|extension)|renew(?:s|ed)? (?:his |her )?contract|(?:transfer|loan) move|(?:transfer|loan) interest|pista de fichaje|pr[eê]t[ée] par|recrutement|inter[eé]s por fichar)\b",re.I)
+# Restrict extra signals to transfer language. Match results, ordinary goals
+# and generic phrases such as "in talks" alone are too ambiguous.
+MOVE_PHRASES = re.compile(
+    r"\b(?:agrees? personal terms|personal terms agreed|undergo(?:es)? (?:a )?medical (?:at|ahead of)|"
+    r"closing in on (?:a )?(?:deal|signing)|(?:open|opens|opened) talks (?:for|to sign)|"
+    r"weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|"
+    r"(?:decision on|in talks over) selling|held talks with .{1,55} agent|(?:set |expected )?to leave in (?:january|the summer)|"
+    r"willing to offload|ready to offload|willing to sell|(?:january|summer) exit|sale sanctioned|handed in a transfer request|"
+    r"prepared to sell|ready to loan out|ready to sell|open to selling|put up for sale|hands in (?:a )?transfer request|"
+    r"set to join|agrees? to join|release clause|accept(?:s|ed)? (?:an? )?offer for|(?:submits?|tables?|makes?) (?:an? )?offer for|"
+    r"explor(?:e|es|ing) (?:a )?(?:deal|move) for|(?:linked with|plotting) (?:a )?move (?:for|to)|"
+    r"prêt avec option d.achat|accord de principe pour le transfert|offre pour le recrutement|"
+    r"opci[oó]n de compra|cl[aá]usula de rescisi[oó]n|opzione di riscatto|diritto di riscatto|"
+    r"empr[eé]stimo com op[cç][aã]o de compra|ausstiegsklausel|kaufoption)\b", re.I)
+# Require a transfer-specific object or time window. A cup exit, a
+# tactical move and a club's January fixtures are ordinary news.
+WINDOW_INTEREST = (r"(?:consider(?:s|ing)? (?:a )?(?:january |summer )?move for|"
+                   r"(?:ready to )?(?:(?:reignite|revive|rekindle)(?:s|d)?|renew(?:s|ed)?) (?:their )?interest in|"
+                   r"(?:remain(?:s)? )?keen on (?:a )?(?:january|summer) move for)")
+WINDOW_NEWS = re.compile(
+    r"\b(?:"+WINDOW_INTEREST+r"|(?:players?|stars?|targets?) considered by [\w .'-]{2,35} ahead of (?:the )?(?:january|summer) window|"
+    r"wants? (?:to leave [\w .'-]{2,32}|[\w .'-]{2,32} exit) in (?:january|the summer)|"
+    r"(?:could|may|might|set to) join [\w .'-]{2,32} in (?:january|the summer)|"
+    r"(?:agent|representative) responds to [\w .'-]{2,32} links|"
+    r"(?:keeping|keep|keeps) a keen eye on (?:this |a )?(?:[\w-]+ ){0,3}(?:forward|winger|striker|defender|midfielder|goalkeeper))\b",re.I)
+
 def is_transfer(title,url="",feed_url=""):
-    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or
+    # Some transfer categories also syndicate unrelated match reactions.
+    if "/reactions/" in urllib.parse.urlsplit(url).path:
+        feed_url=""
+    return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or WINDOW_NEWS.search(title) or
         any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
 
 MATCH_NOISE = re.compile(r"(?:[–—-]\s*live\s*$|\blive\s*(?:blog|updates|commentary|scores?)\b|^live\s*:|(?:^|\s)wsl\s*:|\bmatch\s+(?:report|highlights|preview)\b|\b(?:minute by minute|as it happened)\b)",re.I)
 MATCH_EXTRA = re.compile(r"\b(?:en vivo|en directo|ao vivo|em direto|liv(e|e) ticker|liveticker|liveblog|live stream|live streaming|today live|free transmission|where to watch|d[oó]nde ver|onde assistir|diretta live|in diretta|en direct|live verslag|VI live)\b|,\s*live\s*:|^\w+\s+live\s*:|\b(?:defeats?|thrashes?|beats?|edges?|draws with|verslaat|besiegt|golea|derrota|vence)\b|\b\d+\s*[-:]\s*\d+\b",re.I)
+# A general news publisher serves the same catalogue on its transfer-tag URL.
+# Require football context on the article itself, including on retained editions.
+WELSH_FOOTBALL = re.compile(
+    r"\b(?:football|footballer|soccer|cymru premier|premier league|wrexham (?:afc|fc)|"
+    r"swansea city|cardiff city|newport county|welsh fa|faw|goalkeeper|midfielder|striker)\b", re.I)
+
+
 def excluded(title,url):
+    parsed = urllib.parse.urlsplit(url)
+    if (title and (parsed.hostname or '').removeprefix('www.') == 'nation.cymru'
+            and not WELSH_FOOTBALL.search(title + ' ' + parsed.path.replace('-', ' '))):
+        return True
     return bool(MATCH_NOISE.search(title) or (MATCH_EXTRA.search(title) and not is_transfer(title,url)) or re.search(r"/(?:liveblog|live-blog|live-score|match-report)(?:/|$)|/report/\d+(?:/|$)",urllib.parse.urlsplit(url).path,re.I))
 NOW = dt.datetime.now(dt.timezone.utc)
 def date(s):
@@ -90,77 +139,596 @@ def date(s):
         if d.tzinfo is None: return None
         return d.astimezone(dt.timezone.utc)
     except Exception: return None
+def article_date(entry):
+    return next((parsed for field in ("pubDate","published","date","updated")
+                 if (parsed:=date((entry.findtext(field) or "").strip()))), None)
+
+
+def feed_excerpt(item, title):
+    """Use only the publisher's short summary, never the full content element."""
+    raw = item.findtext("description") or item.findtext("summary") or ""
+    body = html.unescape(raw[:4096])
+    body = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", body, flags=re.I | re.S)
+    body = " ".join(re.sub(r"<[^>]*>", " ", body).split())
+    body = re.split(r"(?i)\b(?:the post .+? appeared first on|continue reading|read more\b)", body)[0].strip()
+    if body.casefold().startswith(title.casefold()):
+        body = body[len(title):].lstrip(" .–—-:")
+    if len(body) < 35 or re.search(r"https?://|[<>]", body):
+        return ""
+    return body if len(body) <= 200 else body[:199].rsplit(" ", 1)[0].rstrip(".,") + "…"
+
+
+def transient_error(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in (408, 500, 502, 503, 504) and not (error.headers or {}).get("Retry-After")
+    reason = getattr(error, "reason", error)
+    return (isinstance(reason, (TimeoutError, ConnectionResetError, ConnectionAbortedError))
+            or isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
+
+
+def cached_feed(path, digest, now):
+    """Reuse only an identical response. Re-evaluate the rolling publication boundary."""
+    try:
+        if path.stat().st_size>4000000:
+            return None
+        entry=json.loads(path.read_text())
+        if entry['digest']!=digest or not now-dt.timedelta(hours=6)<date(entry['at'])<=now:
+            return None
+        latest=date(entry['latest'])
+        if latest is None or latest>now+dt.timedelta(minutes=10):
+            return None
+        rows=[]
+        for row in entry['items']:
+            if not isinstance(row,dict) or not all(isinstance(row[k],str) for k in ('id','title','url','club','date','kind','source','language')):
+                return None
+            if now-dt.timedelta(days=3)<=date(row['date'])<=now+dt.timedelta(minutes=10):
+                rows.append(row)
+        return rows,latest
+    except (OSError,ValueError,TypeError,KeyError,AttributeError):
+        return None
+
+
 def fetch(feed):
     name,lang,url=feed
+    source = dict(title=name, language=lang, url=url, status="failed", reports=0,
+                  attempts=0, freshness="unknown", latest_entry=None)
     try:
         req=urllib.request.Request(url,headers={"User-Agent":"AFTransferPrototype/0.2 (RSS reader)"})
-        with urllib.request.urlopen(req,timeout=12) as r: raw=r.read(2000001)
-        if len(raw)>2000000 or b"<!DOCTYPE" in raw.upper(): raise ValueError("unsafe or oversized XML")
+        for attempt in (1, 2):
+            source["attempts"] = attempt
+            try:
+                with urllib.request.urlopen(req, timeout=12) as response:
+                    raw = response.read(2000001)
+                break
+            except OSError as error:
+                if attempt == 2 or not transient_error(error):
+                    raise
+                time.sleep(1)
+        if len(raw)>2000000:
+            source['failure_detail']='size_limit'
+            raise ValueError('oversized XML')
+        if b"<!DOCTYPE" in raw.upper():
+            source['failure_detail']='doctype'
+            raise ValueError('unsafe XML')
+        cache_path=None
+        if os.getenv('AF_RSS_CACHE')=='1':
+            cache_path=Path('.af-rss')/(hashlib.sha256(json.dumps(list(feed)).encode()).hexdigest()+'.json')
+            digest=hashlib.sha256(raw).hexdigest()
+            cached=cached_feed(cache_path,digest,NOW)
+            if cached is not None:
+                rows,latest=cached
+                return rows,dict(source,status='reachable',reports=len(rows),latest_entry=latest.isoformat(),
+                                 freshness='recent' if latest>=NOW-dt.timedelta(days=3) else 'stale',reused=True)
+        cacheable=True
         root=ET.fromstring(raw)
-        if root.tag.split('}')[-1] not in ('rss','feed','RDF'): raise ValueError('not a feed')
+        if root.tag.split('}')[-1] not in ('rss','feed','RDF'):
+            source['failure_detail']='not_feed'
+            raise ValueError('not a feed')
         for e in root.iter(): e.tag=e.tag.split("}")[-1]
         rows=[]
+        latest = None
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
-            title=(e.findtext("title") or "").strip()
-            author=(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").strip()[:160]
+            title=" ".join(html.unescape(e.findtext("title") or "").split())
+            author=" ".join(html.unescape(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").split())[:160]
             if "@" in author or "<" in author: author=""
-            link=e.findtext("link") or next((x.get("href","") for x in e.findall("link") if x.get("rel","alternate")=="alternate"),"")
-            d=date(e.findtext("pubDate") or e.findtext("published") or e.findtext("updated") or "")
-            if not title or not link.startswith("https://") or not d or not NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): continue
+            link=article_link(e, url)
+            d=article_date(e)
+            if d and d>NOW+dt.timedelta(minutes=10):
+                cacheable=False
+            if not title or not link or not d or d > NOW + dt.timedelta(minutes=10):
+                continue
+            if latest is None or d > latest:
+                latest = d
+            if d < NOW - dt.timedelta(days=3):
+                continue
             if excluded(title,link): continue
-            clubs=[c for c,p in CLUBS.items() if re.search(p,title,re.I)]
-            feedhost=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
-            transfer=is_transfer(title,link,url)
-            if url in FEED_CLUB_CONTEXT:
-                clubs=list(dict.fromkeys(clubs+[FEED_CLUB_CONTEXT[url]]))
-            if transfer:
-                clubs=list(dict.fromkeys(clubs+[c for c,domains in CLUB_SOURCES.items() if feedhost in domains]))
-            if not clubs and name in ("The Peoples Person","United in Focus","Stretty News"): clubs=["Manchester United"]
+            # A section name alone cannot make an article transfer news.
+            transfer=is_transfer(title,link,'' if feed_key(url) in EXTRA_KEYS else url)
+            clubs=story_clubs(title,url,transfer)
             if not clubs and transfer: clubs=["Other clubs"]
             if not clubs: continue
             u=urllib.parse.urlsplit(link)
             query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(u.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')])
             canonical=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,query,""))
+            excerpt = feed_excerpt(e, title) if transfer else ""
             for club in clubs:
                 rows.append(dict(id=hashlib.sha256((canonical+club).encode()).hexdigest()[:20],title=title,author=author,club=club,language=lang,source=name,kind="transfer" if transfer else "news",publisher_domain=(u.hostname or '').removeprefix('www.'),url=canonical,date=d.isoformat()))
-        return rows,dict(title=name,language=lang,url=url,status="reachable",reports=len(rows))
+                if excerpt:
+                    rows[-1].update(snippet=excerpt, snippet_type="publisher_description")
+        if latest:
+            source["latest_entry"] = latest.isoformat()
+            source["freshness"] = "recent" if latest >= NOW - dt.timedelta(days=3) else "stale"
+        if cache_path and latest and cacheable:
+            try:
+                cache_path.parent.mkdir(exist_ok=True)
+                write_snapshot(cache_path,dict(digest=digest,at=NOW.isoformat(),latest=latest.isoformat(),items=rows))
+            except OSError:
+                pass
+        return rows, dict(source, status="reachable", reports=len(rows))
     except Exception as e:
         print(name,type(e).__name__,str(e)[:150])
-        return [],dict(title=name,language=lang,url=url,status="failed",reports=0)
+        if isinstance(e, urllib.error.HTTPError): source["http_status"] = e.code
+        return [], dict(source, error_type=type(e).__name__)
 # Targeted coverage for underserved clubs; RSS Monitor records unreachable candidates.
 CLUBS.update({"Southampton":"\\bsouthampton\\b","Leicester City":"\\bleicester(?: city)?\\b","Wrexham":"\\bwrexham\\b","Birmingham City":"\\bbirmingham city\\b","Bournemouth":"\\bbournemouth\\b","Burnley":"\\bburnley\\b","Sunderland":"\\bsunderland\\b","Hull City":"\\bhull city\\b","Coventry City":"\\bcoventry city\\b","Ipswich Town":"\\bipswich(?: town)?\\b","England":"\\b(?:england squad|england national team|three lions|england international team)\\b","Ireland":"\\b(?:republic of ireland|ireland squad|ireland national team|boys in green)\\b"})
-FEEDS.extend([["BBC Sport Southampton","English","https://feeds.bbci.co.uk/sport/football/teams/southampton/rss.xml"],["BBC Sport Leicester City","English","https://feeds.bbci.co.uk/sport/football/teams/leicester-city/rss.xml"],["BBC Sport Wrexham","English","https://feeds.bbci.co.uk/sport/football/teams/wrexham/rss.xml"],["BBC Sport Birmingham City","English","https://feeds.bbci.co.uk/sport/football/teams/birmingham-city/rss.xml"],["BBC Sport Bournemouth","English","https://feeds.bbci.co.uk/sport/football/teams/bournemouth/rss.xml"],["BBC Sport Burnley","English","https://feeds.bbci.co.uk/sport/football/teams/burnley/rss.xml"],["BBC Sport Sunderland","English","https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml"],["BBC Sport Hull City","English","https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml"],["BBC Sport Coventry City","English","https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml"],["BBC Sport Ipswich Town","English","https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml"],["BBC Sport Brentford","English","https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml"],["BBC Sport Crystal Palace","English","https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml"],["BBC Sport Fulham","English","https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml"],["BBC Sport Brighton","English","https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml"],["BBC Sport Nottingham Forest","English","https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml"],["BBC Sport Leeds United","English","https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml"],["BBC Sport England","English","https://feeds.bbci.co.uk/sport/football/teams/england/rss.xml"],["BBC Sport Ireland","English","https://feeds.bbci.co.uk/sport/football/teams/republic-of-ireland/rss.xml"],["TWTD","English","https://www.twtd.co.uk/rss"],["Paris Team","French","https://www.paristeam.fr/feed"],["Le Parisien PSG","French","https://feeds.leparisien.fr/leparisien/rss/sports/football/psg"]])
-FEED_CLUB_CONTEXT = {"https://feeds.bbci.co.uk/sport/football/teams/southampton/rss.xml":"Southampton","https://feeds.bbci.co.uk/sport/football/teams/leicester-city/rss.xml":"Leicester City","https://feeds.bbci.co.uk/sport/football/teams/wrexham/rss.xml":"Wrexham","https://feeds.bbci.co.uk/sport/football/teams/birmingham-city/rss.xml":"Birmingham City","https://feeds.bbci.co.uk/sport/football/teams/bournemouth/rss.xml":"Bournemouth","https://feeds.bbci.co.uk/sport/football/teams/burnley/rss.xml":"Burnley","https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml":"Sunderland","https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml":"Hull City","https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml":"Coventry City","https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml":"Ipswich Town","https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml":"Brentford","https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml":"Crystal Palace","https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml":"Fulham","https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml":"Brighton","https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml":"Nottingham Forest","https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml":"Leeds United","https://feeds.bbci.co.uk/sport/football/teams/england/rss.xml":"England","https://feeds.bbci.co.uk/sport/football/teams/republic-of-ireland/rss.xml":"Ireland","https://www.twtd.co.uk/rss":"Ipswich Town","https://www.paristeam.fr/feed":"Paris Saint-Germain","https://feeds.leparisien.fr/leparisien/rss/sports/football/psg":"Paris Saint-Germain"}
+FEEDS.extend([["BBC Sport Southampton","English","https://feeds.bbci.co.uk/sport/football/teams/southampton/rss.xml"],["BBC Sport Leicester City","English","https://feeds.bbci.co.uk/sport/football/teams/leicester-city/rss.xml"],["BBC Sport Wrexham","English","https://feeds.bbci.co.uk/sport/football/teams/wrexham/rss.xml"],["BBC Sport Birmingham City","English","https://feeds.bbci.co.uk/sport/football/teams/birmingham-city/rss.xml"],["BBC Sport Bournemouth","English","https://feeds.bbci.co.uk/sport/football/teams/afc-bournemouth/rss.xml"],["BBC Sport Burnley","English","https://feeds.bbci.co.uk/sport/football/teams/burnley/rss.xml"],["BBC Sport Sunderland","English","https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml"],["BBC Sport Hull City","English","https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml"],["BBC Sport Coventry City","English","https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml"],["BBC Sport Ipswich Town","English","https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml"],["BBC Sport Brentford","English","https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml"],["BBC Sport Crystal Palace","English","https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml"],["BBC Sport Fulham","English","https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml"],["BBC Sport Brighton","English","https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml"],["BBC Sport Nottingham Forest","English","https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml"],["BBC Sport Leeds United","English","https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml"],["BBC Sport England","English","https://feeds.bbci.co.uk/sport/football/teams/england/rss.xml"],["BBC Sport Ireland","English","https://feeds.bbci.co.uk/sport/football/teams/republic-of-ireland/rss.xml"],["TWTD","English","https://www.twtd.co.uk/rss"],["Paris Team","French","https://www.paristeam.fr/feed"],["Le Parisien PSG","French","https://feeds.leparisien.fr/leparisien/rss/sports/football/psg"]])
+FEED_CLUB_CONTEXT = {"https://feeds.bbci.co.uk/sport/football/teams/southampton/rss.xml":"Southampton","https://feeds.bbci.co.uk/sport/football/teams/leicester-city/rss.xml":"Leicester City","https://feeds.bbci.co.uk/sport/football/teams/wrexham/rss.xml":"Wrexham","https://feeds.bbci.co.uk/sport/football/teams/birmingham-city/rss.xml":"Birmingham City","https://feeds.bbci.co.uk/sport/football/teams/afc-bournemouth/rss.xml":"Bournemouth","https://feeds.bbci.co.uk/sport/football/teams/burnley/rss.xml":"Burnley","https://feeds.bbci.co.uk/sport/football/teams/sunderland/rss.xml":"Sunderland","https://feeds.bbci.co.uk/sport/football/teams/hull-city/rss.xml":"Hull City","https://feeds.bbci.co.uk/sport/football/teams/coventry-city/rss.xml":"Coventry City","https://feeds.bbci.co.uk/sport/football/teams/ipswich-town/rss.xml":"Ipswich Town","https://feeds.bbci.co.uk/sport/football/teams/brentford/rss.xml":"Brentford","https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml":"Crystal Palace","https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml":"Fulham","https://feeds.bbci.co.uk/sport/football/teams/brighton-and-hove-albion/rss.xml":"Brighton","https://feeds.bbci.co.uk/sport/football/teams/nottingham-forest/rss.xml":"Nottingham Forest","https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml":"Leeds United","https://feeds.bbci.co.uk/sport/football/teams/england/rss.xml":"England","https://feeds.bbci.co.uk/sport/football/teams/republic-of-ireland/rss.xml":"Ireland","https://www.twtd.co.uk/rss":"Ipswich Town","https://www.paristeam.fr/feed":"Paris Saint-Germain","https://feeds.leparisien.fr/leparisien/rss/sports/football/psg":"Paris Saint-Germain"}
 
 FEEDS.extend([["HammyEnd","English","https://hammyend.com/index.php/feed"],["Roker Report","English","https://rokerreport.sbnation.com/rss/index.xml"],["We Are Brighton","English","https://wearebrighton.com/newsopinion/feed/"],["East Anglian Daily Times","English","https://www.eadt.co.uk/sport/ipswich-town/rss/"],["Ipswich Star","English","https://www.ipswichstar.co.uk/sport/ipswich-town/rss/"],["Leicester Mercury","English","https://www.leicestermercury.co.uk/all-about/leicester-city-fc?service=rss"],["Hull Live","English","https://www.hulldailymail.co.uk/all-about/hull-city-afc?service=rss"],["Coventry Live","English","https://www.coventrytelegraph.net/all-about/coventry-city-fc?service=rss"],["Birmingham Live","English","https://www.birminghammail.co.uk/all-about/birmingham-city-fc?service=rss"],["North Wales Live","English","https://www.dailypost.co.uk/all-about/wrexham-fc?service=rss"],["Leeds Live","English","https://www.leeds-live.co.uk/all-about/leeds-united-fc?service=rss"],["Nottinghamshire Live","English","https://www.nottinghampost.com/all-about/nottingham-forest-fc?service=rss"]])
 FEED_CLUB_CONTEXT.update({"https://hammyend.com/index.php/feed":"Fulham","https://rokerreport.sbnation.com/rss/index.xml":"Sunderland","https://wearebrighton.com/newsopinion/feed/":"Brighton","https://www.eadt.co.uk/sport/ipswich-town/rss/":"Ipswich Town","https://www.ipswichstar.co.uk/sport/ipswich-town/rss/":"Ipswich Town","https://www.leicestermercury.co.uk/all-about/leicester-city-fc?service=rss":"Leicester City","https://www.hulldailymail.co.uk/all-about/hull-city-afc?service=rss":"Hull City","https://www.coventrytelegraph.net/all-about/coventry-city-fc?service=rss":"Coventry City","https://www.birminghammail.co.uk/all-about/birmingham-city-fc?service=rss":"Birmingham City","https://www.dailypost.co.uk/all-about/wrexham-fc?service=rss":"Wrexham","https://www.leeds-live.co.uk/all-about/leeds-united-fc?service=rss":"Leeds United","https://www.nottinghampost.com/all-about/nottingham-forest-fc?service=rss":"Nottingham Forest"})
 
 # Additional English-language regional and team-specific RSS candidates.
-FEEDS.extend([["Beesotted","English","https://beesotted.com/feed"],["Bees United","English","https://beesunited.org.uk/feed"],["Guardian Southampton","English","https://www.theguardian.com/football/southampton/rss"],["Guardian Brentford","English","https://www.theguardian.com/football/brentford/rss"],["Guardian Crystal Palace","English","https://www.theguardian.com/football/crystalpalace/rss"],["Guardian Fulham","English","https://www.theguardian.com/football/fulham/rss"],["Guardian Burnley","English","https://www.theguardian.com/football/burnley/rss"],["Guardian Sunderland","English","https://www.theguardian.com/football/sunderland/rss"],["Guardian Bournemouth","English","https://www.theguardian.com/football/bournemouth/rss"],["Guardian Leicester","English","https://www.theguardian.com/football/leicestercity/rss"],["Guardian Ipswich","English","https://www.theguardian.com/football/ipswich/rss"],["Guardian Nottingham Forest","English","https://www.theguardian.com/football/nottinghamforest/rss"],["Guardian Brighton","English","https://www.theguardian.com/football/brighton/rss"],["Guardian Leeds","English","https://www.theguardian.com/football/leedsunited/rss"],["Daily Echo Saints","English","https://www.dailyecho.co.uk/sport/saints/rss/"],["Bournemouth Echo","English","https://www.bournemouthecho.co.uk/sport/cherries/rss/"],["RTÉ Soccer","English","https://www.rte.ie/feeds/rss/?index=/sport/soccer/"],["Athletic Brentford","English","https://www.nytimes.com/athletic/rss/football/brentford/"],["Athletic Crystal Palace","English","https://www.nytimes.com/athletic/rss/football/crystal-palace/"],["Athletic Fulham","English","https://www.nytimes.com/athletic/rss/football/fulham/"],["Athletic Brighton","English","https://www.nytimes.com/athletic/rss/football/brighton/"],["Athletic Sunderland","English","https://www.nytimes.com/athletic/rss/football/sunderland/"]])
-FEED_CLUB_CONTEXT.update({"https://beesotted.com/feed":"Brentford","https://beesunited.org.uk/feed":"Brentford","https://www.theguardian.com/football/southampton/rss":"Southampton","https://www.theguardian.com/football/brentford/rss":"Brentford","https://www.theguardian.com/football/crystalpalace/rss":"Crystal Palace","https://www.theguardian.com/football/fulham/rss":"Fulham","https://www.theguardian.com/football/burnley/rss":"Burnley","https://www.theguardian.com/football/sunderland/rss":"Sunderland","https://www.theguardian.com/football/bournemouth/rss":"Bournemouth","https://www.theguardian.com/football/leicestercity/rss":"Leicester City","https://www.theguardian.com/football/ipswich/rss":"Ipswich Town","https://www.theguardian.com/football/nottinghamforest/rss":"Nottingham Forest","https://www.theguardian.com/football/brighton/rss":"Brighton","https://www.theguardian.com/football/leedsunited/rss":"Leeds United","https://www.dailyecho.co.uk/sport/saints/rss/":"Southampton","https://www.bournemouthecho.co.uk/sport/cherries/rss/":"Bournemouth","https://www.nytimes.com/athletic/rss/football/brentford/":"Brentford","https://www.nytimes.com/athletic/rss/football/crystal-palace/":"Crystal Palace","https://www.nytimes.com/athletic/rss/football/fulham/":"Fulham","https://www.nytimes.com/athletic/rss/football/brighton/":"Brighton","https://www.nytimes.com/athletic/rss/football/sunderland/":"Sunderland"})
+FEEDS.extend([["Beesotted","English","https://beesotted.com/feed"],["Bees United","English","https://beesunited.org.uk/feed"],["Guardian Southampton","English","https://www.theguardian.com/football/southampton/rss"],["Guardian Brentford","English","https://www.theguardian.com/football/brentford/rss"],["Guardian Crystal Palace","English","https://www.theguardian.com/football/crystalpalace/rss"],["Guardian Fulham","English","https://www.theguardian.com/football/fulham/rss"],["Guardian Burnley","English","https://www.theguardian.com/football/burnley/rss"],["Guardian Sunderland","English","https://www.theguardian.com/football/sunderland/rss"],["Guardian Bournemouth","English","https://www.theguardian.com/football/bournemouth/rss"],["Guardian Leicester","English","https://www.theguardian.com/football/leicestercity/rss"],["Guardian Ipswich","English","https://www.theguardian.com/football/ipswichtown/rss"],["Guardian Nottingham Forest","English","https://www.theguardian.com/football/nottinghamforest/rss"],["Guardian Brighton","English","https://www.theguardian.com/football/brightonfootball/rss"],["Guardian Leeds","English","https://www.theguardian.com/football/leedsunited/rss"],["Daily Echo Saints","English","https://www.dailyecho.co.uk/sport/saints/rss/"],["Bournemouth Echo","English","https://www.bournemouthecho.co.uk/sport/cherries/rss/"],["RTÉ Soccer","English","https://www.rte.ie/feeds/rss/?index=/sport/soccer/"],["Athletic Brentford","English","https://www.nytimes.com/athletic/rss/football/brentford/"],["Athletic Crystal Palace","English","https://www.nytimes.com/athletic/rss/football/crystal-palace/"],["Athletic Fulham","English","https://www.nytimes.com/athletic/rss/football/fulham/"],["Athletic Sunderland","English","https://www.nytimes.com/athletic/rss/football/sunderland/"]])
+FEED_CLUB_CONTEXT.update({"https://beesotted.com/feed":"Brentford","https://beesunited.org.uk/feed":"Brentford","https://www.theguardian.com/football/southampton/rss":"Southampton","https://www.theguardian.com/football/brentford/rss":"Brentford","https://www.theguardian.com/football/crystalpalace/rss":"Crystal Palace","https://www.theguardian.com/football/fulham/rss":"Fulham","https://www.theguardian.com/football/burnley/rss":"Burnley","https://www.theguardian.com/football/sunderland/rss":"Sunderland","https://www.theguardian.com/football/bournemouth/rss":"Bournemouth","https://www.theguardian.com/football/leicestercity/rss":"Leicester City","https://www.theguardian.com/football/ipswichtown/rss":"Ipswich Town","https://www.theguardian.com/football/nottinghamforest/rss":"Nottingham Forest","https://www.theguardian.com/football/brightonfootball/rss":"Brighton","https://www.theguardian.com/football/leedsunited/rss":"Leeds United","https://www.dailyecho.co.uk/sport/saints/rss/":"Southampton","https://www.bournemouthecho.co.uk/sport/cherries/rss/":"Bournemouth","https://www.nytimes.com/athletic/rss/football/brentford/":"Brentford","https://www.nytimes.com/athletic/rss/football/crystal-palace/":"Crystal Palace","https://www.nytimes.com/athletic/rss/football/fulham/":"Fulham","https://www.nytimes.com/athletic/rss/football/sunderland/":"Sunderland"})
+# Additional club-specific feeds; normal collector validation and deduplication apply.
+FEEDS.extend([["BBC Sport Aston Villa","English","https://feeds.bbci.co.uk/sport/football/teams/aston-villa/rss.xml"],["BBC Sport Everton","English","https://feeds.bbci.co.uk/sport/football/teams/everton/rss.xml"],["BBC Sport Wolves","English","https://feeds.bbci.co.uk/sport/football/teams/wolverhampton-wanderers/rss.xml"],["BBC Sport Newcastle United","English","https://feeds.bbci.co.uk/sport/football/teams/newcastle-united/rss.xml"],["BBC Sport Chelsea","English","https://feeds.bbci.co.uk/sport/football/teams/chelsea/rss.xml"],["BBC Sport Arsenal","English","https://feeds.bbci.co.uk/sport/football/teams/arsenal/rss.xml"],["BBC Sport Liverpool","English","https://feeds.bbci.co.uk/sport/football/teams/liverpool/rss.xml"],["BBC Sport Tottenham Hotspur","English","https://feeds.bbci.co.uk/sport/football/teams/tottenham-hotspur/rss.xml"],["BBC Sport West Ham United","English","https://feeds.bbci.co.uk/sport/football/teams/west-ham-united/rss.xml"],["BBC Sport Manchester City","English","https://feeds.bbci.co.uk/sport/football/teams/manchester-city/rss.xml"]])
+FEED_CLUB_CONTEXT.update({"https://feeds.bbci.co.uk/sport/football/teams/aston-villa/rss.xml":"Aston Villa","https://feeds.bbci.co.uk/sport/football/teams/everton/rss.xml":"Everton","https://feeds.bbci.co.uk/sport/football/teams/wolverhampton-wanderers/rss.xml":"Wolves","https://feeds.bbci.co.uk/sport/football/teams/newcastle-united/rss.xml":"Newcastle United","https://feeds.bbci.co.uk/sport/football/teams/chelsea/rss.xml":"Chelsea","https://feeds.bbci.co.uk/sport/football/teams/arsenal/rss.xml":"Arsenal","https://feeds.bbci.co.uk/sport/football/teams/liverpool/rss.xml":"Liverpool","https://feeds.bbci.co.uk/sport/football/teams/tottenham-hotspur/rss.xml":"Tottenham Hotspur","https://feeds.bbci.co.uk/sport/football/teams/west-ham-united/rss.xml":"West Ham United","https://feeds.bbci.co.uk/sport/football/teams/manchester-city/rss.xml":"Manchester City"})
+# Independent club publications; feed health is checked by the collector.
+FEEDS.extend([["West Ham World","English","https://westhamworld.co.uk/feed"],["Geordie Boot Boys","English","https://geordiebootboys.com/feed"],["ToffeeWeb","English","https://toffeeweb.com/feed"],["AVillaFan","English","https://avillafan.com/feed"],["Filbertway","English","https://filbertway.com/feed"],["Arsenal News","English","https://arsenalnews.co.uk/feed"],["Man City News","English","https://mancitynews.com/feed"]])
+FEED_CLUB_CONTEXT.update({"https://westhamworld.co.uk/feed":"West Ham United","https://geordiebootboys.com/feed":"Newcastle United","https://toffeeweb.com/feed":"Everton","https://avillafan.com/feed":"Aston Villa","https://filbertway.com/feed":"Leicester City","https://arsenalnews.co.uk/feed":"Arsenal","https://mancitynews.com/feed":"Manchester City"})
 
-def main():
+# Club feeds can carry headlines which refer to the team only by nickname.
+# General publications must still match a club through the usual rules.
+for team, bbc, guardian in [
+    ("Manchester United", "manchester-united", "manchesterunited"),
+    ("Arsenal", None, "arsenal"), ("Liverpool", None, "liverpool"),
+    ("Chelsea", None, "chelsea"), ("Manchester City", None, "manchestercity"),
+    ("Tottenham", None, "tottenham-hotspur"), ("Newcastle United", None, "newcastleunited"),
+    ("Everton", None, "everton"), ("Aston Villa", None, "aston-villa"),
+    ("West Ham", None, "westhamunited"), ("Wolves", None, "wolves"),
+]:
+    if bbc:
+        url = f"https://feeds.bbci.co.uk/sport/football/teams/{bbc}/rss.xml"
+        FEEDS.append(("BBC Sport", "English", url))
+        FEED_CLUB_CONTEXT[url] = team
+    url = f"https://www.theguardian.com/football/{guardian}/rss"
+    FEEDS.append(("The Guardian", "English", url))
+    FEED_CLUB_CONTEXT[url] = team
+
+for publisher, domain in [
+    ("UtdDistrict", "utddistrict.co.uk"), ("The Republik of Mancunia", "therepublikofmancunia.com"),
+    ("Man Utd News", "manutdnews.com"),
+    ("Manchester United Latest News", "manchesterunitedlatestnews.com"),
+    ("The Busby Babe", "thebusbybabe.sbnation.com"),
+    ("Red Devil Armada", "reddevilarmada.com"),
+]:
+    host = domain.removeprefix("www.")
+    if host not in CLUB_SOURCES["Manchester United"]:
+        CLUB_SOURCES["Manchester United"].append(host)
+    path = "/rss/index.xml" if host.endswith("sbnation.com") else "/feed/"
+    FEEDS.append((publisher, "English", "https://" + domain + path))
+
+for publisher, domain in [
+    ("The Football Faithful", "thefootballfaithful.com"), ("Football Talk", "football-talk.co.uk"),
+    ("EPL Index", "eplindex.com"),
+    ("Just Arsenal", "www.justarsenal.com"), ("Anfield Index", "anfieldindex.com"),
+    ("Chelsea News", "chelsea.news"), ("The Boy Hotspur", "theboyhotspur.com"),
+    ("The Pride of London", "theprideoflondon.com"), ("PSG Talk", "psgtalk.com"),
+    ("The Real Champs", "therealchamps.com"), ("JuveFC", "www.juvefc.com"),
+    ("Football Whispers", "footballwhispers.com"), ("Football Transfer News", "www.footballtransfernews.net"),
+    ("101 Great Goals", "www.101greatgoals.com"), ("The 4th Official", "the4thofficial.net"),
+]:
+    FEEDS.append((publisher, "English", "https://" + domain + "/feed/"))
+
+
+FEEDS.extend([
+    ("Barça Blaugranes", "English", "https://www.barcablaugranes.com/rss/index.xml"),
+    ("talkSPORT", "English", "https://talksport.com/football/feed/"),
+])
+
+
+# Club-specific sources can refer to their own side only by nickname.
+# Keep general feeds outside this mapping. Reachability is measured per run.
+for team, publisher, domain in [
+    ("Manchester United", "CentreDevils", "centredevils.co.uk"),
+    ("Manchester United", "Old Trafford Faithful", "oldtraffordfaithful.com"),
+    ("Manchester United", "We All Follow United", "weallfollowunited.com"),
+    ("Manchester United", "The United Devils", "theuniteddevils.co.uk"),
+    ("Manchester United", "Red Rants", "redrants.com"),
+    ("Arsenal", "Arsenal Insider", "www.arsenalinsider.com"),
+    ("Liverpool", "Liverpool Offside", "liverpooloffside.sbnation.com"),
+    ("Manchester City", "City Xtra", "cityxtra.co.uk"),
+    ("Chelsea", "Chelsea FC Online", "www.chelseafconline.com"),
+    ("Tottenham", "Spurs Community", "www.spurscommunity.co.uk"),
+    ("Newcastle United", "NUFC Blog", "www.nufcblog.co.uk"),
+    ("Aston Villa", "Aston Villa News", "www.astonvillanews.co.uk"),
+    ("Everton", "Royal Blue Mersey", "royalbluemersey.sbnation.com"),
+    ("West Ham", "West Ham Zone", "www.westhamzone.com"),
+    ("Leeds United", "Leeds United News", "www.leedsunited.news"),
+]:
+    path = "/rss/index.xml" if domain.endswith(".sbnation.com") else "/feed/"
+    url = "https://" + domain + path
+    FEEDS.append((publisher, "English", url))
+    FEED_CLUB_CONTEXT[url] = team
+
+FEEDS.extend([
+    ("TBR Football", "English", "https://tbrfootball.com/feed/"),
+    ("The Athletic · Manchester United", "English", "https://www.nytimes.com/athletic/rss/football/manchester-united/"),
+    ("The Guardian · European football", "English", "https://www.theguardian.com/football/europeanfootball/rss"),
+    ("Bundesliga News", "English", "https://bulinews.com/rss"),
+    ("Football Portugal", "English", "https://portugoal.net/?format=feed&type=rss"),
+    ("Futebol 365", "Portuguese", "https://www.futebol365.pt/rss/"),
+    ("Fichajes.net · England", "Spanish", "https://www.fichajes.net/rss/inglaterra"),
+])
+FEED_CLUB_CONTEXT["https://www.nytimes.com/athletic/rss/football/manchester-united/"] = "Manchester United"
+
+# Exact sections only. Preserve the query so a general feed on the same host
+# never inherits one of these desks. Monitor new candidates on each run.
+for team, publisher, section in [
+    ("Manchester United", "utdreport", "utdreport.co.uk/category/transfers/feed/"),
+    ("Manchester United", "utdreport", "utdreport.co.uk/feed/"),
+    ("Arsenal", "Arseblog", "arseblog.com/feed/"),
+    ("Arsenal", "Arsenal Mania", "arsenal-mania.com/feed/"),
+    ("Arsenal", "Fresh Arsenal", "fresharsenal.com/feed/"),
+    ("Arsenal", "Gooner News", "goonernews.com/blog/feed/"),
+    ("Arsenal", "Arsenal News", "arsenalnews.co.uk/category/transfers/feed/"),
+    ("Leeds United", "LeedsAllOver", "leedsallover.com/category/transfers/feed/"),
+    ("Arsenal", "football.london", "www.football.london/arsenal-fc/?service=rss"),
+    ("Chelsea", "football.london", "www.football.london/chelsea-fc/?service=rss"),
+    ("Tottenham", "football.london", "www.football.london/tottenham-hotspur-fc/?service=rss"),
+    ("West Ham", "football.london", "www.football.london/west-ham-united-fc/?service=rss"),
+    ("Crystal Palace", "football.london", "www.football.london/crystal-palace-fc/?service=rss"),
+    ("Manchester United", "Manchester Evening News", "www.manchestereveningnews.co.uk/all-about/manchester-united-fc?service=rss"),
+    ("Manchester City", "Manchester Evening News", "www.manchestereveningnews.co.uk/all-about/manchester-city-fc?service=rss"),
+    ("Everton", "Liverpool Echo", "www.liverpoolecho.co.uk/all-about/everton-fc?service=rss"),
+    ("Liverpool", "Liverpool Echo", "www.liverpoolecho.co.uk/all-about/liverpool-fc?service=rss"),
+    ("Newcastle United", "Chronicle Live", "www.chroniclelive.co.uk/all-about/newcastle-united-fc?service=rss"),
+    ("Sunderland", "Chronicle Live", "www.chroniclelive.co.uk/all-about/sunderland-afc?service=rss"),
+    ("Aston Villa", "Birmingham Live", "www.birminghammail.co.uk/all-about/aston-villa-fc?service=rss"),
+]:
+    url="https://"+section
+    FEEDS.append((publisher,"English",url))
+    FEED_CLUB_CONTEXT[url]=team
+
+for team, tag in [
+    ("Hull City","hullcity"), ("Coventry City","coventry"),
+    ("Real Madrid","realmadrid"), ("Barcelona","barcelona"), ("Bayern Munich","bayernmunich"),
+    ("Borussia Dortmund","borussiadortmund"), ("Juventus","juventus"), ("Inter Milan","internazionale"),
+    ("Atletico Madrid","atleticomadrid"), ("Ajax","ajax"), ("Benfica","benfica"), ("Napoli","napoli"),
+]:
+    url=f"https://www.theguardian.com/football/{tag}/rss"
+    FEEDS.append(("The Guardian","English",url))
+    FEED_CLUB_CONTEXT[url]=team
+FEED_CLUB_CONTEXT.update({
+    "https://manutd.one/rss.xml":"Manchester United",
+    "https://www.manchestereveningnews.co.uk/all-about/manchester-united-transfer-news?service=rss":"Manchester United",
+    "https://www.liverpoolecho.co.uk/all-about/liverpool-fc-transfer-news?service=rss":"Liverpool",
+})
+FEEDS.extend([
+    ("ManUtd.One", "Russian", "https://manutd.one/rss.xml"),
+    ("Eyefootball", "English", "https://www.eyefootball.com/rss_news_main.xml"),
+    ("The Hard Tackle", "English", "https://thehardtackle.com/category/transfers/feed/"),
+])
+
+CLUBS.update({
+    "Manchester United":r"\b(?:man(?:chester)?\.?\s+(?:united|utd)|manutd|mufc)\b",
+    "Manchester City":r"\b(?:man(?:chester)?\.?\s+city|mcfc)\b",
+    "Newcastle United":r"\b(?:newcastle(?! jets\b| united jets\b)(?: (?:utd|united))?|nufc)\b",
+    "Tottenham":r"\b(?:tottenham(?: hotspur)?|spurs|thfc)\b",
+    "West Ham":r"\b(?:west ham(?: united| utd)?|whufc)\b",
+    "Leeds United":r"\b(?:leeds(?: united| utd)?|lufc)\b",
+    "Nottingham Forest":r"\b(?:nott(?:ingham|['’]?m|s) forest|nffc)\b",
+    "Paris Saint-Germain":r"\b(?:psg|paris (?:saint|st)[ -]germain|paris sg)\b",
+})
+for team, code in [("Liverpool","lfc"),("Aston Villa","avfc"),("Brighton","bhafc"),
+                   ("Crystal Palace","cpfc"),("Ipswich Town","itfc")]:
+    CLUBS[team]+=rf"|\b{code}\b"
+
+# Team desks use the exact feed URL. A publisher home page does not
+# establish a relationship to any club or a player's destination.
+CLUBS.update({
+    'Real Betis':r'\b(?:real )?betis(?: balompi[eé])?\b',
+    'Rangers':r"(?<!park )(?<!park-)(?<!sligo )(?<!york )\brangers\b",
+    'Inter Milan':r'\b(?:inter milan|internazionale|inter(?![ -]miami\b))\b',
+    'AC Milan':r'\bac milan\b|(?<!inter )(?<!inter-)\bmilan\b',
+})
+CLUB_DESKS = [
+    ('The Athletic', 'https://www.nytimes.com/athletic/rss/football/'+key+'/', team)
+    for key,team in [
+        ('arsenal','Arsenal'), ('aston-villa','Aston Villa'), ('bournemouth','Bournemouth'),
+        ('brighton-and-hove-albion','Brighton'), ('chelsea','Chelsea'), ('everton','Everton'),
+        ('leeds-united','Leeds United'), ('liverpool','Liverpool'),
+        ('manchester-city','Manchester City'), ('newcastle-united','Newcastle United'),
+        ('nottingham-forest','Nottingham Forest'), ('tottenham-hotspur','Tottenham'),
+        ('west-ham-united','West Ham'), ('wolverhampton-wanderers','Wolves'),
+        ('real-madrid','Real Madrid'), ('bayern-munich','Bayern Munich'),
+    ]
+] + [
+    ('BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/celtic/rss.xml','Celtic'),
+    ('BBC Sport','https://feeds.bbci.co.uk/sport/football/teams/rangers/rss.xml','Rangers'),
+    ('The Guardian','https://www.theguardian.com/football/celtic/rss','Celtic'),
+    ('The Guardian','https://www.theguardian.com/football/rangers/rss','Rangers'),
+    ('The Guardian','https://www.theguardian.com/football/parisstgermain/rss','Paris Saint-Germain'),
+    ('Arsenal Station','https://www.arsenalstation.com/feed/','Arsenal'),
+    ('Grand Old Team','https://www.grandoldteam.com/feed/','Everton'),
+    ('Celtic Quick News','https://www.celticquicknews.co.uk/feed/','Celtic'),
+    ('West London Sport','https://www.westlondonsport.com/feed/',None),
+    ('Man United News','https://manunitednews.com/feed/','Manchester United'),
+    ('Mirror Football','https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss','Manchester United'),
+    ('Mirror Football','https://www.mirror.co.uk/sport/football/transfer-news/?service=rss',None),
+    ('Manchester Evening News','https://www.manchestereveningnews.co.uk/all-about/manchester-city-transfer-news?service=rss','Manchester City'),
+    ('Liverpool Echo','https://www.liverpoolecho.co.uk/all-about/everton-fc-transfer-news?service=rss','Everton'),
+    ('Birmingham Live','https://www.birminghammail.co.uk/all-about/aston-villa-transfer-news?service=rss','Aston Villa'),
+    ('Anfield Watch','https://www.anfieldwatch.co.uk/liverpool-fc/news/feed/','Liverpool'),
+    ('CaughtOffside','https://www.caughtoffside.com/tags/premier-league/manchester-united/feed/','Manchester United'),
+    ('The Athletic','https://www.nytimes.com/athletic/rss/football/fc-barcelona/','Barcelona'),
+]
+def feed_key(url):
+    u=urllib.parse.urlsplit(url)
+    return (u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),u.query)
+
+_existing_keys={feed_key(url) for _,_,url in FEEDS} | {feed_key(url) for _,url,_ in CLUB_DESKS}
+EXTRA_DESKS=[desk for desk in league_desks() if feed_key(desk[1]) not in _existing_keys]
+CLUB_DESKS.extend(EXTRA_DESKS)
+for label, endpoint, team in CLUB_DESKS:
+    FEEDS.append((label,'English',endpoint))
+    if team: FEED_CLUB_CONTEXT[endpoint]=team
+
+CANONICAL_TEAMS={"Tottenham Hotspur":"Tottenham","West Ham United":"West Ham"}
+FEED_CLUB_CONTEXT={url:CANONICAL_TEAMS.get(team,team) for url,team in FEED_CLUB_CONTEXT.items()}
+CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
+
+EXTRA_KEYS={feed_key(url) for _,url,_ in EXTRA_DESKS}
+DESK_KEYS={feed_key(url) for _,url,_ in CLUB_DESKS}
+# Carry the desk only to its reviewed replacement, never to the entire host.
+for old_url, replacement in ALTERNATIVES.items():
+    if old_url in FEED_CLUB_CONTEXT:
+        CONTEXT[feed_key(replacement)] = FEED_CLUB_CONTEXT[old_url]
+        DESK_KEYS.add(feed_key(replacement))
+
+
+def off_topic_transfer(row):
+    """Apply the same checks to incoming, retained and historical feed rows."""
+    title=html.unescape(row.get('title') or '')
+    summary=html.unescape(row.get('snippet') or '')
+    if re.search(r'\b(?:plus (?:the )?premier league round[- ]?up and all the latest updates|several transfer stories including|round[- ]?up of (?:all )?the latest transfer)',summary,re.I):
+        return True
+    # Shared league guides and rolling live blogs can be syndicated to every desk.
+    if re.search(r"\btransfer tiers\b",title,re.I) and re.search(r"\b(?:experts?|top \d+ options|introducing)\b",title,re.I):
+        return True
+    if re.search(r"^(?:breaking\s+)?transfer (?:news|updates) live\s*:",title,re.I):
+        return True
+    if re.search(r"\b(?:runs through the biggest transfer headlines|this week.s transfer round[- ]?up)\b",summary,re.I):
+        return True
+    if title.count(',')>=2 and re.search(r'(?:&|and) more[.!…]*$',title,re.I):
+        return True
+    club=row.get('club')
+    pattern=CLUBS.get(club)
+    if not pattern or club=='Other clubs':return False
+    text=title+' '+summary
+    former=r'\b(?:ex|former|one[- ]time)[\s‑–-]+(?:'+pattern+r')\b'
+    active=re.sub(former,'',text,flags=re.I)
+    if re.search(pattern,active,re.I):return False
+    if active!=text:return True
+    # Feed tags alone cannot add a third club to a two-club story.
+    if row.get('article_direction') in ('arrival','departure'):return False
+    return sum(bool(m.search(title)) for m in STORY_TEAMS)>=2
+
+STORY_TEAMS=[re.compile(p,re.I) for c,p in CLUBS.items() if c!='Other clubs']
+
+def story_clubs(title,url,transfer):
+    clubs=[club for club,pattern in CLUBS.items() if re.search(pattern,title,re.I)]
+    host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
+    key=feed_key(url)
+    context=CONTEXT.get(key)
+    # Club desks sometimes carry unrelated roundups. Prefer the named teams.
+    if not clubs or (transfer and key not in DESK_KEYS):
+        if context: clubs.append(context)
+        clubs.extend(c for c,domains in CLUB_SOURCES.items() if host in domains)
+    return list(dict.fromkeys(clubs))
+
+def article_link(entry,feed):
+    candidates=[]
+    for node in entry.findall("link"):
+        if node.get("rel","alternate")=="alternate":
+            candidates.append(node.get("href") or node.text or "")
+    guid=entry.find("guid")
+    if guid is not None and guid.get("isPermaLink","true").lower()=="true":
+        candidates.append(guid.text or "")
+    for value in candidates:
+        value=value.strip()
+        if value.startswith("/") and not value.startswith("//"):
+            value=urllib.parse.urljoin(feed,value)
+        try:
+            if value.startswith("https://") and urllib.parse.urlsplit(value).hostname:
+                return value
+        except ValueError:
+            continue
+    return ""
+
+def merge_report(previous,current):
+    if not previous:return current
+    # Do not let later fetch order demote a transfer or rewind a newer headline.
+    older,newer=sorted((previous,current),key=lambda row:date(row["date"]))
+    result={**older,**newer}
+    if older["kind"]=="transfer" and "/reactions/" not in urllib.parse.urlsplit(newer["url"]).path:
+        result["kind"]="transfer"
+    return result
+
+FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
+
+
+def retain_reports(rows, limit=3500):
+    # Feed timestamps can represent the same instant in different time zones.
+    # Deduplicate newest first and re-evaluate the retained news backlog too.
+    seen=set()
+    articles={}
+    for row in sorted(rows,key=lambda x:date(x["date"]),reverse=True):
+        key=(row["club"],re.sub(r"\W+"," ",row["title"].lower()).strip())
+        url_key = article_key(row["url"])
+        if not url_key: continue
+        identity = (row["club"], url_key)
+        # A newer duplicate title must not hide an older transfer classification
+        # on the very same URL. Keep different clubs as separate associations.
+        if identity not in articles and key in seen: continue
+        seen.add(key)
+        if row["kind"]=="news" and is_transfer(row["title"],row["url"]):
+            row=dict(row,kind="transfer")
+        if identity not in articles:
+            articles[identity] = row
+        elif row["kind"] == "transfer" and "/reactions/" not in urllib.parse.urlsplit(articles[identity]["url"]).path:
+            articles[identity] = dict(articles[identity], kind="transfer")
+    ranked=sorted(articles.values(),key=lambda x:x["kind"]!="transfer")
+    # Keep one transfer per named club before filling a saturated edition.
+    # Never displace a transfer with general news or exceed the caller's cap.
+    if len(ranked)>limit:
+        first={}
+        for i,row in enumerate(ranked):
+            if row["kind"]=="transfer" and row["club"] in CLUBS:
+                first.setdefault(row["club"],i)
+        if len(first)<=limit:
+            reserved=set(first.values())
+            ranked=[ranked[i] for i in first.values()]+[r for i,r in enumerate(ranked) if i not in reserved]
+    retained=ranked[:limit]
+    retained.sort(key=lambda x:date(x["date"]),reverse=True)
+    return retained
+
+def unique_feeds(feeds):
+    # Configured feeds come first, before any discovered aliases.
+    unique={}
+    for feed in feeds:
+        path=urllib.parse.urlsplit(feed[2]).path.lower()
+        if '/comments/feed' in path: continue
+        unique.setdefault(feed_key(feed[2]),feed)
+    return list(unique.values())
+
+
+FEEDS = unique_feeds(active_feeds(FEEDS, feed_key))
+RETIRED_KEYS = {feed_key(url) for url in RETIRED}
+
+
+def write_snapshot(path, snapshot):
+    # A failed serialization or interrupted write must leave the last edition intact.
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as out:
+        temporary = Path(out.name)
+        try:
+            json.dump(snapshot, out, ensure_ascii=False, indent=2)
+            out.close()
+            temporary.chmod(0o644)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def source_health(sources, previous, now):
+    """Feed health survives partial outages without advancing the source clock."""
+    prior = {feed_key(s['url']): s for s in previous
+             if isinstance(s, dict) and isinstance(s.get('url'), str)}
+    counts = dict(total=len(sources), recent=0, stale=0, unknown=0, failed=0,
+                  recovered=0, repeated_failures=0, retries=0)
+    for source in sources:
+        old = prior.get(feed_key(source['url']), {})
+        streak = old.get('consecutive_failures', 0)
+        if type(streak) is not int or streak < 0:
+            streak = 0
+        ok = source['status'] == 'reachable'
+        last = date(old.get('last_success'))
+        source['last_success'] = (now.isoformat() if ok else
+                                  last.isoformat() if last and last <= now else None)
+        source['consecutive_failures'] = 0 if ok else min(streak + 1, 1000000)
+        counts[source['freshness'] if ok else 'failed'] += 1
+        counts['retries'] += int(source.get('attempts', 1) > 1)
+        counts['recovered'] += int(ok and streak > 0)
+        counts['repeated_failures'] += int(not ok and streak >= 2)
+    return counts
+
+
+def report_health(counts, sources):
+    line = ' · '.join(f"{key.replace('_', ' ')} {value}" for key, value in counts.items())
+    print('RSS health:', line)
+    failures = {}
+    for source in sources:
+        if source['status'] != 'failed':
+            continue
+        reason = ('HTTP ' + str(source['http_status']) if 'http_status' in source
+                  else source.get('failure_detail') or source.get('error_type', 'Unknown'))
+        failures[reason] = failures.get(reason, 0) + 1
+    if failures:
+        breakdown = ' · '.join(f'{key} {count}' for key, count in sorted(failures.items()))
+        print('Failure breakdown:', breakdown)
+        line += '\n\n' + breakdown
+    if counts['recent'] == 0 or counts['failed'] * 2 >= counts['total']:
+        print('::warning::RSS collection degraded. Check the source health summary.')
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as out:
+            out.write('### RSS collection health\\n\\n' + line + '\\n')
+
+
+PRIORITY_CLUBS = ('Manchester United','Chelsea','Arsenal','Liverpool','Barcelona','Real Madrid')
+
+
+def priority_hosts():
+    return {domain for club in PRIORITY_CLUBS for domain in CLUB_SOURCES.get(club, ())}
+
+
+def priority_order(feeds):
+    hosts=priority_hosts()
+    def tier(i):
+        key=feed_key(feeds[i][2])
+        return not (key[0] in hosts or CONTEXT.get(key) in PRIORITY_CLUBS)
+    return sorted(range(len(feeds)),key=tier)
+
+
+def main(publish_health=False):
     state=Path('discovery-state.json')
     if state.exists():
         FEEDS.extend(v['feed'] for v in json.loads(state.read_text()).values() if v.get('feed'))
-    FEEDS[:]=list({f[2].rstrip("/"):f for f in FEEDS}.values())
-    with cf.ThreadPoolExecutor(max_workers=16) as pool: results=list(pool.map(fetch,FEEDS))
+    # Do not request a publisher twice for www or trailing-slash aliases.
+    FEEDS[:]=unique_feeds(f for f in FEEDS if feed_key(f[2]) not in RETIRED_KEYS)
+    # Dispatch specialists first, preserve canonical merge order and source identity.
+    order=priority_order(FEEDS)
+    results=[None]*len(order)
+    with cf.ThreadPoolExecutor(max_workers=16) as pool:
+        for i,result in zip(order,pool.map(fetch,[FEEDS[i] for i in order])):
+            results[i]=result
     sources=[s for _,s in results]
+    print('Unchanged feeds reused:',sum(bool(s.pop('reused',False)) for s in sources))
     for batch,source in results:
-        source['transfer_reports']=len({x['url'] for x in batch if x['kind']=='transfer'})
-        source['unique_reports']=len({x['url'] for x in batch})
-    if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
+        source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})
+        source['unique_reports']=len({key for x in batch if (key:=article_key(x['url']))})
     path=Path("data.json")
     old=json.loads(path.read_text()) if path.exists() else {}
+    health=source_health(sources, old.get('sources') or [], NOW)
+    if publish_health:
+        report_health(health, sources)
+    if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
+    print("Feed freshness:", {state: sum(s["freshness"] == state for s in sources)
+                              for state in ("recent", "stale", "unknown")})
+    if not any(s["freshness"] == "recent" for s in sources):
+        raise SystemExit("No recent feed entries; preserving existing data")
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
+        if x.get("kind")=="transfer" and off_topic_transfer(x): continue
         d=date(x.get("date",""))
-        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]={**rows.get(x["id"],{}),**x}
-    seen=set(); items=[]
-    for x in sorted(rows.values(),key=lambda x:x["date"],reverse=True):
-        key=(x["club"],re.sub(r"\W+"," ",x["title"].lower()).strip())
-        if key not in seen: items.append(x);seen.add(key)
-    path.write_text(json.dumps(dict(demo=False,updated=NOW.isoformat(),items=items[:3500],sources=sources),ensure_ascii=False,indent=2))
-    print(len(items),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
-if __name__=="__main__": main()
+        if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
+    retained=retain_reports(rows.values())
+    if not retained or not any(batch for batch,_ in results):
+        raise SystemExit('No usable RSS reports; preserving existing data')
+    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources,source_health=health)
+    for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
+        if meta_key in old: snapshot[meta_key]=old[meta_key]
+    write_snapshot(path, snapshot)
+    print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
+if __name__=="__main__": main(publish_health=True)

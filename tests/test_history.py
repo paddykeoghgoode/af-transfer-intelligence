@@ -28,9 +28,10 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(parse_date(rows[0]["first_seen"]),parse_date(old["first_seen"]))
         self.assertIn("João Cancelo",rows[0]["possible_players"])
 
-    def test_prunes_age_cap_demo_news_invalid_and_noise(self):
-        cutoff = NOW - dt.timedelta(days=RETENTION_DAYS)
-        old = row("too-old",url="https://example.com/transfers/old",date=(cutoff-dt.timedelta(seconds=1)).isoformat())
+    def test_permanent_retention_and_reject_demo_news_invalid_noise(self):
+        self.assertIsNone(RETENTION_DAYS)
+        cutoff = NOW - dt.timedelta(days=3650)
+        old = row("too-old",url="https://example.com/transfers/ancient",date=(cutoff-dt.timedelta(seconds=1)).isoformat())
         valid = row("old",url="https://example.com/transfers/old",date=(cutoff+dt.timedelta(seconds=1)).isoformat())
         newer = row("new",url="https://example.com/transfers/new")
         news = row("news",kind="news")
@@ -38,7 +39,7 @@ class HistoryTests(unittest.TestCase):
         invalid = row("invalid",url="javascript:alert(1)")
         noise = row("noise",title="Arsenal v Chelsea – live")
         rows=merge_archive([],[(snapshot([old,valid,newer,news,invalid,noise]),True),(snapshot([demo],demo=True),True)],NOW)
-        self.assertEqual([x["id"] for x in rows],["new","old"])
+        self.assertEqual([x["id"] for x in rows],["new","old","too-old"])
         self.assertEqual([x["id"] for x in merge_archive(rows,[],NOW,max_rows=1)],["new"])
 
     def test_month_shards_round_trip_and_checksum(self):

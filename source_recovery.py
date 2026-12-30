@@ -1,0 +1,39 @@
+"""Public alternatives observed in both 28 December collections. Same publisher, not necessarily the same section."""
+# Alternatives can cover a different section. Keep publisher coverage and URL
+# recovery separate and never copy last_success across endpoints.
+ALTERNATIVES = {
+    'https://www.ghanasoccernet.com/feed': 'https://ghanasoccernet.com/category/transfers/feed/',
+    'https://www.foot-national.com/rss': 'https://www.foot-national.com/rss/ligue-1.html',
+    'https://www.estadiodeportivo.com/rss/': 'https://www.estadiodeportivo.com/sitemaps/rss.xml',
+    'https://www.ajaxshowtime.com/rss': 'https://www.ajaxshowtime.com/sitemap/news.xml',
+    'https://www.fr12.nl/rss': 'https://www.fr12.nl/sitemap/news.xml',
+    'https://www.gazzetta.gr/rss.xml': 'https://gazzetta.gr/football/rss',
+    'https://www.footballtoday.com/feed/': 'https://footballtoday.com/category/transfer-news/feed/',
+    'https://westhamworld.co.uk/feed': 'https://westhamworld.co.uk/sitemap/news.xml',
+    'https://cityxtra.co.uk/feed/': 'https://cityxtra.co.uk/rss/CITYXTRA/full',
+    'https://bulinews.com/rss': 'https://bulinews.com/feed/',
+    'https://www.fichajes.net/rss/inglaterra': 'https://www.fichajes.net/rss.xml',
+    'https://www.areanapoli.it/rss/rss.xml': 'https://www.areanapoli.it/rss/feed/Calciomercato.xml',
+}
+
+# Both samples failed, with 404/410 in the second. Pin only alternatives that
+# passed both live checks. Fichajes failed XML validation on the second check.
+# The alternatives were already in discovery. Pin them even if discovery rotates.
+RETIRED = {
+    'https://www.foot-national.com/rss': ('foot-national.com', 'French'),
+    'https://www.estadiodeportivo.com/rss/': ('estadiodeportivo.com', 'Spanish'),
+    'https://www.ajaxshowtime.com/rss': ('ajaxshowtime.com', 'Dutch'),
+    'https://www.fr12.nl/rss': ('fr12.nl', 'Dutch'),
+    'https://www.gazzetta.gr/rss.xml': ('gazzetta.gr', 'Greek'),
+    'https://westhamworld.co.uk/feed': ('West Ham World', 'English'),
+    'https://cityxtra.co.uk/feed/': ('City Xtra', 'English'),
+}
+
+
+def active_feeds(feeds, key):
+    old = {key(url) for url in RETIRED}
+    for url, (name, language) in RETIRED.items():
+        yield name, language, ALTERNATIVES[url]
+    for feed in feeds:
+        if key(feed[2]) not in old:
+            yield feed

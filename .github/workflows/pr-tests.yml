@@ -1,0 +1,19 @@
+name: PR regression tests
+on:
+  pull_request:
+  push:
+    branches: ['fix/**']
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests
+      - run: node --test tests/*.js
+      - name: Check club RSS feeds without publishing
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        timeout-minutes: 4
+        continue-on-error: true
+        run: python3 check_sources.py
