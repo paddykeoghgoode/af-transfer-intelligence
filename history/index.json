@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T18:16:26.779980+00:00",
+  "updated": "2026-12-31T18:20:07.510360+00:00",
   "retention_days": null,
   "max_rows": null,
-  "rows": 18960,
-  "articles": 15984,
+  "rows": 18972,
+  "articles": 15994,
   "first_published": "2026-12-17T13:29:57+00:00",
-  "last_published": "2026-12-31T18:15:48+00:00",
+  "last_published": "2026-12-31T18:19:28.345000+00:00",
   "backfilled_snapshots": 18,
   "months": [
     {
       "file": "2026-12.json",
-      "rows": 18960,
-      "articles": 15984,
-      "sha256": "fd3d53906ace5f30730db775b8d6b9ef2e4182bb42c97841b3fe89691d3c2946",
+      "rows": 18972,
+      "articles": 15994,
+      "sha256": "22828a134be5afc52381f74a4b975c37a7c63d39983f41d8361d65fc5170d808",
       "first_published": "2026-12-17T13:29:57+00:00",
-      "last_published": "2026-12-31T18:15:48+00:00"
+      "last_published": "2026-12-31T18:19:28.345000+00:00"
     }
   ]
 }
