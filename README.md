@@ -1,4 +1,14 @@
 # AF | Transfer Intelligence
+## Player directory and profile experience · 31 December 2026
+
+The public transfer-rumour player directory lives at [Attacking Football](https://www.attackingfootball.com/transfer-rumours/players/). Individual profiles use stable player identifiers in their URLs (for example, [a player profile](https://www.attackingfootball.com/transfer-rumours/players/q96755/)). The WordPress-facing implementation is maintained in [FPL-plugins](https://github.com/paddykeoghgoode/FPL-plugins), separately from this repository's collection and archive pipeline.
+
+The reader-facing design direction is a compact, searchable player directory and clearer profile pages, taking inspiration from card-based football player pages without copying their branding. Priorities are player photos where licensed and available, current-club and position details only when verified, linked clubs, recent transfer reports, original publisher links, and a mobile-friendly timeline or news-card layout. Player watchlists should work without requiring registration, and search should tolerate accents in names. Keep uncertain reporting clearly labelled as rumours; multiple articles may repeat one underlying claim.
+
+Avoid decorative aggregate totals (such as overall moves, reports and clubs) in the main hub header. Prefer useful navigation, search, filters and directly accessible player profiles. Do not put an individual's name into generic directory headings or shared UI copy.
+
+**Release boundary:** A UI change in FPL-plugins is not automatically deployed by this repository. Verify the WordPress release and public pages independently before marking reader-facing work complete. Existing player URLs must remain functional if human-readable slugs are introduced; test redirects, canonicals, internal links and sitemaps.
+
 ## January window delivery checklist · 31 December 2026
 
 Mark items complete after production verification. Keep the existing engine and WordPress data contracts compatible.
