@@ -10,7 +10,8 @@ from article_extract import extract, normalise
 from html import escape
 from fpl_identity import identity_index
 from club_snapshots import player_name, invalid_identity
-from club_snapshots import classify
+from club_snapshots import classify, article_targets
+from enrich import norm
 from history import read_archive, write_archive, parse_date, article_key
 from datetime import datetime, timezone, timedelta
 
@@ -54,6 +55,13 @@ def season_record(player,team):
     return dict(record,team=team['short_name'])
 
 
+def article_priority(row):
+    # Spend scarce fetches on incomplete transfer reports before routine renewals.
+    title=row.get('title','')
+    transfer=bool(re.search(r'\b(?:bid|striker|defender|midfielder|winger|sign|signing|shortlist|interest|target|move|loan|talks|offer|deal)\b',title,re.I))
+    return (not transfer, bool(row.get('player_identity')), bool(row.get('snippet')))
+
+
 def pending_articles(rows,cache,now):
     from collect import PRIORITY_CLUBS
     from itertools import zip_longest
@@ -69,6 +77,8 @@ def pending_articles(rows,cache,now):
                       (entry.get('player') and 'headings' in entry and 'snippet' in entry)):
             continue
         queues[int(row.get('club') not in PRIORITY_CLUBS)].append(row)
+    for queue in queues:
+        queue.sort(key=article_priority)
     for pair in zip_longest(*queues):
         yield from (row for row in pair if row is not None)
 
@@ -123,12 +133,12 @@ def main():
     from itertools import zip_longest
     rows=[r for pair in zip_longest(live,recent) for r in pair if r is not None]
     rows.sort(key=lambda r: (bool(cache.get(r.get('url',''),{}).get('player')), cache.get(r.get('url',''),{}).get('checked',0), bool(r.get('possible_players'))))
-    robots={}; attempted=0; hosts=set()
+    robots={}; attempted=0; hosts=set(); enriched=Counter()
     for row in pending_articles(rows,cache,now):
         url=row.get('url','')
         entry=cache.get(url)
         if not entry or ((not entry.get('player') or 'headings' not in entry or 'snippet' not in entry) and now-entry['checked']>86400):
-            if attempted>=12 or time.monotonic()-started>=85: continue
+            if attempted>=12 or time.monotonic()-started>=85: break
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
             hosts.add(host); attempted+=1
@@ -146,7 +156,14 @@ def main():
                 if robots[origin].can_fetch(AGENT,url):
                     time.sleep(1)
                     author=row.get('author') or ''
-                    result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else ())
+                    result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else (),
+                                   resolve_targets=lambda name, paragraphs: article_targets(row,name,paragraphs))
+                    for key in ('article_targets','target_headline','player','evidence','identity'):
+                        entry.pop(key,None)
+                    if result['article_targets']:
+                        entry.update(article_targets=result['article_targets'],target_headline=norm(row['title']))
+                    for key in ('player','article_targets','byline','snippet'):
+                        if result.get(key): enriched[key]+=1
                     entry['byline']=result.get('byline','')
                     entry['snippet']=result.get('snippet','')
                     entry['extraction_status']='player_found' if result.get('player') else 'no_player'
@@ -166,10 +183,11 @@ def main():
             row['possible_players']=[entry['player']]
             row['player_evidence']=entry['evidence']
             if entry.get('identity'): row['player_identity']=entry['identity']
-    data['article_extraction_summary']={'attempted_this_run':attempted,'cache_outcomes':dict(Counter(v.get('extraction_status','legacy_unknown') for k,v in cache.items() if k.startswith('https://')))}
+    data['article_extraction_summary']={'attempted_this_run':attempted,'found_this_run':dict(enriched),'cache_outcomes':dict(Counter(v.get('extraction_status','legacy_unknown') for k,v in cache.items() if k.startswith('https://')))}
     tmp=CACHE.with_suffix('.tmp')
     tmp.write_text(json.dumps(cache,ensure_ascii=False))
     tmp.replace(CACHE)
+    print('Extracted fields on this run:',dict(enriched),flush=True)
     print('Article requests:',attempted,'elapsed seconds:',round(time.monotonic()-started),flush=True)
     # Avoid scanning every roster alias for each cached excerpt.
     def indexed(records):
@@ -210,7 +228,9 @@ def main():
             row['player_evidence']=entry['evidence']
             if entry.get('identity'): row['player_identity']=entry['identity']
             headline=classify(row)
-            inferred={classify(dict(row,title=h)) for h in entry.get('headings',[])}
+            # A sidebar or a different player's subheading cannot set direction.
+            inferred={classify(dict(row,title=h)) for h in entry.get('headings',[])
+                      if re.search(r'(?<!\w)'+re.escape(normalise(entry['player']))+r'(?!\w)',normalise(h))}
             inferred.discard(('unclassified','unclassified'))
             if headline==('unclassified','unclassified') and len(inferred)==1:
                 direction,kind=inferred.pop()

@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from collections import Counter
 import json
 
-from collect import (CLUB_DESKS, NOW, article_key, date, excluded, fetch, retain_reports)
+from collect import (CLUB_DESKS, NOW, article_key, date, excluded, fetch, retain_reports, off_topic_transfer, is_transfer)
 from source_candidates import CANDIDATES
 from source_recovery import ALTERNATIVES, RETIRED
 
@@ -22,6 +22,18 @@ def check(desk):
     reports={r['url'] for r in rows if r['kind']=='transfer'}
     domains={urlsplit(r['url']).hostname for r in rows}
     return url,status['status'],status['freshness'],len({r['url'] for r in rows}),len(reports),len(domains)
+
+
+def candidate_check(desk, existing):
+    # Count only genuine transfer signals outside the tag or section URL.
+    label,url,club=desk
+    rows,state=fetch((label,'English',url))
+    reports={article_key(row['url']) for row in rows
+             if row['kind']=='transfer' and is_transfer(row['title'])
+             and (not club or row['club']==club) and not off_topic_transfer(row)}
+    reports.discard('')
+    reports.discard(None)
+    return url,state['status'],state['freshness'],'relevant',len(reports),'additional',len(reports-existing)
 
 
 def trace(snapshot, batches):
@@ -71,9 +83,11 @@ def audit(snapshot):
 
 
 if __name__=='__main__':
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for record in pool.map(check,CANDIDATES):
+    snapshot=json.loads(Path('data.json').read_text())
+    existing={article_key(r['url']) for r in snapshot['items'] if r['kind']=='transfer'}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for record in pool.map(lambda desk:candidate_check(desk,existing),CANDIDATES):
             print('Candidate check', *record, flush=True)
         for record in pool.map(check,CLUB_DESKS):
             print('Feed check', *record)
-    audit(json.loads(Path('data.json').read_text()))
+    audit(snapshot)
