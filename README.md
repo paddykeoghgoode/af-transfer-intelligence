@@ -15,6 +15,32 @@ Mark items complete after production verification. Keep the existing engine and 
 
 ### P0 · Reliability and player pages
 
+#### P0 implementation status and outstanding production checks
+
+The four P0 checklist items below remain **unchecked until production acceptance**, not because all implementation is missing. The merged changes are documented in [FPL-plugins #250](https://github.com/paddykeoghgoode/FPL-plugins/pull/250) (player archive isolation and social URL) and [transfer-intelligence #101](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/101) (10,000-row/72-hour cap, scheduled translation, collect-only dispatch handler and Cloudflare Worker). PR #101 passed local/synthetic tests but explicitly did **not** perform live dispatch or publication; PR #250 also calls for post-release WordPress checks. Do not equate merged code with an enabled Worker or a successful public release.
+
+**1. WordPress player routes — remaining checks (owner: WordPress deployment):**
+- [ ] Confirm the relevant FPL-plugins release is deployed; clear WordPress, CDN and page caches before testing both cold and warm responses while logged out.
+- [ ] Visit two known player profiles (including Amad and Rashford), an invalid player ID, and `/blog/`. Inspect rendered HTML, not just the visible page: exactly one player-profile H1, no blog listing above it, canonical and `og:url` both pointing to the actual profile, a genuine HTTP 404 for an unknown ID, and unchanged blog listing/canonical.
+- [ ] Verify internal player links, old-ID URL compatibility/redirects where applicable, and sitemap entries. Capture URLs, response codes, canonical values and test date in a release note before ticking the parent item.
+
+**2. Cloudflare collection and freshness — remaining checks (owner: infrastructure):**
+- [ ] Follow [ops/README.md](ops/README.md): create/configure the Worker, provide a GitHub token with only the required repository permissions as a Cloudflare secret (never commit or paste it into logs), deploy the Worker and enable its cron trigger. Confirm the repository-dispatch event actually starts **collect-only** runs.
+- [ ] Keep the existing GitHub Actions schedule as fallback until the new trigger is proven. Verify concurrent invocations cannot publish overlapping/stale writes; inspect Actions history for dispatch failures, queueing and run duration.
+- [ ] Record trigger time, workflow start, publication commit and publicly visible snapshot time across several consecutive runs, including at least one failure/retry scenario. Configure and test stale-publication alert routing, threshold and acknowledgement; check Worker logs and GitHub API errors. Only mark complete when alerting and fallback have been demonstrated, not merely configured.
+
+**3. Translation — remaining checks (owner: pipeline operations):**
+- [ ] Confirm the independent scheduled translation workflow runs automatically in production and does not delay or block collect-only publication. Inspect queue bounds, retry/backoff behaviour and cached-translation reuse.
+- [ ] Capture before/after counts of non-English reports with missing English headlines **by language**, plus newly translated, failed and deferred counts across multiple scheduled cycles. Check a sample of published English text against its source.
+- [ ] Simulate or observe a translation failure and verify the collection/publishing pipeline still completes and untranslated original-language content remains available. Do not tick the parent based only on the existence of the schedule.
+
+**4. Retention and pagination — remaining checks (owner: data pipeline + WordPress):**
+- [ ] Inspect several production snapshots during a busy period: oldest/newest report timestamps, number of rows within the intended rolling 72-hour window, any cap-driven drops and compressed/uncompressed payload size. The implementation allows **up to 10,000 rows**, but that alone does not prove a full 72-hour window under peak load.
+- [ ] Verify overflow is logged and alertable, and that data-contract compatibility and WordPress reader pagination still work with large datasets; test next-page navigation and load time rather than returning all reports at once.
+- [ ] Repeat at or above the observed peak ingest rate (or use a representative staging replay) and document evidence that the full window survives, or explicitly record any remaining capacity limit before checking off the parent.
+
+**Sign-off rule:** For each parent P0 checkbox, add a dated production-verification note (environment, deployed version/commit, sample run or URL, observed result and remaining issues). If an acceptance criterion fails or cannot be measured, leave it unchecked.
+
 - [ ] WordPress · isolate player requests from the posts archive. Check Amad and Rashford logged out with warm and cold caches. Require one profile H1, no blog feed, matching canonical and og:url, a real 404 for unknown IDs and an unchanged blog.
 - [ ] Collection · trigger collect-only runs from Cloudflare, retain a fallback schedule, avoid overlapping writers and alert on stale publication. Compare trigger, start, publish and public snapshot times.
 - [ ] Translation · schedule a bounded independent queue, reuse translations, prioritise new reports and measure untranslated counts by language. Translation failures must leave collection available.
