@@ -1457,7 +1457,7 @@
     "status": "checked"
   },
   "extra:anfieldwatch.co.uk": {
-    "checked": 1798527521.9236338,
+    "checked": 1798730944.5569673,
     "status": "checked"
   },
   "extra:antenadosnofutebol.com.br": {
@@ -1469,7 +1469,7 @@
     "status": "checked"
   },
   "extra:arseblog.news": {
-    "checked": 1798546529.1742241,
+    "checked": 1798730957.961827,
     "status": "checked"
   },
   "extra:aspor.com.tr": {
@@ -1942,7 +1942,7 @@
     "status": "validated"
   },
   "extra:calcionews24.com": {
-    "checked": 1798346833.2230334,
+    "checked": 1798730975.1270268,
     "status": "checked"
   },
   "extra:campo.dk": {
@@ -8237,7 +8237,7 @@
     "status": "unverified"
   },
   "barcawelt.de": {
-    "checked": 1798498792.0526981,
+    "checked": 1798730928.0848892,
     "feed": [
       "barcawelt.de",
       "German",
@@ -10226,7 +10226,7 @@
     "status": "unverified"
   },
   "xportsnews.com": {
-    "checked": 1797910557.587435,
+    "checked": 1798730923.0193748,
     "status": "unverified"
   },
   "starnewskorea.com": {
@@ -10254,7 +10254,7 @@
     "status": "unverified"
   },
   "tigres.com.mx": {
-    "checked": 1797910560.996536,
+    "checked": 1798730925.513668,
     "status": "unverified"
   },
   "rayados.com": {
@@ -10414,7 +10414,7 @@
     "status": "unverified"
   },
   "elhorizonte.mx": {
-    "checked": 1797910558.730917,
+    "checked": 1798730911.3186638,
     "status": "unverified"
   },
   "dimayor.com.co": {
@@ -10430,7 +10430,7 @@
     "status": "unverified"
   },
   "americadecali.com": {
-    "checked": 1797910558.0637243,
+    "checked": 1798730896.8550484,
     "status": "unverified"
   },
   "deportivocali.com.co": {
@@ -10450,11 +10450,11 @@
     "status": "unverified"
   },
   "oncecaldas.com.co": {
-    "checked": 1797910558.2098253,
+    "checked": 1798730902.9486756,
     "status": "unverified"
   },
   "deportesquindio.com.co": {
-    "checked": 1797910557.720683,
+    "checked": 1798730899.2925324,
     "status": "unverified"
   },
   "deportivo-pereira.com.co": {
@@ -10502,7 +10502,7 @@
     "status": "unverified"
   },
   "hablandodeportes.com": {
-    "checked": 1797910557.384171,
+    "checked": 1798730889.9493036,
     "status": "unverified"
   },
   "colocolo.cl": {
@@ -10522,7 +10522,7 @@
     "status": "unverified"
   },
   "universoceleste.cl": {
-    "checked": 1797910561.0297604,
+    "checked": 1798730890.8191173,
     "status": "unverified"
   },
   "cobreloa.cl": {
@@ -14140,5 +14140,9 @@
       "https://calciomercato.it/mercato/feed/"
     ],
     "status": "validated"
+  },
+  "ilovefulham.net": {
+    "checked": 1798730939.283722,
+    "status": "unverified"
   }
 }
