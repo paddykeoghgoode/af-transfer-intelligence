@@ -270,6 +270,17 @@
     "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
     "status": "awaiting_review"
   },
+  "wikidata:Q113472436|psv|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "jit",
+    "observed": "2026-12-31T23:48:55.641574+00:00",
+    "player_id": "wikidata:Q113472436",
+    "reported_at": "2026-12-31T20:30:17+00:00",
+    "review_after": "2027-03-01T23:48:55.641574+00:00",
+    "seller": "psv",
+    "source": "https://football-talk.co.uk/241532/man-utd-keen-on-signing-psv-eindhovens-ruben-van-bommel/",
+    "status": "awaiting_review"
+  },
   "wikidata:Q121946144|feyenoord|newcastle-united": {
     "buyer": "newcastle-united",
     "byline": "keshav awasty",
@@ -301,6 +312,17 @@
     "review_after": "2027-02-28T08:31:53.093501+00:00",
     "seller": "ac-milan",
     "source": "https://www.givemesport.com/man-utd-offered-fikayo-tomori-romano-transfer-update/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q28561068|inter-milan|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "daniel feliciano",
+    "observed": "2026-12-31T23:48:55.641574+00:00",
+    "player_id": "wikidata:Q28561068",
+    "reported_at": "2026-12-31T19:15:18+00:00",
+    "review_after": "2027-03-01T23:48:55.641574+00:00",
+    "seller": "inter-milan",
+    "source": "https://www.givemesport.com/man-utd-make-contact-alessandro-bastoni-best-signing-since-fernandes/",
     "status": "awaiting_review"
   }
 }
