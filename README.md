@@ -1,4 +1,26 @@
 # AF | Transfer Intelligence
+## January window delivery checklist · 31 December 2026
+
+Mark items complete after production verification. Keep the existing engine and WordPress data contracts compatible.
+
+### P0 · Reliability and player pages
+
+- [ ] WordPress · isolate player requests from the posts archive. Check Amad and Rashford logged out with warm and cold caches. Require one profile H1, no blog feed, matching canonical and og:url, a real 404 for unknown IDs and an unchanged blog.
+- [ ] Collection · trigger collect-only runs from Cloudflare, retain a fallback schedule, avoid overlapping writers and alert on stale publication. Compare trigger, start, publish and public snapshot times.
+- [ ] Translation · schedule a bounded independent queue, reuse translations, prioritise new reports and measure untranslated counts by language. Translation failures must leave collection available.
+- [ ] Retention · protect the 72-hour report window under peak load. Measure oldest retained report, dropped rows and payload size. Keep reader responses paginated.
+
+### P1 · Reader experience and coverage
+
+- [ ] Group verified players before pagination. Keep stage, time and publisher counts per destination. Show headline and direct profile link, collapse details and empty stats, move signup after five cards.
+- [ ] Add multilingual stage tests for submitted, planned, denied and rejected bids. Hide unknown badges. Clean CDATA, redirect the old Palace slug and distinguish capped counts.
+- [ ] Audit failures and unmatched clubs before expanding feeds. Pilot local and official sources for Wolves, Wrexham, Brentford, Fulham, Hull and Coventry. Measure unique claims and false matches per source. See [feed audit](JANUARY-AUDIT.md).
+- [ ] Add club incoming, outgoing and confirmed views. Lead profiles with destinations and recent changes. Group repeated quotes, distinguish publishers from original sources and preserve conflicting claims.
+
+### Follow-up
+
+- [ ] Add watchlists, changes since last visit, opt-in alerts, confirmed transfers and FPL links.
+- [ ] Track historical outcomes before publishing source accuracy. Monitor freshness, queue depth, duplicate rates, club coverage and feed health in admin.
 
 ## Transfer Intelligence roadmap · 30 December 2026
 
