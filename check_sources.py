@@ -85,9 +85,10 @@ def audit(snapshot):
 if __name__=='__main__':
     snapshot=json.loads(Path('data.json').read_text())
     existing={article_key(r['url']) for r in snapshot['items'] if r['kind']=='transfer'}
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         for record in pool.map(lambda desk:candidate_check(desk,existing),CANDIDATES):
             print('Candidate check', *record, flush=True)
+    with ThreadPoolExecutor(max_workers=6) as pool:
         for record in pool.map(check,CLUB_DESKS):
             print('Feed check', *record)
     audit(snapshot)

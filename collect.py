@@ -473,6 +473,7 @@ CLUB_DESKS = [
     ('Arsenal Station','https://www.arsenalstation.com/feed/','Arsenal'),
     ('Grand Old Team','https://www.grandoldteam.com/feed/','Everton'),
     ('Celtic Quick News','https://www.celticquicknews.co.uk/feed/','Celtic'),
+    ('Green Street Hammers','https://greenstreethammers.com/feed/','West Ham'),
     ('West London Sport','https://www.westlondonsport.com/feed/',None),
     ('Man United News','https://manunitednews.com/feed/','Manchester United'),
     ('Mirror Football','https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss','Manchester United'),
@@ -513,8 +514,9 @@ def off_topic_transfer(row):
     title=html.unescape(row.get('title') or '')
     summary=html.unescape(row.get('snippet') or '')
     # An article in a transfer section still needs to be about a current move.
-    if re.search(r"\b(?:things (?:we )?(?:spotted|learned)|player ratings|match reaction|post[- ]match verdict|highlights? and goals|starting (?:xi|line[- ]?up)|predicted (?:xi|line[- ]?up)|player of the match)\b",title,re.I):
-        if not is_transfer(title) and not is_transfer(summary):
+    if re.search(r"\b(?:red card tackle|duels won|finest game|(?:breathless|goalless) draw|recurring [\w ]+ problem|things (?:we )?(?:spotted|learned)|player ratings|match reaction|post[- ]match verdict|highlights? and goals|starting (?:xi|line[- ]?up)|predicted (?:xi|line[- ]?up)|player of the match)\b",title,re.I):
+        if (not is_transfer(title) and not is_transfer(summary)
+                and not re.search(r'\b(?:offer|talks|shortlisted|approach|move for|interested in|targeting|exit|sale|agent|contract|pursuit)\b',title+' '+summary,re.I)):
             return True
     if re.search(r"\b(?:story of signing|looking back (?:at|on)|years? on from|months? on from|anniversary of|on this day)\b",title,re.I):
         if not (TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or WINDOW_NEWS.search(title)):

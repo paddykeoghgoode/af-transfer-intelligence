@@ -984,7 +984,7 @@ def route_hubs(item, now):
     name=item.get('player_name')
     if (not name or len(name.split())<2 or item.get('report_type') in ('contract','pundit_suggestion')
             or item.get('evidence_type')=='opinion' or not item.get('to_clubs')
-            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description','headline_and_slug')):
+            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description','headline_and_slug','publisher_article')):
         return {}
     title=norm(html.unescape(item['title']))
     if '?' in title or ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return {}
@@ -992,13 +992,15 @@ def route_hubs(item, now):
     if not source or source not in FEED_BY_CLUB:return {}
     if any(v and route_club_key(v)!=source for v in (item.get('player_current_club'),item.get('current_club'))):
         return {}
-    if item.get('current_club_evidence')!='headline_explicit':
+    body_link=item.get('relationship_evidence')=='publisher_article'
+    if body_link or item.get('current_club_evidence')!='headline_explicit':
         identity=item.get('player_identity') or {}
         stamp=parse_date(identity.get('observed_at'))
         verified=(identity.get('source') in ('official_fpl','wikipedia_squad') and stamp
                   and timedelta(0)<=now-stamp<=timedelta(days=7)
                   and identity.get('player_id') and identity['player_id']==item.get('player_id')
                   and route_club_key(identity.get('current_club'))==source)
+        if body_link and not verified:return {}
         if not verified and item.get('player_metadata_source') not in ('official_fpl','wikipedia_squad'):
             return {}
     targets={route_club_key(t) for t in item['to_clubs']}

@@ -1,23 +1,11 @@
-"""Specific publisher sections for the read-only RSS audit. No automatic promotion."""
-CANDIDATES = (
-    ('The Guardian','https://www.theguardian.com/football/porto/rss','Porto'),
-    ('The Guardian','https://www.theguardian.com/football/seriea/rss',None),
-    ('The Guardian','https://www.theguardian.com/football/bundesliga/rss',None),
-    ('The Guardian','https://www.theguardian.com/football/laliga/rss',None),
-    ('The Guardian','https://www.theguardian.com/football/ligue1/rss',None),
-    ('The Athletic','https://www.nytimes.com/athletic/rss/football/transfers/',None),
-    ('The Athletic','https://www.nytimes.com/athletic/rss/football/premier-league/',None),
-    ('SPORTbible','https://www.sportbible.com/feeds/football.xml',None),
-    ('TEAMtalk','https://www.teamtalk.com/manchester-united/feed','Manchester United'),
-    ('TEAMtalk','https://www.teamtalk.com/arsenal/feed','Arsenal'),
-    ('TEAMtalk','https://www.teamtalk.com/liverpool/feed','Liverpool'),
-    ('TEAMtalk','https://www.teamtalk.com/chelsea/feed','Chelsea'),
-    ('Sport Witness','https://sportwitness.co.uk/category/premier-league/manchester-united/feed/','Manchester United'),
-    ('Sport Witness','https://sportwitness.co.uk/category/premier-league/arsenal/feed/','Arsenal'),
-    ('Sport Witness','https://sportwitness.co.uk/category/premier-league/chelsea/feed/','Chelsea'),
-    ('Sport Witness','https://sportwitness.co.uk/category/premier-league/liverpool/feed/','Liverpool'),
-    ('Green Street Hammers','https://greenstreethammers.com/feed/','West Ham'),
-    ('Read Sunderland','https://readsunderland.com/feed/','Sunderland'),
-    ('The Sports Bank','https://www.thesportsbank.net/category/football/feed/',None),
-    ('Football Italia','https://football-italia.net/category/transfers/feed/',None),
+"""Sections to audit for incremental reports before enabling them in league_desks."""
+CANDIDATES = tuple(
+    ('Sport Witness','https://sportwitness.co.uk/category/premier-league/'+slug+'/feed/',club)
+    for slug,club in (
+        ('bournemouth','Bournemouth'), ('brentford','Brentford'), ('brighton','Brighton'),
+        ('crystal-palace','Crystal Palace'), ('everton','Everton'), ('fulham','Fulham'),
+        ('leeds-united','Leeds United'), ('manchester-city','Manchester City'),
+        ('newcastle-united','Newcastle United'), ('nottingham-forest','Nottingham Forest'),
+        ('tottenham-hotspur','Tottenham'), ('west-ham-united','West Ham'),
+    )
 )
