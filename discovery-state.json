@@ -362,7 +362,7 @@
     "status": "validated"
   },
   "ligainsider.de": {
-    "checked": 1798594003.753465,
+    "checked": 1798713613.4728851,
     "status": "unverified"
   },
   "meczyki.pl": {
@@ -1916,7 +1916,7 @@
     "status": "validated"
   },
   "extra:calciomercato.it": {
-    "checked": 1798346833.2230208,
+    "checked": 1798713627.0476227,
     "status": "checked"
   },
   "feed:https://calcionapoli24.it/feed/": {
@@ -2473,7 +2473,7 @@
     "status": "unverified"
   },
   "portugoal.net": {
-    "checked": 1798619790.3731446,
+    "checked": 1798713614.4896336,
     "status": "unverified"
   },
   "prensafutbol.cl": {
@@ -5815,7 +5815,7 @@
     "status": "unverified"
   },
   "hammyend.com": {
-    "checked": 1798594004.2649343,
+    "checked": 1798713614.0392637,
     "status": "unverified"
   },
   "beesotted.com": {
@@ -6006,7 +6006,7 @@
     "status": "checked"
   },
   "extra:thisisanfield.com": {
-    "checked": 1798414135.5713851,
+    "checked": 1798713625.680242,
     "status": "checked"
   },
   "extra:spurs-web.com": {
@@ -6026,7 +6026,7 @@
     "status": "checked"
   },
   "extra:rousingthekop.com": {
-    "checked": 1798415339.4957938,
+    "checked": 1798713625.6802528,
     "status": "checked"
   },
   "extra:thechelseachronicle.com": {
@@ -6310,7 +6310,7 @@
     "status": "validated"
   },
   "lutontown.co.uk": {
-    "checked": 1798619766.3187566,
+    "checked": 1798713595.5784209,
     "feed": [
       "lutontown.co.uk",
       "English",
@@ -10446,7 +10446,7 @@
     "status": "unverified"
   },
   "independiente-santafe.com": {
-    "checked": 1797910550.4605758,
+    "checked": 1798713579.7123778,
     "status": "unverified"
   },
   "oncecaldas.com.co": {
@@ -10458,7 +10458,7 @@
     "status": "unverified"
   },
   "deportivo-pereira.com.co": {
-    "checked": 1797910551.4359424,
+    "checked": 1798713579.8817976,
     "status": "unverified"
   },
   "deportestolima.com.co": {
@@ -11084,7 +11084,7 @@
     "status": "checked"
   },
   "ge.globo.com": {
-    "checked": 1798450145.608796,
+    "checked": 1798713609.2398343,
     "status": "unverified"
   },
   "hamkam.no": {
@@ -11937,7 +11937,7 @@
     "status": "unverified"
   },
   "footmercato.net": {
-    "checked": 1798520285.8364275,
+    "checked": 1798713615.233093,
     "feed": [
       "footmercato.net",
       "French",
@@ -12672,7 +12672,7 @@
     "status": "unverified"
   },
   "spurscommunity.co.uk": {
-    "checked": 1798619755.6763072,
+    "checked": 1798713581.0629756,
     "status": "unverified"
   },
   "extra:centredevils.co.uk": {
@@ -13733,7 +13733,7 @@
     "status": "validated"
   },
   "arsenal-mania.com": {
-    "checked": 1798594003.4021702,
+    "checked": 1798713615.789678,
     "status": "unverified"
   },
   "futebolinterior.com.br": {
@@ -14120,6 +14120,24 @@
       "talkchelsea.net",
       "English",
       "https://www.talkchelsea.net/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://www.rousingthekop.com/transfers/feed/": {
+    "checked": 1798713620.6274104,
+    "feed": [
+      "rousingthekop.com",
+      "English",
+      "https://www.rousingthekop.com/transfers/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://calciomercato.it/mercato/feed/": {
+    "checked": 1798713627.0475523,
+    "feed": [
+      "calciomercato.it",
+      "Italian",
+      "https://calciomercato.it/mercato/feed/"
     ],
     "status": "validated"
   }

@@ -974,6 +974,59 @@
       "date": "2026-12-29T02:27:16.082572+00:00"
     }
   },
+  "julio enciso": {
+    "aliases": [
+      "Enciso",
+      "Julio Enciso"
+    ],
+    "clubs_linked": [
+      "Fenerbahce",
+      "Ipswich Town"
+    ],
+    "identity_status": "verified",
+    "display_name": "Julio Enciso",
+    "candidate_key": "julio enciso",
+    "authoritative_identities": {
+      "fpl:2026-27:591": {
+        "player_id": "fpl:2026-27:591",
+        "player_code": 474120,
+        "club_id": "fpl:2026-27:team:12",
+        "club_code": 40,
+        "name": "Julio Enciso",
+        "aliases": [
+          "Enciso",
+          "Julio Enciso"
+        ],
+        "current_club": "Ipswich Town",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2026-12-31T03:11:52.720406+00:00"
+      }
+    },
+    "current_club": "Ipswich Town",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-31T03:11:52.720406+00:00",
+    "wiki_memberships": {
+      "Ipswich Town F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+        "observed_at": "2026-12-31T02:41:30.708406+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Julio_Enciso_(footballer,_born_2004)",
+        "position": "FW"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "membership_claims": {
+      "insidefutbol.com": {
+        "club": "Ipswich Town",
+        "date": "2026-12-30T21:56:46+00:00",
+        "url": "https://insidefutbol.com/2026/12/30/fenerbahce-interested-in-ipswich-town-attacker/736855/",
+        "evidence": "publisher_description"
+      }
+    },
+    "last_report": "2026-12-31T10:00:00+00:00"
+  },
   "marcus rashford": {
     "aliases": [
       "Marcus Rashford",
@@ -5240,59 +5293,6 @@
       "club": "Atlético Madrid",
       "date": "2026-12-29T17:59:08.067724+00:00"
     }
-  },
-  "julio enciso": {
-    "aliases": [
-      "Enciso",
-      "Julio Enciso"
-    ],
-    "clubs_linked": [
-      "Fenerbahce",
-      "Ipswich Town"
-    ],
-    "identity_status": "verified",
-    "display_name": "Julio Enciso",
-    "candidate_key": "julio enciso",
-    "authoritative_identities": {
-      "fpl:2026-27:591": {
-        "player_id": "fpl:2026-27:591",
-        "player_code": 474120,
-        "club_id": "fpl:2026-27:team:12",
-        "club_code": 40,
-        "name": "Julio Enciso",
-        "aliases": [
-          "Enciso",
-          "Julio Enciso"
-        ],
-        "current_club": "Ipswich Town",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2026-12-31T03:11:52.720406+00:00"
-      }
-    },
-    "current_club": "Ipswich Town",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-31T03:11:52.720406+00:00",
-    "wiki_memberships": {
-      "Ipswich Town F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
-        "observed_at": "2026-12-31T02:41:30.708406+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Julio_Enciso_(footballer,_born_2004)",
-        "position": "FW"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "membership_claims": {
-      "insidefutbol.com": {
-        "club": "Ipswich Town",
-        "date": "2026-12-30T21:56:46+00:00",
-        "url": "https://insidefutbol.com/2026/12/30/fenerbahce-interested-in-ipswich-town-attacker/736855/",
-        "evidence": "publisher_description"
-      }
-    },
-    "last_report": "2026-12-30T21:56:46+00:00"
   },
   "mateo retegui": {
     "aliases": [
@@ -311707,6 +311707,25 @@
     "learning_status": "provisional",
     "last_report": "2026-12-31T09:00:44+00:00"
   },
+  "gregory lorenzi": {
+    "aliases": [
+      "Gregory Lorenzi",
+      "Grégory Lorenzi"
+    ],
+    "clubs_linked": [
+      "Fenerbahce",
+      "Marseille",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "gregory lorenzi",
+    "display_name": "Grégory Lorenzi",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T09:00:03+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "de bruyne": {
     "aliases": [
       "De Bruyne"
@@ -312002,25 +312021,6 @@
         "evidence": "publisher_description"
       }
     }
-  },
-  "gregory lorenzi": {
-    "aliases": [
-      "Gregory Lorenzi",
-      "Grégory Lorenzi"
-    ],
-    "clubs_linked": [
-      "Fenerbahce",
-      "Marseille",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "gregory lorenzi",
-    "display_name": "Grégory Lorenzi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-31T08:01:21+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "renzo tytens": {
     "aliases": [
