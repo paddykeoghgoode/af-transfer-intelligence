@@ -69,7 +69,7 @@ A named transfer with supported endpoints can appear on both clubs’ pages. The
 
 **Transfer hub · Code updated 2026-12-26T23:35:04Z** · [Commit 8e91a28](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/8e91a285e1e605c01a665be0fb5946d7dc6bafb9)
 
-The collector rechecks retained news for January exits, renewed interest and approaches. Explicit player wording helps distinguish targets from incidental mentions. Duplicate headlines now keep the newest publication time across time zones. The dashboard still prioritises transfers within the 3,500-record limit.
+The collector rechecks retained news for January exits, renewed interest and approaches. Explicit player wording helps distinguish targets from incidental mentions. Duplicate headlines now keep the newest publication time across time zones. The dashboard still prioritises transfers within the 10,000-record limit.
 
 **Global football. Local sources.**
 
@@ -136,7 +136,7 @@ flowchart LR
 5. **Archive** — merges eligible transfer reports into durable monthly files, deduplicates overlaps and retains the earliest observed collection timestamp.
 6. **Publish** — saves the live snapshot and history together and deploys a static dashboard to GitHub Pages.
 
-The collector retains reports from the previous three days, up to 3,500 report records per snapshot. GitHub Actions targets RSS every five minutes and discovery at minutes 7, 22, 37 and 52. Each discovery batch checks up to ten candidates and three additional topical sources, subject to existing cooldowns. Manchester United, Chelsea, Arsenal, Liverpool, Barcelona and Real Madrid get first access to available discovery slots and earlier RSS dispatch. Every active feed still runs. Article enrichment targets minutes 12, 27, 42 and 57. Translation is manual. All runs share a concurrency group to prevent competing snapshot writes; long maintenance runs may delay or replace pending runs. Actual refresh times depend on Actions availability and job duration. The dashboard checks for an updated snapshot every 30 seconds.
+The collector retains reports from the previous three days, up to 10,000 report records per snapshot. GitHub Actions targets RSS every five minutes and discovery at minutes 7, 22, 37 and 52. Each discovery batch checks up to ten candidates and three additional topical sources, subject to existing cooldowns. Manchester United, Chelsea, Arsenal, Liverpool, Barcelona and Real Madrid get first access to available discovery slots and earlier RSS dispatch. Every active feed still runs. Article enrichment targets minutes 12, 27, 42 and 57. [Translation](.github/workflows/translate.yml) targets minutes 9, 29 and 49 in its own concurrency group. Collection reads the resulting cache on the next run. The optional [Cloudflare watchdog](ops/README.md) requires separate deployment. Snapshot publishing runs share a concurrency group to prevent competing snapshot writes; long maintenance runs may delay or replace pending runs. Actual refresh times depend on Actions availability and job duration. The dashboard checks for an updated snapshot every 30 seconds.
 
 ## Repository structure
 

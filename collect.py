@@ -588,7 +588,7 @@ def merge_report(previous,current):
 FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
 
 
-def retain_reports(rows, limit=3500):
+def retain_reports(rows, limit=10000):
     # Feed timestamps can represent the same instant in different time zones.
     # Deduplicate newest first and re-evaluate the retained news backlog too.
     seen=set()
@@ -619,6 +619,8 @@ def retain_reports(rows, limit=3500):
         if len(first)<=limit:
             reserved=set(first.values())
             ranked=[ranked[i] for i in first.values()]+[r for i,r in enumerate(ranked) if i not in reserved]
+    if len(ranked)>limit:
+        print("Retention cap reached, dropped",len(ranked)-limit,"deduplicated reports")
     retained=ranked[:limit]
     retained.sort(key=lambda x:date(x["date"]),reverse=True)
     return retained
