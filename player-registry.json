@@ -1,4 +1,692 @@
 {
+  "jamal musiala": {
+    "aliases": [
+      "Jamal Musiala"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Chelsea"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jamal musiala",
+    "display_name": "Jamal Musiala",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T02:15:00+00:00",
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jamal_Musiala",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q96072055": {
+        "qid": "Q96072055",
+        "name": "Jamal Musiala",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q96072055",
+        "checked": 1798106969.1118839,
+        "birth_dates": [
+          {
+            "time": "+2003-02-26T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145",
+          "Q183"
+        ],
+        "position_ids": [
+          "Q90326494"
+        ],
+        "player_id": "wikidata:Q96072055",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q96072055",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
+    }
+  },
+  "serge gnabry": {
+    "aliases": [
+      "Serge Gnabry"
+    ],
+    "clubs_linked": [
+      "Bayern Munich"
+    ],
+    "identity_status": "verified",
+    "display_name": "Serge Gnabry",
+    "candidate_key": "serge gnabry",
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Serge_Gnabry",
+        "position": "FW"
+      }
+    },
+    "current_club": "FC Bayern Munich",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q59490": {
+        "qid": "Q59490",
+        "name": "Serge Gnabry",
+        "aliases": [
+          "Serge David Gnabry"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q59490",
+        "checked": 1798106969.1120143,
+        "birth_dates": [
+          {
+            "time": "+1995-07-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1008",
+          "Q183"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q59490",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:45:00+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q59490",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
+    }
+  },
+  "nicolo tresoldi": {
+    "aliases": [
+      "Nicolo Tresoldi",
+      "Nicolò Tresoldi"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Barcelona",
+      "Bayern Munich",
+      "Chelsea",
+      "Club Brugge",
+      "Manchester United",
+      "Newcastle United",
+      "Other clubs",
+      "Roma",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "nicolo tresoldi",
+    "display_name": "Nicolò Tresoldi",
+    "current_club": "Club Brugge KV",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T01:30:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Club Brugge KV": {
+        "source": "https://en.wikipedia.org/wiki/Club_Brugge_KV",
+        "observed_at": "2026-12-29T02:27:32.470608+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Nicolò_Tresoldi",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113111974": {
+        "image_filename": null,
+        "qid": "Q113111974",
+        "name": "Nicolò Tresoldi",
+        "aliases": [
+          "Nicolo Tresoldi"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q113111974",
+        "checked": 1798110056.3958786,
+        "birth_dates": [
+          {
+            "time": "+2004-08-20T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q183",
+          "Q38"
+        ],
+        "position_ids": [
+          "Q9731197"
+        ],
+        "player_id": "wikidata:Q113111974",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:25:54.389391+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q113111974",
+      "club": "Club Brugge KV",
+      "date": "2026-12-29T02:27:32.470608+00:00"
+    }
+  },
+  "roberto fernandez": {
+    "aliases": [
+      "Roberto Fernandez",
+      "Roberto Fernández"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Chelsea",
+      "Everton",
+      "Fenerbahce",
+      "Manchester United",
+      "Napoli",
+      "Newcastle United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "roberto fernandez",
+    "display_name": "Roberto Fernández",
+    "current_club": "RCD Espanyol",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T01:12:57+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "RCD Espanyol": {
+        "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+        "observed_at": "2026-12-29T17:59:12.475361+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Roberto_Fernández_(footballer,_born_2002)",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad"
+  },
+  "myles lewis-skelly": {
+    "aliases": [
+      "Lewis-Skelly",
+      "Myles Lewis-Skelly"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Chelsea",
+      "Everton",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "myles lewis-skelly",
+    "display_name": "Myles Lewis-Skelly",
+    "current_club": "Arsenal",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:7": {
+        "player_id": "fpl:2026-27:7",
+        "player_code": 499169,
+        "club_id": "fpl:2026-27:team:1",
+        "club_code": 3,
+        "name": "Myles Lewis-Skelly",
+        "aliases": [
+          "Lewis-Skelly",
+          "Myles Lewis-Skelly"
+        ],
+        "current_club": "Arsenal",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2026-12-30T22:51:23.667291+00:00"
+      }
+    },
+    "last_report": "2026-12-31T01:08:11+00:00",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
+    "wiki_memberships": {
+      "Arsenal F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "observed_at": "2026-12-31T02:41:14.874601+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Myles_Lewis-Skelly",
+        "position": "DF"
+      }
+    },
+    "membership_claims": {
+      "eyefootball.com": {
+        "club": "Arsenal",
+        "date": "2026-12-31T01:08:11+00:00",
+        "url": "https://www.eyefootball.com/news/64524/Man-Utd-eyeing-deal-Myles-Lewis-Skelly.html",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q118571844",
+      "club": "Arsenal F.C.",
+      "date": "2026-12-31T02:41:14.874601+00:00"
+    }
+  },
+  "thiago pitarch": {
+    "aliases": [
+      "Thiago Pitarch"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Other clubs",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "display_name": "Thiago Pitarch",
+    "candidate_key": "thiago pitarch",
+    "wiki_memberships": {
+      "Real Madrid CF": {
+        "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "observed_at": "2026-12-28T14:45:11.780846+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Thiago_Pitarch",
+        "position": "MF"
+      },
+      "Racing de Santander": {
+        "source": "https://en.wikipedia.org/wiki/Racing_de_Santander",
+        "observed_at": "2026-12-29T23:35:42.248873+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Thiago_Pitarch",
+        "position": "MF"
+      }
+    },
+    "current_club": "Real Madrid CF",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q135682148": {
+        "qid": "Q135682148",
+        "name": "Thiago Pitarch",
+        "aliases": [
+          "Thiago Pitarch Pinar"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q135682148",
+        "checked": 1798106796.565338,
+        "birth_dates": [
+          {
+            "time": "+2007-08-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q135682148",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:06:16.523130+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:00:47+00:00",
+    "membership_claims": {
+      "therealchamps.com": {
+        "club": "Real Madrid",
+        "date": "2026-12-28T18:54:50+00:00",
+        "url": "https://therealchamps.com/real-madrid-fans-see-their-first-here-we-go-of-the-winter-transfer-window-01mayyeqvza8",
+        "evidence": "publisher_description"
+      }
+    }
+  },
+  "michael olise": {
+    "aliases": [
+      "Michael Olise"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Aston Villa",
+      "Barcelona",
+      "Bayern Munich",
+      "Chelsea",
+      "Juventus",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "michael olise",
+    "display_name": "Michael Olise",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T01:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Michael_Olise",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q62050484": {
+        "qid": "Q62050484",
+        "name": "Michael Olise",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q62050484",
+        "checked": 1798106969.111988,
+        "birth_dates": [
+          {
+            "time": "+2001-12-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [
+          "Q11681748",
+          "Q90326494"
+        ],
+        "player_id": "wikidata:Q62050484",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q62050484",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
+    }
+  },
+  "joshua zirkzee": {
+    "aliases": [
+      "Joshua Zirkzee",
+      "Zirkzee"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Atletico Madrid",
+      "Bayern Munich",
+      "Everton",
+      "Fenerbahce",
+      "Inter Milan",
+      "Juventus",
+      "Manchester United",
+      "Napoli",
+      "Nottingham Forest",
+      "Other clubs",
+      "Real Betis"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "joshua zirkzee",
+    "display_name": "Joshua Zirkzee",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T01:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:440": {
+        "player_id": "fpl:2026-27:440",
+        "player_code": 458249,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Joshua Zirkzee",
+        "aliases": [
+          "Joshua Zirkzee",
+          "Zirkzee"
+        ],
+        "current_club": "Man Utd",
+        "position": "Forward",
+        "source": "official_fpl",
+        "observed_at": "2026-12-30T22:51:23.667291+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Joshua_Zirkzee",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "caughtoffside.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T08:36:43+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/29/man-united-attacker-receives-backing-to-revive-career/",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q65675442",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
+  "marcus rashford": {
+    "aliases": [
+      "Marcus Rashford",
+      "Rashford"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bayern Munich",
+      "Manchester United",
+      "Monaco",
+      "Nottingham Forest",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid",
+      "Sunderland"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marcus Rashford",
+    "candidate_key": "marcus rashford",
+    "authoritative_identities": {
+      "fpl:2026-27:429": {
+        "player_id": "fpl:2026-27:429",
+        "player_code": 176297,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Marcus Rashford",
+        "aliases": [
+          "Marcus Rashford",
+          "Rashford"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2026-12-30T22:51:23.667291+00:00"
+      }
+    },
+    "current_club": "Man Utd",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
+        "position": "FW"
+      }
+    },
+    "evidence_status": "article_inferred",
+    "article_sources": {
+      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
+    },
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T00:26:39+00:00",
+    "membership_claims": {
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T03:18:41+00:00",
+        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T14:01:44+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+        "evidence": "publisher_description"
+      },
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T05:00:00+00:00",
+        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
+        "evidence": "publisher_description"
+      },
+      "eplindex.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T21:50:00+00:00",
+        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T05:52:10+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true,
+    "portrait_claim": {
+      "id": "wikidata:Q22951255",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
+  "alejandro garnacho": {
+    "aliases": [
+      "Alejandro Garnacho"
+    ],
+    "clubs_linked": [
+      "Aston Villa",
+      "Bayern Munich",
+      "Chelsea",
+      "Fenerbahce",
+      "Galatasaray",
+      "Leeds United",
+      "Manchester United",
+      "Napoli",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "alejandro garnacho",
+    "display_name": "Alejandro Garnacho",
+    "current_club": "Aston Villa F.C.",
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T23:07:51+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Aston Villa F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+        "observed_at": "2026-12-31T02:41:21.131330+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Garnacho",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q111366053": {
+        "image_filename": "Alejandro Garnacho 7 August 2022 (cropped).jpg",
+        "qid": "Q111366053",
+        "name": "Alejandro Garnacho",
+        "aliases": [
+          "Alejandro Garnacho Ferreyra"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q111366053",
+        "checked": 1798229533.7015285,
+        "birth_dates": [
+          {
+            "time": "+2004-07-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29",
+          "Q414"
+        ],
+        "position_ids": [
+          "Q8025128"
+        ],
+        "player_id": "wikidata:Q111366053",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:21.803752+00:00"
+      },
+      "fpl:2026-27:160": {
+        "aliases": [
+          "Alejandro Garnacho",
+          "Alejandro Garnacho Ferreyra",
+          "Garnacho"
+        ],
+        "club_code": 7,
+        "club_id": "fpl:2026-27:team:2",
+        "current_club": "Aston Villa",
+        "name": "Alejandro Garnacho Ferreyra",
+        "observed_at": "2026-12-30T22:51:23.667291+00:00",
+        "player_code": 493105,
+        "player_id": "fpl:2026-27:160",
+        "position": "Midfielder",
+        "source": "official_fpl"
+      }
+    },
+    "membership_claims": {
+      "turkish-football.com": {
+        "club": "Aston Villa",
+        "date": "2026-12-26T13:48:38+00:00",
+        "url": "https://turkish-football.com/fenerbahce-offered-chelsea-winger-loan-option-ahead-of-january-window/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Chelsea",
+        "date": "2026-12-28T08:53:24+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true
+  },
   "alejandro garnacho ferreyra": {
     "aliases": [
       "Alejandro Garnacho",
@@ -44,59 +732,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T22:50:00+00:00"
-  },
-  "myles lewis-skelly": {
-    "aliases": [
-      "Lewis-Skelly",
-      "Myles Lewis-Skelly"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Chelsea",
-      "Everton",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "myles lewis-skelly",
-    "display_name": "Myles Lewis-Skelly",
-    "current_club": "Arsenal",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:7": {
-        "player_id": "fpl:2026-27:7",
-        "player_code": 499169,
-        "club_id": "fpl:2026-27:team:1",
-        "club_code": 3,
-        "name": "Myles Lewis-Skelly",
-        "aliases": [
-          "Lewis-Skelly",
-          "Myles Lewis-Skelly"
-        ],
-        "current_club": "Arsenal",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2026-12-30T22:51:23.667291+00:00"
-      }
-    },
-    "last_report": "2026-12-30T22:49:52+00:00",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
-    "wiki_memberships": {
-      "Arsenal F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
-        "observed_at": "2026-12-31T02:41:14.874601+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Myles_Lewis-Skelly",
-        "position": "DF"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q118571844",
-      "club": "Arsenal F.C.",
-      "date": "2026-12-31T02:41:14.874601+00:00"
-    }
   },
   "trey nyoni": {
     "aliases": [
@@ -815,42 +1450,6 @@
       "club": "SSC Napoli",
       "date": "2026-12-30T15:06:53.798483+00:00"
     }
-  },
-  "roberto fernandez": {
-    "aliases": [
-      "Roberto Fernandez",
-      "Roberto Fernández"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Chelsea",
-      "Everton",
-      "Fenerbahce",
-      "Manchester United",
-      "Napoli",
-      "Newcastle United",
-      "Other clubs",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "roberto fernandez",
-    "display_name": "Roberto Fernández",
-    "current_club": "RCD Espanyol",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T22:09:53+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "RCD Espanyol": {
-        "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
-        "observed_at": "2026-12-29T17:59:12.475361+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Roberto_Fernández_(footballer,_born_2002)",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad"
   },
   "jeremie frimpong": {
     "aliases": [
@@ -2519,76 +3118,6 @@
       "date": "2026-12-30T15:07:00.158801+00:00"
     }
   },
-  "michael olise": {
-    "aliases": [
-      "Michael Olise"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Aston Villa",
-      "Barcelona",
-      "Bayern Munich",
-      "Chelsea",
-      "Juventus",
-      "Liverpool",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "michael olise",
-    "display_name": "Michael Olise",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T20:15:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Michael_Olise",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q62050484": {
-        "qid": "Q62050484",
-        "name": "Michael Olise",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q62050484",
-        "checked": 1798106969.111988,
-        "birth_dates": [
-          {
-            "time": "+2001-12-12T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q142"
-        ],
-        "position_ids": [
-          "Q11681748",
-          "Q90326494"
-        ],
-        "player_id": "wikidata:Q62050484",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q62050484",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
-    }
-  },
   "emerson palmieri": {
     "aliases": [
       "Emerson Palmieri"
@@ -3026,194 +3555,6 @@
       "date": "2026-12-30T15:06:52.366352+00:00"
     }
   },
-  "marcus rashford": {
-    "aliases": [
-      "Marcus Rashford",
-      "Rashford"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich",
-      "Manchester United",
-      "Monaco",
-      "Nottingham Forest",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "display_name": "Marcus Rashford",
-    "candidate_key": "marcus rashford",
-    "authoritative_identities": {
-      "fpl:2026-27:429": {
-        "player_id": "fpl:2026-27:429",
-        "player_code": 176297,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Marcus Rashford",
-        "aliases": [
-          "Marcus Rashford",
-          "Rashford"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2026-12-30T22:51:23.667291+00:00"
-      }
-    },
-    "current_club": "Man Utd",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
-        "position": "FW"
-      }
-    },
-    "evidence_status": "article_inferred",
-    "article_sources": {
-      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
-    },
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T19:49:14+00:00",
-    "membership_claims": {
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T03:18:41+00:00",
-        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T14:01:44+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-        "evidence": "publisher_description"
-      },
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T05:00:00+00:00",
-        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
-        "evidence": "publisher_description"
-      },
-      "eplindex.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T21:50:00+00:00",
-        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T05:52:10+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true,
-    "portrait_claim": {
-      "id": "wikidata:Q22951255",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
-    }
-  },
-  "alejandro garnacho": {
-    "aliases": [
-      "Alejandro Garnacho"
-    ],
-    "clubs_linked": [
-      "Aston Villa",
-      "Bayern Munich",
-      "Chelsea",
-      "Fenerbahce",
-      "Galatasaray",
-      "Leeds United",
-      "Manchester United",
-      "Napoli",
-      "Other clubs",
-      "Roma"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "alejandro garnacho",
-    "display_name": "Alejandro Garnacho",
-    "current_club": "Aston Villa F.C.",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T19:45:48+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Aston Villa F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
-        "observed_at": "2026-12-31T02:41:21.131330+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Garnacho",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q111366053": {
-        "image_filename": "Alejandro Garnacho 7 August 2022 (cropped).jpg",
-        "qid": "Q111366053",
-        "name": "Alejandro Garnacho",
-        "aliases": [
-          "Alejandro Garnacho Ferreyra"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q111366053",
-        "checked": 1798229533.7015285,
-        "birth_dates": [
-          {
-            "time": "+2004-07-01T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29",
-          "Q414"
-        ],
-        "position_ids": [
-          "Q8025128"
-        ],
-        "player_id": "wikidata:Q111366053",
-        "source": "wikidata",
-        "observed_at": "2026-12-25T16:14:21.803752+00:00"
-      },
-      "fpl:2026-27:160": {
-        "aliases": [
-          "Alejandro Garnacho",
-          "Alejandro Garnacho Ferreyra",
-          "Garnacho"
-        ],
-        "club_code": 7,
-        "club_id": "fpl:2026-27:team:2",
-        "current_club": "Aston Villa",
-        "name": "Alejandro Garnacho Ferreyra",
-        "observed_at": "2026-12-30T22:51:23.667291+00:00",
-        "player_code": 493105,
-        "player_id": "fpl:2026-27:160",
-        "position": "Midfielder",
-        "source": "official_fpl"
-      }
-    },
-    "membership_claims": {
-      "turkish-football.com": {
-        "club": "Aston Villa",
-        "date": "2026-12-26T13:48:38+00:00",
-        "url": "https://turkish-football.com/fenerbahce-offered-chelsea-winger-loan-option-ahead-of-january-window/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Chelsea",
-        "date": "2026-12-28T08:53:24+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true
-  },
   "divin mubama": {
     "aliases": [
       "Divin Mubama"
@@ -3279,75 +3620,6 @@
       "id": "wikidata:Q115044761",
       "club": "Southampton F.C.",
       "date": "2026-12-29T01:14:41.168430+00:00"
-    }
-  },
-  "joshua zirkzee": {
-    "aliases": [
-      "Joshua Zirkzee",
-      "Zirkzee"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Atletico Madrid",
-      "Bayern Munich",
-      "Everton",
-      "Fenerbahce",
-      "Inter Milan",
-      "Juventus",
-      "Manchester United",
-      "Napoli",
-      "Nottingham Forest",
-      "Other clubs",
-      "Real Betis"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "joshua zirkzee",
-    "display_name": "Joshua Zirkzee",
-    "current_club": "Man Utd",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T19:40:12+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:440": {
-        "player_id": "fpl:2026-27:440",
-        "player_code": 458249,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Joshua Zirkzee",
-        "aliases": [
-          "Joshua Zirkzee",
-          "Zirkzee"
-        ],
-        "current_club": "Man Utd",
-        "position": "Forward",
-        "source": "official_fpl",
-        "observed_at": "2026-12-30T22:51:23.667291+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2026-12-30T22:51:23.667291+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Joshua_Zirkzee",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "caughtoffside.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T08:36:43+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/29/man-united-attacker-receives-backing-to-revive-career/",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q65675442",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
   "morten frendrup": {
@@ -4859,75 +5131,6 @@
       "id": "wikidata:Q107920924",
       "club": "Burnley F.C.",
       "date": "2026-12-29T05:00:55.838909+00:00"
-    }
-  },
-  "thiago pitarch": {
-    "aliases": [
-      "Thiago Pitarch"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Other clubs",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "display_name": "Thiago Pitarch",
-    "candidate_key": "thiago pitarch",
-    "wiki_memberships": {
-      "Real Madrid CF": {
-        "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
-        "observed_at": "2026-12-28T14:45:11.780846+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Thiago_Pitarch",
-        "position": "MF"
-      },
-      "Racing de Santander": {
-        "source": "https://en.wikipedia.org/wiki/Racing_de_Santander",
-        "observed_at": "2026-12-29T23:35:42.248873+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Thiago_Pitarch",
-        "position": "MF"
-      }
-    },
-    "current_club": "Real Madrid CF",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q135682148": {
-        "qid": "Q135682148",
-        "name": "Thiago Pitarch",
-        "aliases": [
-          "Thiago Pitarch Pinar"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q135682148",
-        "checked": 1798106796.565338,
-        "birth_dates": [
-          {
-            "time": "+2007-08-03T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29"
-        ],
-        "position_ids": [],
-        "player_id": "wikidata:Q135682148",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:06:16.523130+00:00"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T18:33:47+00:00",
-    "membership_claims": {
-      "therealchamps.com": {
-        "club": "Real Madrid",
-        "date": "2026-12-28T18:54:50+00:00",
-        "url": "https://therealchamps.com/real-madrid-fans-see-their-first-here-we-go-of-the-winter-transfer-window-01mayyeqvza8",
-        "evidence": "publisher_description"
-      }
     }
   },
   "antonio nusa": {
@@ -7683,79 +7886,6 @@
       "date": "2026-12-29T17:59:08.948313+00:00"
     }
   },
-  "nicolo tresoldi": {
-    "aliases": [
-      "Nicolo Tresoldi",
-      "Nicolò Tresoldi"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Barcelona",
-      "Bayern Munich",
-      "Chelsea",
-      "Club Brugge",
-      "Manchester United",
-      "Newcastle United",
-      "Other clubs",
-      "Roma",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "nicolo tresoldi",
-    "display_name": "Nicolò Tresoldi",
-    "current_club": "Club Brugge KV",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T16:20:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Club Brugge KV": {
-        "source": "https://en.wikipedia.org/wiki/Club_Brugge_KV",
-        "observed_at": "2026-12-29T02:27:32.470608+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Nicolò_Tresoldi",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q113111974": {
-        "image_filename": null,
-        "qid": "Q113111974",
-        "name": "Nicolò Tresoldi",
-        "aliases": [
-          "Nicolo Tresoldi"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q113111974",
-        "checked": 1798110056.3958786,
-        "birth_dates": [
-          {
-            "time": "+2004-08-20T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q183",
-          "Q38"
-        ],
-        "position_ids": [
-          "Q9731197"
-        ],
-        "player_id": "wikidata:Q113111974",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:25:54.389391+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q113111974",
-      "club": "Club Brugge KV",
-      "date": "2026-12-29T02:27:32.470608+00:00"
-    }
-  },
   "mohamed kader meite": {
     "aliases": [
       "Mohamed Kader Meïté"
@@ -9886,66 +10016,6 @@
       "id": "wikidata:Q68676722",
       "club": "VfB Stuttgart",
       "date": "2026-12-30T06:21:28.362600+00:00"
-    }
-  },
-  "jamal musiala": {
-    "aliases": [
-      "Jamal Musiala"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Chelsea"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jamal musiala",
-    "display_name": "Jamal Musiala",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T14:15:00+00:00",
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jamal_Musiala",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q96072055": {
-        "qid": "Q96072055",
-        "name": "Jamal Musiala",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q96072055",
-        "checked": 1798106969.1118839,
-        "birth_dates": [
-          {
-            "time": "+2003-02-26T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q145",
-          "Q183"
-        ],
-        "position_ids": [
-          "Q90326494"
-        ],
-        "player_id": "wikidata:Q96072055",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q96072055",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "jean-philippe mateta": {
@@ -20013,67 +20083,6 @@
       "id": "wikidata:Q75057147",
       "club": "Como 1907",
       "date": "2026-12-30T15:06:57.231134+00:00"
-    }
-  },
-  "serge gnabry": {
-    "aliases": [
-      "Serge Gnabry"
-    ],
-    "clubs_linked": [
-      "Bayern Munich"
-    ],
-    "identity_status": "verified",
-    "display_name": "Serge Gnabry",
-    "candidate_key": "serge gnabry",
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Serge_Gnabry",
-        "position": "FW"
-      }
-    },
-    "current_club": "FC Bayern Munich",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q59490": {
-        "qid": "Q59490",
-        "name": "Serge Gnabry",
-        "aliases": [
-          "Serge David Gnabry"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q59490",
-        "checked": 1798106969.1120143,
-        "birth_dates": [
-          {
-            "time": "+1995-07-14T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q1008",
-          "Q183"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q59490",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T16:45:00+00:00",
-    "portrait_claim": {
-      "id": "wikidata:Q59490",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "ismaelo ganiou": {
@@ -310995,6 +311004,482 @@
     "membership_source": "official_fpl",
     "membership_observed_at": "2026-12-30T22:51:23.667291+00:00"
   },
+  "gusttavo lima": {
+    "aliases": [
+      "Gusttavo Lima"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "gusttavo lima",
+    "display_name": "Gusttavo Lima",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T02:36:52+00:00"
+  },
+  "ferhat kızıltas": {
+    "aliases": [
+      "Ferhat Kızıltaş"
+    ],
+    "clubs_linked": [
+      "Galatasaray"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ferhat kızıltas",
+    "display_name": "Ferhat Kızıltaş",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T02:30:00+00:00"
+  },
+  "ciclista olimpico": {
+    "aliases": [
+      "Ciclista Olímpico"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ciclista olimpico",
+    "display_name": "Ciclista Olímpico",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:45:41+00:00"
+  },
+  "welt silvester": {
+    "aliases": [
+      "Welt Silvester"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "welt silvester",
+    "display_name": "Welt Silvester",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:20:07+00:00"
+  },
+  "receita federal": {
+    "aliases": [
+      "Receita Federal"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "receita federal",
+    "display_name": "Receita Federal",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:12:42+00:00"
+  },
+  "tulio eduardo": {
+    "aliases": [
+      "Túlio Eduardo"
+    ],
+    "clubs_linked": [
+      "Botafogo"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tulio eduardo",
+    "display_name": "Túlio Eduardo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:12:31+00:00"
+  },
+  "fichaje de ali avila": {
+    "aliases": [
+      "Fichaje de Ali Ávila"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "fichaje de ali avila",
+    "display_name": "Fichaje de Ali Ávila",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:03:42+00:00"
+  },
+  "procon de itajai": {
+    "aliases": [
+      "Procon de Itajaí"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "procon de itajai",
+    "display_name": "Procon de Itajaí",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T01:02:30+00:00"
+  },
+  "bruno gomes": {
+    "aliases": [
+      "Bruno Gomes"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "bruno gomes",
+    "display_name": "Bruno Gomes",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T00:57:51+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "dia de sorte": {
+    "aliases": [
+      "Dia de Sorte"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "dia de sorte",
+    "display_name": "Dia de Sorte",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T00:47:43+00:00"
+  },
+  "super sete": {
+    "aliases": [
+      "Super Sete"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "super sete",
+    "display_name": "Super Sete",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T00:45:22+00:00"
+  },
+  "dupla sena": {
+    "aliases": [
+      "Dupla Sena"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "dupla sena",
+    "display_name": "Dupla Sena",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T00:41:14+00:00"
+  },
+  "cristian borja": {
+    "aliases": [
+      "Cristian Borja"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "cristian borja",
+    "display_name": "Cristian Borja",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-31T00:24:26+00:00"
+  },
+  "andoni iraola": {
+    "aliases": [
+      "Andoni Iraola"
+    ],
+    "clubs_linked": [
+      "Bayern Munich",
+      "Liverpool"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "andoni iraola",
+    "display_name": "Andoni Iraola",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-31T00:18:09+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "gigante do nordeste": {
+    "aliases": [
+      "Gigante do Nordeste"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "gigante do nordeste",
+    "display_name": "Gigante do Nordeste",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:58:24+00:00"
+  },
+  "aggiornamenti de bruyne": {
+    "aliases": [
+      "Aggiornamenti De Bruyne"
+    ],
+    "clubs_linked": [
+      "Napoli",
+      "PSV"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "aggiornamenti de bruyne",
+    "display_name": "Aggiornamenti De Bruyne",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:55:00+00:00"
+  },
+  "lucas rodrigues": {
+    "aliases": [
+      "Lucas Rodrigues"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "lucas rodrigues",
+    "display_name": "Lucas Rodrigues",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:46:13+00:00"
+  },
+  "salario de tuta": {
+    "aliases": [
+      "Salário de Tuta"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "salario de tuta",
+    "display_name": "Salário de Tuta",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:45:55+00:00"
+  },
+  "restaurante de balneario camboriu": {
+    "aliases": [
+      "Restaurante de Balneário Camboriú"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "restaurante de balneario camboriu",
+    "display_name": "Restaurante de Balneário Camboriú",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:31:58+00:00"
+  },
+  "chivas femenil": {
+    "aliases": [
+      "Chivas Femenil"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "chivas femenil",
+    "display_name": "Chivas Femenil",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:29:01+00:00"
+  },
+  "com fonteles": {
+    "aliases": [
+      "Com Fonteles"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "com fonteles",
+    "display_name": "Com Fonteles",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:22:25+00:00"
+  },
+  "zeze di camargo": {
+    "aliases": [
+      "Zezé Di Camargo"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "zeze di camargo",
+    "display_name": "Zezé Di Camargo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:19:11+00:00"
+  },
+  "de bruyne": {
+    "aliases": [
+      "De Bruyne"
+    ],
+    "clubs_linked": [
+      "Manchester United",
+      "Napoli",
+      "Other clubs",
+      "PSV",
+      "Paris Saint-Germain",
+      "Roma"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "de bruyne",
+    "display_name": "De Bruyne",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T23:16:26+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "luciano hang": {
+    "aliases": [
+      "Luciano Hang"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "luciano hang",
+    "display_name": "Luciano Hang",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:14:14+00:00"
+  },
+  "regis le bris": {
+    "aliases": [
+      "Regis Le Bris",
+      "Régis Le Bris"
+    ],
+    "clubs_linked": [
+      "Other clubs",
+      "Sunderland"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "regis le bris",
+    "display_name": "Regis Le Bris",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T23:13:01+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "lo celso": {
+    "aliases": [
+      "Lo Celso"
+    ],
+    "clubs_linked": [
+      "Real Betis"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "lo celso",
+    "display_name": "Lo Celso",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T23:04:00+00:00"
+  },
+  "hernan crespo": {
+    "aliases": [
+      "Hernán Crespo"
+    ],
+    "clubs_linked": [
+      "River Plate"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "hernan crespo",
+    "display_name": "Hernán Crespo",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T22:56:29+00:00"
+  },
+  "contatto spalletti-giuntoli": {
+    "aliases": [
+      "Contatto Spalletti-Giuntoli"
+    ],
+    "clubs_linked": [
+      "Juventus",
+      "Liverpool",
+      "Paris Saint-Germain",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "contatto spalletti-giuntoli",
+    "display_name": "Contatto Spalletti-Giuntoli",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T22:55:00+00:00"
+  },
+  "esteban granero": {
+    "aliases": [
+      "Esteban Granero"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "esteban granero",
+    "display_name": "Esteban Granero",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T22:53:15+00:00"
+  },
   "nueva chicago": {
     "aliases": [
       "Nueva Chicago"
@@ -311109,6 +311594,28 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T22:20:57+00:00"
+  },
+  "de zerbi": {
+    "aliases": [
+      "De Zerbi"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Inter Milan",
+      "Manchester City",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham",
+      "Trabzonspor"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "de zerbi",
+    "display_name": "De Zerbi",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2026-12-30T22:18:13+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
   },
   "gigi becali": {
     "aliases": [
@@ -311443,6 +311950,23 @@
     "learning_status": "provisional",
     "last_report": "2026-12-30T21:25:00+00:00"
   },
+  "diego pugno": {
+    "aliases": [
+      "Diego Pugno"
+    ],
+    "clubs_linked": [
+      "Ajax",
+      "Juventus"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "diego pugno",
+    "display_name": "Diego Pugno",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2026-12-30T21:24:00+00:00"
+  },
   "policia federal": {
     "aliases": [
       "Polícia Federal"
@@ -311736,25 +312260,6 @@
     "last_report": "2026-12-30T20:42:00+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "contatto spalletti-giuntoli": {
-    "aliases": [
-      "Contatto Spalletti-Giuntoli"
-    ],
-    "clubs_linked": [
-      "Juventus",
-      "Liverpool",
-      "Paris Saint-Germain",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "contatto spalletti-giuntoli",
-    "display_name": "Contatto Spalletti-Giuntoli",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T20:40:00+00:00"
   },
   "piero ausilio": {
     "aliases": [
@@ -312422,28 +312927,6 @@
     "learning_status": "provisional",
     "last_report": "2026-12-30T18:43:27+00:00"
   },
-  "de zerbi": {
-    "aliases": [
-      "De Zerbi"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Inter Milan",
-      "Manchester City",
-      "Manchester United",
-      "Other clubs",
-      "Tottenham",
-      "Trabzonspor"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "de zerbi",
-    "display_name": "De Zerbi",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T18:40:19+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
   "yagız sabuncuoglu": {
     "aliases": [
       "Yağız Sabuncuoğlu"
@@ -312575,23 +313058,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "aggiornamenti de bruyne": {
-    "aliases": [
-      "Aggiornamenti De Bruyne"
-    ],
-    "clubs_linked": [
-      "Napoli",
-      "PSV"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "aggiornamenti de bruyne",
-    "display_name": "Aggiornamenti De Bruyne",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T18:20:00+00:00"
-  },
   "dougie freedman": {
     "aliases": [
       "Dougie Freedman"
@@ -312688,27 +313154,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T18:05:00+00:00"
-  },
-  "de bruyne": {
-    "aliases": [
-      "De Bruyne"
-    ],
-    "clubs_linked": [
-      "Manchester United",
-      "Napoli",
-      "Other clubs",
-      "PSV",
-      "Paris Saint-Germain",
-      "Roma"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "de bruyne",
-    "display_name": "De Bruyne",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-30T18:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "kris boyd": {
     "aliases": [
@@ -313903,22 +314348,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-30T15:35:57+00:00"
-  },
-  "cristian borja": {
-    "aliases": [
-      "Cristian Borja"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "cristian borja",
-    "display_name": "Cristian Borja",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-30T15:35:44+00:00"
   },
   "su anguissa": {
     "aliases": [
@@ -317242,22 +317671,6 @@
     "learning_status": "provisional",
     "last_report": "2026-12-29T23:16:07+00:00"
   },
-  "tulio eduardo": {
-    "aliases": [
-      "Túlio Eduardo"
-    ],
-    "clubs_linked": [
-      "Botafogo"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "tulio eduardo",
-    "display_name": "Túlio Eduardo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T23:00:00+00:00"
-  },
   "idea pieragnolo": {
     "aliases": [
       "Idea Pieragnolo"
@@ -318035,22 +318448,6 @@
     "learning_status": "provisional",
     "last_report": "2026-12-29T19:49:41+00:00"
   },
-  "zeze di camargo": {
-    "aliases": [
-      "Zezé Di Camargo"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "zeze di camargo",
-    "display_name": "Zezé Di Camargo",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T19:49:14+00:00"
-  },
   "super lig": {
     "aliases": [
       "Süper Lig"
@@ -318281,23 +318678,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T19:00:42+00:00"
-  },
-  "andoni iraola": {
-    "aliases": [
-      "Andoni Iraola"
-    ],
-    "clubs_linked": [
-      "Bayern Munich",
-      "Liverpool"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "andoni iraola",
-    "display_name": "Andoni Iraola",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-29T19:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "folia de reis": {
     "aliases": [
@@ -318858,22 +319238,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T17:03:43+00:00"
-  },
-  "lucas rodrigues": {
-    "aliases": [
-      "Lucas Rodrigues"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "lucas rodrigues",
-    "display_name": "Lucas Rodrigues",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T17:02:00+00:00"
   },
   "da athekame": {
     "aliases": [
@@ -321989,54 +322353,6 @@
     "last_report": "2026-12-29T00:30:29+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "dia de sorte": {
-    "aliases": [
-      "Dia de Sorte"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "dia de sorte",
-    "display_name": "Dia de Sorte",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T00:29:30+00:00"
-  },
-  "super sete": {
-    "aliases": [
-      "Super Sete"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "super sete",
-    "display_name": "Super Sete",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T00:28:17+00:00"
-  },
-  "dupla sena": {
-    "aliases": [
-      "Dupla Sena"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "dupla sena",
-    "display_name": "Dupla Sena",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T00:24:57+00:00"
   },
   "tigu pitaresh": {
     "aliases": [
@@ -325558,24 +325874,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-28T09:29:29+00:00"
-  },
-  "regis le bris": {
-    "aliases": [
-      "Regis Le Bris",
-      "Régis Le Bris"
-    ],
-    "clubs_linked": [
-      "Other clubs",
-      "Sunderland"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "regis le bris",
-    "display_name": "Regis Le Bris",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-28T09:27:45+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "torreira di frendrup": {
     "aliases": [
@@ -345359,22 +345657,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-21T03:40:50+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "bruno gomes": {
-    "aliases": [
-      "Bruno Gomes"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "bruno gomes",
-    "display_name": "Bruno Gomes",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-21T01:28:06+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
