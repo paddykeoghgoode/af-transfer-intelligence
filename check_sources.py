@@ -6,6 +6,7 @@ from collections import Counter
 import json
 
 from collect import (CLUB_DESKS, NOW, article_key, date, excluded, fetch, retain_reports)
+from source_candidates import CANDIDATES
 from source_recovery import ALTERNATIVES, RETIRED
 
 COVENTRY = (
@@ -71,6 +72,8 @@ def audit(snapshot):
 
 if __name__=='__main__':
     with ThreadPoolExecutor(max_workers=6) as pool:
+        for record in pool.map(check,CANDIDATES):
+            print('Candidate check', *record, flush=True)
         for record in pool.map(check,CLUB_DESKS):
             print('Feed check', *record)
     audit(json.loads(Path('data.json').read_text()))
