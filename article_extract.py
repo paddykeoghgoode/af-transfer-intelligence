@@ -1,6 +1,7 @@
 """Conservative article metadata extraction; no network access in parser."""
 from html.parser import HTMLParser
 import re
+import json
 import unicodedata
 
 def normalise(value):
@@ -16,9 +17,55 @@ class ArticleParser(HTMLParser):
         self.descriptions=[]
         self.authors=[]
         self.paragraphs=[]
+        self.articles=[]
+        self.ld=None
+        self.people={}
+
+    def structured_metadata(self):
+        # Only one identifiable publisher article, never an ItemList of related stories.
+        if len(self.articles)!=1:
+            return
+        article=self.articles[0]
+        for field in ('headline','description'):
+            value=article.get(field)
+            if not isinstance(value,str) or not value.strip() or re.search(r'[<>]|https?://',value):
+                continue
+            value=' '.join(value.split())[:600]
+            self.metadata.append(value)
+            if field=='description':
+                self.descriptions.append(value)
+        authors=article.get('author',[])
+        for author in (authors if isinstance(authors,list) else [authors]):
+            if isinstance(author,dict) and isinstance(author.get('@id'),str):
+                author=self.people.get(author['@id'],author)
+            if isinstance(author,dict) and author.get('@type')=='Person' and isinstance(author.get('name'),str):
+                self.authors.append(author['name'])
+
+    def parse_ld(self):
+        try:
+            doc=json.loads(''.join(self.ld))
+        except (ValueError, RecursionError):
+            return
+        for root in (doc if isinstance(doc,list) else [doc]):
+            if not isinstance(root,dict):
+                continue
+            graph=root.get('@graph')
+            for node in [root]+(graph if isinstance(graph,list) else []):
+                if not isinstance(node,dict):
+                    continue
+                types=node.get('@type')
+                if types=='Person' and isinstance(node.get('@id'),str) and node['@id']:
+                    self.people[node['@id']]=node
+                if any(t in ('NewsArticle','Article','ReportageNewsArticle','SportsArticle')
+                       for t in (types if isinstance(types,list) else [types])):
+                    self.articles.append(node)
+
     def handle_starttag(self, tag, attrs):
         a={key: value or '' for key,value in attrs}  # Bare HTML attributes have a None value.
-        if tag=='meta':
+        hidden=any(frame[5] for frame in self.stack)
+        if not hidden and tag=='script' and a.get('type','').lower().split(';')[0].strip()=='application/ld+json':
+            self.ld=[]
+        if tag=='meta' and not hidden:
             if a.get('name')=='author' or a.get('property')=='article:author': self.authors.append(a.get('content',''))
             if a.get('property')=='og:description' or a.get('name')=='description': self.descriptions.append(a.get('content',''))
             if a.get('property') in ('og:title','og:description') or a.get('name')=='description':
@@ -28,12 +75,26 @@ class ArticleParser(HTMLParser):
         person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
         cls=a.get('class','').lower()
         is_author=(a.get('itemprop')=='author' or a.get('rel')=='author' or bool(re.search(r'\b(?:author|byline)\b',cls)) or any(len(x)>4 and x[4] for x in self.stack))
-        capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' for x in self.stack) else ''
-        self.stack.append([tag,person,capture,[],is_author])
+        capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' or x[6] for x in self.stack) else ''
+        if (tag in ('aside','footer','nav','script','style','template','noscript') or 'hidden' in a
+                or a.get('aria-hidden')=='true' or hidden
+                or re.search(r'\b(?:related|recommended|read-more|newsletter|comments|sidebar|advertisement)\b',cls)):
+            self.stack.append([tag,False,'',[],False,True,False])
+            return
+        if capture=='paragraph' and is_author:
+            capture=''
+        self.stack.append([tag,person,capture,[],is_author,False,a.get('itemprop')=='articleBody'])
     def handle_data(self,data):
+        if self.ld is not None:
+            self.ld.append(data)
+        if self.stack and self.stack[-1][5]:
+            return
         for frame in self.stack:
             if frame[2]: frame[3].append(data)
     def handle_endtag(self,tag):
+        if tag=='script' and self.ld is not None:
+            self.parse_ld()
+            self.ld=None
         for i in range(len(self.stack)-1,-1,-1):
             if self.stack[i][0]==tag:
                 frames=self.stack[i:]
@@ -52,9 +113,10 @@ def family_reference(key, text):
     kin=r'(?:brother|sister|son|daughter|cousin|father|mother|herman[oa]|hij[oa]|prim[oa]|padre|frere|soeur|fils|fille|pere|fratello|sorella|figli[oa]|irmao|irma|filh[oa]|pai|bruder|schwester|sohn|vater)'
     return bool(re.search(rf"\b{kin} (?:of |de |di |do |da |von |d['’]){person}\b|\b{person}(?:['’]s|s) (?:younger |older |little )?{kin}\b",normalise(text)))
 
-def extract(html, roster=(), learned=(), extra_authors=()):
+def extract(html, roster=(), learned=(), extra_authors=(), resolve_targets=None):
     parser=ArticleParser()
     parser.feed(html[:1000000])
+    parser.structured_metadata()
     candidates={}
     for name,kind in parser.names:
         if ' ' not in name and normalise(name) not in {'ederson','antony','rayan','endrick','rodrygo','savinho','alisson','raphinha','casemiro','estevao','evanilson'}: continue
@@ -121,4 +183,7 @@ def extract(html, roster=(), learned=(), extra_authors=()):
     byline=next(iter(names)) if len(names)==1 else ''
     if re.search(r'\b(team|desk|staff|editor|news|sport|football|transfers|media|admin|by)\b',byline,re.I):
         byline=''
-    return {'byline':byline,'matched_players':[v['name'] for v in matched],'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':matched[0]['name'] if len(matched)==1 else None,'headings':parser.headings[:8],'snippet':snippet}
+    # Derive club names in memory. Never return article paragraphs.
+    player=matched[0]['name'] if len(matched)==1 else None
+    targets=resolve_targets(player,paragraphs[:6]) if player and resolve_targets else []
+    return {'article_targets':targets,'byline':byline,'matched_players':[v['name'] for v in matched],'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':player,'headings':parser.headings[:8],'snippet':snippet}

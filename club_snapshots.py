@@ -578,6 +578,9 @@ def explicit_named_targets(row,name):
     verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
     prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
+        r'(?P<clubs>'+group+r')\s+'+prefix+r'shortlist(?:s|ed)?\s+'+role+player,
+        r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:place[d]?|put|add(?:s|ed)?)\s+'+role+player+r' (?:on|to) (?:their |the |its )?short ?list\b',
+        player+r' (?:has been |is )?shortlisted by (?P<clubs>'+group+r')',
         r'(?P<clubs>'+club+r') (?:have |has )?been approached (?:by intermediaries )?to explore the possibility of signing '+player,
         r'(?P<clubs>'+club+r') (?:have |has )?enquired about '+club+r"(?:'s)? youngster "+player,
         r'(?P<clubs>'+group+r')\s+(?:optimistic of beating|confident of beating)\s+'+club+r'\s+in\s+'+player+r'\s+(?:transfer )?race\b',
@@ -610,7 +613,7 @@ def explicit_named_targets(row,name):
     if row.get('snippet_type')=='publisher_description':
         lines.extend((norm(html.unescape(line)),'publisher_description') for line in re.split(r'(?<=[.!?])\s+',row.get('snippet') or '') if line)
     for line,evidence in lines:
-        if '__' in line or '?' in line or ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line):continue
+        if '__' in line or '?' in line or ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line): continue
         line=re.sub(name_pattern,player,line,re.I)
         if player not in line:continue
         mapping={}
@@ -628,6 +631,27 @@ def explicit_named_targets(row,name):
                     canonical=mapping.get(team.group())
                     if canonical:targets.setdefault(canonical,evidence)
     return targets
+
+def article_targets(row, name, paragraphs):
+    """First-party prose may support a destination, never an origin or a completed deal."""
+    if (len(name.split())<2 or row.get('language','').lower() not in ('english','en','en-gb','en-us')
+            or not row.get('title') or row.get('evidence_type')=='opinion'):
+        return []
+    targets=set()
+    key=norm(name)
+    for paragraph in paragraphs:
+        for sentence in re.split(r'(?<=[.!?])\s+',paragraph):
+            line=norm(sentence)
+            if not re.search(r'(?<!\w)'+re.escape(key)+r'(?!\w)',line):
+                continue
+            if (ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line) or '?' in line
+                    or re.search(r"\b(?:not|never|no|without|denial|previously|formerly|last season|ago|could|would|might|if|unlikely|should)\b",line)):
+                return []
+            if len(line)>320 or '__' in line:
+                continue
+            targets.update(explicit_named_targets({'title':line},name))
+    return sorted(targets) if 0<len(targets)<=3 else []
+
 
 def named_move(row, name):
     """Extract endpoints within one clause, independent of the feed tag."""
@@ -662,7 +686,7 @@ def named_move(row, name):
     return next(iter(routes)) if len(routes)==1 else None
 
 
-def transfer_relationship(row, item):
+def transfer_relationship(row, item, cached=None):
     """Only explicit named-player transfer wording establishes endpoints."""
     name=item.get('player_name')
     result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None,to_clubs=[],interested_clubs=[])
@@ -734,6 +758,17 @@ def transfer_relationship(row, item):
                 phrase=r'\b'+re.escape(alias)+r' (?:now )?in talks to sign '
                 if re.search(phrase,title) and re.search(phrase+re.escape(roster_key(name))+r'\b',path):
                     named_targets[team]='headline_and_slug'
+    # Fall back to the private article cache only for this exact headline and player.
+    # An article never adds a second club to a more specific headline or summary.
+    cached=cached or {}
+    if (not named_targets and not interested and not result['to_club']
+            and row.get('evidence_type')!='opinion'
+            and cached.get('target_headline')==title and norm(cached.get('player') or '')==norm(name)
+            and not ROUTE_NEGATIVE.search(norm(row.get('snippet') or ''))
+            and not ROUTE_OPINION.search(norm(row.get('snippet') or ''))):
+        choices=cached.get('article_targets')
+        if isinstance(choices,list) and 0<len(choices)<=3 and all(isinstance(t,str) and t in CLUBS and t!='Other clubs' for t in choices):
+            named_targets={team:'publisher_article' for team in choices}
     interested.update(named_targets)
     if result['to_club']: interested.add(result['to_club'])
     interested={club for club in interested if route_club_key(club)!=route_club_key(result['from_club'])}
@@ -949,7 +984,7 @@ def route_hubs(item, now):
     name=item.get('player_name')
     if (not name or len(name.split())<2 or item.get('report_type') in ('contract','pundit_suggestion')
             or item.get('evidence_type')=='opinion' or not item.get('to_clubs')
-            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description','headline_and_slug')):
+            or item.get('relationship_evidence') not in ('headline_explicit','publisher_description','headline_and_slug','publisher_article')):
         return {}
     title=norm(html.unescape(item['title']))
     if '?' in title or ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title):return {}
@@ -957,13 +992,15 @@ def route_hubs(item, now):
     if not source or source not in FEED_BY_CLUB:return {}
     if any(v and route_club_key(v)!=source for v in (item.get('player_current_club'),item.get('current_club'))):
         return {}
-    if item.get('current_club_evidence')!='headline_explicit':
+    body_link=item.get('relationship_evidence')=='publisher_article'
+    if body_link or item.get('current_club_evidence')!='headline_explicit':
         identity=item.get('player_identity') or {}
         stamp=parse_date(identity.get('observed_at'))
         verified=(identity.get('source') in ('official_fpl','wikipedia_squad') and stamp
                   and timedelta(0)<=now-stamp<=timedelta(days=7)
                   and identity.get('player_id') and identity['player_id']==item.get('player_id')
                   and route_club_key(identity.get('current_club'))==source)
+        if body_link and not verified:return {}
         if not verified and item.get('player_metadata_source') not in ('official_fpl','wikipedia_squad'):
             return {}
     targets={route_club_key(t) for t in item['to_clubs']}
@@ -1039,7 +1076,7 @@ def player_links(row, registry):
             result[pid]={'id':pid,'name':name,'identity_status':'unverified'}
     return list(result.values())
 
-def build(data, registry=None):
+def build(data, registry=None, article_links=None):
     registry=registry or {}
     # Some FPL first or second names include additional given names and surnames.
     # Only use a unique, fresh two-part alias from the official roster.
@@ -1212,7 +1249,7 @@ def build(data, registry=None):
                 out[-1]['direction']=r['article_direction']
                 out[-1]['report_type']=r['article_report_type']
                 out[-1]['direction_evidence']='article_heading'
-            out[-1].update(transfer_relationship(r,out[-1]))
+            out[-1].update(transfer_relationship(r,out[-1],(article_links or {}).get(r['url'])))
             if r.get('player_identity') and (r.get('player_evidence')==['official_roster_article'] or r.get('identity_evidence')=='official_roster_name_match'):
                 identity=r['player_identity']
                 out[-1].update(player_id=identity['player_id'],player_identity=identity)
@@ -1828,7 +1865,14 @@ def main():
     now=datetime.now(timezone.utc)
     if not collected or collected>now+timedelta(minutes=5) or collected<now-timedelta(days=1):
         raise ValueError('RSS snapshot missing, stale or in the future')
-    feeds=build(data,registry)
+    # Keep body-derived evidence ephemeral and out of the permanent archive.
+    links={}
+    cache_path=Path('article-cache.json')
+    if cache_path.exists():
+        links={url:record for url,record in json.loads(cache_path.read_text()).items()
+               if isinstance(record,dict) and record.get('article_targets')
+               and 0 <= now.timestamp()-record.get('checked',0) <= 7*86400}
+    feeds=build(data,registry,article_links=links)
     publish_history_indexes(data['items'],registry=registry)
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)

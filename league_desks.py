@@ -24,7 +24,20 @@ SECTIONS = (
 )
 
 
+# These sections yielded additional distinct transfer articles in the RSS audit.
+# Use the same publisher label across sections. The section is never route evidence.
+WITNESS = (
+    ('arsenal','Arsenal'), ('chelsea','Chelsea'), ('liverpool','Liverpool'),
+    ('manchester-united','Manchester United'), ('brentford','Brentford'),
+    ('brighton','Brighton'), ('crystal-palace','Crystal Palace'), ('everton','Everton'),
+    ('manchester-city','Manchester City'), ('nottingham-forest','Nottingham Forest'),
+    ('tottenham-hotspur','Tottenham'),
+)
+
+
 def league_desks():
+    for slug,team in WITNESS:
+        yield 'Sport Witness','https://sportwitness.co.uk/category/premier-league/'+slug+'/feed/',team
     for team, label, host in INDEPENDENTS:
         yield label, 'https://' + host + '/feed/', team
     for team, mirror, tag, local in SECTIONS:

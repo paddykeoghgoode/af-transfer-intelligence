@@ -109,7 +109,14 @@ WINDOW_NEWS = re.compile(
     r"(?:agent|representative) responds to [\w .'-]{2,32} links|"
     r"(?:keeping|keep|keeps) a keen eye on (?:this |a )?(?:[\w-]+ ){0,3}(?:forward|winger|striker|defender|midfielder|goalkeeper))\b",re.I)
 
+# Shortlists for awards, managers and squads are not player transfer claims.
+SHORTLIST = re.compile(r"\b(?:shortlist(?:ed|s|ing)?|short list)\b",re.I)
+NON_TRANSFER_LIST = re.compile(r"\b(?:award|prize|ballon d.or|manager|coach|managerial|squad|player of the|goal of the|young player of)\b",re.I)
+
 def is_transfer(title,url="",feed_url=""):
+    if (SHORTLIST.search(title) and not NON_TRANSFER_LIST.search(title)
+            and any(p.search(title) for p in STORY_TEAMS)):
+        return True
     # Some transfer categories also syndicate unrelated match reactions.
     if "/reactions/" in urllib.parse.urlsplit(url).path:
         feed_url=""
@@ -127,6 +134,10 @@ WELSH_FOOTBALL = re.compile(
 
 def excluded(title,url):
     parsed = urllib.parse.urlsplit(url)
+    # These transfer-tag feeds sometimes mirror the publisher's entire news desk.
+    if title and (parsed.hostname or '').removeprefix('www.')=='irishpost.com':
+        if not (parsed.path.startswith('/sport/') or WELSH_FOOTBALL.search(title)):
+            return True
     if (title and (parsed.hostname or '').removeprefix('www.') == 'nation.cymru'
             and not WELSH_FOOTBALL.search(title + ' ' + parsed.path.replace('-', ' '))):
         return True
@@ -462,6 +473,7 @@ CLUB_DESKS = [
     ('Arsenal Station','https://www.arsenalstation.com/feed/','Arsenal'),
     ('Grand Old Team','https://www.grandoldteam.com/feed/','Everton'),
     ('Celtic Quick News','https://www.celticquicknews.co.uk/feed/','Celtic'),
+    ('Green Street Hammers','https://greenstreethammers.com/feed/','West Ham'),
     ('West London Sport','https://www.westlondonsport.com/feed/',None),
     ('Man United News','https://manunitednews.com/feed/','Manchester United'),
     ('Mirror Football','https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss','Manchester United'),
@@ -501,6 +513,14 @@ def off_topic_transfer(row):
     """Apply the same checks to incoming, retained and historical feed rows."""
     title=html.unescape(row.get('title') or '')
     summary=html.unescape(row.get('snippet') or '')
+    # An article in a transfer section still needs to be about a current move.
+    if re.search(r"\b(?:red card tackle|duels won|finest game|(?:breathless|goalless) draw|recurring [\w ]+ problem|things (?:we )?(?:spotted|learned)|player ratings|match reaction|post[- ]match verdict|highlights? and goals|starting (?:xi|line[- ]?up)|predicted (?:xi|line[- ]?up)|player of the match)\b",title,re.I):
+        if (not is_transfer(title) and not is_transfer(summary)
+                and not re.search(r'\b(?:offer|talks|shortlisted|approach|move for|interested in|targeting|exit|sale|agent|contract|pursuit)\b',title+' '+summary,re.I)):
+            return True
+    if re.search(r"\b(?:story of signing|looking back (?:at|on)|years? on from|months? on from|anniversary of|on this day)\b",title,re.I):
+        if not (TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or WINDOW_NEWS.search(title)):
+            return True
     if re.search(r'\b(?:plus (?:the )?premier league round[- ]?up and all the latest updates|several transfer stories including|round[- ]?up of (?:all )?the latest transfer)',summary,re.I):
         return True
     # Shared league guides and rolling live blogs can be syndicated to every desk.

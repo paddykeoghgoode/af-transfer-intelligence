@@ -31,7 +31,11 @@ One retry after one second is allowed for transient connection failures and HTTP
 
 **Updated 2026-12-27T05:01:09Z UTC**
 
-Player matching reads up to 12 qualifying article paragraphs. The public snippet limit stays at 25 words. Family references and split club headlines have additional checks. Run python -m unittest discover -s tests to check the examples.
+Player matching considers up to 16 qualifying paragraphs. The first six may support a reported destination when the player and club are explicitly linked. The parser also reads headline, author and description from a single article in JSON-LD. It ignores JSON-LD article bodies. Descriptions extracted from article pages are capped at 25 words.
+
+A publisher article can fill a missing destination for an exact URL, headline and player match for up to seven days. The cache keeps club names and the matching headline, never the paragraphs. A linked report can appear on another club page only with a fresh, matching roster identity for the origin. A shortlist alone cannot establish the selling club. Article enrichment still observes robots.txt, one request per publisher host per batch and the existing 12-article budget.
+
+Run `python3 check_sources.py` before promoting new desks. For URLs absent from the saved edition, the audit counts recent transfer headlines and the distinct article URLs missing from that edition. Counts can overlap across clubs. Multiple sections of one publisher are one source. Family references and split club headlines have additional checks. Run python -m unittest discover -s tests to check the examples.
 
 ### Previous release
 
