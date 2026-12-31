@@ -1627,7 +1627,7 @@ def archive_events(row, name):
             or row.get('evidence_type')=='opinion' or len(row.get('possible_players') or [])>1):
         return []
     title=norm(row.get('title') or '')
-    if ROUTE_OPINION.search(title) or UNCERTAIN.search(title) or re.search(r'\b(?:contract:|previously|recalls? signing|how .+ signed)\s*',title):
+    if ROUTE_OPINION.search(title) or UNCERTAIN.search(title.rstrip('?')) or re.search(r'\b(?:contract:|previously|recalls? signing|how .+ signed)\s*',title):
         return []
     lines=[(title,'headline')]
     if row.get('snippet_type')=='publisher_description' and not ROUTE_NEGATIVE.search(title):
@@ -1649,7 +1649,14 @@ def archive_events(row, name):
             return key
         masked=ROUTE_MATCHER.sub(token,re.sub(player,'#player#',line))
         if not teams:continue
+        if re.search(r"#player#(?:'s)? (?:replacement|alternative|upgrade|successor|team.mate|teammate|brother|sister|father|son|agent|lookalike)\b",masked):
+            continue
         event=parse_event(masked,teams)
+        if '?' in title and source=='description':
+            # A question cannot establish a deal. Only retain an explicit link.
+            if event and event['stage'] in ('Interest','Reported link'):
+                return [dict(event,evidence=source)]
+            continue
         if event:
             # Descriptions often open with background on a player's previous move.
             if source=='description' and event['stage']=='Signing reported':

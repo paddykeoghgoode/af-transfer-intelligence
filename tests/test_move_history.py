@@ -15,6 +15,10 @@ class MoveHistoryTests(unittest.TestCase):
 
     def test_event_wording(self):
         for headline, stage in [
+            ('Man Utd hold preliminary talks to sign Ruben van Bommel','Talks'),
+            ('Man Utd’s €25m bid for Ruben van Bommel remains on the table','Bid standing'),
+            ('PSV reject Man Utd bid for Ruben van Bommel','Bid rejected'),
+            ("Man Utd have reached a 'preliminary agreement' for Ruben van Bommel",'Preliminary agreement'),
             ('Man Utd interested in PSV Eindhoven’s Ruben van Bommel','Interest'),
             ('Man Utd in talks with PSV to sign Ruben van Bommel','Talks'),
             ('Manchester United bid €25m for Ruben van Bommel','Bid reported'),
@@ -43,6 +47,7 @@ class MoveHistoryTests(unittest.TestCase):
                       'PSV reject offer for Ruben van Bommel',
                       'Man United not interested in Ruben van Bommel',
                       'Man United should sign Ruben van Bommel',
+                      'Man United monitoring Ruben van Bommel replacement',
                       'Man United reject Chelsea bid for Another Player and Ruben van Bommel']:
             self.assertEqual(archive_events(self.story(title),self.player), [], title)
         row=self.story('Ruben van Bommel set for exit',snippet_type='publisher_description',
@@ -54,6 +59,15 @@ class MoveHistoryTests(unittest.TestCase):
         self.assertEqual(event['evidence'],'description')
         self.assertNotIn('amount',event)
         row['possible_players'].append('Another Player')
+        self.assertFalse(archive_events(row,self.player))
+
+    def test_question_requires_specific_description(self):
+        row=self.story('Manchester United eyeing deal for Ruben van Bommel?',
+                       snippet_type='publisher_description',
+                       snippet='Man Utd have been linked with a surprise move for PSV winger Ruben van Bommel.')
+        event,=archive_events(row,self.player)
+        self.assertEqual((event['stage'],event['origin'],event['evidence']),('Reported link','PSV','description'))
+        row['snippet']='Man Utd agree £25m deal for Ruben van Bommel.'
         self.assertFalse(archive_events(row,self.player))
 
     def test_pages_latest_and_deduplication(self):
@@ -76,6 +90,25 @@ class MoveHistoryTests(unittest.TestCase):
             self.assertEqual(len(read('move-manchester-united-2.json')['items']),2)
             self.assertEqual(read('move-manchester-united-1.json')['items'][0]['title'],newest['title'])
             self.assertNotIn('moves',json.loads((Path(d)/'clubs/arsenal/1.json').read_text()))
+
+    def test_latest_update_preserves_price_and_setback(self):
+        titles = ['Man Utd submit €25m bid for Ruben van Bommel',
+                  'PSV reject Man Utd bid for Ruben van Bommel',
+                  'Man Utd submit revised €28m bid for Ruben van Bommel',
+                  'Man Utd agree fee of €30m with PSV for Ruben van Bommel',
+                  'Ruben van Bommel passes medical at Man Utd']
+        rows=[dict(self.story(title,i),club='Manchester United') for i,title in enumerate(titles)]
+        with tempfile.TemporaryDirectory() as d:
+            publish_history_indexes(rows,Path(d))
+            player,=(Path(d)/'players').iterdir()
+            move,=json.loads((player/'1.json').read_text())['moves']
+            self.assertEqual((move['stage'],move['price']['amount']),('Medical','€30m'))
+            self.assertEqual(move['price']['url'],rows[3]['url'])
+            self.assertEqual(move['price']['amount_type'],'Reported fee')
+            items=json.loads((player/'move-manchester-united-1.json').read_text())['items']
+            self.assertEqual([r['stage'] for r in reversed(items)],
+                             ['Bid reported','Bid rejected','Bid reported','Agreement reported','Medical'])
+            self.assertEqual(items[2]['amount'],'€28m')
 
     def test_conflicting_sellers(self):
         rows=[dict(self.story(f'Man Utd in talks with {club} to sign Ruben van Bommel',i),club='Manchester United')

@@ -11,11 +11,11 @@ BUYER = r'(?P<buyer>@\d+)'
 SELLER = r'(?P<seller>@\d+)'
 PRICE = r'(?:[£€$]\s*\d+(?:[.,]\d+)?\s*(?:million|m|bn|billion|k))'
 VALUE = r'(?:(?P<value>' + PRICE + r')[ -]+)?'
-BID = r"(?:an? |the )?" + VALUE + r"(?:bid|offer)"
+BID = r"(?:an? |the )?(?:improved |revised |second |third )?" + VALUE + r"(?:bid|offer)"
 PREFIX = BUYER + r"(?: have| has| are| is)?(?: reportedly)? "
 PLAYER = r"(?:the signing of )?#player#"
 RULES = [
-    ('Bid rejected', SELLER + r" (?:has |have )?(?:rejects?|rejected|turns? down|turned down|knocks? back) " + BUYER + r"'s " + BID + r" for #player#"),
+    ('Bid rejected', SELLER + r" (?:has |have )?(?:rejects?|rejected|turns? down|turned down|knocks? back) " + BUYER + r"(?:'s)? " + BID + r" for #player#"),
     ('Bid rejected', SELLER + r" (?:has |have )?(?:rejects?|rejected|turns? down|turned down) " + BID + r" from " + BUYER + r" for #player#"),
     ('Bid rejected', BUYER + r"'s " + BID + r" for #player# (?:has been |was |is )?(?:rejected|turned down|knocked back)(?: by " + SELLER + r")?"),
     ('Bid rejected', PREFIX + r"(?:see|sees|saw|had|have) " + BID + r" for #player# rejected"),
@@ -23,16 +23,23 @@ RULES = [
     ('Talks stalled', BUYER + r" (?:transfer )?talks (?:for|over|to sign) #player# (?:have )?(?:collapsed?|break down|broken down|stall(?:ed)?)"),
     ('Personal terms', r"#player# (?:has )?agree(?:s|d)? personal terms with " + BUYER),
     ('Personal terms', PREFIX + r"agree(?:s|d)? personal terms with #player#"),
+    ('Preliminary agreement', PREFIX + r"reach(?:es|ed)? (?:an? )?['“]?preliminary agreement['”]? (?:for|to sign) #player#"),
+    ('Agreement reported', PREFIX + r"agree(?:s|d)? (?:an? )?(?:fee of|deal worth) (?P<value>" + PRICE + r")(?: with " + SELLER + r")? (?:to sign|for) #player#"),
     ('Agreement reported', PREFIX + r"(?:agree(?:s|d)? (?:an? )?" + VALUE + r"(?:deal|fee)|reach(?:es|ed)? (?:an )?agreement)(?: with " + SELLER + r")? (?:for|to sign) #player#"),
-    ('Agreement reported', SELLER + r" (?:have |has )?accept(?:s|ed)? " + BUYER + r"'s " + BID + r" for #player#"),
+    ('Agreement reported', SELLER + r" (?:have |has )?accept(?:s|ed)? " + BUYER + r"(?:'s)? " + BID + r" for #player#"),
+    ('Bid standing', BUYER + r"'s " + BID + r" for #player# (?:remains|is still) on the table"),
+    ('Bid reported', PREFIX + r"(?:submit(?:s|ted)?|table[ds]?|makes?|made) " + BID + r" for " + SELLER + r"'s #player#"),
     ('Bid reported', PREFIX + r"(?:submit(?:s|ted)?|table[ds]?|launch(?:es|ed)?|makes?|made|lodge[ds]?) " + BID + r" for #player#"),
     ('Bid reported', PREFIX + r"(?:bid|bids|offer|offers) (?P<value>" + PRICE + r") for #player#"),
-    ('Talks', PREFIX + r"(?:in|open(?:s|ed)?|begin[s]?|began|hold[s]?|held|start(?:s|ed)?|enter(?:s|ed)?) (?:advanced |transfer )?(?:talks|negotiations)(?: with " + SELLER + r")? (?:to sign|for|over) #player#"),
+    ('Talks', PREFIX + r"(?:in|open(?:s|ed)?|begin[s]?|began|hold[s]?|held|start(?:s|ed)?|enter(?:s|ed)?) (?:advanced |preliminary |initial |transfer )?(?:talks|negotiations)(?: with " + SELLER + r")? (?:to sign|for|over) #player#"),
     ('Talks', r"#player# (?:is )?in (?:advanced )?talks with " + BUYER),
     ('Medical', r"#player# (?:passes|passed|completes|undergoes) (?:a )?medical (?:with|at) " + BUYER),
     ('Signing reported', PREFIX + r"(?:announce[s]? the signing of|complete[s]? the signing of|signed|signs?) #player#"),
     ('Signing reported', r"#player# (?:has signed for|signs for|joins|joined) " + BUYER),
     ('Reported link', r"#player# (?:has been |is )?offered to " + BUYER),
+    ('Reported link', PREFIX + r"(?:heavily )?linked with #player#"),
+    ('Reported link', PREFIX + r"(?:been )?linked with (?:a )?(?:surprise |january |summer )?move for " + SELLER + r"(?:'s)? (?:midfielder|forward|defender|winger|goalkeeper|striker) #player#"),
+    ('Interest', PREFIX + r"(?:remain[s]? interested in|eyeing (?:a )?move to sign|in the market for|targeting) #player#"),
     ('Interest', PREFIX + r"(?:interested in|target[s]?|tracking|monitoring|eyeing|keen on|want[s]? to sign) (?:signing )?" + SELLER + r"'s (?:[a-z-]+ ){0,2}#player#"),
     ('Agreement reported', SELLER + r" (?:has |have )?agree(?:s|d)? to sell #player# to " + BUYER),
     ('Interest', PREFIX + r"(?:target[s]?|shortlist(?:s|ed)?|track[s]?|monitor[s]?|show[s]? interest in|express(?:es|ed)? interest in) " + PLAYER),
@@ -53,7 +60,7 @@ def parse_event(line, clubs):
         fields = match.groupdict()
         buyer = clubs[fields['buyer']]
         seller = clubs.get(fields.get('seller'))
-        if not seller and not stage.startswith('Bid rejected'):
+        if not seller and stage!='Bid rejected':
             origin = re.match(r' from (@\d+)(?!\w)', line[match.end():])
             if origin:
                 seller = clubs[origin[1]]
@@ -70,7 +77,8 @@ def parse_event(line, clubs):
         event = dict(club=buyer, stage=stage)
         if seller:
             event['origin'] = seller
-        if value and not re.search(r"\b(?:up to|around|including|plus|approx(?:imately)?|over|at least|nearly)\b",line) and len(re.findall(r'[£€$]', line)) == 1 and not EXTRA.search(line):
+        qualified = re.search(r"\b(?:up to|around|including|plus|approx(?:imately)?|over|at least|nearly)\b",line)
+        if value and not qualified and len(re.findall(r'[£€$]',line)) == 1 and not EXTRA.search(line):
             event['amount'] = value.replace(' ', '').replace('million','m').replace('billion','bn')
             event['amount_type'] = 'Bid' if re.search(r'\b(?:bids?|offers?)\b', match[0]) else 'Reported fee'
         return event
