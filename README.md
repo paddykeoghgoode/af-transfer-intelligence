@@ -22,6 +22,15 @@ Mark items complete after production verification. Keep the existing engine and 
 
 ### P1 · Reader experience and coverage
 
+**Verified completed groundwork (merged into main):**
+
+- [x] Separate collection from maintenance work and reduce maintenance batch contention ([#91](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/91)).
+- [x] Prioritise six club desks for source checks ([#92](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/92)).
+- [x] Prioritise uncached articles and improve missing publisher byline recovery ([#93](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/93)).
+- [x] Reuse parsed RSS responses when a successful feed response is unchanged ([#94](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/94)).
+
+**Still open:** The broader checklist items below require end-to-end verification, including the deployed WordPress experience. A merged implementation alone does not establish that all acceptance criteria passed.
+
 - [ ] Group verified players before pagination. Keep stage, time and publisher counts per destination. Show headline and direct profile link, collapse details and empty stats, move signup after five cards.
 - [ ] Add multilingual stage tests for submitted, planned, denied and rejected bids. Hide unknown badges. Clean CDATA, redirect the old Palace slug and distinguish capped counts.
 - [ ] Audit failures and unmatched clubs before expanding feeds. Pilot local and official sources for Wolves, Wrexham, Brentford, Fulham, Hull and Coventry. Measure unique claims and false matches per source. See [feed audit](JANUARY-AUDIT.md).
