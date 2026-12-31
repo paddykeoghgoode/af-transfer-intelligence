@@ -28,7 +28,10 @@ SECTIONS = (
 # Use the same publisher label across sections. The section is never route evidence.
 WITNESS = (
     ('arsenal','Arsenal'), ('chelsea','Chelsea'), ('liverpool','Liverpool'),
-    ('manchester-united','Manchester United'),
+    ('manchester-united','Manchester United'), ('brentford','Brentford'),
+    ('brighton','Brighton'), ('crystal-palace','Crystal Palace'), ('everton','Everton'),
+    ('manchester-city','Manchester City'), ('nottingham-forest','Nottingham Forest'),
+    ('tottenham-hotspur','Tottenham'),
 )
 
 

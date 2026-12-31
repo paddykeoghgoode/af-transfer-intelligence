@@ -1,4 +1,9 @@
+import json
 import unittest
+from article_extract import extract
+from article_enrich import pending_articles
+from club_snapshots import article_targets, transfer_relationship, explicit_named_targets
+from enrich import norm
 from collect import excluded, is_transfer, off_topic_transfer
 
 
@@ -16,13 +21,6 @@ class ReportSelection(unittest.TestCase):
                       "Defender finally makes debut 16 months on from Parma transfer"):
             self.assertTrue(off_topic_transfer(dict(title=title)))
         self.assertFalse(off_topic_transfer(dict(title="Player ratings: striker agrees personal terms")))
-
-
-import json
-from article_extract import extract
-from article_enrich import pending_articles
-from club_snapshots import article_targets, transfer_relationship, explicit_named_targets
-from enrich import norm
 
 
 class PublisherEvidence(unittest.TestCase):
@@ -103,3 +101,77 @@ class PublisherEvidence(unittest.TestCase):
         self.assertEqual(route_hubs(item,now),{'manchester-city':'departure','bournemouth':'arrival'})
         identity['observed_at']=(now-timedelta(days=8)).isoformat()
         self.assertFalse(route_hubs(item,now))
+
+    def test_graph_author_ref_and_article_body(self):
+        doc={'@graph':[{'@type':'Person','@id':'#author','name':'Sam Jones'},
+                       {'@type':'NewsArticle','author':{'@id':'#author'}}]}
+        result=self.read('<script type="application/ld+json">'+json.dumps(doc)+'</script>'
+                         '<div itemprop="articleBody"><p>Bournemouth have put Vitor Reis on their shortlist this winter.</p></div>')
+        self.assertEqual(result['byline'],'Sam Jones')
+        self.assertEqual(result['article_targets'],['Bournemouth'])
+
+    def test_enrichment_run(self):
+        import tempfile
+        from contextlib import chdir
+        from pathlib import Path
+        from unittest.mock import patch
+        import article_enrich
+        url='https://publisher.test/transfer'
+        text='Bournemouth are tracking defender Vitor Reis ahead of the January transfer window.'
+        row=dict(self.row,url=url,kind='transfer')
+        def fetch(address,limit):
+            if address.endswith('robots.txt'):
+                return 'User-agent: *\nAllow: /'
+            if address==url:
+                return '<article><p>'+text+'</p></article>'
+            raise OSError('roster unavailable')
+        with tempfile.TemporaryDirectory() as d,chdir(d),patch.object(article_enrich,'fetch',fetch), \
+                patch.object(article_enrich,'safe',return_value=True),patch.object(article_enrich.time,'sleep'):
+            Path('data.json').write_text(json.dumps({'items':[row,row]}))
+            article_enrich.main()
+            cache=Path('article-cache.json').read_text()
+            data=Path('data.json').read_text()
+            self.assertNotIn(text,cache+data)
+            self.assertEqual(json.loads(cache)[url]['article_targets'],['Bournemouth'])
+            self.assertEqual(json.loads(data)['article_extraction_summary']['attempted_this_run'],1)
+            for article in json.loads(data)['items']:
+                self.assertEqual(article['possible_players'],['Vitor Reis'])
+
+class FeedCoverage(unittest.TestCase):
+    def test_publisher_labels_and_club_scope(self):
+        from collect import FEEDS, feed_key, story_clubs
+        from league_desks import WITNESS
+        self.assertEqual(len(WITNESS),11)
+        for slug,club in WITNESS:
+            url='https://sportwitness.co.uk/category/premier-league/'+slug+'/feed/'
+            labels=[name for name,_,link in FEEDS if feed_key(link)==feed_key(url)]
+            self.assertEqual(labels,['Sport Witness'])
+            self.assertEqual(story_clubs('Defender set to join in January',url,True),[club])
+            self.assertNotIn(club,story_clubs('Napoli sign Roma forward',url,True))
+
+    def test_report_gain_counts_urls_once(self):
+        from unittest.mock import patch
+        from check_sources import coverage_gain
+        from article_url import article_key
+        desk=('Example','https://example.test/arsenal/feed/','Arsenal')
+        row=dict(title='Arsenal sign Joe Example',kind='transfer',url='https://example.test/a',club='Arsenal')
+        rows=[row,dict(row,url=row['url']+'?utm_source=x'),dict(row,url='https://example.test/b'),
+              dict(row,url='https://example.test/c',title='Club announces ticket prices')]
+        with patch('check_sources.fetch',return_value=(rows,dict(status='reachable',freshness='recent'))):
+            self.assertEqual(coverage_gain(desk,{article_key(row['url'])})[-4:],('relevant',2,'additional',1))
+
+    def test_snapshot_without_confirmed_origin(self):
+        from datetime import datetime, timezone
+        from club_snapshots import build
+        row=dict(title='Vitor Reis transfer update', player_evidence=['structured_article'],
+                 possible_players=['Vitor Reis'],url='https://example.test/transfer',club='Bournemouth',
+                 kind='transfer',language='English',date=datetime.now(timezone.utc).isoformat(),source='Example')
+        links={row['url']:dict(player='Vitor Reis',target_headline=norm(row['title']),
+                               article_targets=['Everton','Bournemouth'])}
+        feed=build({'items':[row]},article_links=links)
+        report=feed['bournemouth']['items'][0]
+        self.assertEqual(report['to_clubs'],['Bournemouth','Everton'])
+        self.assertEqual(report['relationship_evidence'],'publisher_article')
+        self.assertIsNone(report['from_club'])
+        self.assertNotIn('target_headline',report)
+        self.assertFalse(feed.get('everton',{}).get('items'))

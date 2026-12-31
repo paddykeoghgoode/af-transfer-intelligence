@@ -143,6 +143,9 @@ def main():
             if not host or host in hosts: continue
             hosts.add(host); attempted+=1
             entry=dict(entry or {},checked=now,extraction_status='attempted')
+            # A failed retry must not refresh old destination evidence.
+            entry.pop('article_targets',None)
+            entry.pop('target_headline',None)
             try:
                 if not safe(url):
                     entry['extraction_status']='unsafe_url'
@@ -158,7 +161,7 @@ def main():
                     author=row.get('author') or ''
                     result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else (),
                                    resolve_targets=lambda name, paragraphs: article_targets(row,name,paragraphs))
-                    for key in ('article_targets','target_headline','player','evidence','identity'):
+                    for key in ('player','evidence','identity'):
                         entry.pop(key,None)
                     if result['article_targets']:
                         entry.update(article_targets=result['article_targets'],target_headline=norm(row['title']))
@@ -170,7 +173,6 @@ def main():
                     entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
                     if result.get('player'):
                         entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'] if result.get('role_player')==result.get('player') else ['structured_article'],identity=result.get('identity'))
-                        entry['headings']=[h[:500] for h in result.get('headings',[])[:8]]
                 else:
                     entry['extraction_status']='robots_disallowed'
             except HTTPError as exc:

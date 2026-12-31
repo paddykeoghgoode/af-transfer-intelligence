@@ -6,7 +6,6 @@ from collections import Counter
 import json
 
 from collect import (CLUB_DESKS, NOW, article_key, date, excluded, fetch, retain_reports, off_topic_transfer, is_transfer)
-from source_candidates import CANDIDATES
 from source_recovery import ALTERNATIVES, RETIRED
 
 COVENTRY = (
@@ -24,7 +23,7 @@ def check(desk):
     return url,status['status'],status['freshness'],len({r['url'] for r in rows}),len(reports),len(domains)
 
 
-def candidate_check(desk, existing):
+def coverage_gain(desk, existing):
     # Count only genuine transfer signals outside the tag or section URL.
     label,url,club=desk
     rows,state=fetch((label,'English',url))
@@ -85,10 +84,14 @@ def audit(snapshot):
 if __name__=='__main__':
     snapshot=json.loads(Path('data.json').read_text())
     existing={article_key(r['url']) for r in snapshot['items'] if r['kind']=='transfer'}
+    # Compare additions against the saved edition before publication, without
+    # probing the same URL again as part of the ordinary desk checks.
+    known={source['url'] for source in snapshot.get('sources',[])}
+    additions=[desk for desk in CLUB_DESKS if desk[1] not in known]
     with ThreadPoolExecutor(max_workers=2) as pool:
-        for record in pool.map(lambda desk:candidate_check(desk,existing),CANDIDATES):
+        for record in pool.map(lambda desk:coverage_gain(desk,existing),additions):
             print('Candidate check', *record, flush=True)
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for record in pool.map(check,CLUB_DESKS):
+        for record in pool.map(check,[desk for desk in CLUB_DESKS if desk[1] in known]):
             print('Feed check', *record)
     audit(snapshot)

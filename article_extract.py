@@ -19,6 +19,7 @@ class ArticleParser(HTMLParser):
         self.paragraphs=[]
         self.articles=[]
         self.ld=None
+        self.people={}
 
     def structured_metadata(self):
         # Only one identifiable publisher article, never an ItemList of related stories.
@@ -35,6 +36,8 @@ class ArticleParser(HTMLParser):
                 self.descriptions.append(value)
         authors=article.get('author',[])
         for author in (authors if isinstance(authors,list) else [authors]):
+            if isinstance(author,dict) and isinstance(author.get('@id'),str):
+                author=self.people.get(author['@id'],author)
             if isinstance(author,dict) and author.get('@type')=='Person' and isinstance(author.get('name'),str):
                 self.authors.append(author['name'])
 
@@ -51,15 +54,18 @@ class ArticleParser(HTMLParser):
                 if not isinstance(node,dict):
                     continue
                 types=node.get('@type')
+                if types=='Person' and isinstance(node.get('@id'),str) and node['@id']:
+                    self.people[node['@id']]=node
                 if any(t in ('NewsArticle','Article','ReportageNewsArticle','SportsArticle')
                        for t in (types if isinstance(types,list) else [types])):
                     self.articles.append(node)
 
     def handle_starttag(self, tag, attrs):
         a={key: value or '' for key,value in attrs}  # Bare HTML attributes have a None value.
-        if tag=='script' and a.get('type','').lower().split(';')[0].strip()=='application/ld+json':
+        hidden=any(frame[5] for frame in self.stack)
+        if not hidden and tag=='script' and a.get('type','').lower().split(';')[0].strip()=='application/ld+json':
             self.ld=[]
-        if tag=='meta':
+        if tag=='meta' and not hidden:
             if a.get('name')=='author' or a.get('property')=='article:author': self.authors.append(a.get('content',''))
             if a.get('property')=='og:description' or a.get('name')=='description': self.descriptions.append(a.get('content',''))
             if a.get('property') in ('og:title','og:description') or a.get('name')=='description':
@@ -69,15 +75,15 @@ class ArticleParser(HTMLParser):
         person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
         cls=a.get('class','').lower()
         is_author=(a.get('itemprop')=='author' or a.get('rel')=='author' or bool(re.search(r'\b(?:author|byline)\b',cls)) or any(len(x)>4 and x[4] for x in self.stack))
-        capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' for x in self.stack) else ''
+        capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' or x[6] for x in self.stack) else ''
         if (tag in ('aside','footer','nav','script','style','template','noscript') or 'hidden' in a
-                or a.get('aria-hidden')=='true' or any(frame[5] for frame in self.stack)
+                or a.get('aria-hidden')=='true' or hidden
                 or re.search(r'\b(?:related|recommended|read-more|newsletter|comments|sidebar|advertisement)\b',cls)):
-            self.stack.append([tag,False,'',[],False,True])
+            self.stack.append([tag,False,'',[],False,True,False])
             return
         if capture=='paragraph' and is_author:
             capture=''
-        self.stack.append([tag,person,capture,[],is_author,False])
+        self.stack.append([tag,person,capture,[],is_author,False,a.get('itemprop')=='articleBody'])
     def handle_data(self,data):
         if self.ld is not None:
             self.ld.append(data)
