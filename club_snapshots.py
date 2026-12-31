@@ -1620,6 +1620,60 @@ def archive_subject(row, registry):
     return row
 
 
+def archive_events(row, name):
+    """Match only the named subject in a headline or its publisher description."""
+    from move_history import parse_event, UNCERTAIN
+    if (row.get('report_type') in ('contract','pundit_suggestion')
+            or row.get('evidence_type')=='opinion' or len(row.get('possible_players') or [])>1):
+        return []
+    title=norm(row.get('title') or '')
+    if ROUTE_OPINION.search(title) or UNCERTAIN.search(title.rstrip('?')) or re.search(r'\b(?:contract:|previously|recalls? signing|how .+ signed)\s*',title):
+        return []
+    lines=[(title,'headline')]
+    if row.get('snippet_type')=='publisher_description' and not ROUTE_NEGATIVE.search(title):
+        lines.extend((norm(line),'description') for line in re.split(r'(?<=[.!?])\s+',row.get('snippet') or '')[:3])
+    aliases=[a for a in route_player_aliases(row,name) if a and len(a.split())>1]
+    if not aliases:
+        return []
+    player=r'(?<!\w)(?:'+'|'.join(map(re.escape,aliases))+r')(?!\w)'
+    for line,source in lines:
+        if ('@' in line or '#' in line or not re.search(player,line) or UNCERTAIN.search(line)
+                or ROUTE_OPINION.search(line) or len(line)>500):
+            continue
+        teams={}
+        def token(match):
+            club=route_canonical(match.group())
+            if not club:return match.group()
+            key='@'+str(len(teams))
+            teams[key]=club
+            return key
+        masked=ROUTE_MATCHER.sub(token,re.sub(player,'#player#',line))
+        if not teams:continue
+        if re.search(r"#player#(?:'s)? (?:replacement|alternative|upgrade|successor|team.mate|teammate|brother|sister|father|son|agent|lookalike)\b",masked):
+            continue
+        event=parse_event(masked,teams)
+        if '?' in title and source=='description':
+            # A question cannot establish a deal. Only retain an explicit link.
+            if event and event['stage'] in ('Interest','Reported link'):
+                return [dict(event,evidence=source)]
+            continue
+        if event:
+            # Descriptions often open with background on a player's previous move.
+            if source=='description' and event['stage']=='Signing reported':
+                continue
+            return [dict(event,evidence=source)]
+        if ROUTE_NEGATIVE.search(line) or re.search(r'\b(?:reject|rejected|failed|withdrawn|collapsed|broken down|stalled|bid|offer|agree|agreed|talks|negotiations|signed|signs|joins)\b',line):
+            continue
+        clause=dict(row,title=line,snippet='')
+        pair=named_move(clause,name)
+        if pair:
+            return [dict(origin=pair[0],club=pair[1],stage='Reported link',evidence=source)]
+        targets=explicit_named_targets(clause,name)
+        if targets:
+            return [dict(club=club,stage='Interest',evidence=source) for club in sorted(targets)]
+    return []
+
+
 def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     """Preserve provisional archive keys and publish verified identity aliases."""
     registry=registry or {}
@@ -1692,9 +1746,15 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
         folder=dest/kind/key
         folder.mkdir(parents=True,exist_ok=True)
         pages=[]
+        extra={}
+        if kind=='players':
+            from move_history import write_moves
+            moves=write_moves(folder,items,group_names[key],archive_events,slug)
+            if moves:
+                extra['moves']=moves
         for i in range(0,len(items),100):
             filename=f'{i//100+1}.json'
-            atomic_write(folder/filename,json.dumps({'schema':1,'items':items[i:i+100]},ensure_ascii=False).encode())
+            atomic_write(folder/filename,json.dumps({'schema':1,'items':items[i:i+100],**extra},ensure_ascii=False).encode())
             pages.append(filename)
         info={'reports':len(items),'pages':pages,'latest':items[0].get('date'),'earliest':items[-1].get('date')}
         if kind=='players':

@@ -251,3 +251,9 @@ To propose a new publisher, include its domain, feed URL (if known), language an
 ---
 
 AF Transfer Intelligence — follow the reporting, not just the headlines.
+
+### Player move histories
+
+Each player archive page can include a `moves` array. The list covers the whole retained archive even on page two or when reading oldest first. Each summary has a destination, an optional reported origin, the latest report stage and date, first report date, distinct article count, publisher domain count and an optional dated price with its own source. A quoted bid can be rejected. An agreement is still a publisher claim.
+
+Use the returned key to read `archive-index/players/<archive key>/move-<key>-<page>.json` in newest-first blocks of 100. Only keys returned by the player's current archive are valid. The general archive still contains reports without an identifiable destination. Names, club tags and current squads alone do not establish a move. Extraction uses explicit English wording in the original headline or publisher description and excludes translated text, ambiguous subjects and predictions. Multiple outlets can cite one source.
