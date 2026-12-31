@@ -239,7 +239,7 @@ def fetch(feed):
         rows=[]
         latest = None
         for e in (root.findall(".//item")+root.findall(".//entry"))[:80]:
-            title=" ".join(html.unescape(e.findtext("title") or "").split())
+            title=clean_feed_title(e.findtext("title") or "")
             author=" ".join(html.unescape(e.findtext("creator") or e.findtext("author/name") or e.findtext("author") or "").split())[:160]
             if "@" in author or "<" in author: author=""
             link=article_link(e, url)
@@ -453,6 +453,16 @@ CLUBS.update({
     'Inter Milan':r'\b(?:inter milan|internazionale|inter(?![ -]miami\b))\b',
     'AC Milan':r'\bac milan\b|(?<!inter )(?<!inter-)\bmilan\b',
 })
+# Distinctive football aliases. Keep ambiguous city names, initials and
+# nicknames out of the general news matcher unless the context is clear.
+CLUBS.update({
+    'Hull City': r'\bhull(?: city(?: afc)?)?\b(?![\s-]+(?:fc|kr|kingston rovers|rugby|university)\b)|\bhcafc\b',
+    'Coventry City': r'\bcoventry(?: city)?\b(?![\s-]+(?:rugby|university|united|bears|blaze)\b)',
+    'Wolves': r'\bwolverhampton(?: wanderers)?\b|\bwolves\b',
+    'Wrexham': r'\bwrexham\b|\bwxmafc\b',
+    'Fulham': r'\bfulham\b|\bcottagers\b',
+    'Brentford': r'\bbrentford\b|\bbrentfordfc\b',
+})
 CLUB_DESKS = [
     ('The Athletic', 'https://www.nytimes.com/athletic/rss/football/'+key+'/', team)
     for key,team in [
@@ -546,9 +556,26 @@ def off_topic_transfer(row):
 
 STORY_TEAMS=[re.compile(p,re.I) for c,p in CLUBS.items() if c!='Other clubs']
 
+def clean_feed_title(raw):
+    title=" ".join(html.unescape(raw).split())
+    if title.startswith("<![CDATA[") and title.endswith("]]>"):
+        title=title[9:-3].strip()
+    return title
+
+
 def story_clubs(title,url,transfer):
     clubs=[club for club,pattern in CLUBS.items() if re.search(pattern,title,re.I)]
     host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
+    if transfer:
+        # Restrict nicknames to football phrasing and exclude common collisions.
+        for club, alias, collision in (
+            ('Brentford', r'\bthe bees\b', r'\bbarnet\b'),
+            ('Coventry City', r'\bsky blues\b', r'\b(?:man(?:chester)? city|sydney|mcfc|lazio)\b'),
+            ('Wrexham', r'\bred dragons\b', r'\b(?:wales|welsh national team)\b'),
+        ):
+            if (not re.search(collision, title, re.I)
+                    and re.search(alias + r'\s+(?:eye|target|sign|bid|agree|plot|want|land|chase|join|seal|offer|set to|linked)\b', title, re.I)):
+                clubs.append(club)
     key=feed_key(url)
     context=CONTEXT.get(key)
     # Club desks sometimes carry unrelated roundups. Prefer the named teams.
@@ -741,6 +768,7 @@ def main(publish_health=False):
         raise SystemExit("No recent feed entries; preserving existing data")
     rows={} 
     for x in ([] if old.get("demo") else old.get("items",[]))+[x for batch,_ in results for x in batch]:
+        if "CDATA[" in x["title"]: x["title"]=clean_feed_title(x["title"])
         if excluded(x["title"],x["url"]) or excluded(x.get("title_en",""),x["url"]): continue
         if x.get("kind")=="transfer" and off_topic_transfer(x): continue
         d=date(x.get("date",""))
