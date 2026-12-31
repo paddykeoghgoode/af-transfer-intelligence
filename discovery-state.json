@@ -1834,7 +1834,7 @@
     "status": "unverified"
   },
   "extra:barcauniversal.com": {
-    "checked": 1798546529.1742356,
+    "checked": 1798731779.0932076,
     "status": "checked"
   },
   "feed:https://bavarianfootballworks.com/rss/index.xml": {
@@ -1864,7 +1864,7 @@
     "status": "checked"
   },
   "extra:bernabeudigital.com": {
-    "checked": 1798547265.9720957,
+    "checked": 1798731796.3644016,
     "status": "checked"
   },
   "feed:https://butfootballclub.fr/feed/": {
@@ -4985,7 +4985,7 @@
     "status": "unverified"
   },
   "vesti.kz": {
-    "checked": 1798077076.0025337,
+    "checked": 1798731745.6753018,
     "feed": [
       "vesti.kz",
       "Russian",
@@ -10418,7 +10418,7 @@
     "status": "unverified"
   },
   "dimayor.com.co": {
-    "checked": 1797910561.3156295,
+    "checked": 1798731767.7448442,
     "status": "unverified"
   },
   "atlnacional.com.co": {
@@ -10434,7 +10434,7 @@
     "status": "unverified"
   },
   "deportivocali.com.co": {
-    "checked": 1797910566.1440973,
+    "checked": 1798731771.7230437,
     "status": "unverified"
   },
   "juniorfc.co": {
@@ -10486,7 +10486,7 @@
     "status": "unverified"
   },
   "laopinion.co": {
-    "checked": 1797910562.8412242,
+    "checked": 1798731760.651807,
     "status": "unverified"
   },
   "elespectador.com": {
@@ -10498,7 +10498,7 @@
     "status": "unverified"
   },
   "zonacero.com": {
-    "checked": 1797910566.5245135,
+    "checked": 1798731763.215086,
     "status": "unverified"
   },
   "hablandodeportes.com": {
@@ -10506,11 +10506,11 @@
     "status": "unverified"
   },
   "colocolo.cl": {
-    "checked": 1797910562.1572504,
+    "checked": 1798731751.6284466,
     "status": "unverified"
   },
   "udechile.cl": {
-    "checked": 1797910564.3211923,
+    "checked": 1798731756.382459,
     "status": "unverified"
   },
   "cruzados.cl": {
@@ -10518,7 +10518,7 @@
     "status": "unverified"
   },
   "lauc.cl": {
-    "checked": 1797910565.3792226,
+    "checked": 1798731756.1778622,
     "status": "unverified"
   },
   "universoceleste.cl": {
@@ -10534,7 +10534,7 @@
     "status": "unverified"
   },
   "union-espanola.cl": {
-    "checked": 1797910563.9250255,
+    "checked": 1798731747.386188,
     "status": "unverified"
   },
   "palestino.cl": {
@@ -10550,7 +10550,7 @@
     "status": "unverified"
   },
   "wanderers.cl": {
-    "checked": 1797910565.6724272,
+    "checked": 1798731745.9036403,
     "status": "unverified"
   },
   "huachipato.cl": {
@@ -14144,5 +14144,9 @@
   "ilovefulham.net": {
     "checked": 1798730939.283722,
     "status": "unverified"
+  },
+  "extra:greenstreethammers.com": {
+    "checked": 1798731796.364409,
+    "status": "checked"
   }
 }
