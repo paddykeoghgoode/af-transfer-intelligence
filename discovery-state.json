@@ -285,7 +285,7 @@
     "status": "unverified"
   },
   "efotbal.cz": {
-    "checked": 1798594002.2308047,
+    "checked": 1798686173.4777417,
     "status": "unverified"
   },
   "eldesmarque.com": {
@@ -310,7 +310,7 @@
     "status": "validated"
   },
   "fanatik.com.tr": {
-    "checked": 1798594002.6287758,
+    "checked": 1798686179.8630297,
     "status": "unverified"
   },
   "foot-national.com": {
@@ -336,7 +336,7 @@
     "status": "validated"
   },
   "fussball.news": {
-    "checked": 1798575271.8293087,
+    "checked": 1798686167.9719281,
     "status": "unverified"
   },
   "fussballtransfers.com": {
@@ -1006,11 +1006,11 @@
     "status": "unverified"
   },
   "coeurmarseillais.fr": {
-    "checked": 1797776291.2279725,
+    "checked": 1798686163.337219,
     "feed": [
       "coeurmarseillais.fr",
       "French",
-      "https://www.coeurmarseillais.fr/feed/"
+      "https://coeurmarseillais.fr/feed/"
     ],
     "status": "validated"
   },
@@ -4413,7 +4413,7 @@
     "status": "validated"
   },
   "bournemouthecho.co.uk": {
-    "checked": 1798593999.1654274,
+    "checked": 1798686180.1359518,
     "status": "unverified"
   },
   "grimsbytelegraph.co.uk": {
@@ -5306,7 +5306,7 @@
     "status": "checked"
   },
   "extra:goonertalk.com": {
-    "checked": 1798413490.0101004,
+    "checked": 1798686185.8187935,
     "status": "checked"
   },
   "feed:https://talkchelsea.net/category/transfers/feed/": {
@@ -5319,7 +5319,7 @@
     "status": "validated"
   },
   "extra:talkchelsea.net": {
-    "checked": 1798413490.0101066,
+    "checked": 1798686208.7663314,
     "status": "checked"
   },
   "extra:ibroxnoise.com": {
@@ -5863,7 +5863,7 @@
     "status": "unverified"
   },
   "twtd.co.uk": {
-    "checked": 1798593994.0451026,
+    "checked": 1798686174.3048227,
     "status": "unverified"
   },
   "sunderlandnation.com": {
@@ -6168,7 +6168,7 @@
     "status": "unverified"
   },
   "scotwomensfootball.com": {
-    "checked": 1798594001.8696058,
+    "checked": 1798686180.9689395,
     "status": "unverified"
   },
   "thewomensgame.com": {
@@ -8208,11 +8208,11 @@
     "status": "unverified"
   },
   "sestaporta.news": {
-    "checked": 1798575268.741575,
+    "checked": 1798686161.7845242,
     "feed": [
       "sestaporta.news",
       "Italian",
-      "https://sestaporta.news/feed/"
+      "https://www.sestaporta.news/feed/"
     ],
     "status": "validated"
   },
@@ -11372,7 +11372,7 @@
     "status": "validated"
   },
   "extra:mountakhab.net": {
-    "checked": 1798346833.2230062,
+    "checked": 1798686216.7045949,
     "status": "checked"
   },
   "feed:https://calcionapoli24.it/feeds/posts/default": {
@@ -11573,7 +11573,7 @@
     "status": "validated"
   },
   "dailypost.co.uk": {
-    "checked": 1798594002.676957,
+    "checked": 1798686179.8973825,
     "status": "unverified"
   },
   "extra:rokerreport.sbnation.com": {
@@ -13737,7 +13737,7 @@
     "status": "unverified"
   },
   "futebolinterior.com.br": {
-    "checked": 1798593970.2811913,
+    "checked": 1798686147.713838,
     "status": "unverified"
   },
   "ghanasoccernet.com": {
@@ -14113,5 +14113,14 @@
   "supplied:https://www.getfootballnewsgermany.com/feed/": {
     "checked": 1798652710.0338557,
     "status": "unverified"
+  },
+  "feed:https://www.talkchelsea.net/transfers/feed/": {
+    "checked": 1798686208.766231,
+    "feed": [
+      "talkchelsea.net",
+      "English",
+      "https://www.talkchelsea.net/transfers/feed/"
+    ],
+    "status": "validated"
   }
 }
