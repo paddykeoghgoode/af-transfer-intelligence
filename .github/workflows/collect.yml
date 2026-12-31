@@ -1,5 +1,7 @@
 name: Collect and publish
 on:
+  repository_dispatch:
+    types: [af-collect-only]
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,12 +27,12 @@ jobs:
           ref: main
           fetch-depth: 0
       - name: Test collection and profiles
-        if: github.event_name != 'schedule'
+        if: (github.event_name != 'schedule' && github.event_name != 'repository_dispatch')
         run: |
           python3 -m unittest discover -s tests
           node --test tests/*.js
       - name: Validate publisher candidates
-        if: github.event_name != 'schedule' || github.event.schedule == '7,22,37,52 * * * *'
+        if: (github.event_name != 'schedule' && github.event_name != 'repository_dispatch') || github.event.schedule == '7,22,37,52 * * * *'
         timeout-minutes: 2
         continue-on-error: true
         env:
@@ -48,36 +50,12 @@ jobs:
         env:
           AF_RSS_CACHE: '1'
         run: python3 collect.py
-      - uses: actions/setup-python@v5
-        if: github.event_name == 'workflow_dispatch'
-        with:
-          python-version: '3.11'
-      - uses: actions/cache@v4
-        if: github.event_name == 'workflow_dispatch'
-        with:
-          path: |
-            ~/.local/share/argos-translate
-            ~/.cache/argos-translate
-            ~/.cache/pip
-          key: argos-v2-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: argos-v2-${{ runner.os }}-
-      - name: Install offline translator
-        if: (github.event_name == 'workflow_dispatch')
-        continue-on-error: true
-        timeout-minutes: 6
-        run: python -m pip install 'torch==2.5.1' --index-url https://download.pytorch.org/whl/cpu && python -m pip install argostranslate==1.9.6
-      - name: Translate headlines
-        if: github.event_name == 'workflow_dispatch'
-        continue-on-error: true
-        timeout-minutes: 6
-        env:
-          AF_TRANSLATE_URL: ${{ secrets.AF_TRANSLATE_URL }}
-          AF_TRANSLATE_KEY: ${{ secrets.AF_TRANSLATE_KEY }}
-        run: python3 translate.py
+      - name: Apply cached translations without network or models
+        run: python3 translate.py --apply-only
       - name: Enrich transfer intelligence
         run: python3 enrich.py
       - name: Enrich article player metadata
-        if: github.event_name != 'schedule' || github.event.schedule == '12,27,42,57 * * * *'
+        if: (github.event_name != 'schedule' && github.event_name != 'repository_dispatch') || github.event.schedule == '12,27,42,57 * * * *'
         timeout-minutes: 4
         continue-on-error: true
         run: python3 article_enrich.py
@@ -89,11 +67,10 @@ jobs:
         run: |
           git config user.name "AF collection bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          test -f translation-cache.json || echo '{}' > translation-cache.json
           test -f article-cache.json || echo '{}' > article-cache.json
           test -f wiki-roster.json || echo '{}' > wiki-roster.json
           test -f wikidata-identities.json || echo '{}' > wikidata-identities.json
-          git add -A -- transfer-observations.json wikidata-identities.json wiki-roster.json player-registry.json article-cache.json data.json discovery-state.json translation-cache.json history
+          git add -A -- transfer-observations.json wikidata-identities.json wiki-roster.json player-registry.json article-cache.json data.json discovery-state.json history
           if ! git diff --cached --quiet; then
             git commit -m "Refresh football reports"
             for attempt in 1 2 3; do
