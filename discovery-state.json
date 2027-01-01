@@ -2347,15 +2347,15 @@
     "status": "checked"
   },
   "extra:digisport.ro": {
-    "checked": 1798346865.5770493,
+    "checked": 1798820001.2265866,
     "status": "checked"
   },
   "extra:dobleamarilla.com.ar": {
-    "checked": 1798346865.5770574,
+    "checked": 1798820001.226596,
     "status": "checked"
   },
   "extra:dzfoot.com": {
-    "checked": 1798346865.577061,
+    "checked": 1798820001.2266014,
     "status": "checked"
   },
   "extra:elcomercio.es": {
@@ -10611,7 +10611,7 @@
     "status": "unverified"
   },
   "wisla.krakow.pl": {
-    "checked": 1797936463.0357323,
+    "checked": 1798819988.7507076,
     "status": "unverified"
   },
   "wislaportal.pl": {
@@ -10619,7 +10619,7 @@
     "status": "unverified"
   },
   "rakow.com": {
-    "checked": 1797936464.2403016,
+    "checked": 1798819988.1327014,
     "status": "unverified"
   },
   "rakownews.pl": {
@@ -10627,15 +10627,15 @@
     "status": "unverified"
   },
   "jagiellonia.pl": {
-    "checked": 1797936465.0286222,
+    "checked": 1798819988.2541344,
     "status": "unverified"
   },
   "jagiellonia.net": {
-    "checked": 1797936463.9364784,
+    "checked": 1798819988.151163,
     "status": "unverified"
   },
   "pogonszczecin.pl": {
-    "checked": 1797936464.2173724,
+    "checked": 1798819988.0623624,
     "status": "unverified"
   },
   "pogonsportnet.pl": {
@@ -10652,11 +10652,11 @@
     "status": "unverified"
   },
   "lechia.net": {
-    "checked": 1797936465.771519,
+    "checked": 1798819989.2212713,
     "status": "unverified"
   },
   "gornikzabrze.pl": {
-    "checked": 1797936465.210267,
+    "checked": 1798819988.104286,
     "status": "unverified"
   },
   "roosevelta81.pl": {
@@ -10664,12 +10664,17 @@
     "status": "unverified"
   },
   "slaskwroclaw.pl": {
-    "checked": 1797936464.1860945,
+    "checked": 1798819987.8480177,
     "status": "unverified"
   },
   "slasknet.com": {
-    "checked": 1797936463.8601077,
-    "status": "unverified"
+    "checked": 1798819982.0661123,
+    "feed": [
+      "slasknet.com",
+      "Polish",
+      "https://slasknet.com/rss.xml"
+    ],
+    "status": "validated"
   },
   "piast-gliwice.eu": {
     "checked": 1797936486.7653873,
@@ -10684,7 +10689,7 @@
     "status": "unverified"
   },
   "widzew.com": {
-    "checked": 1797936464.7508779,
+    "checked": 1798819988.2132244,
     "status": "unverified"
   },
   "widzewtomy.net": {
