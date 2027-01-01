@@ -147167,5 +147167,38 @@
       "Q193592"
     ],
     "photo_checked": 1798763634.618416
+  },
+  "Eder García": {
+    "image_filename": "Eder Garcia.jpg",
+    "qid": "Q132462781",
+    "name": "Eder García",
+    "aliases": [],
+    "source_url": "https://www.wikidata.org/wiki/Q132462781",
+    "checked": 1798822007.7827141,
+    "birth_dates": [
+      {
+        "time": "+2004-01-04T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [],
+    "position_ids": [
+      "Q16501245"
+    ],
+    "photo": {
+      "filename": "Eder Garcia.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Eder_Garcia.jpg/250px-Eder_Garcia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eder_Garcia.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Daeri&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Daeri (page does not exist)\">Daeri</a>",
+      "attribution_required": "false",
+      "checked": 1798822025.6662395
+    },
+    "photo_checked": 1798822025.6662447
   }
 }
