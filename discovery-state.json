@@ -285,7 +285,7 @@
     "status": "unverified"
   },
   "efotbal.cz": {
-    "checked": 1798686173.4777417,
+    "checked": 1798814725.0632823,
     "status": "unverified"
   },
   "eldesmarque.com": {
@@ -310,7 +310,7 @@
     "status": "validated"
   },
   "fanatik.com.tr": {
-    "checked": 1798686179.8630297,
+    "checked": 1798814729.039698,
     "status": "unverified"
   },
   "foot-national.com": {
@@ -362,7 +362,7 @@
     "status": "validated"
   },
   "ligainsider.de": {
-    "checked": 1798713613.4728851,
+    "checked": 1798814729.7599332,
     "status": "unverified"
   },
   "meczyki.pl": {
@@ -2297,11 +2297,11 @@
     "status": "checked"
   },
   "extra:colunadofla.com": {
-    "checked": 1798346845.3301873,
+    "checked": 1798814776.3044772,
     "status": "checked"
   },
   "extra:come-on-fc.com": {
-    "checked": 1798346845.3301945,
+    "checked": 1798814776.3044848,
     "status": "checked"
   },
   "feed:https://completesports.com/category/transfers/feed/": {
@@ -4413,7 +4413,7 @@
     "status": "validated"
   },
   "bournemouthecho.co.uk": {
-    "checked": 1798686180.1359518,
+    "checked": 1798814719.5917542,
     "status": "unverified"
   },
   "grimsbytelegraph.co.uk": {
@@ -5815,7 +5815,7 @@
     "status": "unverified"
   },
   "hammyend.com": {
-    "checked": 1798713614.0392637,
+    "checked": 1798814733.7515388,
     "status": "unverified"
   },
   "beesotted.com": {
@@ -5863,7 +5863,7 @@
     "status": "unverified"
   },
   "twtd.co.uk": {
-    "checked": 1798686174.3048227,
+    "checked": 1798814719.0106018,
     "status": "unverified"
   },
   "sunderlandnation.com": {
@@ -6310,7 +6310,7 @@
     "status": "validated"
   },
   "lutontown.co.uk": {
-    "checked": 1798713595.5784209,
+    "checked": 1798814710.1703143,
     "feed": [
       "lutontown.co.uk",
       "English",
@@ -8208,7 +8208,7 @@
     "status": "unverified"
   },
   "sestaporta.news": {
-    "checked": 1798686161.7845242,
+    "checked": 1798814740.5643697,
     "feed": [
       "sestaporta.news",
       "Italian",
@@ -11573,7 +11573,7 @@
     "status": "validated"
   },
   "dailypost.co.uk": {
-    "checked": 1798686179.8973825,
+    "checked": 1798814731.0852394,
     "status": "unverified"
   },
   "extra:rokerreport.sbnation.com": {
@@ -12672,7 +12672,7 @@
     "status": "unverified"
   },
   "spurscommunity.co.uk": {
-    "checked": 1798713581.0629756,
+    "checked": 1798814699.5369143,
     "status": "unverified"
   },
   "extra:centredevils.co.uk": {
@@ -14157,5 +14157,9 @@
       "https://www.claretandhugh.info/tag/transfer-news/feed/"
     ],
     "status": "validated"
+  },
+  "extra:scotwomensfootball.com": {
+    "checked": 1798814775.6159024,
+    "status": "checked"
   }
 }
