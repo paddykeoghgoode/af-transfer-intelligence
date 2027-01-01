@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T16:11:16.798124+00:00",
+  "updated": "2027-01-01T16:48:35.838609+00:00",
   "retention_days": null,
   "max_rows": null,
-  "rows": 20529,
-  "articles": 17289,
+  "rows": 20595,
+  "articles": 17348,
   "first_published": "2026-12-17T13:29:57+00:00",
-  "last_published": "2027-01-01T16:10:52+00:00",
+  "last_published": "2027-01-01T16:48:33+00:00",
   "backfilled_snapshots": 18,
   "months": [
     {
       "file": "2027-01.json",
-      "rows": 1186,
-      "articles": 993,
-      "sha256": "96682ebd09f99ff1ce26fe74651dd74b1304c6994b793d7730e70dff7441211c",
+      "rows": 1250,
+      "articles": 1051,
+      "sha256": "48e50652ad17d2bb4591951c8f1a24f9056341135d2f4d19a08f6138e069a01e",
       "first_published": "2027-01-01T00:00:00+00:00",
-      "last_published": "2027-01-01T16:10:52+00:00"
+      "last_published": "2027-01-01T16:48:33+00:00"
     },
     {
       "file": "2026-12.json",
-      "rows": 19343,
-      "articles": 16300,
-      "sha256": "431b029a8b522ce52eab2353db15576f443c040c608058d782b0c9502915e607",
+      "rows": 19345,
+      "articles": 16302,
+      "sha256": "08cbb8cac265b5dde55f5e12391daf3cd35c849ea8dca109670e9f52e7d9b7ef",
       "first_published": "2026-12-17T13:29:57+00:00",
       "last_published": "2026-12-31T23:54:33+00:00"
     }
