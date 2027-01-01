@@ -1,4 +1,145 @@
 {
+  "amad diallo": {
+    "aliases": [
+      "Amad",
+      "Amad Diallo"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Aston Villa",
+      "Atletico Madrid",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Rangers",
+      "Real Madrid",
+      "Roma",
+      "Sunderland",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "amad diallo",
+    "display_name": "Amad Diallo",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:53:30+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:431": {
+        "player_id": "fpl:2026-27:431",
+        "player_code": 493250,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Amad Diallo",
+        "aliases": [
+          "Amad",
+          "Amad Diallo"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-01T12:42:37.553048+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T16:50:00+00:00",
+        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
+        "evidence": "publisher_description"
+      },
+      "utdreport.co.uk": {
+        "club": "Manchester United",
+        "date": "2027-01-01T08:57:35+00:00",
+        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
+        "evidence": "publisher_description"
+      },
+      "sempremilan.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T10:30:00+00:00",
+        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
+        "evidence": "publisher_description"
+      },
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T16:07:57+00:00",
+        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "sportsmole.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-28T15:35:22+00:00",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/three-clubs-enquire-over-diallo-move-as-man-utd-face-january-transfer-decision_611975.html",
+        "evidence": "publisher_description"
+      },
+      "eyefootball.com": {
+        "club": "Manchester United",
+        "date": "2027-01-01T00:08:32+00:00",
+        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T06:03:03+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
+        "evidence": "publisher_description"
+      },
+      "getfootballnewsfrance.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T10:08:10+00:00",
+        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
+        "evidence": "publisher_description"
+      },
+      "football365.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T13:14:28+00:00",
+        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "evidence": "publisher_description"
+      },
+      "arsenalnews.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-29T21:11:00+00:00",
+        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T19:00:32+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/29/arteta-eyes-shock-signing-from-old-trafford-as-arsenal-explore-attacking-reinforcements/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-30T13:52:11+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+        "evidence": "publisher_description"
+      },
+      "football-talk.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-31T07:20:42+00:00",
+        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q72603655",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
   "loum tchaouna": {
     "aliases": [
       "Loum Tchaouna",
@@ -41,11 +182,264 @@
     "evidence_status": "headline_candidate",
     "article_sources": {},
     "learning_status": "provisional",
-    "last_report": "2027-01-01T12:41:03+00:00",
+    "last_report": "2027-01-01T12:52:03+00:00",
     "portrait_claim": {
       "id": "wikidata:Q108703725",
       "club": "Coventry City F.C.",
       "date": "2026-12-30T21:22:48.060375+00:00"
+    }
+  },
+  "ramy bensebaini": {
+    "aliases": [
+      "Ramy Bensebaini",
+      "Ramy Bensebaïni"
+    ],
+    "clubs_linked": [
+      "Borussia Dortmund",
+      "Real Betis"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "ramy bensebaini",
+    "display_name": "Ramy Bensebaini",
+    "current_club": "Borussia Dortmund",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:50:29+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Borussia Dortmund": {
+        "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+        "observed_at": "2026-12-29T23:35:49.392659+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Ramy_Bensebaini",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q17484446": {
+        "qid": "Q17484446",
+        "name": "Ramy Bensebaini",
+        "aliases": [
+          "Amir Selmane Rami Bensebaini"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q17484446",
+        "checked": 1798106806.8829572,
+        "birth_dates": [
+          {
+            "time": "+1995-04-16T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q262"
+        ],
+        "position_ids": [
+          "Q268258"
+        ],
+        "player_id": "wikidata:Q17484446",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:06:21.773700+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q17484446",
+      "club": "Borussia Dortmund",
+      "date": "2026-12-29T23:35:49.392659+00:00"
+    }
+  },
+  "gaby jean": {
+    "aliases": [
+      "Gaby Jean"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "display_name": "Gaby Jean",
+    "candidate_key": "gaby jean",
+    "wiki_memberships": {
+      "US Lecce": {
+        "source": "https://en.wikipedia.org/wiki/US_Lecce",
+        "observed_at": "2026-12-31T10:51:51.741158+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Gaby_Jean",
+        "position": "DF"
+      }
+    },
+    "current_club": "US Lecce",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113389170": {
+        "qid": "Q113389170",
+        "name": "Gaby Jean",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113389170",
+        "checked": 1798108393.7892764,
+        "birth_dates": [
+          {
+            "time": "+2000-02-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q113389170",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:17:06.005232+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:50:00+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q113389170",
+      "club": "US Lecce",
+      "date": "2026-12-31T10:51:51.741158+00:00"
+    }
+  },
+  "kevin de bruyne": {
+    "aliases": [
+      "Kevin De Bruyne",
+      "Kevin de Bruyne"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Besiktas",
+      "Napoli",
+      "Other clubs",
+      "PSV",
+      "Palmeiras",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "kevin de bruyne",
+    "display_name": "Kevin De Bruyne",
+    "current_club": "SSC Napoli",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:46:33+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "SSC Napoli": {
+        "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
+        "observed_at": "2026-12-30T15:06:53.798483+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q357984": {
+        "qid": "Q357984",
+        "name": "Kevin De Bruyne",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q357984",
+        "checked": 1798107436.0215445,
+        "birth_dates": [
+          {
+            "time": "+1991-06-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q31"
+        ],
+        "position_ids": [
+          "Q193592"
+        ],
+        "player_id": "wikidata:Q357984",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:23.191567+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q357984",
+      "club": "SSC Napoli",
+      "date": "2026-12-30T15:06:53.798483+00:00"
+    }
+  },
+  "harry kane": {
+    "aliases": [
+      "Harry Kane",
+      "Kane",
+      "Luka Vušković",
+      "Vuskovic"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bayern Munich",
+      "Galatasaray",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "harry kane",
+    "display_name": "Harry Kane",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:45:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "wikidata:Q969725": {
+        "qid": "Q969725",
+        "name": "Harry Kane",
+        "aliases": [
+          "Harry Edward Kane"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q969725",
+        "checked": 1798106969.1118517,
+        "birth_dates": [
+          {
+            "time": "+1993-07-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q969725",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "curated_seed": true,
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Harry_Kane",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "portrait_claim": {
+      "id": "wikidata:Q969725",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "kostas tsimikas": {
@@ -263,6 +657,129 @@
       "id": "wikidata:Q28561068",
       "club": "Inter Milan",
       "date": "2026-12-30T15:06:53.119586+00:00"
+    }
+  },
+  "marcus rashford": {
+    "aliases": [
+      "Marcus Rashford",
+      "Rashford"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bayern Munich",
+      "Galatasaray",
+      "Liverpool",
+      "Manchester United",
+      "Monaco",
+      "Nottingham Forest",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid",
+      "Sunderland"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marcus Rashford",
+    "candidate_key": "marcus rashford",
+    "authoritative_identities": {
+      "fpl:2026-27:429": {
+        "player_id": "fpl:2026-27:429",
+        "player_code": 176297,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Marcus Rashford",
+        "aliases": [
+          "Marcus Rashford",
+          "Rashford"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-01T12:42:37.553048+00:00"
+      }
+    },
+    "current_club": "Man Utd",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
+        "position": "FW"
+      }
+    },
+    "evidence_status": "article_inferred",
+    "article_sources": {
+      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
+    },
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:30:00+00:00",
+    "membership_claims": {
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T03:18:41+00:00",
+        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T14:01:44+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+        "evidence": "publisher_description"
+      },
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T05:00:00+00:00",
+        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
+        "evidence": "publisher_description"
+      },
+      "eplindex.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T21:50:00+00:00",
+        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T05:52:10+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true,
+    "portrait_claim": {
+      "id": "wikidata:Q22951255",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
+  "darwin nunez": {
+    "aliases": [
+      "Darwin Nunez",
+      "Darwin Núñez",
+      "Nunez"
+    ],
+    "clubs_linked": [
+      "Liverpool",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "darwin nunez",
+    "display_name": "Darwin Núñez",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:30:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "membership_claims": {
+      "football365.com": {
+        "club": "Liverpool",
+        "date": "2026-12-26T11:41:25+00:00",
+        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+        "evidence": "publisher_description"
+      }
     }
   },
   "folarin balogun": {
@@ -663,137 +1180,61 @@
       "date": "2026-12-31T02:41:21.924196+00:00"
     }
   },
-  "kevin de bruyne": {
+  "konrad laimer": {
     "aliases": [
-      "Kevin De Bruyne",
-      "Kevin de Bruyne"
+      "Konrad Laimer"
     ],
     "clubs_linked": [
-      "Arsenal",
-      "Besiktas",
-      "Napoli",
-      "Other clubs",
-      "PSV",
-      "Palmeiras",
-      "Paris Saint-Germain"
+      "Bayern Munich"
     ],
     "identity_status": "verified",
-    "candidate_key": "kevin de bruyne",
-    "display_name": "Kevin De Bruyne",
-    "current_club": "SSC Napoli",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T12:13:33+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "SSC Napoli": {
-        "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
-        "observed_at": "2026-12-30T15:06:53.798483+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q357984": {
-        "qid": "Q357984",
-        "name": "Kevin De Bruyne",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q357984",
-        "checked": 1798107436.0215445,
-        "birth_dates": [
-          {
-            "time": "+1991-06-28T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q31"
-        ],
-        "position_ids": [
-          "Q193592"
-        ],
-        "player_id": "wikidata:Q357984",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:23.191567+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q357984",
-      "club": "SSC Napoli",
-      "date": "2026-12-30T15:06:53.798483+00:00"
-    }
-  },
-  "harry kane": {
-    "aliases": [
-      "Harry Kane",
-      "Kane",
-      "Luka Vušković",
-      "Vuskovic"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich",
-      "Galatasaray",
-      "Manchester United",
-      "Other clubs",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "harry kane",
-    "display_name": "Harry Kane",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T12:09:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "wikidata:Q969725": {
-        "qid": "Q969725",
-        "name": "Harry Kane",
-        "aliases": [
-          "Harry Edward Kane"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q969725",
-        "checked": 1798106969.1118517,
-        "birth_dates": [
-          {
-            "time": "+1993-07-28T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q145"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q969725",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "curated_seed": true,
+    "display_name": "Konrad Laimer",
+    "candidate_key": "konrad laimer",
     "wiki_memberships": {
       "FC Bayern Munich": {
         "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
         "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Harry_Kane",
-        "position": "FW"
+        "player_source_url": "https://en.wikipedia.org/wiki/Konrad_Laimer",
+        "position": "MF"
       }
     },
+    "current_club": "FC Bayern Munich",
     "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q18670270": {
+        "qid": "Q18670270",
+        "name": "Konrad Laimer",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q18670270",
+        "checked": 1798106969.1119468,
+        "birth_dates": [
+          {
+            "time": "+1997-05-27T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q40"
+        ],
+        "position_ids": [
+          "Q193592",
+          "Q90173132"
+        ],
+        "player_id": "wikidata:Q18670270",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:15:00+00:00",
     "portrait_claim": {
-      "id": "wikidata:Q969725",
+      "id": "wikidata:Q18670270",
       "club": "FC Bayern Munich",
       "date": "2026-12-30T06:21:26.030166+00:00"
     }
@@ -1305,6 +1746,76 @@
       "id": "wikidata:Q28794002",
       "club": "Nottingham Forest F.C.",
       "date": "2026-12-31T02:41:21.924196+00:00"
+    }
+  },
+  "michael olise": {
+    "aliases": [
+      "Michael Olise"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Aston Villa",
+      "Barcelona",
+      "Bayern Munich",
+      "Chelsea",
+      "Juventus",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "michael olise",
+    "display_name": "Michael Olise",
+    "current_club": "FC Bayern Munich",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:00:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "FC Bayern Munich": {
+        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+        "observed_at": "2026-12-30T06:21:26.030166+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Michael_Olise",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q62050484": {
+        "qid": "Q62050484",
+        "name": "Michael Olise",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q62050484",
+        "checked": 1798106969.111988,
+        "birth_dates": [
+          {
+            "time": "+2001-12-12T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q142"
+        ],
+        "position_ids": [
+          "Q11681748",
+          "Q90326494"
+        ],
+        "player_id": "wikidata:Q62050484",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:08:59.331580+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q62050484",
+      "club": "FC Bayern Munich",
+      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "simone panada": {
@@ -1944,8 +2455,8 @@
       },
       "anfieldindex.com": {
         "club": "Monaco",
-        "date": "2026-12-28T19:20:19+00:00",
-        "url": "https://anfieldindex.com/104692/liverpool-really-like-him-midfielder-remains-a-january-transfer-target.html",
+        "date": "2027-01-01T10:50:51+00:00",
+        "url": "https://anfieldindex.com/104795/liverpool-receive-green-light-to-wrap-up-major-january-signing.html",
         "evidence": "publisher_description"
       },
       "liverpoolecho.co.uk": {
@@ -3608,100 +4119,6 @@
       "date": "2026-12-30T15:07:00.892411+00:00"
     }
   },
-  "marcus rashford": {
-    "aliases": [
-      "Marcus Rashford",
-      "Rashford"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich",
-      "Galatasaray",
-      "Liverpool",
-      "Manchester United",
-      "Monaco",
-      "Nottingham Forest",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid",
-      "Sunderland"
-    ],
-    "identity_status": "verified",
-    "display_name": "Marcus Rashford",
-    "candidate_key": "marcus rashford",
-    "authoritative_identities": {
-      "fpl:2026-27:429": {
-        "player_id": "fpl:2026-27:429",
-        "player_code": 176297,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Marcus Rashford",
-        "aliases": [
-          "Marcus Rashford",
-          "Rashford"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-01T12:42:37.553048+00:00"
-      }
-    },
-    "current_club": "Man Utd",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
-        "position": "FW"
-      }
-    },
-    "evidence_status": "article_inferred",
-    "article_sources": {
-      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
-    },
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T10:30:00+00:00",
-    "membership_claims": {
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T03:18:41+00:00",
-        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T14:01:44+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-        "evidence": "publisher_description"
-      },
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T05:00:00+00:00",
-        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
-        "evidence": "publisher_description"
-      },
-      "eplindex.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T21:50:00+00:00",
-        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T05:52:10+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true,
-    "portrait_claim": {
-      "id": "wikidata:Q22951255",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
-    }
-  },
   "ulisses garcia": {
     "aliases": [
       "Ulisses Garcia"
@@ -4421,147 +4838,6 @@
       "id": "wikidata:Q520721",
       "club": "Aston Villa F.C.",
       "date": "2026-12-31T02:41:21.131330+00:00"
-    }
-  },
-  "amad diallo": {
-    "aliases": [
-      "Amad",
-      "Amad Diallo"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Aston Villa",
-      "Atletico Madrid",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Rangers",
-      "Real Madrid",
-      "Roma",
-      "Sunderland",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "amad diallo",
-    "display_name": "Amad Diallo",
-    "current_club": "Man Utd",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T10:07:49+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:431": {
-        "player_id": "fpl:2026-27:431",
-        "player_code": 493250,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Amad Diallo",
-        "aliases": [
-          "Amad",
-          "Amad Diallo"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-01T12:42:37.553048+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T16:50:00+00:00",
-        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
-        "evidence": "publisher_description"
-      },
-      "utdreport.co.uk": {
-        "club": "Manchester United",
-        "date": "2027-01-01T08:57:35+00:00",
-        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
-        "evidence": "publisher_description"
-      },
-      "sempremilan.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T10:30:00+00:00",
-        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
-        "evidence": "publisher_description"
-      },
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T16:07:57+00:00",
-        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "sportsmole.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-28T15:35:22+00:00",
-        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/three-clubs-enquire-over-diallo-move-as-man-utd-face-january-transfer-decision_611975.html",
-        "evidence": "publisher_description"
-      },
-      "eyefootball.com": {
-        "club": "Manchester United",
-        "date": "2027-01-01T00:08:32+00:00",
-        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T06:03:03+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
-        "evidence": "publisher_description"
-      },
-      "getfootballnewsfrance.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T10:08:10+00:00",
-        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
-        "evidence": "publisher_description"
-      },
-      "football365.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T13:14:28+00:00",
-        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
-        "evidence": "publisher_description"
-      },
-      "arsenalnews.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-29T21:11:00+00:00",
-        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T19:00:32+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/29/arteta-eyes-shock-signing-from-old-trafford-as-arsenal-explore-attacking-reinforcements/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-30T13:52:11+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-        "evidence": "publisher_description"
-      },
-      "football-talk.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-31T07:20:42+00:00",
-        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q72603655",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
   "emerson palmieri": {
@@ -8021,76 +8297,6 @@
       "date": "2026-12-31T02:41:16.429653+00:00"
     }
   },
-  "michael olise": {
-    "aliases": [
-      "Michael Olise"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Aston Villa",
-      "Barcelona",
-      "Bayern Munich",
-      "Chelsea",
-      "Juventus",
-      "Liverpool",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "michael olise",
-    "display_name": "Michael Olise",
-    "current_club": "FC Bayern Munich",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T05:44:10+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Michael_Olise",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q62050484": {
-        "qid": "Q62050484",
-        "name": "Michael Olise",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q62050484",
-        "checked": 1798106969.111988,
-        "birth_dates": [
-          {
-            "time": "+2001-12-12T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q142"
-        ],
-        "position_ids": [
-          "Q11681748",
-          "Q90326494"
-        ],
-        "player_id": "wikidata:Q62050484",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q62050484",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
-    }
-  },
   "jean-philippe mateta": {
     "aliases": [
       "Jean-Philippe Mateta",
@@ -8393,65 +8599,6 @@
       "id": "wikidata:Q25253293",
       "club": "Galatasaray S.K. (football)",
       "date": "2026-12-30T15:07:02.912825+00:00"
-    }
-  },
-  "konrad laimer": {
-    "aliases": [
-      "Konrad Laimer"
-    ],
-    "clubs_linked": [
-      "Bayern Munich"
-    ],
-    "identity_status": "verified",
-    "display_name": "Konrad Laimer",
-    "candidate_key": "konrad laimer",
-    "wiki_memberships": {
-      "FC Bayern Munich": {
-        "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
-        "observed_at": "2026-12-30T06:21:26.030166+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Konrad_Laimer",
-        "position": "MF"
-      }
-    },
-    "current_club": "FC Bayern Munich",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q18670270": {
-        "qid": "Q18670270",
-        "name": "Konrad Laimer",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q18670270",
-        "checked": 1798106969.1119468,
-        "birth_dates": [
-          {
-            "time": "+1997-05-27T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q40"
-        ],
-        "position_ids": [
-          "Q193592",
-          "Q90173132"
-        ],
-        "player_id": "wikidata:Q18670270",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:08:59.331580+00:00"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T02:45:00+00:00",
-    "portrait_claim": {
-      "id": "wikidata:Q18670270",
-      "club": "FC Bayern Munich",
-      "date": "2026-12-30T06:21:26.030166+00:00"
     }
   },
   "serge gnabry": {
@@ -33643,62 +33790,6 @@
       "date": "2026-12-29T17:59:23.041977+00:00"
     }
   },
-  "gaby jean": {
-    "aliases": [
-      "Gaby Jean"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "display_name": "Gaby Jean",
-    "candidate_key": "gaby jean",
-    "wiki_memberships": {
-      "US Lecce": {
-        "source": "https://en.wikipedia.org/wiki/US_Lecce",
-        "observed_at": "2026-12-31T10:51:51.741158+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Gaby_Jean",
-        "position": "DF"
-      }
-    },
-    "current_club": "US Lecce",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q113389170": {
-        "qid": "Q113389170",
-        "name": "Gaby Jean",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q113389170",
-        "checked": 1798108393.7892764,
-        "birth_dates": [
-          {
-            "time": "+2000-02-19T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q142"
-        ],
-        "position_ids": [],
-        "player_id": "wikidata:Q113389170",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:17:06.005232+00:00"
-      }
-    },
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T05:27:39+00:00",
-    "portrait_claim": {
-      "id": "wikidata:Q113389170",
-      "club": "US Lecce",
-      "date": "2026-12-31T10:51:51.741158+00:00"
-    }
-  },
   "hugo ekitike": {
     "aliases": [
       "Ekitiké",
@@ -42000,35 +42091,6 @@
       "date": "2026-12-29T17:59:17.413428+00:00"
     }
   },
-  "darwin nunez": {
-    "aliases": [
-      "Darwin Nunez",
-      "Darwin Núñez",
-      "Nunez"
-    ],
-    "clubs_linked": [
-      "Liverpool",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "darwin nunez",
-    "display_name": "Darwin Núñez",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-27T10:42:19+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "membership_claims": {
-      "football365.com": {
-        "club": "Liverpool",
-        "date": "2026-12-26T11:41:25+00:00",
-        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
-        "evidence": "publisher_description"
-      }
-    }
-  },
   "joaquin seys": {
     "aliases": [
       "Joaquin Seys"
@@ -48137,68 +48199,6 @@
       "id": "wikidata:Q128895710",
       "club": "Juventus FC",
       "date": "2026-12-30T06:21:42.472870+00:00"
-    }
-  },
-  "ramy bensebaini": {
-    "aliases": [
-      "Ramy Bensebaini",
-      "Ramy Bensebaïni"
-    ],
-    "clubs_linked": [
-      "Borussia Dortmund",
-      "Real Betis"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "ramy bensebaini",
-    "display_name": "Ramy Bensebaini",
-    "current_club": "Borussia Dortmund",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-25T13:43:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Borussia Dortmund": {
-        "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
-        "observed_at": "2026-12-29T23:35:49.392659+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Ramy_Bensebaini",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q17484446": {
-        "qid": "Q17484446",
-        "name": "Ramy Bensebaini",
-        "aliases": [
-          "Amir Selmane Rami Bensebaini"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q17484446",
-        "checked": 1798106806.8829572,
-        "birth_dates": [
-          {
-            "time": "+1995-04-16T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q262"
-        ],
-        "position_ids": [
-          "Q268258"
-        ],
-        "player_id": "wikidata:Q17484446",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:06:21.773700+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q17484446",
-      "club": "Borussia Dortmund",
-      "date": "2026-12-29T23:35:49.392659+00:00"
     }
   },
   "benoit badiashile": {
@@ -311870,6 +311870,70 @@
       "date": "2027-01-01T00:33:17.371812+00:00"
     }
   },
+  "giovanni baroni": {
+    "aliases": [
+      "Giovanni Baroni"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "giovanni baroni",
+    "display_name": "Giovanni Baroni",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:54:28+00:00"
+  },
+  "tim sherwood": {
+    "aliases": [
+      "Tim Sherwood"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "tim sherwood",
+    "display_name": "Tim Sherwood",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:43:10+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
+  "sfuma mastantuono": {
+    "aliases": [
+      "Sfuma Mastantuono"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "sfuma mastantuono",
+    "display_name": "Sfuma Mastantuono",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:39:28+00:00"
+  },
+  "wechselkandidat pfeiffer": {
+    "aliases": [
+      "Wechselkandidat Pfeiffer"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "wechselkandidat pfeiffer",
+    "display_name": "Wechselkandidat Pfeiffer",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:35:36+00:00"
+  },
   "didn't convince": {
     "aliases": [
       "Didn’t Convince"
@@ -311885,6 +311949,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T12:33:24+00:00"
+  },
+  "akash mishra": {
+    "aliases": [
+      "Akash Mishra"
+    ],
+    "clubs_linked": [
+      "Mohun Bagan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "akash mishra",
+    "display_name": "Akash Mishra",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:33:21+00:00"
   },
   "ivan romero": {
     "aliases": [
@@ -311910,22 +311990,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T12:33:18+00:00"
-  },
-  "tim sherwood": {
-    "aliases": [
-      "Tim Sherwood"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "tim sherwood",
-    "display_name": "Tim Sherwood",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T12:26:58+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "lennart mertens": {
     "aliases": [
@@ -312224,6 +312288,22 @@
     "learning_status": "provisional",
     "last_report": "2027-01-01T11:45:13+00:00"
   },
+  "makelaar lukaku": {
+    "aliases": [
+      "Makelaar Lukaku"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "makelaar lukaku",
+    "display_name": "Makelaar Lukaku",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T11:44:34+00:00"
+  },
   "trabzonspor'a sefa gulay": {
     "aliases": [
       "Trabzonspor’a Sefa Gülay"
@@ -312292,6 +312372,23 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T11:30:31+00:00"
+  },
+  "khalil ayari": {
+    "aliases": [
+      "Khalil Ayari"
+    ],
+    "clubs_linked": [
+      "Other clubs",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "khalil ayari",
+    "display_name": "Khalil Ayari",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T11:30:01+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
   },
   "oscar cortes": {
     "aliases": [
@@ -312817,6 +312914,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T10:21:09+00:00"
+  },
+  "da stankovic": {
+    "aliases": [
+      "Da Stankovic"
+    ],
+    "clubs_linked": [
+      "Inter Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "da stankovic",
+    "display_name": "Da Stankovic",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T10:20:01+00:00"
   },
   "de la fuente": {
     "aliases": [
@@ -314157,22 +314270,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T00:07:46+00:00"
-  },
-  "da stankovic": {
-    "aliases": [
-      "Da Stankovic"
-    ],
-    "clubs_linked": [
-      "Inter Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "da stankovic",
-    "display_name": "Da Stankovic",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T00:01:01+00:00"
   },
   "aposta do atletico": {
     "aliases": [
@@ -315880,22 +315977,6 @@
     "last_report": "2026-12-31T15:51:04+00:00",
     "article_sources": {},
     "learning_status": "provisional"
-  },
-  "giovanni baroni": {
-    "aliases": [
-      "Giovanni Baroni"
-    ],
-    "clubs_linked": [
-      "Napoli"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "giovanni baroni",
-    "display_name": "Giovanni Baroni",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-31T15:50:01+00:00"
   },
   "prospect still being tracked": {
     "aliases": [
@@ -353253,23 +353334,6 @@
     "current_club": null,
     "evidence_status": "headline_candidate",
     "last_report": "2026-12-18T08:57:12+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
-  },
-  "khalil ayari": {
-    "aliases": [
-      "Khalil Ayari"
-    ],
-    "clubs_linked": [
-      "Other clubs",
-      "Paris Saint-Germain"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "khalil ayari",
-    "display_name": "Khalil Ayari",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-18T08:10:30+00:00",
     "article_sources": {},
     "learning_status": "provisional"
   },
