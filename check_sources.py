@@ -95,3 +95,21 @@ if __name__=='__main__':
         for record in pool.map(check,[desk for desk in CLUB_DESKS if desk[1] in known]):
             print('Feed check', *record)
     audit(snapshot)
+
+    from discover import probe,host
+    def search(row):
+        domain=host(row['url'])
+        result=probe(domain,existing=[row['url']],language=row['language'],
+                     supplied=['https://www.'+domain+path for path in ('/rss.xml','/feed/','/rss.php','/rss/news.xml','/rss/news','/rss/')])
+        print('Alternative',row['url'],result.get('feed'),flush=True)
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        list(pool.map(search,[r for r in snapshot['sources'] if r.get('http_status')==404]))
+    from collections import Counter
+    identities=json.load(open('wikidata-identities.json'))
+    print('Images',Counter((bool(x.get('image_filename')),bool(x.get('photo')),bool(x.get('photo_checked'))) for x in identities.values()))
+    import club_snapshots as cs, cProfile,pstats
+    profiler=cProfile.Profile()
+    profiler.enable()
+    cs.main()
+    profiler.disable()
+    pstats.Stats(profiler).strip_dirs().sort_stats('cumulative').print_stats(28)
