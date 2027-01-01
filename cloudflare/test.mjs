@@ -122,3 +122,21 @@ test('all league desks, European language labels, cross-club aliases and bounded
   await tick(env,now,async url=>new Response(feed(10).replaceAll('example.org',new URL(url).hostname)))
   assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,8)
 })
+
+test('private export pages keep equal timestamps and reject malformed cursors',async()=>{
+  const env=fixture()
+  const put=env.sql.prepare('INSERT INTO pilot_items VALUES(?,?,?)')
+  for(let i=0;i<605;i++){
+    const id=i.toString(16).padStart(20,'0')
+    put.run(id,now-Math.floor(i/400),JSON.stringify({id}))
+  }
+  const page=cursor=>worker.fetch(new Request('https://pilot.example/pilot/data.json?cursor='+cursor,
+    {headers:{Authorization:'Bearer test'}}),env)
+  const a=await (await get(env)).json()
+  const b=await (await page(a.next_cursor)).json()
+  const c=await (await page(b.next_cursor)).json()
+  assert.deepEqual([a.items.length,b.items.length,c.items.length],[300,300,5])
+  assert.equal(new Set([...a.items,...b.items,...c.items].map(r=>r.id)).size,605)
+  assert.equal(c.next_cursor,null)
+  assert.equal((await page('bad')).status,400)
+})
