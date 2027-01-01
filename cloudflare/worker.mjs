@@ -223,17 +223,24 @@ export default {
       return new Response('Unauthorised',{status:401})
     if (request.method !== 'GET' || new URL(request.url).pathname !== '/pilot/data.json')
       return new Response('Not found',{status:404})
+    const cursor = new URL(request.url).searchParams.get('cursor')
+    if (cursor !== null && !/^[0-9]{13}:[a-f0-9]{20}$/.test(cursor))
+      return new Response('Invalid cursor',{status:400})
     const now = Date.now(), states = await sources(env.DB)
-    const {results} = await env.DB.prepare(`SELECT payload FROM pilot_items WHERE published>=?
-      ORDER BY published DESC LIMIT 300`).bind(now-windowMs).all()
-    const items = results.map(row=>JSON.parse(row.payload))
+    const [before,id] = cursor ? cursor.split(':') : [Number.MAX_SAFE_INTEGER,'']
+    const {results} = await env.DB.prepare(`SELECT published,id,payload FROM pilot_items
+      WHERE published>=? AND (published,id)<(?,?)
+      ORDER BY published DESC,id DESC LIMIT 301`).bind(now-windowMs,Number(before),id).all()
+    const last = results[299]
+    const next_cursor = results.length>300 ? last.published+':'+last.id : null
+    const items = results.slice(0,300).map(row=>JSON.parse(row.payload))
     const updated = iso(Math.max(...states.map(f=>f.ok||0)))
     const status = states.map(f=>({title:f.title,url:f.url,language:f.language,
       status:f.failures?'failed':f.ok?'reachable':'pending',latest_entry:iso(f.latest),
       freshness:!f.latest?'unknown':f.latest>=now-windowMs?'recent':'stale',
       reports:items.filter(i=>i.source===f.title).length,last_checked:iso(f.checked),
       last_success:iso(f.ok),failure_detail:f.error||null}))
-    return Response.json({demo:false,pilot:true,updated,items,sources:status},
+    return Response.json({demo:false,pilot:true,updated,items,next_cursor,sources:status},
       {headers:{'Cache-Control':'private, no-store'}})
   }
 }

@@ -32,5 +32,43 @@ def export(data, dest):
     (dest / 'data.json').write_text(json.dumps(data, ensure_ascii=False))
 
 
+def read_pages(fetch):
+    """Bound retries and refuse partial snapshots."""
+    first = fetch(None)
+    page = first
+    seen = set()
+    for _ in range(80):
+        cursor = page.get('next_cursor')
+        if cursor is None:
+            first.pop('next_cursor', None)
+            return first
+        if not isinstance(cursor, str) or not cursor or cursor in seen:
+            raise ValueError('Invalid pilot cursor')
+        seen.add(cursor)
+        page = fetch(cursor)
+        if page.get('pilot') is not True or not page.get('items'):
+            raise ValueError('Invalid pilot page')
+        first['items'].extend(page['items'])
+    raise ValueError('Pilot page limit exceeded')
+
+
+def private_page(cursor):
+    import os
+    from urllib.parse import urlencode
+    from urllib.request import build_opener, HTTPRedirectHandler, Request
+
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self, *args):
+            return None
+
+    url = 'https://af-transfer-intelligence.attackingfootball.workers.dev/pilot/data.json'
+    if cursor:
+        url += '?' + urlencode({'cursor': cursor})
+    request = Request(url, headers={'Authorization': 'Bearer ' + os.environ['AFCH_CLOUDFLARE_EXPORT_TOKEN']})
+    with build_opener(NoRedirect).open(request, timeout=15) as response:
+        return json.load(response)
+
+
 if __name__ == '__main__':
-    export(json.load(sys.stdin), ROOT / 'out')
+    data = read_pages(private_page) if sys.argv[1:] == ['--fetch'] else json.load(sys.stdin)
+    export(data, ROOT / 'out')
