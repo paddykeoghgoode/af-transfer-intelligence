@@ -19958,7 +19958,7 @@
     "league": "Portuguese additional clubs",
     "club": "F.C. Arouca",
     "source": "https://en.wikipedia.org/wiki/F.C._Arouca",
-    "observed_at": "2026-12-29T01:52:51.491805+00:00",
+    "observed_at": "2027-01-01T00:33:16.683801+00:00",
     "players": [
       "Alfonso Trezza",
       "Boris Popović",
@@ -20085,13 +20085,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798509153.0565934
+    "attempted": 1798763596.576414
   },
   "C.D. Nacional": {
     "league": "Portuguese additional clubs",
     "club": "C.D. Nacional",
     "source": "https://en.wikipedia.org/wiki/C.D._Nacional",
-    "observed_at": "2026-12-29T02:27:27.669783+00:00",
+    "observed_at": "2027-01-01T00:33:28.153981+00:00",
     "players": [
       "Allen Obando",
       "Chiheb Labidi",
@@ -20240,13 +20240,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "C.D. Santa Clara": {
     "league": "Portuguese additional clubs",
     "club": "C.D. Santa Clara",
     "source": "https://en.wikipedia.org/wiki/C.D._Santa_Clara",
-    "observed_at": "2026-12-29T02:27:28.477452+00:00",
+    "observed_at": "2027-01-01T00:33:32.801451+00:00",
     "players": [
       "Afonso Duarte",
       "Brenner Lucas",
@@ -20355,13 +20355,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "C.F. Estrela da Amadora": {
     "league": "Portuguese additional clubs",
     "club": "C.F. Estrela da Amadora",
     "source": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
-    "observed_at": "2026-12-29T02:27:29.183018+00:00",
+    "observed_at": "2027-01-01T00:33:33.354942+00:00",
     "players": [
       "Abraham Marcus",
       "Alisson Souza",
@@ -20516,13 +20516,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "S.C. Farense": {
     "league": "Portuguese additional clubs",
     "club": "S.C. Farense",
     "source": "https://en.wikipedia.org/wiki/S.C._Farense",
-    "observed_at": "2026-12-29T02:27:30.257445+00:00",
+    "observed_at": "2027-01-01T00:33:33.913924+00:00",
     "players": [
       "Alex Pinto",
       "André Candeias",
@@ -20618,13 +20618,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "AVS Futebol SAD": {
     "league": "Portuguese additional clubs",
     "club": "AVS Futebol SAD",
     "source": "https://en.wikipedia.org/wiki/AVS_Futebol_SAD",
-    "observed_at": "2026-12-29T02:27:31.717395+00:00",
+    "observed_at": "2027-01-01T00:33:34.727258+00:00",
     "players": [
       "Abdoulaye Keita",
       "Andrey",
@@ -20735,13 +20735,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Club Brugge KV": {
     "league": "Belgian clubs",
     "club": "Club Brugge KV",
     "source": "https://en.wikipedia.org/wiki/Club_Brugge_KV",
-    "observed_at": "2026-12-29T02:27:32.470608+00:00",
+    "observed_at": "2027-01-01T00:33:35.336404+00:00",
     "players": [
       "Alejandro Granados",
       "Andrej Vasovic",
@@ -20878,7 +20878,7 @@
         "position": "GK"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "R.S.C. Anderlecht": {
     "league": "Belgian clubs",
@@ -29230,7 +29230,7 @@
     "league": "Scottish clubs",
     "club": "Celtic F.C.",
     "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
-    "observed_at": "2026-12-29T02:27:13.474416+00:00",
+    "observed_at": "2027-01-01T00:33:17.371812+00:00",
     "players": [
       "Alex Oxlade-Chamberlain",
       "Alistair Johnston",
@@ -29254,6 +29254,7 @@
       "Liam Scales",
       "Luke McCowan",
       "Mika Baur",
+      "Odin Thiago Holm",
       "Oliver Sørensen",
       "Ross Doohan",
       "Sam Johnstone",
@@ -29351,6 +29352,10 @@
         "source_url": "https://en.wikipedia.org/wiki/Mika_Baur",
         "position": "MF"
       },
+      "Odin Thiago Holm": {
+        "source_url": "https://en.wikipedia.org/wiki/Odin_Thiago_Holm",
+        "position": "MF"
+      },
       "Oliver Sørensen": {
         "source_url": "https://en.wikipedia.org/wiki/Oliver_Sørensen",
         "position": "MF"
@@ -29380,13 +29385,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Rangers F.C.": {
     "league": "Scottish clubs",
     "club": "Rangers F.C.",
     "source": "https://en.wikipedia.org/wiki/Rangers_F.C.",
-    "observed_at": "2026-12-29T02:27:14.418642+00:00",
+    "observed_at": "2027-01-01T00:33:18.079602+00:00",
     "players": [
       "Badredine Bouanani",
       "Ben Godfrey",
@@ -29531,13 +29536,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Heart of Midlothian F.C.": {
     "league": "Scottish clubs",
     "club": "Heart of Midlothian F.C.",
     "source": "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C.",
-    "observed_at": "2026-12-29T02:27:15.280137+00:00",
+    "observed_at": "2027-01-01T00:33:18.737264+00:00",
     "players": [
       "Amadou Ba-Sy",
       "Aron Benjaminsen",
@@ -29707,13 +29712,13 @@
         "position": "GK"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Hibernian F.C.": {
     "league": "Scottish clubs",
     "club": "Hibernian F.C.",
     "source": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-    "observed_at": "2026-12-29T02:27:16.082572+00:00",
+    "observed_at": "2027-01-01T00:33:19.366771+00:00",
     "players": [
       "Adam Mayor",
       "Alex Williams",
@@ -29854,13 +29859,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Aberdeen F.C.": {
     "league": "Scottish clubs",
     "club": "Aberdeen F.C.",
     "source": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
-    "observed_at": "2026-12-29T02:27:16.906481+00:00",
+    "observed_at": "2027-01-01T00:33:20.068157+00:00",
     "players": [
       "Afeez Aremu",
       "Alexander Briedl",
@@ -30005,13 +30010,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Dundee United F.C.": {
     "league": "Scottish clubs",
     "club": "Dundee United F.C.",
     "source": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
-    "observed_at": "2026-12-29T02:27:17.873813+00:00",
+    "observed_at": "2027-01-01T00:33:20.676302+00:00",
     "players": [
       "Abdoulaye Yoro",
       "Bert Esselink",
@@ -30133,13 +30138,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Red Bull Salzburg": {
     "league": "Austrian clubs",
     "club": "FC Red Bull Salzburg",
     "source": "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg",
-    "observed_at": "2026-12-29T02:27:18.684719+00:00",
+    "observed_at": "2027-01-01T00:33:21.331690+00:00",
     "players": [
       "Aboubacar Camara",
       "Abubakr Barry",
@@ -30282,13 +30287,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "SK Sturm Graz": {
     "league": "Austrian clubs",
     "club": "SK Sturm Graz",
     "source": "https://en.wikipedia.org/wiki/SK_Sturm_Graz",
-    "observed_at": "2026-12-29T02:27:19.506611+00:00",
+    "observed_at": "2027-01-01T00:33:21.944690+00:00",
     "players": [
       "Adam Stejskal",
       "Albert Vallçi",
@@ -30425,13 +30430,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "SK Rapid Wien": {
     "league": "Austrian clubs",
     "club": "SK Rapid Wien",
     "source": "https://en.wikipedia.org/wiki/SK_Rapid_Wien",
-    "observed_at": "2026-12-29T02:27:20.262353+00:00",
+    "observed_at": "2027-01-01T00:33:22.601250+00:00",
     "players": [
       "Amin-Elias Gröller",
       "Ange Ahoussou",
@@ -30554,13 +30559,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "LASK": {
     "league": "Austrian clubs",
     "club": "LASK",
     "source": "https://en.wikipedia.org/wiki/LASK",
-    "observed_at": "2026-12-29T02:27:20.982720+00:00",
+    "observed_at": "2027-01-01T00:33:23.182254+00:00",
     "players": [
       "Alemão",
       "Alessandro Schöpf",
@@ -30689,13 +30694,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FK Austria Wien": {
     "league": "Austrian clubs",
     "club": "FK Austria Wien",
     "source": "https://en.wikipedia.org/wiki/FK_Austria_Wien",
-    "observed_at": "2026-12-29T02:27:21.924096+00:00",
+    "observed_at": "2027-01-01T00:33:23.779036+00:00",
     "players": [
       "Abdoulaye Kanté",
       "Aleksandar Dragović",
@@ -30820,13 +30825,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Basel": {
     "league": "Swiss clubs",
     "club": "FC Basel",
     "source": "https://en.wikipedia.org/wiki/FC_Basel",
-    "observed_at": "2026-12-29T02:27:22.720995+00:00",
+    "observed_at": "2027-01-01T00:33:24.414057+00:00",
     "players": [
       "Aaron Malouda",
       "Adriano Onyegbule",
@@ -30978,13 +30983,13 @@
         "position": "FW"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "BSC Young Boys": {
     "league": "Swiss clubs",
     "club": "BSC Young Boys",
     "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
-    "observed_at": "2026-12-29T02:27:23.474696+00:00",
+    "observed_at": "2027-01-01T00:33:24.988917+00:00",
     "players": [
       "Alan Virginius",
       "Alvyn Sanches",
@@ -31106,13 +31111,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Zürich": {
     "league": "Swiss clubs",
     "club": "FC Zürich",
     "source": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
-    "observed_at": "2026-12-29T02:27:24.207398+00:00",
+    "observed_at": "2027-01-01T00:33:25.589147+00:00",
     "players": [
       "Alexander Hack",
       "Bledian Krasniqi",
@@ -31211,13 +31216,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Lugano": {
     "league": "Swiss clubs",
     "club": "FC Lugano",
     "source": "https://en.wikipedia.org/wiki/FC_Lugano",
-    "observed_at": "2026-12-29T02:27:25.002624+00:00",
+    "observed_at": "2027-01-01T00:33:26.245514+00:00",
     "players": [
       "Ahmed Kendouci",
       "Albian Ajeti",
@@ -31349,13 +31354,13 @@
         "position": "MF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "Servette FC": {
     "league": "Swiss clubs",
     "club": "Servette FC",
     "source": "https://en.wikipedia.org/wiki/Servette_FC",
-    "observed_at": "2026-12-29T02:27:25.993109+00:00",
+    "observed_at": "2027-01-01T00:33:26.970659+00:00",
     "players": [
       "Ablie Jallow",
       "Alonzo Vincent",
@@ -31484,13 +31489,13 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Copenhagen": {
     "league": "Nordic clubs",
     "club": "FC Copenhagen",
     "source": "https://en.wikipedia.org/wiki/FC_Copenhagen",
-    "observed_at": "2026-12-29T02:27:26.928466+00:00",
+    "observed_at": "2027-01-01T00:33:27.570599+00:00",
     "players": [
       "Alex Král",
       "Andreas Cornelius",
@@ -31611,7 +31616,7 @@
         "position": "DF"
       }
     },
-    "attempted": 1798511233.065083
+    "attempted": 1798763596.576414
   },
   "FC Midtjylland": {
     "league": "Nordic clubs",

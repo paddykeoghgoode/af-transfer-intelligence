@@ -146821,5 +146821,32 @@
     ],
     "nationality_ids": [],
     "position_ids": []
+  },
+  "Odin Thiago Holm": {
+    "image_filename": "Celtic-20240722-066.jpg",
+    "qid": "Q78347960",
+    "name": "Odin Thiago Holm",
+    "aliases": [
+      "Odin Holm"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q78347960",
+    "checked": 1798763632.160304,
+    "birth_dates": [
+      {
+        "time": "+2003-01-18T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q20"
+    ],
+    "position_ids": [
+      "Q193592"
+    ],
+    "photo_checked": 1798763634.618416
   }
 }
