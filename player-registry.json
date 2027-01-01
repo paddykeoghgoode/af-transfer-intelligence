@@ -1,4 +1,174 @@
 {
+  "darwin nunez": {
+    "aliases": [
+      "Darwin Nunez",
+      "Darwin Núñez",
+      "Nunez"
+    ],
+    "clubs_linked": [
+      "Liverpool",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "darwin nunez",
+    "display_name": "Darwin Núñez",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T20:35:43+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "membership_claims": {
+      "football365.com": {
+        "club": "Liverpool",
+        "date": "2026-12-26T11:41:25+00:00",
+        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+        "evidence": "publisher_description"
+      }
+    }
+  },
+  "amad diallo": {
+    "aliases": [
+      "Amad",
+      "Amad Diallo"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Aston Villa",
+      "Atletico Madrid",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Rangers",
+      "Real Madrid",
+      "Roma",
+      "Sunderland",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "amad diallo",
+    "display_name": "Amad Diallo",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T20:35:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:431": {
+        "player_id": "fpl:2026-27:431",
+        "player_code": 493250,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Amad Diallo",
+        "aliases": [
+          "Amad",
+          "Amad Diallo"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-01T20:31:17.857913+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-01T20:31:17.857913+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T16:50:00+00:00",
+        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
+        "evidence": "publisher_description"
+      },
+      "utdreport.co.uk": {
+        "club": "Manchester United",
+        "date": "2027-01-01T08:57:35+00:00",
+        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
+        "evidence": "publisher_description"
+      },
+      "sempremilan.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T10:30:00+00:00",
+        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
+        "evidence": "publisher_description"
+      },
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T16:07:57+00:00",
+        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "sportsmole.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-28T15:35:22+00:00",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/three-clubs-enquire-over-diallo-move-as-man-utd-face-january-transfer-decision_611975.html",
+        "evidence": "publisher_description"
+      },
+      "eyefootball.com": {
+        "club": "Manchester United",
+        "date": "2027-01-01T00:08:32+00:00",
+        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T06:03:03+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
+        "evidence": "publisher_description"
+      },
+      "getfootballnewsfrance.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T10:08:10+00:00",
+        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
+        "evidence": "publisher_description"
+      },
+      "football365.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T13:14:28+00:00",
+        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "evidence": "publisher_description"
+      },
+      "arsenalnews.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-29T21:11:00+00:00",
+        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T19:00:32+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/29/arteta-eyes-shock-signing-from-old-trafford-as-arsenal-explore-attacking-reinforcements/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-30T13:52:11+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+        "evidence": "publisher_description"
+      },
+      "football-talk.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-31T07:20:42+00:00",
+        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q72603655",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
   "marcus rashford": {
     "aliases": [
       "Marcus Rashford",
@@ -889,147 +1059,6 @@
       "id": "wikidata:Q56787914",
       "club": "Feyenoord",
       "date": "2026-12-30T15:07:02.273842+00:00"
-    }
-  },
-  "amad diallo": {
-    "aliases": [
-      "Amad",
-      "Amad Diallo"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Aston Villa",
-      "Atletico Madrid",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Rangers",
-      "Real Madrid",
-      "Roma",
-      "Sunderland",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "amad diallo",
-    "display_name": "Amad Diallo",
-    "current_club": "Man Utd",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T20:03:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:431": {
-        "player_id": "fpl:2026-27:431",
-        "player_code": 493250,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Amad Diallo",
-        "aliases": [
-          "Amad",
-          "Amad Diallo"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-01T20:31:17.857913+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-01T20:31:17.857913+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T16:50:00+00:00",
-        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
-        "evidence": "publisher_description"
-      },
-      "utdreport.co.uk": {
-        "club": "Manchester United",
-        "date": "2027-01-01T08:57:35+00:00",
-        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
-        "evidence": "publisher_description"
-      },
-      "sempremilan.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T10:30:00+00:00",
-        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
-        "evidence": "publisher_description"
-      },
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T16:07:57+00:00",
-        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "sportsmole.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-28T15:35:22+00:00",
-        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/three-clubs-enquire-over-diallo-move-as-man-utd-face-january-transfer-decision_611975.html",
-        "evidence": "publisher_description"
-      },
-      "eyefootball.com": {
-        "club": "Manchester United",
-        "date": "2027-01-01T00:08:32+00:00",
-        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T06:03:03+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
-        "evidence": "publisher_description"
-      },
-      "getfootballnewsfrance.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T10:08:10+00:00",
-        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
-        "evidence": "publisher_description"
-      },
-      "football365.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T13:14:28+00:00",
-        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
-        "evidence": "publisher_description"
-      },
-      "arsenalnews.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-29T21:11:00+00:00",
-        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T19:00:32+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/29/arteta-eyes-shock-signing-from-old-trafford-as-arsenal-explore-attacking-reinforcements/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-30T13:52:11+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-        "evidence": "publisher_description"
-      },
-      "football-talk.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-31T07:20:42+00:00",
-        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q72603655",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
   "kevin de bruyne": {
@@ -6066,6 +6095,83 @@
       "date": "2026-12-29T23:35:46.316944+00:00"
     }
   },
+  "vangelis pavlidis": {
+    "aliases": [
+      "Vangelis Pavlidis"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Barcelona",
+      "Benfica",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "vangelis pavlidis",
+    "display_name": "Vangelis Pavlidis",
+    "current_club": "SL Benfica",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T16:16:58+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "SL Benfica": {
+        "source": "https://en.wikipedia.org/wiki/SL_Benfica",
+        "observed_at": "2026-12-30T15:06:58.805579+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Vangelis_Pavlidis",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q24231840": {
+        "qid": "Q24231840",
+        "name": "Vangelis Pavlidis",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q24231840",
+        "checked": 1798107444.1814864,
+        "birth_dates": [
+          {
+            "time": "+1998-11-21T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q41"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q24231840",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:28.653711+00:00"
+      }
+    },
+    "membership_claims": {
+      "caughtoffside.com": {
+        "club": "Benfica",
+        "date": "2027-01-01T06:50:31+00:00",
+        "url": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Benfica",
+        "date": "2027-01-01T16:16:58+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q24231840",
+      "club": "SL Benfica",
+      "date": "2026-12-30T15:06:58.805579+00:00"
+    }
+  },
   "sebastiano esposito": {
     "aliases": [
       "Sebastiano Esposito"
@@ -7507,35 +7613,6 @@
       "id": "wikidata:Q19588392",
       "club": "Beşiktaş J.K. (football)",
       "date": "2027-01-01T08:17:14.030860+00:00"
-    }
-  },
-  "darwin nunez": {
-    "aliases": [
-      "Darwin Nunez",
-      "Darwin Núñez",
-      "Nunez"
-    ],
-    "clubs_linked": [
-      "Liverpool",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "darwin nunez",
-    "display_name": "Darwin Núñez",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T15:00:23+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "membership_claims": {
-      "football365.com": {
-        "club": "Liverpool",
-        "date": "2026-12-26T11:41:25+00:00",
-        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
-        "evidence": "publisher_description"
-      }
     }
   },
   "massire sylla": {
@@ -13865,76 +13942,6 @@
       "id": "wikidata:Q116060328",
       "club": "Al-Ittihad Club (Jeddah)",
       "date": "2026-12-31T02:41:29.284860+00:00"
-    }
-  },
-  "vangelis pavlidis": {
-    "aliases": [
-      "Vangelis Pavlidis"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Benfica",
-      "Manchester United",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "vangelis pavlidis",
-    "display_name": "Vangelis Pavlidis",
-    "current_club": "SL Benfica",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T06:50:31+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "SL Benfica": {
-        "source": "https://en.wikipedia.org/wiki/SL_Benfica",
-        "observed_at": "2026-12-30T15:06:58.805579+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Vangelis_Pavlidis",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q24231840": {
-        "qid": "Q24231840",
-        "name": "Vangelis Pavlidis",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q24231840",
-        "checked": 1798107444.1814864,
-        "birth_dates": [
-          {
-            "time": "+1998-11-21T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q41"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q24231840",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:28.653711+00:00"
-      }
-    },
-    "membership_claims": {
-      "caughtoffside.com": {
-        "club": "Benfica",
-        "date": "2027-01-01T06:50:31+00:00",
-        "url": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q24231840",
-      "club": "SL Benfica",
-      "date": "2026-12-30T15:06:58.805579+00:00"
     }
   },
   "christian kofane": {
@@ -312191,6 +312198,23 @@
       "date": "2027-01-01T00:33:17.371812+00:00"
     }
   },
+  "ten hag": {
+    "aliases": [
+      "Ten Hag"
+    ],
+    "clubs_linked": [
+      "FC Twente",
+      "Lazio"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "ten hag",
+    "display_name": "Ten Hag",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T20:33:00+00:00"
+  },
   "dolomiti bellunesi": {
     "aliases": [
       "Dolomiti Bellunesi"
@@ -313678,6 +313702,22 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
+  "what do europe": {
+    "aliases": [
+      "What do Europe"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "what do europe",
+    "display_name": "What do Europe",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T16:16:59+00:00"
+  },
   "svolta esposito": {
     "aliases": [
       "Svolta Esposito"
@@ -314357,6 +314397,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T13:06:56+00:00"
+  },
+  "da stankovic": {
+    "aliases": [
+      "Da Stankovic"
+    ],
+    "clubs_linked": [
+      "Inter Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "da stankovic",
+    "display_name": "Da Stankovic",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T13:04:01+00:00"
   },
   "clinton morrison": {
     "aliases": [
@@ -315234,22 +315290,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T10:21:09+00:00"
-  },
-  "da stankovic": {
-    "aliases": [
-      "Da Stankovic"
-    ],
-    "clubs_linked": [
-      "Inter Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "da stankovic",
-    "display_name": "Da Stankovic",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T10:20:01+00:00"
   },
   "de la fuente": {
     "aliases": [
@@ -318938,23 +318978,6 @@
     "article_sources": {},
     "learning_status": "provisional"
   },
-  "ten hag": {
-    "aliases": [
-      "Ten Hag"
-    ],
-    "clubs_linked": [
-      "FC Twente",
-      "Lazio"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "ten hag",
-    "display_name": "Ten Hag",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-31T12:39:00+00:00"
-  },
   "vitor carvalho": {
     "aliases": [
       "Vitor Carvalho"
@@ -319907,22 +319930,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-31T10:00:00+00:00"
-  },
-  "what do europe": {
-    "aliases": [
-      "What do Europe"
-    ],
-    "clubs_linked": [
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "what do europe",
-    "display_name": "What do Europe",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-31T09:48:52+00:00"
   },
   "lecha poznan": {
     "aliases": [
