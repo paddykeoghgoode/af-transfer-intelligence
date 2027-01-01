@@ -18,12 +18,37 @@ def trusted_thumbnail(url):
     return trusted(url,'upload.wikimedia.org') or (
         trusted(url,'thumb.wikimedia.org') and url.startswith('https://thumb.wikimedia.org/wikipedia/commons/thumb/'))
 
-def priorities(folder=Path('clubs')):
+# Editorial football coverage only. Exact file, subject and required attribution
+# checked on Commons, 2027-01-01. No general exemption for flagged images.
+QUANSAH_FILE = 'Jarell_Quansah_England_v_Panama_27_June_26-046.jpg'
+REVIEWED = {
+    ('Q112813857', QUANSAH_FILE): {
+        'thumbnail_url': f'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/{QUANSAH_FILE}/250px-{QUANSAH_FILE}',
+        'source_url': f'https://commons.wikimedia.org/wiki/File:{QUANSAH_FILE}',
+        'license': 'CC BY-SA 4.0', 'license_url': 'https://creativecommons.org/licenses/by-sa/4.0/',
+        'author_html': 'Bryan Berlin / WikiPortraits',
+    }
+}
+
+
+def portrait_metadata(entry):
+    filename = (entry.get('image_filename') or '').replace(' ', '_')
+    return REVIEWED.get((entry.get('qid'), filename)) or entry.get('photo') or {}
+
+
+def priorities(folder=Path('clubs'), archive=Path('archive-index/index.json')):
     active=set()
     for path in folder.glob('*.json'):
         for row in json.loads(path.read_text()).get('items',[]):
-            pid=row.get('portrait_id') or row.get('player_id') or ''
+            pid=row.get('portrait_id') or row.get('archive_profile') or row.get('player_id') or ''
             if isinstance(pid,str) and pid.startswith('wikidata:Q'):active.add(pid.split(':')[1])
+    if archive.is_file():
+        index=json.loads(archive.read_text())
+        for pid,keys in index.get('verified_player_aliases',{}).items():
+            if len(keys)==1 and pid.startswith('wikidata:Q'):active.add(pid.split(':')[1])
+        for player in index.get('players',{}).values():
+            pid=player.get('portrait_id') or ''
+            if pid.startswith('wikidata:Q'):active.add(pid.split(':')[1])
     return active
 
 def refresh_active(cache, active):
@@ -31,7 +56,7 @@ def refresh_active(cache, active):
     from wiki_roster import api, active_photos
     now=time.time()
     missing={e['qid']:e for e in cache.values() if e.get('qid') in active
-             and not e.get('photo') and now-e.get('active_batch_checked',0)>86400}
+             and not portrait_metadata(e) and now-e.get('active_batch_checked',0)>86400}
     ids=sorted(missing,key=lambda q:missing[q].get('active_batch_checked',0))[:40]
     if not ids:return
     try:
@@ -83,9 +108,9 @@ def main():
     active=priorities()
     entries=list(cache.values())
     start=(int(time.time()//3600)*19)%max(len(entries),1)
-    ordered=sorted(entries[start:]+entries[:start],key=lambda e:e.get('qid') not in active)
+    ordered=sorted(entries[start:]+entries[:start],key=lambda e:(e.get('qid') not in active, (e.get('qid'),(e.get('image_filename') or '').replace(' ','_')) not in REVIEWED))
     for entry in ordered:
-        qid=entry.get('qid','');p=entry.get('photo') or {}
+        qid=entry.get('qid','');p=portrait_metadata(entry)
         if not re.fullmatch(r'Q[1-9][0-9]*',qid):continue
         if not re.fullmatch(r'(?:CC BY(?:-SA)? [1-4]\.0|CC0|Public domain)',p.get('license',''),re.I):continue
         url=p.get('thumbnail_url','');source=p.get('source_url','')

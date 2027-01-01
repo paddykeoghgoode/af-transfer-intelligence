@@ -2,13 +2,43 @@ import json, os, urllib.request, hashlib, time
 from collections import Counter
 from pathlib import Path
 from discover import LANG
+
+CODES = {v:k for k,v in LANG.items()}
+
+
+def cache_key(lang, title):
+    return hashlib.sha256((lang+"|"+title).encode()).hexdigest()
+
+
+def usable(text, original):
+    return (isinstance(text, str) and bool(text.strip()) and len(text.encode()) <= 2048
+            and " ".join(text.casefold().split()) != " ".join(original.casefold().split()))
+
+
+def archive_translation(row, cache):
+    """Apply late translations to archived rows without changing the source headline."""
+    lang = CODES.get(row.get("language"))
+    if not lang or lang == "en":
+        return
+    title = row["title"]
+    if (lang == "de" and title == "Bayer wehrt Transfer-Angriff ab"
+            and row.get("url") == "https://www.fussballtransfers.com/a4900179400118322452-bayer-wehrt-transfer-angriff-ab"):
+        row.update(title_en="Bayer Leverkusen fend off a transfer approach", translation_source="reviewed")
+        return
+    text = cache.get(cache_key(lang, title))
+    if usable(text, title):
+        row["title_en"] = text.strip()
+    elif not usable(row.get("title_en"), title):
+        row.pop("title_en", None)
+
+
 def main(apply_only=False, cache_only=False):
     path=Path("data.json")
     data=json.loads(path.read_text())
     cachepath=Path("translation-cache.json")
     cache=json.loads(cachepath.read_text()) if cachepath.exists() else {}
     endpoint=os.environ.get("AF_TRANSLATE_URL","").rstrip("/")
-    codes={v:k for k,v in LANG.items()}
+    codes=CODES
     attempts=0
     deadline=time.monotonic()+210
     engines={}
@@ -35,11 +65,17 @@ def main(apply_only=False, cache_only=False):
                         try: engines[l.code]=l.get_translation(target)
                         except Exception: pass
         except Exception as e: print("Offline translation unavailable",type(e).__name__)
-    for row in data["items"]:
+    # Spend the limited translation budget on transfer reports before other news.
+    for row in sorted(data["items"], key=lambda r:r.get("kind")!="transfer"):
         lang=codes.get(row.get("language"))
         if not lang or lang=="en": continue
-        key=hashlib.sha256((lang+"|"+row["title"]).encode()).hexdigest()
-        if row.get("title_en"): cache[key]=row["title_en"]
+        key=cache_key(lang, row["title"])
+        if not usable(cache.get(key), row["title"]):
+            cache.pop(key, None)
+        if usable(row.get("title_en"), row["title"]):
+            cache.setdefault(key, row["title_en"])
+        else:
+            row.pop("title_en", None)
         if apply_only:
             if key in cache: row["title_en"]=cache[key]
             continue
@@ -50,7 +86,7 @@ def main(apply_only=False, cache_only=False):
                 if os.environ.get("AF_TRANSLATE_KEY"): payload["api_key"]=os.environ["AF_TRANSLATE_KEY"]
                 req=urllib.request.Request(endpoint+"/translate",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"})
                 with urllib.request.urlopen(req,timeout=5) as r: result=json.loads(r.read(100000)).get("translatedText")
-                if isinstance(result,str) and result.strip(): cache[key]=result
+                if usable(result,row["title"]): cache[key]=result.strip()
             except Exception:
                 print("Translation unavailable; retaining original")
                 endpoint=""
@@ -58,7 +94,7 @@ def main(apply_only=False, cache_only=False):
             attempts+=1
             try:
                 result=engines[lang].translate(row["title"])
-                if result and result.strip(): cache[key]=result
+                if usable(result,row["title"]): cache[key]=result.strip()
             except Exception: pass
         if key in cache: row["title_en"]=cache[key]
     if not apply_only: cachepath.write_text(json.dumps(dict(list(cache.items())[-15000:]),ensure_ascii=False))
