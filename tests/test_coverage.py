@@ -17,15 +17,16 @@ class Coverage(unittest.TestCase):
         self.assertIn(('Club','Leeds United','Quiet transfers',0,None),rows)
         self.assertEqual(rows[-1][2],'Overdue')
 
-    @patch('wiki_roster.resolve_photo')
+    @patch('wiki_roster.active_photos')
     @patch('wiki_roster.api')
     def test_only_active_ids_with_images(self,api,photo):
         api.return_value={'entities':{'Q1':{'claims':{'P18':[{'mainsnak':{'datavalue':{'value':'Portrait.jpg'}}}]}}}}
-        photo.return_value={'filename':'Portrait.jpg'}
+        photo.return_value={'Portrait.jpg':{'filename':'Portrait.jpg'}}
         cache={'a':dict(qid='Q1'),'b':dict(qid='Q2')}
         refresh_active(cache,{'Q1'})
         refresh_active(cache,{'Q1'})
-        photo.assert_called_once_with('Portrait.jpg')
+        photo.assert_called_once()
+        self.assertEqual(list(photo.call_args.args[0]),['Portrait.jpg'])
         self.assertNotIn('photo',cache['b'])
 
     @patch('collect.urllib.request.urlopen')
@@ -33,3 +34,19 @@ class Coverage(unittest.TestCase):
         get.return_value=io.BytesIO(f'<rss><channel><item><title>Leeds transfer news</title><link>https://example.org/path?a=1&b=2</link><pubDate>{collect.NOW}</pubDate></item></channel></rss>'.encode())
         rows,_=collect.fetch(('News','English','https://example.org/feed'))
         self.assertIn('a=1&b=2',rows[0]['url'])
+
+    @patch('wiki_roster.api')
+    def test_commons_order_and_restrictions(self,api):
+        from wiki_roster import active_photos
+        def page(title,restriction):
+            meta={'LicenseShortName':'CC BY 4.0','Restrictions':restriction,'Artist':'Jane',
+                  'LicenseUrl':'https://creativecommons.org/licenses/by/4.0/'}
+            return {'title':'File:'+title,'imageinfo':[dict(mime='image/jpeg',
+                thumburl='https://upload.wikimedia.org/'+title,
+                descriptionurl='https://commons.wikimedia.org/wiki/File:'+title,
+                extmetadata={key:{'value':v} for key,v in meta.items()})]}
+        api.return_value={'query':{'pages':{'2':page('B.jpg','personality'),'1':page('A.jpg','')}}}
+        result=active_photos(['A.jpg','B.jpg','Unmatched.jpg'])
+        self.assertNotIn('Unmatched.jpg',result)
+        self.assertIsNone(result['B.jpg'])
+        self.assertEqual(result['A.jpg']['filename'],'A.jpg')

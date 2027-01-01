@@ -96,17 +96,14 @@ if __name__=='__main__':
             print('Feed check', *record)
     audit(snapshot)
 
-    import wiki_roster as wiki,player_photos as pp
+    import wiki_roster as wiki
     cache=json.load(open('wikidata-identities.json'))
     targets=[e for e in cache.values() if e.get('active_checked') and e.get('image_filename')]
-    for e in targets[:15]:
+    for e in targets[:6]:
         try:
-            p=wiki.resolve_photo(e['image_filename'])
-            if not p:
-                print('No attribution',e['qid'],flush=True)
-                continue
-            url=p['thumbnail_url']
-            print('Photo URL',e['qid'],p['license'],p['license_url'],url[:86],p['source_url'][:54],flush=True)
-            with pp.urlopen(pp.Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'}),timeout=6) as response:
-                print('Portrait bytes',e['qid'],len(response.read(524289)),flush=True)
-        except Exception as exc:print('Portrait issue',type(exc).__name__,str(exc)[:65])
+            response=wiki.api('https://commons.wikimedia.org/w/api.php',{'action':'query','titles':'File:'+e['image_filename'],'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':250})
+            for page in response.get('query',{}).get('pages',{}).values():
+                info=page.get('imageinfo',[{}])[0]
+                meta=info.get('extmetadata',{})
+                print('Audit detail',e['qid'],repr(info.get('mime')),repr(meta.get('LicenseShortName',{}).get('value')),repr(meta.get('Restrictions',{}).get('value')),repr(meta.get('LicenseUrl',{}).get('value')),info.get('thumburl','')[:64],info.get('descriptionurl','')[:75],bool(wiki.licensed_image(e['image_filename'],[page])),flush=True)
+        except Exception as exc:print('Portrait metadata issue',type(exc).__name__,str(exc)[:65])
