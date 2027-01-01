@@ -96,20 +96,29 @@ if __name__=='__main__':
             print('Feed check', *record)
     audit(snapshot)
 
-    from discover import probe,host
-    def search(row):
-        domain=host(row['url'])
-        result=probe(domain,existing=[row['url']],language=row['language'],
-                     supplied=['https://www.'+domain+path for path in ('/rss.xml','/feed/','/rss.php','/rss/news.xml','/rss/news','/rss/')])
-        print('Alternative',row['url'],result.get('feed'),flush=True)
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        list(pool.map(search,[r for r in snapshot['sources'] if r.get('http_status')==404]))
+    from discover import host,read
+    import collect as c
     from collections import Counter
     identities=json.load(open('wikidata-identities.json'))
-    print('Images',Counter((bool(x.get('image_filename')),bool(x.get('photo')),bool(x.get('photo_checked'))) for x in identities.values()))
+    print('Images',Counter((bool(x.get('image_filename')),bool(x.get('photo')),bool(x.get('photo_checked'))) for x in identities.values()),flush=True)
+    for r in snapshot['sources']:
+        if r['status']=='failed':
+            print('FailedURL',r['url'],[x['url'] for x in snapshot['sources'] if x['status']=='reachable' and host(x['url'])==host(r['url'])][:2],flush=True)
+    def retry(url):
+        try:
+            raw=read(url,host(url))
+            import xml.etree.ElementTree as ET
+            root=ET.fromstring(raw.lstrip())
+            print('ProbeRSS',url,root.tag,len(list(root.iter('item'))),flush=True)
+        except Exception as e:print('RejectRSS',url,str(e)[:35],flush=True)
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        list(pool.map(retry,['https://www.twtd.co.uk/rss.xml','https://www.twtd.co.uk/rss/news.xml','https://www.foot01.com/rss.xml','https://www.foot01.com/flux-rss','https://www.meczyki.pl/rss/aktualnosci','https://www.tycsports.com/rss/ultimas-noticias.xml','https://www.ligainsider.de/rss/news/','https://www.calciomercato.com/rss/news','https://www.calciomercato.com/rss/it','https://www.dailypost.co.uk/sport/football/?service=rss','https://www.espn.co.uk/espn/rss/football/news','https://www.espn.com/espn/rss/soccer/news?region=uk','https://portugoal.net/feed','https://www.fussball.news/rss.xml','https://www.efotbal.cz/rss/news.xml','https://www.fichajes.net/rss.xml','https://www.twtd.co.uk/rss/news','https://www.tycsports.com/rss.xml?section=futbol']))
     import club_snapshots as cs, cProfile,pstats
     profiler=cProfile.Profile()
+    registry=json.load(open('player-registry.json'))
+    snapshot['items']=snapshot['items'][:1000]
     profiler.enable()
-    cs.main()
+    cs.build(snapshot,registry)
+    cs.publish_history_indexes(snapshot['items'],registry=registry)
     profiler.disable()
     pstats.Stats(profiler).strip_dirs().sort_stats('cumulative').print_stats(28)
