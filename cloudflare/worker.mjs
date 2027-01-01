@@ -165,6 +165,21 @@ async function readFeed(response) {
   }
 }
 
+export async function publisherRequest(url,options,request) {
+  const first=await request(url,options)
+  if (![301,302,307,308].includes(first.status)) return first
+  const location=first.headers.get('Location')
+  if (!location) return first
+  const target=new URL(location,url)
+  const host=u=>u.hostname.replace(/^www\./,'')
+  if (target.protocol!=='https:' || target.port || target.username || target.password ||
+      host(target)!==host(new URL(url)) || target.href===url)
+    throw Error('Rejected publisher redirect')
+  await first.body?.cancel()
+  // One redirect only, with the original timeout and no forwarded validators.
+  return request(target.href,{...options,redirect:'manual',headers:{'User-Agent':options.headers['User-Agent']}})
+}
+
 async function poll(db,feed,now,request,limit) {
   const headers = {'User-Agent':'AFTransferPilot/1.0 (RSS reader)'}
   if (feed.etag) headers['If-None-Match'] = feed.etag
@@ -173,7 +188,7 @@ async function poll(db,feed,now,request,limit) {
   const timeout = setTimeout(()=>controller.abort(),8000)
   let response, parsed
   try {
-    response = await request(feed.url,{headers,signal:controller.signal,redirect:'manual'})
+    response = await publisherRequest(feed.url,{headers,signal:controller.signal,redirect:'manual'},request)
     if (response.status === 304 && feed.ok) parsed = {latest:feed.latest,rows:[]}
     else {
       if (response.status !== 200) throw Error('HTTP '+response.status)

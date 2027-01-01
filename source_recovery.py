@@ -2,6 +2,8 @@
 # Alternatives can cover a different section. Keep publisher coverage and URL
 # recovery separate and never copy last_success across endpoints.
 ALTERNATIVES = {
+    'https://www.twtd.co.uk/rss': 'https://www.twtd.co.uk/rss/news',
+    'https://www.efotbal.cz/rss': 'https://www.efotbal.cz/rss/news.xml',
     'https://www.ghanasoccernet.com/feed': 'https://ghanasoccernet.com/category/transfers/feed/',
     'https://www.foot-national.com/rss': 'https://www.foot-national.com/rss/ligue-1.html',
     'https://www.estadiodeportivo.com/rss/': 'https://www.estadiodeportivo.com/sitemaps/rss.xml',
@@ -16,10 +18,14 @@ ALTERNATIVES = {
     'https://www.areanapoli.it/rss/rss.xml': 'https://www.areanapoli.it/rss/feed/Calciomercato.xml',
 }
 
-# Both samples failed, with 404/410 in the second. Pin only alternatives that
-# passed both live checks. Fichajes failed XML validation on the second check.
-# The alternatives were already in discovery. Pin them even if discovery rotates.
+# Same-publisher RSS routes verified by the source checks. Keep each
+# endpoint's own health history and deduplicate existing general routes.
 RETIRED = {
+    'https://www.twtd.co.uk/rss': ('TWTD','English'),
+    'https://www.efotbal.cz/rss': ('efotbal.cz','Czech'),
+    'https://www.fichajes.net/rss/inglaterra': ('Fichajes','Spanish'),
+    'https://www.footballtoday.com/feed/': ('Football Today','English'),
+    'https://bulinews.com/rss': ('Bundesliga News','English'),
     'https://www.foot-national.com/rss': ('foot-national.com', 'French'),
     'https://www.estadiodeportivo.com/rss/': ('estadiodeportivo.com', 'Spanish'),
     'https://www.ajaxshowtime.com/rss': ('ajaxshowtime.com', 'Dutch'),
