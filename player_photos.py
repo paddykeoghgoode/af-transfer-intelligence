@@ -57,7 +57,7 @@ def refresh_active(cache, active):
     now=time.time()
     missing={e['qid']:e for e in cache.values() if e.get('qid') in active
              and not portrait_metadata(e) and now-e.get('active_batch_checked',0)>86400}
-    ids=sorted(missing,key=lambda q:missing[q].get('active_batch_checked',0))[:40]
+    ids=sorted(missing,key=lambda q:missing[q].get('active_batch_checked',0))[:50]
     if not ids:return
     try:
         entities=api('https://www.wikidata.org/w/api.php',
@@ -72,22 +72,24 @@ def refresh_active(cache, active):
         claims=entities[qid].get('claims',{}).get('P18',[])
         names=[c.get('mainsnak',{}).get('datavalue',{}).get('value') for c in claims
                if c.get('rank')!='deprecated']
-        name=next((v for v in names if isinstance(v,str) and v),None)
-        if name:
-            candidates[qid]=name
+        # Check alternatives only from the same entity, within a bounded request budget.
+        choices=list(dict.fromkeys(v for v in names if isinstance(v,str) and v and '|' not in v))[:3]
+        if choices:
+            candidates[qid]=choices
         else:
             entry['active_batch_checked']=now
-    photos=active_photos(candidates.values())
-    for qid,name in candidates.items():
+    files=list(dict.fromkeys(names[0] for names in candidates.values()))
+    files.extend(n for names in candidates.values() for n in names[1:] if n not in files)
+    photos=active_photos(files[:64])
+    for qid,choices in candidates.items():
         entry=missing[qid]
-        if name not in photos:
-            entry['active_batch_checked']=now-23*3600
-            continue
-        if photos[name]:
+        name=next((n for n in choices if photos.get(n)),None)
+        if name:
             entry.update(photo=photos[name],image_filename=name,photo_checked=now)
-        entry['active_batch_checked']=now
+        # Retry incomplete batches in an hour, including alternatives beyond the cap.
+        entry['active_batch_checked']=now if name or all(n in photos for n in choices) else now-23*3600
     print('Active portraits',len(ids),'checked,',len(candidates),'with image claims,',
-          sum(bool(p) for p in photos.values()),'eligible,',len(set(candidates.values())-photos.keys()),'unavailable')
+          sum(bool(p) for p in photos.values()),'eligible,',len(set(files)-photos.keys()),'unavailable')
 
 
 def prepare():
@@ -124,7 +126,7 @@ def main():
         key=hashlib.sha256(url.encode()).hexdigest()[:16]
         existing=next((x for x in root.glob(qid+'-'+key+'.*') if x.suffix in ('.jpg','.png','.webp')),None)
         if existing is None:
-            if attempts>=20:continue
+            if attempts>=32:continue
             attempts+=1
             try:
                 req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})

@@ -13,6 +13,21 @@ from translate import archive_translation, cache_key
 
 
 class ReaderContext(unittest.TestCase):
+    def test_try_another_claim_on_same_player_only(self):
+        from unittest.mock import patch
+        from player_photos import refresh_active
+        def claim(name, rank='normal'):
+            return dict(rank=rank, mainsnak=dict(datavalue=dict(value=name)))
+        claims=[claim('First.jpg'), claim('Old.jpg','deprecated'), claim('Second.jpg')]
+        cache={'a':dict(qid='Q1'), 'b':dict(qid='Q2')}
+        entities={'Q1':dict(claims=dict(P18=claims)), 'Q2':dict(claims=dict(P18=claims[:1]))}
+        photos={'First.jpg':None, 'Second.jpg':dict(filename='Second.jpg')}
+        with patch('wiki_roster.api',return_value=dict(entities=entities)), patch('wiki_roster.active_photos',return_value=photos) as fetch:
+            refresh_active(cache,{'Q1','Q2'})
+        fetch.assert_called_once_with(['First.jpg','Second.jpg'])
+        self.assertEqual(cache['a']['image_filename'],'Second.jpg')
+        self.assertNotIn('photo',cache['b'])
+
     def test_vague_reports_are_prioritised(self):
         title = 'Pochettino hints at contract talks for Manchester United duo'
         self.assertTrue(is_transfer(title))
