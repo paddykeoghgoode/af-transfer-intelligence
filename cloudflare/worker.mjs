@@ -1,3 +1,4 @@
+import {setup,reserve,officialTick,changes} from './runtime.mjs'
 // Fixed publisher list. Neither HTTP clients nor feed entries select fetch targets.
 export const feeds = [
   ['The Peoples Person','https://thepeoplesperson.com/feed/','Manchester United'],
@@ -62,6 +63,7 @@ for (const [alias,club] of Object.entries({
 const clubsPattern = new RegExp('\\b('+[...aliases.keys()].sort((a,b)=>b.length-a.length).join('|')+')\\b','gi')
 const foreignMove = /\b(?:fichaj\w*|traspaso\w*|cedido|mercato|transfert\w*|prêt|calciomercato|prestito|cessione|ingaggio|wechsel\w*|verpflicht\w*|leihe|overstap|huurtransfer|transferência|contrata\w*|empréstimo|bonservis|kiralık)\b/iu
 
+const archiveMs=30*86400000
 const minute = 60000, windowMs = 4320 * minute, maxBytes = 524288
 const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '}
 function clean(value) {
@@ -159,7 +161,7 @@ async function poll(db,feed,now,request,limit) {
       parsed = await parse(await readFeed(response),feed,now)
     }
   } catch (error) {
-    const delay = Math.min(360,feed.interval * 2 ** Math.min(7,(feed.failures||0)+1))
+    const delay = Math.min(90,feed.interval * 2 ** Math.min(7,(feed.failures||0)+1))
     await db.prepare(`INSERT INTO pilot_sources(url,due,checked,failures,error) VALUES(?,?,?,1,?)
       ON CONFLICT(url) DO UPDATE SET due=excluded.due,checked=excluded.checked,
       failures=failures+1,error=excluded.error`).bind(feed.url,now+delay*minute,now,error.message.slice(0,100)).run()
@@ -179,15 +181,19 @@ async function poll(db,feed,now,request,limit) {
   })
   // Hold validators until the entire backlog is durable. A 304 must never hide pending rows.
   const statements = changes.slice(0,limit).map(values=>db.prepare(`INSERT INTO pilot_items VALUES(?,?,?)
-    ON CONFLICT(id) DO UPDATE SET published=excluded.published,payload=excluded.payload
+    ON CONFLICT(id) DO UPDATE SET rowid=(SELECT max(rowid)+1 FROM pilot_items),published=excluded.published,payload=excluded.payload
     WHERE json_extract(payload,'$.source')=json_extract(excluded.payload,'$.source')
     AND payload<>excluded.payload`).bind(...values))
   const validator = (key,old)=>changes.length>limit ? null :
     response.status===304 ? old : response.headers.get(key)?.slice(0,512) || null
+  // Accelerate publishers with a backlog or recent transfer activity. Let quiet feeds rest.
+  const hot=parsed.rows.some(r=>r.kind==='transfer' && Date.parse(r.date)>now-15*minute)
+  const wait=changes.length>limit?2:hot?Math.min(5,feed.interval):
+    parsed.latest<now-6*3600000?Math.min(60,feed.interval*2):feed.interval
   statements.push(db.prepare(`INSERT INTO pilot_sources(url,due,checked,ok,latest,etag,modified)
     VALUES(?,?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET due=excluded.due,checked=excluded.checked,
     ok=excluded.ok,latest=excluded.latest,etag=excluded.etag,modified=excluded.modified,failures=0,error=NULL`)
-    .bind(feed.url,now+feed.interval*minute,now,now,parsed.latest,
+    .bind(feed.url,now+wait*minute,now,now,parsed.latest,
       validator('etag',feed.etag),validator('last-modified',feed.modified)))
   await db.batch(statements)
 }
@@ -203,14 +209,17 @@ export async function tick(env,now,request=fetch) {
   const slot = Math.floor(now/minute)
   const lock = await db.prepare('UPDATE pilot_clock SET minute=? WHERE id=1 AND minute<?').bind(slot,slot).run()
   if (!lock.meta.changes) return
+  await setup(db)
+  if(!await reserve(db,now,true))return
+  if(env.OFFICIAL_NEWS==='true')await officialTick(db,slot,now,request,readFeed)
   await db.prepare(`DELETE FROM pilot_items WHERE rowid IN
-    (SELECT rowid FROM pilot_items WHERE published<? ORDER BY published LIMIT 8)`).bind(now-windowMs).run()
+    (SELECT rowid FROM pilot_items WHERE published<? ORDER BY published LIMIT 8)`).bind(now-archiveMs).run()
   const due = (await sources(db)).filter(f=>!f.due || f.due<=now)
     .sort((a,b)=>(a.due||0)-(b.due||0) || a.interval-b.interval)
-  // Three parallel requests, at most eight item mutations in total.
-  const batch = due.slice(0,3)
+  // At most eight report mutations, including when a fourth catch-up slot is used.
+  const batch = due.slice(0,env.FAST_POLL==='true'?4:3)
   await Promise.all(batch.map((feed,i)=>poll(db,feed,now,request,
-    batch.length < 3 ? 4 : i === slot%3 ? 2 : 3)))
+    batch.length===4 ? 2 : batch.length < 3 ? 4 : i === slot%3 ? 2 : 3)))
 }
 
 const iso = value=>value ? new Date(value).toISOString() : null
@@ -221,7 +230,14 @@ export default {
   async fetch(request,env) {
     if (!env.EXPORT_TOKEN || request.headers.get('Authorization') !== 'Bearer '+env.EXPORT_TOKEN)
       return new Response('Unauthorised',{status:401})
-    if (request.method !== 'GET' || new URL(request.url).pathname !== '/pilot/data.json')
+    const url=new URL(request.url)
+    if(request.method==='GET' && url.pathname==='/pilot/changes'){
+      const db=env.DB, now=Date.now()
+      await setup(db)
+      if(!await reserve(db,now,false))return new Response('Daily budget reached',{status:429})
+      return changes(db,url.searchParams,now,await sources(db))
+    }
+    if (request.method !== 'GET' || url.pathname !== '/pilot/data.json')
       return new Response('Not found',{status:404})
     const cursor = new URL(request.url).searchParams.get('cursor')
     if (cursor !== null && !/^[0-9]{13}:[a-f0-9]{20}$/.test(cursor))
