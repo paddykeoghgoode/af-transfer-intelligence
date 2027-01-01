@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 import collect
 import club_snapshots
+from enrich import enrich_data
 
 
 def export(data, dest):
@@ -20,6 +21,7 @@ def export(data, dest):
     if not rows:
         raise ValueError('No usable pilot rows')
     data['items'] = rows
+    enrich_data(data, {})
     data['source_health'] = collect.source_health(data['sources'], [], now)
     registry = ROOT.parent / 'player-registry.json'
     feeds = club_snapshots.build(data, json.loads(registry.read_text()) if registry.exists() else {})

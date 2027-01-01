@@ -89,13 +89,15 @@ test('Atom, related clubs, unsafe and oversized feeds',async()=>{
 
 test('existing Python snapshot builder consumes the Worker output',async()=>{
   const env=fixture()
-  await tick(env,now,async()=>new Response(feed()))
+  await tick(env,now,async()=>new Response(feed(1,'Manchester United interested in signing Jean-Philippe Mateta')))
   const result=spawnSync('python3',['-c',`
 import tempfile, json, sys
 from pathlib import Path
 from cloudflare.export import export
 with tempfile.TemporaryDirectory() as d:
     export(json.load(sys.stdin),Path(d))
+    rows=json.loads((Path(d)/'data.json').read_text())['items']
+    assert any('Jean-Philippe Mateta' in row.get('possible_players',[]) for row in rows), rows[0]
     assert json.loads((Path(d)/'clubs/manchester-united.json').read_text())['items']
 `],{input:await (await get(env)).text(),cwd:new URL('../',import.meta.url),encoding:'utf8'})
   assert.equal(result.status,0,result.stderr)

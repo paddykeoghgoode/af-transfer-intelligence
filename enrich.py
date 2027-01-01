@@ -91,9 +91,16 @@ def attribute_group(club, player, rows):
 
 
 def main():
-    p=Path("data.json"); d=json.loads(p.read_text()); groups=defaultdict(list)
+    p=Path("data.json"); d=json.loads(p.read_text())
     state=Path("discovery-state.json")
     discovery=json.loads(state.read_text()) if state.exists() else {}
+    enrich_data(d, discovery)
+    p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
+
+
+def enrich_data(d, discovery):
+    """Apply identical headline analysis to the public wire and private snapshots."""
+    groups=defaultdict(list)
     for s in d["sources"]:
         h=(urlsplit(s["url"]).hostname or "").removeprefix("www.")
         s["country"]=publisher_country(h)
@@ -120,5 +127,5 @@ def main():
     for (club,player),rows in groups.items():
         attribute_group(club,player,rows)
     d["discovery_summary"]={"tested":len(discovery),"validated":sum(bool(v.get("feed")) for v in discovery.values())}
-    p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
+
 if __name__=="__main__": main()
