@@ -201,3 +201,22 @@ test('production rotation covers all publishers and all official clubs within th
   assert.ok(feeds.every(f=>seen.has(f.url)))
   assert.equal(env.sql.prepare('SELECT count(*) n FROM af_runtime WHERE length(name)=3').get().n,20)
 })
+
+import {publisherRequest} from './worker.mjs'
+test('same publisher redirects only, one hop and no forwarded validators',async()=>{
+  for(const [location,ok] of [['https://www.example.org/rss',true],['/rss',true],['http://example.org/',false],['https://evil.example.org',false],['https://example.org:8080',false]]){
+    const calls=[]
+    const run=()=>publisherRequest('https://example.org/feed',{headers:{'User-Agent':'reader','If-None-Match':'a'},redirect:'manual'},async(u,o)=>{
+      calls.push(o)
+      return new Response(null,{status:308,headers:{location}})
+    })
+    if(ok){
+      await run()
+      assert.equal(calls.length,2)
+      assert.deepEqual(calls[1].headers,{'User-Agent':'reader'})
+    }else{
+      await assert.rejects(run)
+      assert.equal(calls.length,1)
+    }
+  }
+})

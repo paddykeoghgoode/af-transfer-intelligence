@@ -32,7 +32,7 @@ def probe(domain, existing=(), language=None, extra=False, supplied=()):
     from collect import is_transfer,article_date,article_link,NOW,CLUB_SOURCES,excluded
     specialist=any(domain in ds for ds in CLUB_SOURCES.values())
     transfer_words=re.compile(r"\b(rumou?rs?|swoop|linked|interest|deal|agreement|offer|oferta|inter[eé]s|fichar|refuerzo|refor[cç]o|contrataci[oó]n|trattativa|acquisto|rinnovo|cessioni|arriv[eé]e|d[eé]part|recrue|recrutement|verpflichtung|neuzugang|ger[uü]cht|geruchten|aanwinst|overeenkomst)\b",re.I)
-    deadline=time.monotonic()+35
+    deadline=time.monotonic()+float(os.environ.get("AF_PROBE_SECONDS","35"))
     for base in ("https://"+domain,"https://www."+domain):
         links=Links()
         try: links.feed(read(base,domain).decode("utf-8","replace"))
@@ -94,7 +94,17 @@ def main():
     snapshot=Path('data.json')
     previous=json.loads(snapshot.read_text()) if snapshot.exists() else {}
     known={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='reachable'}
-    failed={host(f['url']) for f in previous.get('sources',[]) if f.get('status')=='failed'}-known
+    # Don't double down on access restrictions or rate limits. Keep these
+    # endpoints visible to the regular collector with the original error.
+    failed_urls={}
+    for row in previous.get('sources',[]):
+        domain=host(row['url'])
+        if row.get('status')!='failed': continue
+        if row.get('http_status') in (401,403,429):
+            known.add(domain)
+        else:
+            failed_urls.setdefault(domain,[]).append(row['url'])
+    failed=set(failed_urls)-known
     specialists={d for ds in CLUB_SOURCES.values() for d in ds}
     domains=list(dict.fromkeys(sorted(failed)+domains+sorted(preferred)))
     failed_lang={host(f["url"]):f.get("language") for f in previous.get("sources",[]) if f.get("status")=="failed"}
@@ -104,7 +114,8 @@ def main():
     limit=int(os.environ.get("AF_DISCOVERY_BATCH","120"))
     batch=priority_batch(priority+[d for d in ordered if d not in priority],preferred,limit)
     with ThreadPoolExecutor(max_workers=24) as pool:
-        for d,result in zip(batch,pool.map(lambda d:probe(d,language=failed_lang.get(d)),batch)):
+        for d,result in zip(batch,pool.map(lambda d:probe(d,existing=failed_urls.get(d,()),language=failed_lang.get(d),
+                supplied=['https://www.'+d+path for path in ('/rss/news.xml','/rss.xml','/feed/','/rss.php')] if d in failed else []),batch)):
             if result.get("feed") or not state.get(d,{}).get("feed"): state[d]=result
             else: state[d]["checked"]=result["checked"]
     # Explicit publisher URLs supplied by the editor; same validation as discovery.

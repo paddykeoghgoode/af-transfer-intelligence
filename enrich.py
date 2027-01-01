@@ -1,3 +1,4 @@
+from functools import lru_cache
 import json,re,unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -42,6 +43,7 @@ def report_league(row):
         return LEAGUE[row["club"]] if LEAGUE.get(row["club"])=="NWSL" else "Women's football / unclassified"
     canonical={"West Ham United":"West Ham","Tottenham Hotspur":"Tottenham","AFC Bournemouth":"Bournemouth"}
     return LEAGUE.get(canonical.get(row["club"],row["club"]),"Other / unclassified")
+@lru_cache(maxsize=65536)
 def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower().replace("’","'")) if not unicodedata.combining(c))
 # Capitalized-word runs with optional surname particles; still a heuristic, not entity verification.
 NAME_PARTICLES={"de","da","do","dos","das","del","di","van","von","der","den","al","bin","la","le","du"}

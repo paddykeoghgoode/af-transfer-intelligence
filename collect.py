@@ -2,6 +2,7 @@ import concurrent.futures as cf
 import datetime as dt
 import email.utils
 import hashlib
+from functools import lru_cache
 from league_desks import league_desks
 import html
 import os
@@ -252,7 +253,16 @@ def fetch(feed):
                 return reuse(*cached[:2])
             validators={'If-None-Match':headers.get('ETag'),'If-Modified-Since':headers.get('Last-Modified')}
         cacheable=True
-        root=ET.fromstring(raw.lstrip())
+        try:
+            root=ET.fromstring(raw.lstrip())
+        except ET.ParseError:
+            # Tolerate bare query-string ampersands without changing CDATA or
+            # resolving unknown entities. All other malformed XML still fails.
+            if b'<![CDATA[' in raw or b'<!ENTITY' in raw.upper():
+                raise
+            repaired=re.sub(rb'&(?=[A-Za-z0-9_.-]{1,64}=)',b'&amp;',raw)
+            if repaired==raw:raise
+            root=ET.fromstring(repaired.lstrip())
         if root.tag.split('}')[-1] not in ('rss','feed','RDF'):
             source['failure_detail']='not_feed'
             raise ValueError('not a feed')
@@ -542,8 +552,12 @@ for old_url, replacement in ALTERNATIVES.items():
 
 def off_topic_transfer(row):
     """Apply the same checks to incoming, retained and historical feed rows."""
-    title=html.unescape(row.get('title') or '')
-    summary=html.unescape(row.get('snippet') or '')
+    return topic_check(row.get('title') or '',row.get('snippet') or '',row.get('club'),row.get('article_direction'))
+
+@lru_cache(maxsize=65536)
+def topic_check(headline,snippet,club,direction):
+    title=html.unescape(headline)
+    summary=html.unescape(snippet)
     # An article in a transfer section still needs to be about a current move.
     if re.search(r"\b(?:red card tackle|duels won|finest game|(?:breathless|goalless) draw|recurring [\w ]+ problem|things (?:we )?(?:spotted|learned)|player ratings|match reaction|post[- ]match verdict|highlights? and goals|starting (?:xi|line[- ]?up)|predicted (?:xi|line[- ]?up)|player of the match)\b",title,re.I):
         if (not is_transfer(title) and not is_transfer(summary)
@@ -563,7 +577,6 @@ def off_topic_transfer(row):
         return True
     if title.count(',')>=2 and re.search(r'(?:&|and) more[.!…]*$',title,re.I):
         return True
-    club=row.get('club')
     pattern=CLUBS.get(club)
     if not pattern or club=='Other clubs':return False
     text=title+' '+summary
@@ -572,7 +585,7 @@ def off_topic_transfer(row):
     if re.search(pattern,active,re.I):return False
     if active!=text:return True
     # Feed tags alone cannot add a third club to a two-club story.
-    if row.get('article_direction') in ('arrival','departure'):return False
+    if direction in ('arrival','departure'):return False
     return sum(bool(m.search(title)) for m in STORY_TEAMS)>=2
 
 STORY_TEAMS=[re.compile(p,re.I) for c,p in CLUBS.items() if c!='Other clubs']

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'transfer_ledger.py', 'reviewed_moves.json', 'transfer_observations.py', 'transfer_research.py', 'transfer-reviews.json', 'article_extract.py', 'article_enrich.py', 'wiki_roster.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
+    paths: ['index.html', 'profiles.js', 'history.js', 'history.py', 'collect.py', 'discover.py', 'translate.py', 'enrich.py', 'club_snapshots.py', 'freshness.py', 'player_photos.py', 'transfer_ledger.py', 'reviewed_moves.json', 'transfer_observations.py', 'transfer_research.py', 'transfer-reviews.json', 'article_extract.py', 'article_enrich.py', 'wiki_roster.py', 'discovery-domains.txt', 'tests/**', '.github/workflows/collect.yml']
   schedule:
     - cron: '2,17,32,47 * * * *'
     - cron: '12,27,42,57 * * * *'
@@ -59,18 +59,22 @@ jobs:
       - name: Generate club snapshots and validate candidates for the next run
         env:
           DISCOVER: ${{ (github.event_name != 'schedule' && github.event_name != 'repository_dispatch') || github.event.schedule == '7,22,37,52 * * * *' }}
+          AF_PROBE_SECONDS: '10'
           AF_DISCOVERY_BATCH: '10'
           AF_EXTRA_BATCH: '3'
         run: |
           # Both read the finished snapshot. Only discovery writes discovery-state.json.
           if [ "$DISCOVER" = true ]; then
-            timeout -k 5s 90s python3 discover.py &
+            timeout -k 5s 50s python3 discover.py &
             probe=$!
           fi
           python3 club_snapshots.py
           if [ -n "${probe:-}" ]; then
             wait "$probe" || echo "::warning::Publisher discovery failed or timed out. Continuing with existing feeds."
           fi
+      - name: Check Commons metadata for active player IDs
+        continue-on-error: true
+        run: timeout 25s python3 -c 'from player_photos import prepare; prepare()'
       - name: Save snapshot and history
         run: |
           git config user.name "AF collection bot"

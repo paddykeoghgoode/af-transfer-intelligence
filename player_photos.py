@@ -22,6 +22,51 @@ def priorities(folder=Path('clubs')):
             if isinstance(pid,str) and pid.startswith('wikidata:Q'):active.add(pid.split(':')[1])
     return active
 
+def refresh_active(cache, active):
+    """Only use Commons images claimed by an already matched Wikidata identity."""
+    from wiki_roster import api, resolve_photo
+    now=time.time()
+    missing={e['qid']:e for e in cache.values() if e.get('qid') in active
+             and not e.get('photo') and now-e.get('active_checked',0)>86400}
+    ids=sorted(missing,key=lambda q:missing[q].get('active_checked',0))[:40]
+    if not ids:return
+    try:
+        entities=api('https://www.wikidata.org/w/api.php',
+                     {'action':'wbgetentities','ids':'|'.join(ids),'props':'claims'})['entities']
+    except (OSError,ValueError,KeyError):
+        print('Active portrait metadata unavailable')
+        return
+    attempts=0
+    for qid in ids:
+        entry=missing[qid]
+        if qid not in entities or 'redirects' in entities[qid]:continue
+        claims=entities[qid].get('claims',{}).get('P18',[])
+        names=[c.get('mainsnak',{}).get('datavalue',{}).get('value') for c in claims
+               if c.get('rank')!='deprecated']
+        name=next((v for v in names if isinstance(v,str) and v),None)
+        if name:
+            if attempts>=6:continue
+            attempts+=1
+            try:
+                photo=resolve_photo(name)
+                if photo:
+                    entry.update(photo=photo,image_filename=name,photo_checked=now)
+            except (OSError,ValueError,KeyError):
+                entry['active_checked']=now-23*3600
+                continue
+        entry['active_checked']=now
+    print('Active portrait requests',attempts,'of',len(ids),'unchecked identities')
+
+
+def prepare():
+    path=Path('wikidata-identities.json')
+    cache=json.loads(path.read_text())
+    refresh_active(cache,priorities())
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(cache,ensure_ascii=False,indent=2))
+    tmp.replace(path)
+
+
 def main():
     root=Path('player-photos');root.mkdir(exist_ok=True)
     index={}
@@ -40,6 +85,8 @@ def main():
         if not trusted(url,'upload.wikimedia.org') or not trusted(source,'commons.wikimedia.org'):continue
         author=plain(p.get('author_html',''))
         license_url=p.get('license_url','')
+        if license_url.startswith('http://creativecommons.org/'):
+            license_url='https:'+license_url[5:]
         if not author or not trusted(license_url,'creativecommons.org'):continue
         import hashlib
         key=hashlib.sha256(url.encode()).hexdigest()[:16]
@@ -60,6 +107,7 @@ def main():
             except (OSError,ValueError):continue
             finally:time.sleep(0.5)
         index['wikidata:'+qid]={'file':existing.name,'author':author,'license':p['license'],'license_url':license_url,'source_url':source}
+    print('Active IDs with image claims:',len({e['qid'] for e in entries if e.get('qid') in active and e.get('image_filename')}))
     print('Portraits indexed:',len(index),'active:',sum('wikidata:'+qid in index for qid in active),'of',len(active))
     tmp=root/'index.tmp';tmp.write_text(json.dumps(index,ensure_ascii=False));tmp.replace(root/'index.json')
 if __name__=='__main__':main()

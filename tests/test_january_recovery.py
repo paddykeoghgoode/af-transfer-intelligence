@@ -76,7 +76,11 @@ class Recovery(unittest.TestCase):
                 rows,state=collect.fetch(('Test','English','https://example.test/feed'))
                 self.assertEqual((rows,state['status'],state['failure_detail']),([], 'failed',reason))
 
-    def test_unstable_alternative_stays_under_review(self):
-        self.assertNotIn('https://www.fichajes.net/rss/inglaterra', RETIRED)
+    def test_revalidated_alternatives_are_unique(self):
+        keys=[collect.feed_key(feed[2]) for feed in collect.FEEDS]
+        for old in ('https://www.fichajes.net/rss/inglaterra','https://www.efotbal.cz/rss','https://www.twtd.co.uk/rss'):
+            self.assertIn(old,RETIRED)
+            self.assertNotIn(collect.feed_key(old),keys)
+            self.assertEqual(keys.count(collect.feed_key(ALTERNATIVES[old])),1)
         self.assertTrue(all(collect.feed_key(old)[0] == collect.feed_key(ALTERNATIVES[old])[0]
                             for old in RETIRED))
