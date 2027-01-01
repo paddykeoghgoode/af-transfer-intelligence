@@ -1,4 +1,65 @@
 {
+  "marcos senesi": {
+    "aliases": [
+      "Marcos Senesi"
+    ],
+    "clubs_linked": [
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marcos Senesi",
+    "candidate_key": "marcos senesi",
+    "wiki_memberships": {
+      "Tottenham Hotspur F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+        "observed_at": "2026-12-31T02:41:19.590513+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marcos_Senesi",
+        "position": "DF"
+      }
+    },
+    "current_club": "Tottenham Hotspur F.C.",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q23413053": {
+        "image_filename": "Marcos Senesi Argentina v Spain 19 July 2026-266.jpg",
+        "qid": "Q23413053",
+        "name": "Marcos Senesi",
+        "aliases": [
+          "Marcos Nicolas Senesi Baron"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q23413053",
+        "checked": 1798228869.0680606,
+        "birth_dates": [
+          {
+            "time": "+1997-05-10T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q414"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q23413053",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:19.832915+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T20:40:29+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q23413053",
+      "club": "Tottenham Hotspur F.C.",
+      "date": "2026-12-31T02:41:19.590513+00:00"
+    }
+  },
   "darwin nunez": {
     "aliases": [
       "Darwin Nunez",
@@ -167,6 +228,148 @@
       "id": "wikidata:Q72603655",
       "club": "Manchester United F.C.",
       "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
+  "rui silva": {
+    "aliases": [
+      "Rui Silva"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "display_name": "Rui Silva",
+    "candidate_key": "rui silva",
+    "wiki_memberships": {
+      "Sporting CP": {
+        "source": "https://en.wikipedia.org/wiki/Sporting_CP",
+        "observed_at": "2026-12-30T15:07:00.158801+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Rui_Silva_(footballer,_born_1994)",
+        "position": "GK"
+      }
+    },
+    "current_club": "Sporting CP",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q16236537": {
+        "qid": "Q16236537",
+        "name": "Rui Silva",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q16236537",
+        "checked": 1798107445.679083,
+        "birth_dates": [
+          {
+            "time": "+1994-02-07T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q45"
+        ],
+        "position_ids": [
+          "Q201330"
+        ],
+        "player_id": "wikidata:Q16236537",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:30.225396+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T20:35:00+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q16236537",
+      "club": "Sporting CP",
+      "date": "2026-12-30T15:07:00.158801+00:00"
+    }
+  },
+  "vangelis pavlidis": {
+    "aliases": [
+      "Vangelis Pavlidis"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Aston Villa",
+      "Barcelona",
+      "Benfica",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "vangelis pavlidis",
+    "display_name": "Vangelis Pavlidis",
+    "current_club": "SL Benfica",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T20:30:41+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "SL Benfica": {
+        "source": "https://en.wikipedia.org/wiki/SL_Benfica",
+        "observed_at": "2026-12-30T15:06:58.805579+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Vangelis_Pavlidis",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q24231840": {
+        "qid": "Q24231840",
+        "name": "Vangelis Pavlidis",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q24231840",
+        "checked": 1798107444.1814864,
+        "birth_dates": [
+          {
+            "time": "+1998-11-21T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q41"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q24231840",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:28.653711+00:00"
+      }
+    },
+    "membership_claims": {
+      "caughtoffside.com": {
+        "club": "Benfica",
+        "date": "2027-01-01T06:50:31+00:00",
+        "url": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Benfica",
+        "date": "2027-01-01T16:16:58+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+        "evidence": "publisher_description"
+      },
+      "the4thofficial.net": {
+        "club": "Benfica",
+        "date": "2027-01-01T20:30:41+00:00",
+        "url": "https://the4thofficial.net/2027/01/aston-villa-linked-with-85m-striker-should-they-move-in-january/",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q24231840",
+      "club": "SL Benfica",
+      "date": "2026-12-30T15:06:58.805579+00:00"
     }
   },
   "marcus rashford": {
@@ -6093,83 +6296,6 @@
       "id": "wikidata:Q18224850",
       "club": "Valencia CF",
       "date": "2026-12-29T23:35:46.316944+00:00"
-    }
-  },
-  "vangelis pavlidis": {
-    "aliases": [
-      "Vangelis Pavlidis"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Barcelona",
-      "Benfica",
-      "Manchester United",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "vangelis pavlidis",
-    "display_name": "Vangelis Pavlidis",
-    "current_club": "SL Benfica",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T16:16:58+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "SL Benfica": {
-        "source": "https://en.wikipedia.org/wiki/SL_Benfica",
-        "observed_at": "2026-12-30T15:06:58.805579+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Vangelis_Pavlidis",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q24231840": {
-        "qid": "Q24231840",
-        "name": "Vangelis Pavlidis",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q24231840",
-        "checked": 1798107444.1814864,
-        "birth_dates": [
-          {
-            "time": "+1998-11-21T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q41"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q24231840",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:28.653711+00:00"
-      }
-    },
-    "membership_claims": {
-      "caughtoffside.com": {
-        "club": "Benfica",
-        "date": "2027-01-01T06:50:31+00:00",
-        "url": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Benfica",
-        "date": "2027-01-01T16:16:58+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q24231840",
-      "club": "SL Benfica",
-      "date": "2026-12-30T15:06:58.805579+00:00"
     }
   },
   "sebastiano esposito": {
@@ -156192,58 +156318,6 @@
       "date": "2026-12-30T15:07:00.158801+00:00"
     }
   },
-  "rui silva": {
-    "aliases": [
-      "Rui Silva"
-    ],
-    "clubs_linked": [],
-    "identity_status": "verified",
-    "display_name": "Rui Silva",
-    "candidate_key": "rui silva",
-    "wiki_memberships": {
-      "Sporting CP": {
-        "source": "https://en.wikipedia.org/wiki/Sporting_CP",
-        "observed_at": "2026-12-30T15:07:00.158801+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Rui_Silva_(footballer,_born_1994)",
-        "position": "GK"
-      }
-    },
-    "current_club": "Sporting CP",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q16236537": {
-        "qid": "Q16236537",
-        "name": "Rui Silva",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q16236537",
-        "checked": 1798107445.679083,
-        "birth_dates": [
-          {
-            "time": "+1994-02-07T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q45"
-        ],
-        "position_ids": [
-          "Q201330"
-        ],
-        "player_id": "wikidata:Q16236537",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:30.225396+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q16236537",
-      "club": "Sporting CP",
-      "date": "2026-12-30T15:07:00.158801+00:00"
-    }
-  },
   "sergi altimira": {
     "aliases": [
       "Sergi Altimira"
@@ -261000,61 +261074,6 @@
     },
     "portrait_claim": {
       "id": "wikidata:Q15915040",
-      "club": "Tottenham Hotspur F.C.",
-      "date": "2026-12-31T02:41:19.590513+00:00"
-    }
-  },
-  "marcos senesi": {
-    "aliases": [
-      "Marcos Senesi"
-    ],
-    "clubs_linked": [],
-    "identity_status": "verified",
-    "display_name": "Marcos Senesi",
-    "candidate_key": "marcos senesi",
-    "wiki_memberships": {
-      "Tottenham Hotspur F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
-        "observed_at": "2026-12-31T02:41:19.590513+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marcos_Senesi",
-        "position": "DF"
-      }
-    },
-    "current_club": "Tottenham Hotspur F.C.",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q23413053": {
-        "image_filename": "Marcos Senesi Argentina v Spain 19 July 2026-266.jpg",
-        "qid": "Q23413053",
-        "name": "Marcos Senesi",
-        "aliases": [
-          "Marcos Nicolas Senesi Baron"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q23413053",
-        "checked": 1798228869.0680606,
-        "birth_dates": [
-          {
-            "time": "+1997-05-10T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q414"
-        ],
-        "position_ids": [
-          "Q336286"
-        ],
-        "player_id": "wikidata:Q23413053",
-        "source": "wikidata",
-        "observed_at": "2026-12-25T16:14:19.832915+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q23413053",
       "club": "Tottenham Hotspur F.C.",
       "date": "2026-12-31T02:41:19.590513+00:00"
     }
