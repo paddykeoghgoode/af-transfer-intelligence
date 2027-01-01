@@ -1729,6 +1729,9 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     registry=registry or {}
     import hashlib
     from history import atomic_write
+    from translate import archive_translation
+    cache_path=Path('translation-cache.json')
+    translations=json.loads(cache_path.read_text()) if cache_path.exists() else {}
     groups={}
     linked={}
     group_names={}
@@ -1749,6 +1752,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
                 row[text_field]=' '.join(html.unescape(row[text_field]).split())
         if off_topic_transfer(row):continue
         seen.add((club,key))
+        archive_translation(row,translations)
         row=summary_subject(archive_subject(row,registry),roster)
         row['direction'],row['report_type']=classify(row)
         row['players']=player_links(row,registry)
@@ -1823,6 +1827,13 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
             indexes.setdefault('fpl_codes',{})[str(code)]=key
             latest=groups['players',key][0]['player_identity']
             info['fpl_code']=code
+            # Reuse the feed's verified club + identity bridge, never a name-only photo.
+            entry=registry.get(norm(info['name']),{})
+            if latest.get('current_club') and latest.get('player_code')==code:
+                card=dict(player_metadata_source='official_fpl',player_id=latest.get('player_id'),
+                          player_current_club=latest['current_club'])
+                portrait=verified_portrait(card,entry,datetime.now(timezone.utc))
+                if portrait:info['portrait_id']=portrait
             info['squad']={'club':latest.get('current_club'),'position':latest.get('position'),
                            'observed':latest.get('observed_at'),'source':'FPL'}
             continue

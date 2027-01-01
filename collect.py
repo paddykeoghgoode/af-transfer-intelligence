@@ -121,6 +121,8 @@ def is_transfer(title,url="",feed_url=""):
     # Some transfer categories also syndicate unrelated match reactions.
     if "/reactions/" in urllib.parse.urlsplit(url).path:
         feed_url=""
+    if re.search(r"\bcontract talks\b", title, re.I) and not re.search(r"\b(?:manager|coach|boss|sponsor|broadcast)\b", title, re.I):
+        return True
     return bool(TRANSFER.search(title) or TRANSFER_PHRASES.search(title) or MOVE_PHRASES.search(title) or WINDOW_NEWS.search(title) or
         any(TRANSFER_PATH.search(urllib.parse.urlsplit(link).path) for link in (url,feed_url) if link))
 

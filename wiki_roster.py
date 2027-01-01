@@ -97,7 +97,7 @@ def licensed_image(filename,pages):
             source=info.get('descriptionurl','')
             if not url.startswith(('https://upload.wikimedia.org/','https://thumb.wikimedia.org/wikipedia/commons/thumb/')) or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
             if info.get('mime') not in ('image/jpeg','image/png','image/webp'):continue
-            author=value('Artist')
+            author=value('Attribution') or value('Artist')
             if not author or not value('LicenseUrl'):continue
             return {'filename':filename,'thumbnail_url':url,'source_url':source,'license':license,'license_url':value('LicenseUrl'),'author_html':author,'attribution_required':value('AttributionRequired'),'checked':time.time()}
     return None
