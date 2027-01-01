@@ -45,7 +45,26 @@ export const feeds = [
   ["Transfermarkt de", "https://www.transfermarkt.de/rss/news", null, 45, "German"],
   ["Transfermarkt it", "https://www.transfermarkt.it/rss/news", null, 45, "Italian"],
   ["Transfermarkt es", "https://www.transfermarkt.es/rss/news", null, 45, "Spanish"],
-  ["Transfermarkt pt", "https://www.transfermarkt.pt/rss/news", null, 45, "Portuguese"]
+  ["Transfermarkt pt", "https://www.transfermarkt.pt/rss/news", null, 45, "Portuguese"],
+  // Additional regional and national desks share the existing four production slots.
+  ["Manchester Evening News MUFC Transfers","https://www.manchestereveningnews.co.uk/all-about/manchester-united-transfer-news?service=rss","Manchester United",24],
+  ["Manchester Evening News City Transfers","https://www.manchestereveningnews.co.uk/all-about/manchester-city-transfer-news?service=rss","Manchester City",24],
+  ["Liverpool Echo LFC Transfers","https://www.liverpoolecho.co.uk/all-about/liverpool-fc-transfer-news?service=rss","Liverpool",24],
+  ["Liverpool Echo Everton Transfers","https://www.liverpoolecho.co.uk/all-about/everton-fc-transfer-news?service=rss","Everton",24],
+  ["Teamtalk","https://www.teamtalk.com/feed",null,24],
+  ["CaughtOffside","https://www.caughtoffside.com/feed/",null,24],
+  ["Football Insider","https://www.footballinsider247.com/feed/",null,24],
+  ["Football365","https://www.football365.com/feed",null,24],
+  ["Inside Futbol","https://insidefutbol.com/feed/",null,24],
+  ["The Hard Tackle","https://thehardtackle.com/feed/",null,24],
+  ["The Chelsea Chronicle","https://www.thechelseachronicle.com/feed/","Chelsea",24],
+  ["Goodison News","https://www.goodisonnews.com/feed/","Everton",24],
+  ["Football FanCast","https://www.footballfancast.com/feed/",null,24],
+  ["Now Arsenal","https://www.nowarsenal.com/feed/","Arsenal",24],
+  ["MOT Leeds News","https://motleedsnews.com/feed/","Leeds United",24],
+  ["Sports Mole","https://sportsmole.co.uk/football/rss.xml",null,24],
+  ["FootballTransfers","https://footballtransfers.com/feed/",null,24],
+  ["Stretty News","https://strettynews.com/feed/","Manchester United",24]
 ].map(([title,url,club,interval=club ? 5 : 15,language='English']) => ({title,url,club,interval,language}))
 
 const clubNames = [...new Set(feeds.map(f=>f.club).filter(Boolean).concat([

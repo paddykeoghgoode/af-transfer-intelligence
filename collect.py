@@ -177,13 +177,15 @@ def transient_error(error):
             or isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
 
 
-def cached_feed(path, digest, now):
+def cached_feed(path, digest, now, validators=None):
     """Reuse only an identical response. Re-evaluate the rolling publication boundary."""
     try:
         if path.stat().st_size>4000000:
             return None
         entry=json.loads(path.read_text())
-        if entry['digest']!=digest or not now-dt.timedelta(hours=6)<date(entry['at'])<=now:
+        if digest is not None and entry['digest']!=digest:
+            return None
+        if not now-dt.timedelta(hours=6)<date(entry['at'])<=now:
             return None
         latest=date(entry['latest'])
         if latest is None or latest>now+dt.timedelta(minutes=10):
@@ -194,6 +196,12 @@ def cached_feed(path, digest, now):
                 return None
             if now-dt.timedelta(days=3)<=date(row['date'])<=now+dt.timedelta(minutes=10):
                 rows.append(row)
+        if validators is not None:
+            for header in ('If-None-Match','If-Modified-Since'):
+                value=entry.get('validators',{}).get(header)
+                if isinstance(value,str) and 0<len(value)<=512 and value.isascii() and value.isprintable():
+                    validators[header]=value
+            return rows,latest,entry['digest']
         return rows,latest
     except (OSError,ValueError,TypeError,KeyError,AttributeError):
         return None
@@ -204,14 +212,31 @@ def fetch(feed):
     source = dict(title=name, language=lang, url=url, status="failed", reports=0,
                   attempts=0, freshness="unknown", latest_entry=None)
     try:
+        def reuse(rows, latest, validated=False):
+            return rows,dict(source,status='reachable',reports=len(rows),latest_entry=latest.isoformat(),
+                             freshness='recent' if latest>=NOW-dt.timedelta(days=3) else 'stale',
+                             reused=True,not_modified=validated)
+        cache_path=None
+        cached=None
+        validators={}
+        if os.getenv('AF_RSS_CACHE')=='1':
+            cache_path=Path('.af-rss')/(hashlib.sha256(json.dumps(list(feed)).encode()).hexdigest()+'.json')
+            cached=cached_feed(cache_path,None,NOW,validators)
         req=urllib.request.Request(url,headers={"User-Agent":"AFTransferPrototype/0.2 (RSS reader)"})
+        if cached:
+            for key,value in validators.items():
+                req.add_unredirected_header(key,value)
         for attempt in (1, 2):
             source["attempts"] = attempt
             try:
                 with urllib.request.urlopen(req, timeout=12) as response:
                     raw = response.read(2000001)
+                    headers=getattr(response,'headers',{}) or {}
                 break
             except OSError as error:
+                if isinstance(error, urllib.error.HTTPError) and error.code==304 and cached and validators:
+                    error.close()
+                    return reuse(*cached[:2],validated=True)
                 if attempt == 2 or not transient_error(error):
                     raise
                 time.sleep(1)
@@ -221,17 +246,13 @@ def fetch(feed):
         if b"<!DOCTYPE" in raw.upper():
             source['failure_detail']='doctype'
             raise ValueError('unsafe XML')
-        cache_path=None
-        if os.getenv('AF_RSS_CACHE')=='1':
-            cache_path=Path('.af-rss')/(hashlib.sha256(json.dumps(list(feed)).encode()).hexdigest()+'.json')
+        if cache_path:
             digest=hashlib.sha256(raw).hexdigest()
-            cached=cached_feed(cache_path,digest,NOW)
-            if cached is not None:
-                rows,latest=cached
-                return rows,dict(source,status='reachable',reports=len(rows),latest_entry=latest.isoformat(),
-                                 freshness='recent' if latest>=NOW-dt.timedelta(days=3) else 'stale',reused=True)
+            if cached and cached[2]==digest:
+                return reuse(*cached[:2])
+            validators={'If-None-Match':headers.get('ETag'),'If-Modified-Since':headers.get('Last-Modified')}
         cacheable=True
-        root=ET.fromstring(raw)
+        root=ET.fromstring(raw.lstrip())
         if root.tag.split('}')[-1] not in ('rss','feed','RDF'):
             source['failure_detail']='not_feed'
             raise ValueError('not a feed')
@@ -272,7 +293,7 @@ def fetch(feed):
         if cache_path and latest and cacheable:
             try:
                 cache_path.parent.mkdir(exist_ok=True)
-                write_snapshot(cache_path,dict(digest=digest,at=NOW.isoformat(),latest=latest.isoformat(),items=rows))
+                write_snapshot(cache_path,dict(digest=digest,at=NOW.isoformat(),latest=latest.isoformat(),items=rows,validators=validators))
             except OSError:
                 pass
         return rows, dict(source, status="reachable", reports=len(rows))
@@ -739,6 +760,59 @@ def priority_order(feeds):
     return sorted(range(len(feeds)),key=tier)
 
 
+def rss_batch(feeds, previous, now, segmented, limit=240, priority=48):
+    """Select by persisted check time, so delayed or missed triggers never skip a shard."""
+    order = priority_order(feeds)
+    last_full = date((previous.get('collection') or {}).get('last_full'))
+    updated = date(previous.get('updated'))
+    if (not segmented or len(order) <= limit or previous.get('demo') or not previous.get('items')
+            or not updated or not now-dt.timedelta(hours=1) < updated <= now
+            or not last_full or not now-dt.timedelta(hours=6) < last_full <= updated):
+        return order, {}
+    prior = {row['url']:row for row in previous.get('sources') or [] if isinstance(row,dict) and row.get('url')}
+    known, checked, new = {}, {}, []
+    for i in order:
+        title, language, url = feeds[i]
+        row = prior.get(url, {})
+        stamp = date(row.get('last_checked'))
+        if (not stamp or stamp > now or row.get('title') != title or row.get('language') != language
+                or row.get('status') not in ('reachable','failed')):
+            new.append(i)
+        else:
+            known[i], checked[i] = row, stamp
+    if len(new) > limit // 2:
+        return order, {}
+    # Stable ties favour club specialists. Reserve most capacity for oldest checks.
+    active = [i for i, row in known.items() if row['status']=='reachable'
+              and row['language']=='English' and row.get('transfer_reports',0)>0
+              and (date(row.get('latest_entry')) or last_full-dt.timedelta(days=1)) >= now-dt.timedelta(hours=6)]
+    active.sort(key=lambda i: -known[i]['transfer_reports'])
+    chosen = set(new + active[:priority])
+    rotation = sorted((i for i in known if i not in chosen), key=checked.get)
+    chosen.update(rotation[:limit-len(chosen)])
+    return [i for i in order if i in chosen], {i:row for i,row in known.items() if i not in chosen}
+
+
+def combine_health(results, skipped, previous, now):
+    current = [s for _,s in results.values()]
+    health = source_health(current, previous, now)
+    for source in current:
+        source['last_checked'] = now.isoformat()
+    by_index = {i:s for i,(_,s) in results.items()}
+    for i, old in skipped.items():
+        row = by_index[i] = old.copy()
+        latest = date(row.get('latest_entry'))
+        if row['status']=='failed':
+            health['failed'] += 1
+            health['repeated_failures'] += int(row.get('consecutive_failures',0)>=3)
+        else:
+            row['freshness'] = ('unknown' if not latest else
+                                'recent' if latest>=now-dt.timedelta(days=3) else 'stale')
+            health[row['freshness']] += 1
+    health.update(total=len(by_index), checked=len(current), skipped=len(skipped))
+    return [by_index[i] for i in sorted(by_index)], health
+
+
 def main(publish_health=False):
     state=Path('discovery-state.json')
     if state.exists():
@@ -746,21 +820,22 @@ def main(publish_health=False):
     # Do not request a publisher twice for www or trailing-slash aliases.
     FEEDS[:]=unique_feeds(f for f in FEEDS if feed_key(f[2]) not in RETIRED_KEYS)
     # Dispatch specialists first, preserve canonical merge order and source identity.
-    order=priority_order(FEEDS)
-    results=[None]*len(order)
+    path=Path("data.json")
+    old=json.loads(path.read_text()) if path.exists() else {}
+    order, skipped=rss_batch(FEEDS,old,NOW,os.getenv('AF_RSS_SEGMENTED')=='1')
+    print(f"RSS {'rotation' if skipped else 'full scan'}: checking {len(order)}/{len(FEEDS)}")
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
-        for i,result in zip(order,pool.map(fetch,[FEEDS[i] for i in order])):
-            results[i]=result
+        fetched=dict(zip(order,pool.map(fetch,[FEEDS[i] for i in order])))
+    results=[fetched[i] for i in sorted(fetched)]
     sources=[s for _,s in results]
-    print('Unchanged feeds reused:',sum(bool(s.pop('reused',False)) for s in sources))
+    print('Unchanged feeds reused:',sum(bool(s.pop('reused',False)) for s in sources),
+          'HTTP 304:',sum(bool(s.pop('not_modified',False)) for s in sources))
     for batch,source in results:
         source['transfer_reports']=len({key for x in batch if x['kind']=='transfer' and (key:=article_key(x['url']))})
         source['unique_reports']=len({key for x in batch if (key:=article_key(x['url']))})
-    path=Path("data.json")
-    old=json.loads(path.read_text()) if path.exists() else {}
-    health=source_health(sources, old.get('sources') or [], NOW)
+    all_sources,health=combine_health(fetched, skipped, old.get('sources') or [], NOW)
     if publish_health:
-        report_health(health, sources)
+        report_health(health, all_sources)
     if not any(s["status"]=="reachable" for s in sources): raise SystemExit("All feeds failed; preserving existing data")
     print("Feed freshness:", {state: sum(s["freshness"] == state for s in sources)
                               for state in ("recent", "stale", "unknown")})
@@ -776,9 +851,11 @@ def main(publish_health=False):
     retained=retain_reports(rows.values())
     if not retained or not any(batch for batch,_ in results):
         raise SystemExit('No usable RSS reports; preserving existing data')
-    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=sources,source_health=health)
+    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=all_sources,source_health=health,
+                  collection=dict(mode='rotation' if skipped else 'full',checked=len(order),total=len(FEEDS),
+                                  last_full=old['collection']['last_full'] if skipped else NOW.isoformat()))
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):
         if meta_key in old: snapshot[meta_key]=old[meta_key]
     write_snapshot(path, snapshot)
-    print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds")
+    print(len(retained),"reports;",sum(s["status"]=="reachable" for s in sources),"reachable feeds this run")
 if __name__=="__main__": main(publish_health=True)
