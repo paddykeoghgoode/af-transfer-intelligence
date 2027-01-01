@@ -74,7 +74,10 @@ test('backlog, validators, 304, corrections, expiry and protected export',async(
   assert.equal(corrected[0].title,'Manchester United sign striker')
   assert.equal(corrected.length,6)
   assert.equal((await worker.fetch(new Request('https://pilot.example/pilot/data.json'),env)).status,401)
-  assert.equal((await ask(now+4*86400000,()=>new Response('bad'))).length,0)
+  await ask(now+4*86400000,()=>new Response('bad'))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,6)
+  await ask(now+31*86400000,()=>new Response('bad'))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,0)
 })
 
 test('Atom, related clubs, unsafe and oversized feeds',async()=>{
@@ -141,4 +144,43 @@ test('private export pages keep equal timestamps and reject malformed cursors',a
   assert.equal(new Set([...a.items,...b.items,...c.items].map(r=>r.id)).size,605)
   assert.equal(c.next_cursor,null)
   assert.equal((await page('bad')).status,400)
+})
+
+import {official,headlines} from './official.mjs'
+const delta=(env,args='')=>worker.fetch(new Request('https://pilot.example/pilot/changes'+args,
+  {headers:{Authorization:'Bearer test'}}),env)
+test('exclude archived items from live edition and page corrections by ingestion order',async()=>{
+  const env=fixture()
+  const put=env.sql.prepare('INSERT INTO pilot_items VALUES(?,?,?)')
+  put.run('old',now-5*86400000,JSON.stringify({id:'old'}))
+  assert.equal((await (await get(env)).json()).items.length,0)
+  for(let i=0;i<305;i++)put.run(String(i),now,JSON.stringify({id:String(i)}))
+  const a=await (await delta(env,'?after=0')).json()
+  assert.equal(a.more,true)
+  const b=await (await delta(env,'?after='+a.next)).json()
+  assert.equal(b.items.length,6)
+  assert.equal(b.more,false)
+  assert.equal((await delta(env,'?after=-2')).status,400)
+  assert.equal((await worker.fetch(new Request('https://pilot.example/pilot/changes'),env)).status,401)
+})
+test('official listings keep only dated club articles, never a speaker or a player status',()=>{
+  assert.equal(official.length,20)
+  const source=official.find(([club])=>club==='EVE')
+  const item={postTitle:'Team news ahead of Leeds',postSlug:'/news/everton-preview',publishedDateTime:new Date(now).toISOString(),postStatus:'Published'}
+  const data=[{}, {postSlug:'https://example.net/news/foo'}, {publishedDateTime:''},{postTitle:'Women’s team news'}].map(x=>({attributes:{...item,...x}}))
+  const items=headlines(source,JSON.stringify({data}),now)
+  assert.equal(items.length,1)
+  assert.ok(items[0].topics.includes('team-news'))
+  assert.equal(items[0].players,undefined)
+})
+test('bounded production cycle, active sources and budget guard',async()=>{
+  const env={...fixture(),FAST_POLL:'true',OFFICIAL_NEWS:'true'}
+  let calls=0
+  await tick(env,now,async()=>{calls++;return new Response(feed(10))})
+  assert.equal(calls,5)
+  assert.ok(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n<=8)
+  const data=await (await delta(env)).json()
+  assert.equal(data.news.length,1)
+  env.sql.prepare("UPDATE af_runtime SET payload=? WHERE name='usage'").run(JSON.stringify({...data.usage,writes:89000}))
+  assert.equal((await delta(env)).status,429)
 })
