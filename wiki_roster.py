@@ -95,7 +95,7 @@ def licensed_image(filename,pages):
             if value('Restrictions').strip():continue
             url=info.get('thumburl','')
             source=info.get('descriptionurl','')
-            if not url.startswith('https://upload.wikimedia.org/') or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
+            if not url.startswith(('https://upload.wikimedia.org/','https://thumb.wikimedia.org/wikipedia/commons/thumb/')) or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
             if info.get('mime') not in ('image/jpeg','image/png','image/webp'):continue
             author=value('Artist')
             if not author or not value('LicenseUrl'):continue

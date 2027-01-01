@@ -14,6 +14,10 @@ def plain(value):
 def trusted(url,host):
     u=urlsplit(url)
     return u.scheme=='https' and u.hostname==host and not u.username and not u.password
+def trusted_thumbnail(url):
+    return trusted(url,'upload.wikimedia.org') or (
+        trusted(url,'thumb.wikimedia.org') and url.startswith('https://thumb.wikimedia.org/wikipedia/commons/thumb/'))
+
 def priorities(folder=Path('clubs')):
     active=set()
     for path in folder.glob('*.json'):
@@ -85,7 +89,7 @@ def main():
         if not re.fullmatch(r'Q[1-9][0-9]*',qid):continue
         if not re.fullmatch(r'(?:CC BY(?:-SA)? [1-4]\.0|CC0|Public domain)',p.get('license',''),re.I):continue
         url=p.get('thumbnail_url','');source=p.get('source_url','')
-        if not trusted(url,'upload.wikimedia.org') or not trusted(source,'commons.wikimedia.org'):continue
+        if not trusted_thumbnail(url) or not trusted(source,'commons.wikimedia.org'):continue
         author=plain(p.get('author_html',''))
         license_url=p.get('license_url','')
         if license_url.startswith('http://creativecommons.org/'):
@@ -100,7 +104,7 @@ def main():
             try:
                 req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
                 with urlopen(req,timeout=10) as response:
-                    if not trusted(response.geturl(),'upload.wikimedia.org'):continue
+                    if not trusted_thumbnail(response.geturl()):continue
                     data=response.read(524289)
                 if len(data)>524288:continue
                 ext='.jpg' if data.startswith(b'\xff\xd8\xff') else '.png' if data.startswith(b'\x89PNG\r\n\x1a\n') else '.webp' if data[:4]==b'RIFF' and data[8:12]==b'WEBP' else ''

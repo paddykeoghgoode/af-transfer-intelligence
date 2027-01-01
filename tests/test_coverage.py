@@ -42,7 +42,7 @@ class Coverage(unittest.TestCase):
             meta={'LicenseShortName':'CC BY 4.0','Restrictions':restriction,'Artist':'Jane',
                   'LicenseUrl':'https://creativecommons.org/licenses/by/4.0/'}
             return {'title':'File:'+title,'imageinfo':[dict(mime='image/jpeg',
-                thumburl='https://upload.wikimedia.org/'+title,
+                thumburl='https://thumb.wikimedia.org/wikipedia/commons/thumb/'+title,
                 descriptionurl='https://commons.wikimedia.org/wiki/File:'+title,
                 extmetadata={key:{'value':v} for key,v in meta.items()})]}
         api.return_value={'query':{'pages':{'2':page('B.jpg','personality'),'1':page('A.jpg','')}}}
@@ -50,3 +50,11 @@ class Coverage(unittest.TestCase):
         self.assertNotIn('Unmatched.jpg',result)
         self.assertIsNone(result['B.jpg'])
         self.assertEqual(result['A.jpg']['filename'],'A.jpg')
+
+    def test_exact_thumbnail_host(self):
+        from player_photos import trusted_thumbnail
+        self.assertTrue(trusted_thumbnail('https://thumb.wikimedia.org/wikipedia/commons/thumb/a.jpg'))
+        self.assertTrue(trusted_thumbnail('https://upload.wikimedia.org/a.jpg'))
+        for url in ('https://thumb.wikimedia.org.example.com/wikipedia/commons/thumb/a.jpg',
+                    'https://thumb.wikimedia.org/other','http://thumb.wikimedia.org/wikipedia/commons/thumb/a.jpg'):
+            self.assertFalse(trusted_thumbnail(url))

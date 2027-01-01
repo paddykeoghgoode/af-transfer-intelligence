@@ -95,15 +95,3 @@ if __name__=='__main__':
         for record in pool.map(check,[desk for desk in CLUB_DESKS if desk[1] in known]):
             print('Feed check', *record)
     audit(snapshot)
-
-    import wiki_roster as wiki
-    cache=json.load(open('wikidata-identities.json'))
-    targets=[e for e in cache.values() if e.get('active_checked') and e.get('image_filename')]
-    for e in targets[:6]:
-        try:
-            response=wiki.api('https://commons.wikimedia.org/w/api.php',{'action':'query','titles':'File:'+e['image_filename'],'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':250})
-            for page in response.get('query',{}).get('pages',{}).values():
-                info=page.get('imageinfo',[{}])[0]
-                meta=info.get('extmetadata',{})
-                print('Audit detail',e['qid'],repr(info.get('mime')),repr(meta.get('LicenseShortName',{}).get('value')),repr(meta.get('Restrictions',{}).get('value')),repr(meta.get('LicenseUrl',{}).get('value')),info.get('thumburl','')[:64],info.get('descriptionurl','')[:75],bool(wiki.licensed_image(e['image_filename'],[page])),flush=True)
-        except Exception as exc:print('Portrait metadata issue',type(exc).__name__,str(exc)[:65])
