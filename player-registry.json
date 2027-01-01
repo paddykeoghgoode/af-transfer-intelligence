@@ -1,4 +1,316 @@
 {
+  "luis henrique": {
+    "aliases": [
+      "Luis Henrique"
+    ],
+    "clubs_linked": [
+      "Inter Milan",
+      "Juventus",
+      "Marseille",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "luis henrique",
+    "display_name": "Luis Henrique",
+    "current_club": "Inter Milan",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T13:00:31+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Inter Milan": {
+        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+        "observed_at": "2026-12-30T15:06:53.119586+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Luis_Henrique_(footballer,_born_2001)",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q85782624": {
+        "qid": "Q85782624",
+        "name": "Luis Henrique",
+        "aliases": [
+          "Luis Henrique Tomaz de Lima"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q85782624",
+        "checked": 1798107434.2035093,
+        "birth_dates": [
+          {
+            "time": "+2001-12-14T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q155"
+        ],
+        "position_ids": [
+          "Q280658"
+        ],
+        "player_id": "wikidata:Q85782624",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:22.398321+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q85782624",
+      "club": "Inter Milan",
+      "date": "2026-12-30T15:06:53.119586+00:00"
+    }
+  },
+  "john stones": {
+    "aliases": [
+      "John Stones"
+    ],
+    "clubs_linked": [
+      "Chelsea",
+      "Crystal Palace",
+      "Everton",
+      "Inter Milan",
+      "Manchester United",
+      "Newcastle United",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "john stones",
+    "display_name": "John Stones",
+    "current_club": "Inter Milan",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T13:00:14+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Inter Milan": {
+        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+        "observed_at": "2026-12-30T15:06:53.119586+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/John_Stones",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q2025900": {
+        "qid": "Q2025900",
+        "name": "John Stones",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q2025900",
+        "checked": 1798107434.2034833,
+        "birth_dates": [
+          {
+            "time": "+1994-05-28T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q18691898",
+          "Q268258"
+        ],
+        "player_id": "wikidata:Q2025900",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:12:22.398321+00:00"
+      }
+    },
+    "membership_claims": {
+      "football-talk.co.uk": {
+        "club": "Inter Milan",
+        "date": "2026-12-31T07:40:50+00:00",
+        "url": "https://football-talk.co.uk/241489/everton-leading-five-team-race-to-sign-john-stones/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Manchester City",
+        "date": "2026-12-28T16:27:07+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/28/manchester-united-john-stones-free-transfer-inter-milan-january/",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Inter Milan",
+        "date": "2026-12-31T06:42:08+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/31/everton-front-runners-to-sign-john-stones/",
+        "evidence": "publisher_description"
+      },
+      "sportsmole.co.uk": {
+        "club": "Manchester City",
+        "date": "2026-12-31T16:31:00+00:00",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-united-in-competition-with-four-prem-clubs-for-stones_612229.html",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q2025900",
+      "club": "Inter Milan",
+      "date": "2026-12-30T15:06:53.119586+00:00"
+    }
+  },
+  "geovany quenda": {
+    "aliases": [
+      "Geovany Quenda",
+      "Quenda"
+    ],
+    "clubs_linked": [
+      "Chelsea",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "geovany quenda",
+    "display_name": "Geovany Quenda",
+    "current_club": "Chelsea",
+    "evidence_status": "article_inferred",
+    "last_report": "2027-01-01T13:00:00+00:00",
+    "article_sources": {
+      "eyefootball.com": "https://www.eyefootball.com/news/64505/Chelsea-loan-Portuguese-winger.html"
+    },
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:164": {
+        "player_id": "fpl:2026-27:164",
+        "player_code": 593117,
+        "club_id": "fpl:2026-27:team:6",
+        "club_code": 8,
+        "name": "Geovany Quenda",
+        "aliases": [
+          "Geovany Quenda",
+          "Quenda"
+        ],
+        "current_club": "Chelsea",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-01T12:42:37.553048+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
+    "wiki_memberships": {
+      "Chelsea F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+        "observed_at": "2026-12-31T02:41:16.429653+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Geovany_Quenda",
+        "position": "FW"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q123499230",
+      "club": "Chelsea F.C.",
+      "date": "2026-12-31T02:41:16.429653+00:00"
+    }
+  },
+  "jarell quansah": {
+    "aliases": [
+      "Jarell Quansah"
+    ],
+    "clubs_linked": [
+      "Bayer Leverkusen",
+      "Bayern Munich",
+      "Chelsea",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jarell quansah",
+    "display_name": "Jarell Quansah",
+    "current_club": "Bayer 04 Leverkusen",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:58:05+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Bayer 04 Leverkusen": {
+        "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+        "observed_at": "2026-12-29T23:35:55.225829+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jarell_Quansah",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q112813857": {
+        "qid": "Q112813857",
+        "name": "Jarell Quansah",
+        "aliases": [
+          "Jarell Amorin Quansah"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q112813857",
+        "checked": 1798106967.3504927,
+        "birth_dates": [
+          {
+            "time": "+2003-01-29T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q145"
+        ],
+        "position_ids": [
+          "Q268258"
+        ],
+        "player_id": "wikidata:Q112813857",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:06:27.399951+00:00"
+      }
+    },
+    "membership_claims": {
+      "caughtoffside.com": {
+        "club": "Liverpool",
+        "date": "2026-12-30T06:31:17+00:00",
+        "url": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah/",
+        "evidence": "publisher_description"
+      },
+      "eyefootball.com": {
+        "club": "Bayer Leverkusen",
+        "date": "2026-12-27T00:12:49+00:00",
+        "url": "https://www.eyefootball.com/news/64484/Man-Utd-eyeing-deal-former-Liverpool-star.html",
+        "evidence": "publisher_description"
+      },
+      "football-talk.co.uk": {
+        "club": "Bayer Leverkusen",
+        "date": "2026-12-27T09:14:38+00:00",
+        "url": "https://football-talk.co.uk/241350/man-utd-interested-in-signing-jarrel-quansah/",
+        "evidence": "publisher_description"
+      },
+      "utdreport.co.uk": {
+        "club": "Bayer Leverkusen",
+        "date": "2026-12-27T06:30:19+00:00",
+        "url": "https://utdreport.co.uk/2026/12/27/manchester-united-target-former-liverpool-ace-as-chelsea-join-transfer-race/",
+        "evidence": "publisher_description"
+      },
+      "manutdnews.com": {
+        "club": "Bayer Leverkusen",
+        "date": "2026-12-26T21:11:00+00:00",
+        "url": "https://manutdnews.com/man-utd-hold-interest-in-jarrel-quansah/",
+        "evidence": "publisher_description"
+      },
+      "footballshoot.com": {
+        "club": "Bayer Leverkusen",
+        "date": "2026-12-29T00:04:21+00:00",
+        "url": "https://www.footballshoot.com/2026/12/man-utd-transfer-news-on-jarell-quansahs-january-availability/",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q112813857",
+      "club": "Bayer 04 Leverkusen",
+      "date": "2026-12-29T23:35:55.225829+00:00"
+    }
+  },
   "amad diallo": {
     "aliases": [
       "Amad",
@@ -189,6 +501,115 @@
       "date": "2026-12-30T21:22:48.060375+00:00"
     }
   },
+  "lamine camara": {
+    "aliases": [
+      "Lamine Camara"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bayern Munich",
+      "Chelsea",
+      "Juventus",
+      "Liverpool",
+      "Manchester United",
+      "Monaco",
+      "Paris Saint-Germain",
+      "Sunderland"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "lamine camara",
+    "display_name": "Lamine Camara",
+    "current_club": "AS Monaco FC",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:50:30+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "membership_claims": {
+      "football-talk.co.uk": {
+        "club": "Monaco",
+        "date": "2026-12-23T12:30:22+00:00",
+        "url": "https://football-talk.co.uk/241169/liverpool-step-up-efforts-to-sign-monacos-lamine-camara/",
+        "evidence": "publisher_description"
+      },
+      "footballtoday.com": {
+        "club": "Monaco",
+        "date": "2026-12-24T13:54:33+00:00",
+        "url": "https://footballtoday.com/2026/12/24/liverpool-can-sign-lamine-camara-despite-winter-transfer-budget-constraints/",
+        "evidence": "publisher_description"
+      },
+      "footballshoot.com": {
+        "club": "Monaco",
+        "date": "2026-12-23T23:37:19+00:00",
+        "url": "https://www.footballshoot.com/2026/12/liverpool-transfer-news-reds-step-up-59m-move-for-monacos-lamine-camara/",
+        "evidence": "publisher_description"
+      },
+      "eyefootball.com": {
+        "club": "Monaco",
+        "date": "2027-01-01T00:43:12+00:00",
+        "url": "https://www.eyefootball.com/news/64531/Chelsea-fresh-Monaco-star.html",
+        "evidence": "publisher_description"
+      },
+      "anfieldindex.com": {
+        "club": "Monaco",
+        "date": "2027-01-01T10:50:51+00:00",
+        "url": "https://anfieldindex.com/104795/liverpool-receive-green-light-to-wrap-up-major-january-signing.html",
+        "evidence": "publisher_description"
+      },
+      "liverpoolecho.co.uk": {
+        "club": "Monaco",
+        "date": "2027-01-01T07:00:00+00:00",
+        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-sent-liverpool-transfer-35123244",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Monaco",
+        "date": "2027-01-01T06:36:31+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true,
+    "wiki_memberships": {
+      "AS Monaco FC": {
+        "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
+        "observed_at": "2026-12-30T06:21:36.405316+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Lamine_Camara",
+        "position": "MF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q116896436": {
+        "qid": "Q116896436",
+        "name": "Lamine Camara",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q116896436",
+        "checked": 1798107173.4115467,
+        "birth_dates": [
+          {
+            "time": "+2004-01-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q1041"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q116896436",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:09:09.712595+00:00"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q116896436",
+      "club": "AS Monaco FC",
+      "date": "2026-12-30T06:21:36.405316+00:00"
+    }
+  },
   "ramy bensebaini": {
     "aliases": [
       "Ramy Bensebaini",
@@ -249,6 +670,62 @@
       "id": "wikidata:Q17484446",
       "club": "Borussia Dortmund",
       "date": "2026-12-29T23:35:49.392659+00:00"
+    }
+  },
+  "marco nasti": {
+    "aliases": [
+      "Marco Nasti"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marco Nasti",
+    "candidate_key": "marco nasti",
+    "wiki_memberships": {
+      "US Cremonese": {
+        "source": "https://en.wikipedia.org/wiki/US_Cremonese",
+        "observed_at": "2026-12-31T10:51:56.093161+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marco_Nasti",
+        "position": "FW"
+      }
+    },
+    "current_club": "US Cremonese",
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q113118753": {
+        "qid": "Q113118753",
+        "name": "Marco Nasti",
+        "aliases": [],
+        "source_url": "https://www.wikidata.org/wiki/Q113118753",
+        "checked": 1798108403.1081421,
+        "birth_dates": [
+          {
+            "time": "+2003-09-17T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q38"
+        ],
+        "position_ids": [],
+        "player_id": "wikidata:Q113118753",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:22:11.668411+00:00"
+      }
+    },
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-01T12:50:24+00:00",
+    "portrait_claim": {
+      "id": "wikidata:Q113118753",
+      "club": "US Cremonese",
+      "date": "2026-12-31T10:51:56.093161+00:00"
     }
   },
   "gaby jean": {
@@ -1427,6 +1904,73 @@
       "date": "2026-12-31T18:43:46.708281+00:00"
     }
   },
+  "jean-philippe mateta": {
+    "aliases": [
+      "Jean-Philippe Mateta",
+      "Mateta"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Barcelona",
+      "Bayern Munich",
+      "Crystal Palace",
+      "Everton",
+      "Juventus",
+      "Manchester United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "jean-philippe mateta",
+    "display_name": "Jean-Philippe Mateta",
+    "current_club": "Crystal Palace",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-01T12:05:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:223": {
+        "player_id": "fpl:2026-27:223",
+        "player_code": 231747,
+        "club_id": "fpl:2026-27:team:8",
+        "club_code": 31,
+        "name": "Jean-Philippe Mateta",
+        "aliases": [
+          "Jean-Philippe Mateta",
+          "Mateta"
+        ],
+        "current_club": "Crystal Palace",
+        "position": "Forward",
+        "source": "official_fpl",
+        "observed_at": "2027-01-01T12:42:37.553048+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Crystal Palace F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+        "observed_at": "2026-12-31T02:41:18.783824+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "manchestereveningnews.co.uk": {
+        "club": "Crystal Palace",
+        "date": "2026-12-26T13:28:42+00:00",
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jean-philippe-mateta-35106507",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q26964668",
+      "club": "Crystal Palace F.C.",
+      "date": "2026-12-31T02:41:18.783824+00:00"
+    }
+  },
   "alejandro garnacho": {
     "aliases": [
       "Alejandro Garnacho"
@@ -2403,115 +2947,6 @@
       "id": "wikidata:Q107357509",
       "club": "RB Leipzig",
       "date": "2026-12-29T23:35:54.616817+00:00"
-    }
-  },
-  "lamine camara": {
-    "aliases": [
-      "Lamine Camara"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich",
-      "Chelsea",
-      "Juventus",
-      "Liverpool",
-      "Manchester United",
-      "Monaco",
-      "Paris Saint-Germain",
-      "Sunderland"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "lamine camara",
-    "display_name": "Lamine Camara",
-    "current_club": "AS Monaco FC",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T11:40:35+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "membership_claims": {
-      "football-talk.co.uk": {
-        "club": "Monaco",
-        "date": "2026-12-23T12:30:22+00:00",
-        "url": "https://football-talk.co.uk/241169/liverpool-step-up-efforts-to-sign-monacos-lamine-camara/",
-        "evidence": "publisher_description"
-      },
-      "footballtoday.com": {
-        "club": "Monaco",
-        "date": "2026-12-24T13:54:33+00:00",
-        "url": "https://footballtoday.com/2026/12/24/liverpool-can-sign-lamine-camara-despite-winter-transfer-budget-constraints/",
-        "evidence": "publisher_description"
-      },
-      "footballshoot.com": {
-        "club": "Monaco",
-        "date": "2026-12-23T23:37:19+00:00",
-        "url": "https://www.footballshoot.com/2026/12/liverpool-transfer-news-reds-step-up-59m-move-for-monacos-lamine-camara/",
-        "evidence": "publisher_description"
-      },
-      "eyefootball.com": {
-        "club": "Monaco",
-        "date": "2027-01-01T00:43:12+00:00",
-        "url": "https://www.eyefootball.com/news/64531/Chelsea-fresh-Monaco-star.html",
-        "evidence": "publisher_description"
-      },
-      "anfieldindex.com": {
-        "club": "Monaco",
-        "date": "2027-01-01T10:50:51+00:00",
-        "url": "https://anfieldindex.com/104795/liverpool-receive-green-light-to-wrap-up-major-january-signing.html",
-        "evidence": "publisher_description"
-      },
-      "liverpoolecho.co.uk": {
-        "club": "Monaco",
-        "date": "2027-01-01T07:00:00+00:00",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-sent-liverpool-transfer-35123244",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Monaco",
-        "date": "2027-01-01T06:36:31+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true,
-    "wiki_memberships": {
-      "AS Monaco FC": {
-        "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
-        "observed_at": "2026-12-30T06:21:36.405316+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Lamine_Camara",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q116896436": {
-        "qid": "Q116896436",
-        "name": "Lamine Camara",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q116896436",
-        "checked": 1798107173.4115467,
-        "birth_dates": [
-          {
-            "time": "+2004-01-01T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q1041"
-        ],
-        "position_ids": [],
-        "player_id": "wikidata:Q116896436",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:09:09.712595+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q116896436",
-      "club": "AS Monaco FC",
-      "date": "2026-12-30T06:21:36.405316+00:00"
     }
   },
   "franjo ivanovic": {
@@ -6079,98 +6514,6 @@
       "date": "2026-12-30T15:07:02.273842+00:00"
     }
   },
-  "john stones": {
-    "aliases": [
-      "John Stones"
-    ],
-    "clubs_linked": [
-      "Chelsea",
-      "Crystal Palace",
-      "Everton",
-      "Inter Milan",
-      "Manchester United",
-      "Newcastle United",
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "john stones",
-    "display_name": "John Stones",
-    "current_club": "Inter Milan",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T08:49:20+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Inter Milan": {
-        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
-        "observed_at": "2026-12-30T15:06:53.119586+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/John_Stones",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q2025900": {
-        "qid": "Q2025900",
-        "name": "John Stones",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q2025900",
-        "checked": 1798107434.2034833,
-        "birth_dates": [
-          {
-            "time": "+1994-05-28T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q145"
-        ],
-        "position_ids": [
-          "Q18691898",
-          "Q268258"
-        ],
-        "player_id": "wikidata:Q2025900",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:22.398321+00:00"
-      }
-    },
-    "membership_claims": {
-      "football-talk.co.uk": {
-        "club": "Inter Milan",
-        "date": "2026-12-31T07:40:50+00:00",
-        "url": "https://football-talk.co.uk/241489/everton-leading-five-team-race-to-sign-john-stones/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Manchester City",
-        "date": "2026-12-28T16:27:07+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/28/manchester-united-john-stones-free-transfer-inter-milan-january/",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Inter Milan",
-        "date": "2026-12-31T06:42:08+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/31/everton-front-runners-to-sign-john-stones/",
-        "evidence": "publisher_description"
-      },
-      "sportsmole.co.uk": {
-        "club": "Manchester City",
-        "date": "2026-12-31T16:31:00+00:00",
-        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-united-in-competition-with-four-prem-clubs-for-stones_612229.html",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q2025900",
-      "club": "Inter Milan",
-      "date": "2026-12-30T15:06:53.119586+00:00"
-    }
-  },
   "jonathan tah": {
     "aliases": [
       "Jonathan Tah"
@@ -8295,73 +8638,6 @@
       "id": "wikidata:Q107766903",
       "club": "Chelsea F.C.",
       "date": "2026-12-31T02:41:16.429653+00:00"
-    }
-  },
-  "jean-philippe mateta": {
-    "aliases": [
-      "Jean-Philippe Mateta",
-      "Mateta"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Barcelona",
-      "Bayern Munich",
-      "Crystal Palace",
-      "Everton",
-      "Juventus",
-      "Manchester United",
-      "Other clubs",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jean-philippe mateta",
-    "display_name": "Jean-Philippe Mateta",
-    "current_club": "Crystal Palace",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T04:00:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:223": {
-        "player_id": "fpl:2026-27:223",
-        "player_code": 231747,
-        "club_id": "fpl:2026-27:team:8",
-        "club_code": 31,
-        "name": "Jean-Philippe Mateta",
-        "aliases": [
-          "Jean-Philippe Mateta",
-          "Mateta"
-        ],
-        "current_club": "Crystal Palace",
-        "position": "Forward",
-        "source": "official_fpl",
-        "observed_at": "2027-01-01T12:42:37.553048+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Crystal Palace F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
-        "observed_at": "2026-12-31T02:41:18.783824+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "manchestereveningnews.co.uk": {
-        "club": "Crystal Palace",
-        "date": "2026-12-26T13:28:42+00:00",
-        "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jean-philippe-mateta-35106507",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q26964668",
-      "club": "Crystal Palace F.C.",
-      "date": "2026-12-31T02:41:18.783824+00:00"
     }
   },
   "martin terrier": {
@@ -12720,110 +12996,6 @@
       "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
-  "jarell quansah": {
-    "aliases": [
-      "Jarell Quansah"
-    ],
-    "clubs_linked": [
-      "Bayer Leverkusen",
-      "Bayern Munich",
-      "Chelsea",
-      "Liverpool",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "jarell quansah",
-    "display_name": "Jarell Quansah",
-    "current_club": "Bayer 04 Leverkusen",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-31T15:01:32+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Bayer 04 Leverkusen": {
-        "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
-        "observed_at": "2026-12-29T23:35:55.225829+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Jarell_Quansah",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q112813857": {
-        "qid": "Q112813857",
-        "name": "Jarell Quansah",
-        "aliases": [
-          "Jarell Amorin Quansah"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q112813857",
-        "checked": 1798106967.3504927,
-        "birth_dates": [
-          {
-            "time": "+2003-01-29T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q145"
-        ],
-        "position_ids": [
-          "Q268258"
-        ],
-        "player_id": "wikidata:Q112813857",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:06:27.399951+00:00"
-      }
-    },
-    "membership_claims": {
-      "caughtoffside.com": {
-        "club": "Liverpool",
-        "date": "2026-12-30T06:31:17+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah/",
-        "evidence": "publisher_description"
-      },
-      "eyefootball.com": {
-        "club": "Bayer Leverkusen",
-        "date": "2026-12-27T00:12:49+00:00",
-        "url": "https://www.eyefootball.com/news/64484/Man-Utd-eyeing-deal-former-Liverpool-star.html",
-        "evidence": "publisher_description"
-      },
-      "football-talk.co.uk": {
-        "club": "Bayer Leverkusen",
-        "date": "2026-12-27T09:14:38+00:00",
-        "url": "https://football-talk.co.uk/241350/man-utd-interested-in-signing-jarrel-quansah/",
-        "evidence": "publisher_description"
-      },
-      "utdreport.co.uk": {
-        "club": "Bayer Leverkusen",
-        "date": "2026-12-27T06:30:19+00:00",
-        "url": "https://utdreport.co.uk/2026/12/27/manchester-united-target-former-liverpool-ace-as-chelsea-join-transfer-race/",
-        "evidence": "publisher_description"
-      },
-      "manutdnews.com": {
-        "club": "Bayer Leverkusen",
-        "date": "2026-12-26T21:11:00+00:00",
-        "url": "https://manutdnews.com/man-utd-hold-interest-in-jarrel-quansah/",
-        "evidence": "publisher_description"
-      },
-      "footballshoot.com": {
-        "club": "Bayer Leverkusen",
-        "date": "2026-12-29T00:04:21+00:00",
-        "url": "https://www.footballshoot.com/2026/12/man-utd-transfer-news-on-jarell-quansahs-january-availability/",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q112813857",
-      "club": "Bayer 04 Leverkusen",
-      "date": "2026-12-29T23:35:55.225829+00:00"
-    }
-  },
   "alexis mac allister": {
     "aliases": [
       "Alexis Mac Allister",
@@ -14369,70 +14541,6 @@
       "id": "wikidata:Q18156147",
       "club": "AS Roma",
       "date": "2026-12-30T15:06:54.651505+00:00"
-    }
-  },
-  "luis henrique": {
-    "aliases": [
-      "Luis Henrique"
-    ],
-    "clubs_linked": [
-      "Inter Milan",
-      "Juventus",
-      "Marseille",
-      "Other clubs",
-      "Roma"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "luis henrique",
-    "display_name": "Luis Henrique",
-    "current_club": "Inter Milan",
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-31T12:45:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Inter Milan": {
-        "source": "https://en.wikipedia.org/wiki/Inter_Milan",
-        "observed_at": "2026-12-30T15:06:53.119586+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Luis_Henrique_(footballer,_born_2001)",
-        "position": "MF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q85782624": {
-        "qid": "Q85782624",
-        "name": "Luis Henrique",
-        "aliases": [
-          "Luis Henrique Tomaz de Lima"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q85782624",
-        "checked": 1798107434.2035093,
-        "birth_dates": [
-          {
-            "time": "+2001-12-14T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q155"
-        ],
-        "position_ids": [
-          "Q280658"
-        ],
-        "player_id": "wikidata:Q85782624",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:12:22.398321+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q85782624",
-      "club": "Inter Milan",
-      "date": "2026-12-30T15:06:53.119586+00:00"
     }
   },
   "himad abdelli": {
@@ -32917,58 +33025,6 @@
       "id": "wikidata:Q10526787",
       "club": "Liverpool F.C.",
       "date": "2026-12-31T02:41:18.032313+00:00"
-    }
-  },
-  "geovany quenda": {
-    "aliases": [
-      "Geovany Quenda",
-      "Quenda"
-    ],
-    "clubs_linked": [
-      "Chelsea",
-      "Other clubs"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "geovany quenda",
-    "display_name": "Geovany Quenda",
-    "current_club": "Chelsea",
-    "evidence_status": "article_inferred",
-    "last_report": "2026-12-29T08:58:24+00:00",
-    "article_sources": {
-      "eyefootball.com": "https://www.eyefootball.com/news/64505/Chelsea-loan-Portuguese-winger.html"
-    },
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:164": {
-        "player_id": "fpl:2026-27:164",
-        "player_code": 593117,
-        "club_id": "fpl:2026-27:team:6",
-        "club_code": 8,
-        "name": "Geovany Quenda",
-        "aliases": [
-          "Geovany Quenda",
-          "Quenda"
-        ],
-        "current_club": "Chelsea",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-01T12:42:37.553048+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-01T12:42:37.553048+00:00",
-    "wiki_memberships": {
-      "Chelsea F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
-        "observed_at": "2026-12-31T02:41:16.429653+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Geovany_Quenda",
-        "position": "FW"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q123499230",
-      "club": "Chelsea F.C.",
-      "date": "2026-12-31T02:41:16.429653+00:00"
     }
   },
   "martin baturina": {
@@ -199742,56 +199798,6 @@
     },
     "portrait_claim": {
       "id": "wikidata:Q27881363",
-      "club": "US Cremonese",
-      "date": "2026-12-31T10:51:56.093161+00:00"
-    }
-  },
-  "marco nasti": {
-    "aliases": [
-      "Marco Nasti"
-    ],
-    "clubs_linked": [],
-    "identity_status": "verified",
-    "display_name": "Marco Nasti",
-    "candidate_key": "marco nasti",
-    "wiki_memberships": {
-      "US Cremonese": {
-        "source": "https://en.wikipedia.org/wiki/US_Cremonese",
-        "observed_at": "2026-12-31T10:51:56.093161+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marco_Nasti",
-        "position": "FW"
-      }
-    },
-    "current_club": "US Cremonese",
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q113118753": {
-        "qid": "Q113118753",
-        "name": "Marco Nasti",
-        "aliases": [],
-        "source_url": "https://www.wikidata.org/wiki/Q113118753",
-        "checked": 1798108403.1081421,
-        "birth_dates": [
-          {
-            "time": "+2003-09-17T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q38"
-        ],
-        "position_ids": [],
-        "player_id": "wikidata:Q113118753",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:22:11.668411+00:00"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q113118753",
       "club": "US Cremonese",
       "date": "2026-12-31T10:51:56.093161+00:00"
     }

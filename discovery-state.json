@@ -281,7 +281,7 @@
     "status": "unverified"
   },
   "calciomercato.com": {
-    "checked": 1798669732.9392831,
+    "checked": 1798808430.4243665,
     "status": "unverified"
   },
   "efotbal.cz": {
@@ -289,11 +289,11 @@
     "status": "unverified"
   },
   "eldesmarque.com": {
-    "checked": 1798669722.048122,
+    "checked": 1798808421.8140328,
     "status": "unverified"
   },
   "encancha.cl": {
-    "checked": 1798669719.0161755,
+    "checked": 1798808420.833876,
     "status": "unverified"
   },
   "espn.com": {
@@ -336,7 +336,7 @@
     "status": "validated"
   },
   "fussball.news": {
-    "checked": 1798686167.9719281,
+    "checked": 1798808442.5488472,
     "status": "unverified"
   },
   "fussballtransfers.com": {
@@ -366,7 +366,7 @@
     "status": "unverified"
   },
   "meczyki.pl": {
-    "checked": 1798669721.9936352,
+    "checked": 1798808425.778325,
     "status": "unverified"
   },
   "ojogo.pt": {
@@ -374,15 +374,15 @@
     "status": "unverified"
   },
   "reviersport.de": {
-    "checked": 1798669722.374818,
+    "checked": 1798808426.1608706,
     "status": "unverified"
   },
   "sport.es": {
-    "checked": 1798669724.1660619,
+    "checked": 1798808425.7899275,
     "status": "unverified"
   },
   "tycsports.com": {
-    "checked": 1798669727.2275295,
+    "checked": 1798808426.1321578,
     "status": "unverified"
   },
   "ua-football.com": {
@@ -1962,11 +1962,11 @@
     "status": "checked"
   },
   "extra:championat.com": {
-    "checked": 1798346833.2230554,
+    "checked": 1798808469.856907,
     "status": "checked"
   },
   "extra:claretandhugh.info": {
-    "checked": 1798346833.2230601,
+    "checked": 1798808469.8569186,
     "status": "checked"
   },
   "laola1.at": {
@@ -2293,7 +2293,7 @@
     "status": "unverified"
   },
   "extra:coeurmarseillais.fr": {
-    "checked": 1798346833.223065,
+    "checked": 1798808481.0895011,
     "status": "checked"
   },
   "extra:colunadofla.com": {
@@ -6743,7 +6743,7 @@
     "status": "checked"
   },
   "rss.maxifoot.com": {
-    "checked": 1798669717.9642363,
+    "checked": 1798808420.9449754,
     "status": "unverified"
   },
   "rr.pt": {
@@ -13737,7 +13737,7 @@
     "status": "unverified"
   },
   "futebolinterior.com.br": {
-    "checked": 1798686147.713838,
+    "checked": 1798808416.3983068,
     "status": "unverified"
   },
   "ghanasoccernet.com": {
@@ -14148,5 +14148,14 @@
   "extra:greenstreethammers.com": {
     "checked": 1798731796.364409,
     "status": "checked"
+  },
+  "feed:https://www.claretandhugh.info/tag/transfer-news/feed/": {
+    "checked": 1798808452.5159492,
+    "feed": [
+      "claretandhugh.info",
+      "English",
+      "https://www.claretandhugh.info/tag/transfer-news/feed/"
+    ],
+    "status": "validated"
   }
 }
