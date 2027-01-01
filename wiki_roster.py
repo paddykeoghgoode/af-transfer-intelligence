@@ -82,7 +82,11 @@ def resolve_photo(filename):
     """Only accept explicitly reusable Commons files with attribution metadata."""
     if not isinstance(filename,str) or not filename or len(filename)>512:return None
     response=api('https://commons.wikimedia.org/w/api.php',{'action':'query','titles':'File:'+filename,'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':192})
-    for page in response.get('query',{}).get('pages',{}).values():
+    return licensed_image(filename,response.get('query',{}).get('pages',{}).values())
+
+
+def licensed_image(filename,pages):
+    for page in pages:
         for info in page.get('imageinfo',[]):
             meta=info.get('extmetadata',{})
             def value(key):return meta.get(key,{}).get('value','')
@@ -91,12 +95,32 @@ def resolve_photo(filename):
             if value('Restrictions').strip():continue
             url=info.get('thumburl','')
             source=info.get('descriptionurl','')
-            if not url.startswith('https://upload.wikimedia.org/') or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
+            if not url.startswith(('https://upload.wikimedia.org/','https://thumb.wikimedia.org/wikipedia/commons/thumb/')) or not source.startswith('https://commons.wikimedia.org/wiki/File:'):continue
             if info.get('mime') not in ('image/jpeg','image/png','image/webp'):continue
             author=value('Artist')
             if not author or not value('LicenseUrl'):continue
             return {'filename':filename,'thumbnail_url':url,'source_url':source,'license':license,'license_url':value('LicenseUrl'),'author_html':author,'attribution_required':value('AttributionRequired'),'checked':time.time()}
     return None
+
+def active_photos(filenames):
+    """Match exact Commons titles, never page order. Omit failed batches for retry."""
+    result={}
+    names=sorted({n for n in filenames if isinstance(n,str) and 0<len(n)<=512 and '|' not in n})
+    for start in range(0,len(names),8):
+        batch=names[start:start+8]
+        try:
+            response=api('https://commons.wikimedia.org/w/api.php',{
+                'action':'query','titles':'|'.join('File:'+n for n in batch),
+                'prop':'imageinfo','iiprop':'url|extmetadata|mime','iiurlwidth':250})
+            pages={page['title'].replace('_',' '):page for page in response['query']['pages'].values()}
+            for name in batch:
+                page=pages.get('File:'+name.replace('_',' '))
+                if page:
+                    result[name]=licensed_image(name,[page])
+        except (OSError,ValueError,KeyError):
+            continue
+    return result
+
 
 def active_names(path=Path('data.json')):
     """Prioritisation only. Never assign an identity from a headline."""

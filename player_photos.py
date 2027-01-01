@@ -14,6 +14,10 @@ def plain(value):
 def trusted(url,host):
     u=urlsplit(url)
     return u.scheme=='https' and u.hostname==host and not u.username and not u.password
+def trusted_thumbnail(url):
+    return trusted(url,'upload.wikimedia.org') or (
+        trusted(url,'thumb.wikimedia.org') and url.startswith('https://thumb.wikimedia.org/wikipedia/commons/thumb/'))
+
 def priorities(folder=Path('clubs')):
     active=set()
     for path in folder.glob('*.json'):
@@ -24,11 +28,11 @@ def priorities(folder=Path('clubs')):
 
 def refresh_active(cache, active):
     """Only use Commons images claimed by an already matched Wikidata identity."""
-    from wiki_roster import api, resolve_photo
+    from wiki_roster import api, active_photos
     now=time.time()
     missing={e['qid']:e for e in cache.values() if e.get('qid') in active
-             and not e.get('photo') and now-e.get('active_checked',0)>86400}
-    ids=sorted(missing,key=lambda q:missing[q].get('active_checked',0))[:40]
+             and not e.get('photo') and now-e.get('active_batch_checked',0)>86400}
+    ids=sorted(missing,key=lambda q:missing[q].get('active_batch_checked',0))[:40]
     if not ids:return
     try:
         entities=api('https://www.wikidata.org/w/api.php',
@@ -36,7 +40,7 @@ def refresh_active(cache, active):
     except (OSError,ValueError,KeyError):
         print('Active portrait metadata unavailable')
         return
-    attempts=0
+    candidates={}
     for qid in ids:
         entry=missing[qid]
         if qid not in entities or 'redirects' in entities[qid]:continue
@@ -45,17 +49,20 @@ def refresh_active(cache, active):
                if c.get('rank')!='deprecated']
         name=next((v for v in names if isinstance(v,str) and v),None)
         if name:
-            if attempts>=6:continue
-            attempts+=1
-            try:
-                photo=resolve_photo(name)
-                if photo:
-                    entry.update(photo=photo,image_filename=name,photo_checked=now)
-            except (OSError,ValueError,KeyError):
-                entry['active_checked']=now-23*3600
-                continue
-        entry['active_checked']=now
-    print('Active portrait requests',attempts,'of',len(ids),'unchecked identities')
+            candidates[qid]=name
+        else:
+            entry['active_batch_checked']=now
+    photos=active_photos(candidates.values())
+    for qid,name in candidates.items():
+        entry=missing[qid]
+        if name not in photos:
+            entry['active_batch_checked']=now-23*3600
+            continue
+        if photos[name]:
+            entry.update(photo=photos[name],image_filename=name,photo_checked=now)
+        entry['active_batch_checked']=now
+    print('Active portraits',len(ids),'checked,',len(candidates),'with image claims,',
+          sum(bool(p) for p in photos.values()),'eligible,',len(set(candidates.values())-photos.keys()),'unavailable')
 
 
 def prepare():
@@ -82,7 +89,7 @@ def main():
         if not re.fullmatch(r'Q[1-9][0-9]*',qid):continue
         if not re.fullmatch(r'(?:CC BY(?:-SA)? [1-4]\.0|CC0|Public domain)',p.get('license',''),re.I):continue
         url=p.get('thumbnail_url','');source=p.get('source_url','')
-        if not trusted(url,'upload.wikimedia.org') or not trusted(source,'commons.wikimedia.org'):continue
+        if not trusted_thumbnail(url) or not trusted(source,'commons.wikimedia.org'):continue
         author=plain(p.get('author_html',''))
         license_url=p.get('license_url','')
         if license_url.startswith('http://creativecommons.org/'):
@@ -97,7 +104,7 @@ def main():
             try:
                 req=Request(url,headers={'User-Agent':'AFTransferIntelligence/1.0 (https://www.attackingfootball.com/)'})
                 with urlopen(req,timeout=10) as response:
-                    if not trusted(response.geturl(),'upload.wikimedia.org'):continue
+                    if not trusted_thumbnail(response.geturl()):continue
                     data=response.read(524289)
                 if len(data)>524288:continue
                 ext='.jpg' if data.startswith(b'\xff\xd8\xff') else '.png' if data.startswith(b'\x89PNG\r\n\x1a\n') else '.webp' if data[:4]==b'RIFF' and data[8:12]==b'WEBP' else ''
