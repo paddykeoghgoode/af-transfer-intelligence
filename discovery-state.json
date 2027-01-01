@@ -2314,7 +2314,7 @@
     "status": "validated"
   },
   "extra:completesports.com": {
-    "checked": 1798346846.034601,
+    "checked": 1798815699.113782,
     "status": "checked"
   },
   "feed:https://cultofcalcio.com/rss.xml": {
@@ -2473,7 +2473,7 @@
     "status": "unverified"
   },
   "portugoal.net": {
-    "checked": 1798713614.4896336,
+    "checked": 1798815670.4814134,
     "status": "unverified"
   },
   "prensafutbol.cl": {
@@ -3388,7 +3388,7 @@
     "status": "unverified"
   },
   "voetbalnieuws.be": {
-    "checked": 1798547228.937763,
+    "checked": 1798815686.61044,
     "feed": [
       "voetbalnieuws.be",
       "Dutch",
@@ -10422,7 +10422,7 @@
     "status": "unverified"
   },
   "atlnacional.com.co": {
-    "checked": 1797910580.5440516,
+    "checked": 1798815671.4967074,
     "status": "unverified"
   },
   "millonarios.com.co": {
@@ -10438,7 +10438,7 @@
     "status": "unverified"
   },
   "juniorfc.co": {
-    "checked": 1797910583.2106385,
+    "checked": 1798815671.1650357,
     "status": "unverified"
   },
   "independiente-medellin.com": {
@@ -10462,7 +10462,7 @@
     "status": "unverified"
   },
   "deportestolima.com.co": {
-    "checked": 1797910585.8267102,
+    "checked": 1798815671.7152927,
     "status": "unverified"
   },
   "envigadofc.co": {
@@ -10490,7 +10490,7 @@
     "status": "unverified"
   },
   "elespectador.com": {
-    "checked": 1797910589.9426198,
+    "checked": 1798815671.5803978,
     "status": "unverified"
   },
   "semana.com": {
@@ -10514,7 +10514,7 @@
     "status": "unverified"
   },
   "cruzados.cl": {
-    "checked": 1797910593.142716,
+    "checked": 1798815671.9496386,
     "status": "unverified"
   },
   "lauc.cl": {
@@ -10526,7 +10526,7 @@
     "status": "unverified"
   },
   "cobreloa.cl": {
-    "checked": 1797910587.1828225,
+    "checked": 1798815670.9511242,
     "status": "unverified"
   },
   "ohigginsfc.cl": {
@@ -10538,7 +10538,7 @@
     "status": "unverified"
   },
   "palestino.cl": {
-    "checked": 1797910596.2728157,
+    "checked": 1798815671.110148,
     "status": "unverified"
   },
   "audaxitaliano.cl": {
@@ -10546,7 +10546,7 @@
     "status": "unverified"
   },
   "everton.cl": {
-    "checked": 1797910593.6732368,
+    "checked": 1798815672.0258605,
     "status": "unverified"
   },
   "wanderers.cl": {
@@ -14160,6 +14160,14 @@
   },
   "extra:scotwomensfootball.com": {
     "checked": 1798814775.6159024,
+    "status": "checked"
+  },
+  "extra:twtd.co.uk": {
+    "checked": 1798815698.1926033,
+    "status": "checked"
+  },
+  "extra:efotbal.cz": {
+    "checked": 1798815699.1137767,
     "status": "checked"
   }
 }
