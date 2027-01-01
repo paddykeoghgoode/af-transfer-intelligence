@@ -227,6 +227,17 @@
     "source": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:503|tottenham-hotspur|barcelona": {
+    "buyer": "barcelona",
+    "byline": "james chettle",
+    "observed": "2027-01-01T20:32:28.054909+00:00",
+    "player_id": "fpl:2026-27:503",
+    "reported_at": "2027-01-01T18:49:43+00:00",
+    "review_after": "2027-03-02T20:32:28.054909+00:00",
+    "seller": "tottenham-hotspur",
+    "source": "https://www.sportsjoe.ie/football/micky-van-de-ven-barcelona-368583",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:519|tottenham-hotspur|crystal-palace": {
     "buyer": "crystal-palace",
     "byline": "daniel feliciano",
