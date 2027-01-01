@@ -33,14 +33,6 @@ jobs:
         run: |
           python3 -m unittest discover -s tests
           node --test tests/*.js
-      - name: Validate publisher candidates
-        if: (github.event_name != 'schedule' && github.event_name != 'repository_dispatch') || github.event.schedule == '7,22,37,52 * * * *'
-        timeout-minutes: 2
-        continue-on-error: true
-        env:
-          AF_DISCOVERY_BATCH: '10'
-          AF_EXTRA_BATCH: '3'
-        run: python3 discover.py
       - name: Restore parsed feed cache
         uses: actions/cache@v4
         continue-on-error: true
@@ -51,6 +43,7 @@ jobs:
       - name: Collect RSS reports
         env:
           AF_RSS_CACHE: '1'
+          AF_RSS_SEGMENTED: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: python3 collect.py
       - name: Apply cached translations without network or models
         run: python3 translate.py --apply-only
@@ -63,8 +56,21 @@ jobs:
         run: python3 article_enrich.py
       - name: Update transfer history archive
         run: python3 history.py
-      - name: Generate club snapshots
-        run: python3 club_snapshots.py
+      - name: Generate club snapshots and validate candidates for the next run
+        env:
+          DISCOVER: ${{ (github.event_name != 'schedule' && github.event_name != 'repository_dispatch') || github.event.schedule == '7,22,37,52 * * * *' }}
+          AF_DISCOVERY_BATCH: '10'
+          AF_EXTRA_BATCH: '3'
+        run: |
+          # Both read the finished snapshot. Only discovery writes discovery-state.json.
+          if [ "$DISCOVER" = true ]; then
+            timeout -k 5s 90s python3 discover.py &
+            probe=$!
+          fi
+          python3 club_snapshots.py
+          if [ -n "${probe:-}" ]; then
+            wait "$probe" || echo "::warning::Publisher discovery failed or timed out. Continuing with existing feeds."
+          fi
       - name: Save snapshot and history
         run: |
           git config user.name "AF collection bot"

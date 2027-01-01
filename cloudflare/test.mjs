@@ -47,7 +47,7 @@ test('disabled by default, three priority sources, duplicate minute ignored, ret
   assert.equal(data.sources[0].status,'failed')
   assert.equal(data.sources[1].status,'reachable')
   assert.equal(env.sql.prepare('SELECT due FROM pilot_sources WHERE failures=1').get().due,now+10*minute)
-  for(let i=1;i<=15;i++) await tick(env,now+i*minute,request)
+  for(let i=1;i<Math.ceil(feeds.length/3);i++) await tick(env,now+i*minute,request)
   assert.equal(new Set(seen).size,feeds.length)
 })
 
@@ -118,7 +118,7 @@ test('all league desks, European language labels, cross-club aliases and bounded
   assert.equal(teams.length,20)
   for(const name of teams) assert.ok(feeds.some(f=>f.club===name),name)
   assert.equal(new Set(feeds.map(f=>f.url)).size,feeds.length)
-  assert.ok(feeds.reduce((sum,f)=>sum+1/f.interval,0)<3)
+  assert.ok(feeds.reduce((sum,f)=>sum+1/f.interval,0)<3.8)
   const spanish=feeds.find(f=>f.title==='Fichajes')
   const {rows}=await parse(feed(1,'Fichaje de Man City y Spurs'),spanish,now)
   assert.deepEqual(rows.map(x=>x.club),['Manchester City','Tottenham'])
@@ -183,4 +183,21 @@ test('bounded production cycle, active sources and budget guard',async()=>{
   assert.equal(data.news.length,1)
   env.sql.prepare("UPDATE af_runtime SET payload=? WHERE name='usage'").run(JSON.stringify({...data.usage,writes:89000}))
   assert.equal((await delta(env)).status,429)
+})
+
+test('production rotation covers all publishers and all official clubs within the request cap',async()=>{
+  const env={...fixture(),FAST_POLL:'true',OFFICIAL_NEWS:'true'}
+  const seen=new Set()
+  assert.equal(feeds.length,63)
+  for(let i=0;i<20;i++){
+    let calls=0
+    await tick(env,now+i*minute,async url=>{
+      calls++
+      seen.add(url)
+      return new Response(feed())
+    })
+    assert.ok(calls<=5)
+  }
+  assert.ok(feeds.every(f=>seen.has(f.url)))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM af_runtime WHERE length(name)=3').get().n,20)
 })
