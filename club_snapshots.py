@@ -1881,6 +1881,7 @@ def link_profiles(feeds,archive,now):
 
 def main():
     data=json.loads(Path('data.json').read_text())
+    live_snapshot = data.copy()
     historical,_=read_archive(Path('history'))
     data['items']=data['items']+historical
     update_registry(data['items'])
@@ -1908,8 +1909,6 @@ def main():
     print('Combined build seconds',round(monotonic()-started,1))
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
-    from freshness import report
-    report(data,collected)
     from transfer_ledger import publish
     publish(dest/'verified')
     from transfer_observations import capture
@@ -1931,4 +1930,7 @@ def main():
         p=dest/(club+'.json'); tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(feed,ensure_ascii=False)); tmp.replace(p)
     for p in dest.glob('*.json'):
         if p.stem not in feeds: p.unlink()
+    # Write edition.json after removing obsolete club feeds. Exclude archive rows.
+    from freshness import report
+    report(live_snapshot, collected)
 if __name__=='__main__': main()
