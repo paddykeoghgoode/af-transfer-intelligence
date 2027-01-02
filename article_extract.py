@@ -73,17 +73,17 @@ class ArticleParser(HTMLParser):
         if tag in ('meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track','col'):
             return
         person='schema.org/Person' in a.get('itemtype','') or any(x[1] for x in self.stack)
-        cls=a.get('class','').lower()
+        cls=(a.get('class','')+' '+a.get('id','')).lower().replace('_','-')
         is_author=(a.get('itemprop')=='author' or a.get('rel')=='author' or bool(re.search(r'\b(?:author|byline)\b',cls)) or any(len(x)>4 and x[4] for x in self.stack))
         capture='author_name' if is_author and a.get('itemprop')=='name' else 'person' if person and not is_author and a.get('itemprop')=='name' else 'profile' if tag=='a' and not is_author and re.search(r'/profile/[^/]+',a.get('href','')) else 'heading' if tag in ('h1','h2','title') else 'paragraph' if tag=='p' and any(x[0]=='article' or x[6] for x in self.stack) else ''
-        if (tag in ('aside','footer','nav','script','style','template','noscript') or 'hidden' in a
+        if ((tag=='article' and any(x[0]=='article' for x in self.stack)) or tag in ('aside','footer','nav','script','style','template','noscript') or 'hidden' in a
                 or a.get('aria-hidden')=='true' or hidden
-                or re.search(r'\b(?:related|recommended|read-more|newsletter|comments|sidebar|advertisement)\b',cls)):
+                or re.search(r'\b(?:related|recommended|read-more|newsletter|comments?|sidebar|advertisement|author-bio|author-box|bio|recirculation|more-stories|also-read|promoted|social-share|suggested|outbrain|taboola|sponsored|trending)\b',cls)):
             self.stack.append([tag,False,'',[],False,True,False])
             return
         if capture=='paragraph' and is_author:
             capture=''
-        self.stack.append([tag,person,capture,[],is_author,False,a.get('itemprop')=='articleBody'])
+        self.stack.append([tag,person,capture,[],is_author,False,a.get('itemprop')=='articleBody' or bool(re.search(r'\b(?:article-body|article-content|entry-content|post-content|story-body)\b',cls))])
     def handle_data(self,data):
         if self.ld is not None:
             self.ld.append(data)
@@ -101,7 +101,7 @@ class ArticleParser(HTMLParser):
                 del self.stack[i:]
                 for _,_,kind,parts,*_ in frames:
                     value=' '.join(''.join(parts).split())
-                    if kind=='paragraph' and len(value.split())>=8: self.paragraphs.append(value[:1500])
+                    if kind=='paragraph' and len(value.split())>=4: self.paragraphs.append(value[:1500])
                     if kind=='heading' and value: self.headings.append(value[:500])
                     if kind=='author_name' and value: self.authors.append(value[:160])
                     if kind in ('person','profile') and re.fullmatch(r"[^\W\d_]+(?:[-'’ ][^\W\d_]+){0,4}",value):
