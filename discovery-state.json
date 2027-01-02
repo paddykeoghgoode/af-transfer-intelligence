@@ -2384,11 +2384,11 @@
     "status": "checked"
   },
   "barcauniversal.com": {
-    "checked": 1798760727.2996736,
+    "checked": 1798860430.7504532,
     "status": "unverified"
   },
   "butfootballclub.fr": {
-    "checked": 1798498760.9632766,
+    "checked": 1798860431.7495778,
     "feed": [
       "butfootballclub.fr",
       "French",
@@ -2435,7 +2435,7 @@
     "status": "unverified"
   },
   "madriduniversal.com": {
-    "checked": 1798760733.389111,
+    "checked": 1798860431.0800056,
     "status": "unverified"
   },
   "record.pt": {
@@ -2456,7 +2456,7 @@
     "status": "validated"
   },
   "tothelaneandback.com": {
-    "checked": 1798498760.0566702,
+    "checked": 1798860431.524984,
     "feed": [
       "tothelaneandback.com",
       "English",
@@ -2592,7 +2592,7 @@
     "status": "unverified"
   },
   "scorenigeria.com.ng": {
-    "checked": 1798498775.0589373,
+    "checked": 1798860437.233554,
     "feed": [
       "scorenigeria.com.ng",
       "English",
@@ -2788,7 +2788,7 @@
     "status": "checked"
   },
   "extra:football-espana.net": {
-    "checked": 1798370510.65403,
+    "checked": 1798860457.4438877,
     "status": "checked"
   },
   "feed:https://football-italia.net/comments/feed/": {
@@ -4842,7 +4842,7 @@
     "status": "unverified"
   },
   "allezleslions.net": {
-    "checked": 1798413370.186843,
+    "checked": 1798860431.3801649,
     "feed": [
       "allezleslions.net",
       "French",
@@ -5306,7 +5306,7 @@
     "status": "checked"
   },
   "extra:goonertalk.com": {
-    "checked": 1798686185.8187935,
+    "checked": 1798860447.1381233,
     "status": "checked"
   },
   "feed:https://talkchelsea.net/category/transfers/feed/": {
@@ -5319,7 +5319,7 @@
     "status": "validated"
   },
   "extra:talkchelsea.net": {
-    "checked": 1798686208.7663314,
+    "checked": 1798860457.4438765,
     "status": "checked"
   },
   "extra:ibroxnoise.com": {
@@ -5807,7 +5807,7 @@
     "status": "unverified"
   },
   "talkingwolves.co.uk": {
-    "checked": 1798414086.0038252,
+    "checked": 1798860436.6624024,
     "status": "unverified"
   },
   "fulhamish.co.uk": {
@@ -8558,7 +8558,7 @@
     "status": "unverified"
   },
   "tribunenantaise.fr": {
-    "checked": 1798450179.0139375,
+    "checked": 1798860444.7849898,
     "feed": [
       "tribunenantaise.fr",
       "French",
@@ -10120,7 +10120,7 @@
     "status": "unverified"
   },
   "blog.domesoccer.jp": {
-    "checked": 1798498761.6783183,
+    "checked": 1798860429.8836672,
     "feed": [
       "blog.domesoccer.jp",
       "Japanese",
@@ -11825,7 +11825,7 @@
     "status": "validated"
   },
   "footballshoot.com": {
-    "checked": 1798498762.0103264,
+    "checked": 1798860431.035035,
     "feed": [
       "footballshoot.com",
       "English",
@@ -14219,5 +14219,14 @@
   "extra:footmarseille.com": {
     "checked": 1798854625.2643788,
     "status": "checked"
+  },
+  "feed:https://football-espana.net/feed/": {
+    "checked": 1798860446.5186012,
+    "feed": [
+      "football-espana.net",
+      "English",
+      "https://football-espana.net/feed/"
+    ],
+    "status": "validated"
   }
 }

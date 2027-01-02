@@ -32,6 +32,17 @@
     "source": "https://www.westhamzone.com/transfers/west-ham-have-clear-ellis-simms-tap-in-after-recent-coventry-developments",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:223|crystal-palace|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:223",
+    "reported_at": "2027-01-01T12:05:00+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "crystal-palace",
+    "source": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-uniteds-mateta-stance-revealed-with-january-move-complicated_612298.html",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:22|arsenal|west-ham-united": {
     "buyer": "west-ham-united",
     "byline": "damien charles lucas",
@@ -52,6 +63,17 @@
     "review_after": "2027-02-28T16:31:00.990997+00:00",
     "seller": "fulham",
     "source": "https://thehardtackle.com/transfer-news/2026/12/30/west-ham-united-interested-in-harrison-reed-player-ready-to-leave-fulham/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:305|ipswich-town|nottingham-forest": {
+    "buyer": "nottingham-forest",
+    "byline": "daniel feliciano",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:305",
+    "reported_at": "2027-01-01T17:58:18+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "ipswich-town",
+    "source": "https://www.givemesport.com/breaking-nottingham-forest-bid-leif-davis-ipswich-alongside-araujo/",
     "status": "awaiting_review"
   },
   "fpl:2026-27:359|liverpool|real-madrid": {
@@ -96,6 +118,17 @@
     "review_after": "2027-02-25T11:58:50.491130+00:00",
     "seller": "liverpool",
     "source": "https://www.bavarianfootballworks.com/bayern-munich-transfer-news-rumors/298130/liverpool-manager-andoni-iraola-plays-coy-on-rio-ngumoha-bayern-munich-links",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:383|liverpool|hull-city": {
+    "buyer": "hull-city",
+    "byline": "",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:383",
+    "reported_at": "2027-01-01T15:44:29+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "liverpool",
+    "source": "https://www.hulldailymail.co.uk/sport/football/transfer-news/hull-city-launch-transfer-bid-11299052",
     "status": "awaiting_review"
   },
   "fpl:2026-27:384|manchester-city|inter-milan": {
@@ -195,6 +228,17 @@
     "source": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:429|manchester-united|real-madrid": {
+    "buyer": "real-madrid",
+    "byline": "",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:429",
+    "reported_at": "2027-01-01T22:33:02+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "manchester-united",
+    "source": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:42|crystal-palace|sunderland": {
     "buyer": "sunderland",
     "observed": "2026-12-27T22:45:03.688763+00:00",
@@ -227,6 +271,17 @@
     "source": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:431|manchester-united|real-madrid": {
+    "buyer": "real-madrid",
+    "byline": "",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:431",
+    "reported_at": "2027-01-01T09:54:24+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "manchester-united",
+    "source": "https://www.teamtalk.com/news/amad-diallo-endrick-real-madrid-manchester-united-january-transfer",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:473|nottingham-forest|everton": {
     "buyer": "everton",
     "byline": "keshav awasty",
@@ -236,6 +291,17 @@
     "review_after": "2027-03-02T11:06:49.725372+00:00",
     "seller": "nottingham-forest",
     "source": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:487|nottingham-forest|river-plate": {
+    "buyer": "river-plate",
+    "byline": "san saha",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "fpl:2026-27:487",
+    "reported_at": "2027-01-01T12:16:14+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "nottingham-forest",
+    "source": "https://insidefutbol.com/2027/01/01/opened-negotiations-club-now-move-for-nottingham-forest-man/737011/",
     "status": "awaiting_review"
   },
   "fpl:2026-27:503|tottenham-hotspur|barcelona": {
@@ -334,6 +400,28 @@
     "review_after": "2027-02-25T11:58:50.491130+00:00",
     "seller": "brentford",
     "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q113184832|juventus|arsenal": {
+    "buyer": "arsenal",
+    "byline": "raman",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "wikidata:Q113184832",
+    "reported_at": "2027-01-01T14:30:48+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "juventus",
+    "source": "https://thehardtackle.com/transfer-news/2027/01/01/arsenal-make-progress-in-talks-with-kenan-yildiz-hope-to-beat-psg/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q113184832|juventus|psg": {
+    "buyer": "psg",
+    "byline": "julian faustini",
+    "observed": "2027-01-02T03:27:29.940310+00:00",
+    "player_id": "wikidata:Q113184832",
+    "reported_at": "2026-12-31T15:24:37+00:00",
+    "review_after": "2027-03-03T03:27:29.940310+00:00",
+    "seller": "juventus",
+    "source": "https://www.getfootballnewsitaly.com/2026/arsenal-join-psg-in-race-for-juventus-starboy-kenan-yildiz/",
     "status": "awaiting_review"
   },
   "wikidata:Q113472436|psv|manchester-united": {
