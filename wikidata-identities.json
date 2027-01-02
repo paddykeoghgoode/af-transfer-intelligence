@@ -68607,7 +68607,8 @@
       "Q280658"
     ],
     "image_filename": "Jordan Ayew England v Ghana 23 June 2026-005.jpg",
-    "photo_checked": 1798243248.7970552
+    "photo_checked": 1798243248.7970552,
+    "active_batch_checked": 1798853964.2602909
   },
   "Kalvin Phillips": {
     "qid": "Q20641319",
@@ -69127,7 +69128,8 @@
     "position_ids": [
       "Q193592"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Di'Shon Bernard": {
     "qid": "Q76696882",
@@ -69217,7 +69219,18 @@
     "nationality_ids": [],
     "position_ids": [],
     "image_filename": "Harry Gray 18042026 (3).jpg",
-    "photo_checked": 1798243259.7342968
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Harry Gray 18042026 (3).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Harry_Gray_18042026_%283%29.jpg/250px-Harry_Gray_18042026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Gray_18042026_(3).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Timmy96\" title=\"User:Timmy96\">Timmy96</a>",
+      "attribution_required": "false",
+      "checked": 1798853965.5897386
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Jaden Heskey": {
     "qid": "Q123184220",
@@ -69369,7 +69382,8 @@
       "Q145"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Liam Cooper": {
     "qid": "Q771494",
@@ -69678,7 +69692,18 @@
       "Q201330"
     ],
     "image_filename": "Aaron Ramsdale 2019 (cropped).png",
-    "photo_checked": 1798243268.891127
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Aaron Ramsdale 2019 (cropped).png",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Aaron_Ramsdale_2019_%28cropped%29.png/250px-Aaron_Ramsdale_2019_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_2019_(cropped).png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author_html": "AFC Bournemouth",
+      "attribution_required": "true",
+      "checked": 1798853965.3464465
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Cam Bragg": {
     "qid": "Q124157118",
@@ -69799,7 +69824,18 @@
     ],
     "position_ids": [],
     "image_filename": "Divin Mubama.jpeg",
-    "photo_checked": 1798243271.7651436
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Divin Mubama.jpeg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Divin_Mubama.jpeg/250px-Divin_Mubama.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Divin_Mubama.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Egghead06\" title=\"User:Egghead06\">Egghead06</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.3464587
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Finn Azaz": {
     "qid": "Q98959095",
@@ -71204,7 +71240,18 @@
       "Q280658"
     ],
     "image_filename": "230917 FC 서울 vs 광주 FC (엄지성).jpg",
-    "photo_checked": 1798253966.1207368
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "230917 FC 서울 vs 광주 FC (엄지성).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/230917_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B4%91%EC%A3%BC_FC_%28%EC%97%84%EC%A7%80%EC%84%B1%29.jpg/250px-230917_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B4%91%EC%A3%BC_FC_%28%EC%97%84%EC%A7%80%EC%84%B1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:230917_FC_%EC%84%9C%EC%9A%B8_vs_%EA%B4%91%EC%A3%BC_FC_(%EC%97%84%EC%A7%80%EC%84%B1).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "Explicit",
+      "attribution_required": "true",
+      "checked": 1798853965.3464398
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Filip Lissah": {
     "qid": "Q138862926",
@@ -72111,7 +72158,8 @@
     "position_ids": [
       "Q193592"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Mattie Pollock": {
     "qid": "Q66667232",
@@ -72560,7 +72608,18 @@
       "Q193592"
     ],
     "image_filename": "Felix Horn Myhre.jpg",
-    "photo_checked": 1798255445.9443223
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Felix Horn Myhre.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Felix_Horn_Myhre.jpg/250px-Felix_Horn_Myhre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Felix_Horn_Myhre.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:L%C3%B8ken\" title=\"User:Løken\">Løken</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.589731
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "George Campbell (soccer)": {
     "qid": "Q62111213",
@@ -72630,7 +72689,8 @@
       "Q145"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Jayson Molumby": {
     "qid": "Q40617840",
@@ -73027,7 +73087,8 @@
       "Q39"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Alessandro Sugamele": {
     "qid": "Q141444486",
@@ -73109,7 +73170,8 @@
       "Q201330"
     ],
     "image_filename": "20171110 U21 Euro Qualifiers AUT-SRB Boris Radunović 850 4263.jpg",
-    "photo_checked": 1798255454.5632603
+    "photo_checked": 1798255454.5632603,
+    "active_batch_checked": 1798853964.2602909
   },
   "Daniel Maldini": {
     "qid": "Q84247209",
@@ -73157,7 +73219,8 @@
     "position_ids": [
       "Q201330"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Giuseppe Aurelio": {
     "qid": "Q110832821",
@@ -73181,7 +73244,8 @@
     "position_ids": [
       "Q90173132"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Harry Winks": {
     "qid": "Q18638184",
@@ -73323,7 +73387,8 @@
       "Q29"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "M'Bala Nzola": {
     "qid": "Q30474499",
@@ -73423,7 +73488,8 @@
       "Q1041"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Riccardo Ciervo": {
     "qid": "Q108669013",
@@ -73545,7 +73611,8 @@
     "position_ids": [
       "Q193592"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Yerry Mina": {
     "qid": "Q16648816",
@@ -73572,7 +73639,8 @@
       "Q268258"
     ],
     "image_filename": "Yerry Mina, Colombia NT presidential send-off, Jun 2026.jpg",
-    "photo_checked": 1798255459.2432988
+    "photo_checked": 1798255459.2432988,
+    "active_batch_checked": 1798853964.2602909
   },
   "Yukinari Sugawara": {
     "qid": "Q50073536",
@@ -73645,7 +73713,8 @@
     "position_ids": [
       "Q268258"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Cody Drameh": {
     "qid": "Q98815258",
@@ -73870,7 +73939,18 @@
       "Q201330"
     ],
     "image_filename": "Go Ahead Eagles - Feyenoord - 53679350950 (Justin Bijlow).jpg",
-    "photo_checked": 1798255462.5222
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Go Ahead Eagles - Feyenoord - 53679350950 (Justin Bijlow).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Go_Ahead_Eagles_-_Feyenoord_-_53679350950_%28Justin_Bijlow%29.jpg/250px-Go_Ahead_Eagles_-_Feyenoord_-_53679350950_%28Justin_Bijlow%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679350950_(Justin_Bijlow).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author_html": "Carlo Bruil Fotografie",
+      "attribution_required": "true",
+      "checked": 1798853965.5897362
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Junior Messias": {
     "qid": "Q69691627",
@@ -73898,7 +73978,18 @@
       "Q280658"
     ],
     "image_filename": "Junior Messias.jpg",
-    "photo_checked": 1798255463.1758986
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Junior Messias.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Junior_Messias.jpg/250px-Junior_Messias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Junior_Messias.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author_html": "TVSEI",
+      "attribution_required": "true",
+      "checked": 1798853965.8054667
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Kingsley Ehizibue": {
     "qid": "Q18426157",
@@ -74104,7 +74195,18 @@
       "Q193592"
     ],
     "image_filename": "Morten Frendrup, FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021).jpg",
-    "photo_checked": 1798255466.5256445
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Morten Frendrup, FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Morten_Frendrup%2C_FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29.jpg/250px-Morten_Frendrup%2C_FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Morten_Frendrup,_FC_Salzburg_gegen_Br%C3%B8ndby_IF_(Championsleague_Play_off_Hinspiel_17._August_2021).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Werner100359\" title=\"User:Werner100359\">Werner100359</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.805477
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Samuel Wiafe": {
     "qid": "Q139244033",
@@ -75076,7 +75178,18 @@
     ],
     "position_ids": [],
     "image_filename": "Gaby Jean Lecce 2024.jpg",
-    "photo_checked": 1798255720.321827
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Gaby Jean Lecce 2024.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gaby_Jean_Lecce_2024.jpg/250px-Gaby_Jean_Lecce_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaby_Jean_Lecce_2024.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Fra_Casa\" title=\"User:Fra Casa\">Fra Casa</a>",
+      "attribution_required": "false",
+      "checked": 1798853965.5897336
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Ivan Ilić (footballer, born 2001)": {
     "qid": "Q29081863",
@@ -75506,7 +75619,8 @@
     ],
     "nationality_ids": [],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Willem Geubbels": {
     "qid": "Q40848615",
@@ -75605,7 +75719,8 @@
       "Q213"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Abdoulaye Ndiaye (footballer)": {
     "qid": "Q113559374",
@@ -75810,7 +75925,8 @@
     "position_ids": [
       "Q280658"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Emanuele Valeri": {
     "qid": "Q102156391",
@@ -75883,7 +75999,8 @@
     "position_ids": [
       "Q336286"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Giovanni Daffara": {
     "qid": "Q140046722",
@@ -75981,7 +76098,8 @@
     "position_ids": [
       "Q336286"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Mandela Keita": {
     "qid": "Q106095219",
@@ -76170,7 +76288,8 @@
     "position_ids": [
       "Q201330"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Simone Lontani": {
     "qid": "Q140048541",
@@ -76288,7 +76407,18 @@
       "Q280658"
     ],
     "image_filename": "AndreaPetagna 02.jpg",
-    "photo_checked": 1798255730.2941725
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "AndreaPetagna 02.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/AndreaPetagna_02.jpg/250px-AndreaPetagna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AndreaPetagna_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Ago76\" title=\"User:Ago76\">Ago76</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.3464532
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Antonio Caracciolo": {
     "qid": "Q4776496",
@@ -76403,7 +76533,18 @@
     "nationality_ids": [],
     "position_ids": [],
     "image_filename": "Emanuele Rao.jpg",
-    "photo_checked": 1798239196.8628075
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Emanuele Rao.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Emanuele_Rao.jpg/250px-Emanuele_Rao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emanuele_Rao.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Rapallo80\" title=\"User:Rapallo80\">Rapallo80</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.3464613
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Felipe Loyola": {
     "qid": "Q121016559",
@@ -76479,7 +76620,8 @@
     "position_ids": [
       "Q336286"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Gabriele Piccinini": {
     "qid": "Q109754983",
@@ -76558,7 +76700,8 @@
       "Q262"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Leonardo Loria": {
     "qid": "Q64590411",
@@ -76730,7 +76873,8 @@
       "Q38"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Simone Canestrelli": {
     "qid": "Q87214772",
@@ -76754,7 +76898,8 @@
     "position_ids": [
       "Q336286"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Simone Scuffet": {
     "qid": "Q15707405",
@@ -77025,7 +77170,8 @@
     "position_ids": [
       "Q193592"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Domenico Berardi": {
     "qid": "Q348407",
@@ -77422,7 +77568,8 @@
     "position_ids": [
       "Q280658"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Sebastian Walukiewicz": {
     "qid": "Q58756940",
@@ -77474,7 +77621,18 @@
       "Q280658"
     ],
     "image_filename": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 93.jpg",
-    "photo_checked": 1798236583.29457
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 93.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_93.jpg/250px-FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_93.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Werner100359\" title=\"User:Werner100359\">Werner100359</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.5897267
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Simone Cinquegrano": {
     "qid": "Q135911299",
@@ -77585,7 +77743,8 @@
       "Q38"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Ardian Ismajli": {
     "qid": "Q26251753",
@@ -77690,7 +77849,18 @@
       "Q90173132"
     ],
     "image_filename": "Cristiano Biraghi Fiorentina (cropped).jpg",
-    "photo_checked": 1798255744.9712873
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Cristiano Biraghi Fiorentina (cropped).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cristiano_Biraghi_Fiorentina_%28cropped%29.jpg/250px-Cristiano_Biraghi_Fiorentina_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cristiano_Biraghi_Fiorentina_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marzlee7&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marzlee7 (page does not exist)\">Marzlee7</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.3464558
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Daniel Bragança": {
     "qid": "Q61978222",
@@ -77789,7 +77959,18 @@
       "Q193592"
     ],
     "image_filename": "Emirhan İlkhan 20220206 3 (cropped).jpg",
-    "photo_checked": 1798255746.9902394
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Emirhan İlkhan 20220206 3 (cropped).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Emirhan_%C4%B0lkhan_20220206_3_%28cropped%29.jpg/250px-Emirhan_%C4%B0lkhan_20220206_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emirhan_%C4%B0lkhan_20220206_3_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194383345@N04\">Antalyaspor A.Ş.</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.5897167
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Eray Cömert": {
     "qid": "Q24052364",
@@ -78069,7 +78250,8 @@
       "Q193592"
     ],
     "image_filename": "Nikola Vlasic Croatia v Portugal 2 July 2026-189.jpg",
-    "photo_checked": 1798255752.3065448
+    "photo_checked": 1798255752.3065448,
+    "active_batch_checked": 1798853964.2602909
   },
   "Pietro Comuzzo": {
     "qid": "Q122979479",
@@ -78091,7 +78273,8 @@
       "Q38"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Pietro Pellegri": {
     "qid": "Q28051511",
@@ -78165,7 +78348,18 @@
       "Q90173132"
     ],
     "image_filename": "Ricardo Rodríguez 2018.jpg",
-    "photo_checked": 1798255753.643814
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Ricardo Rodríguez 2018.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ricardo_Rodr%C3%ADguez_2018.jpg/250px-Ricardo_Rodr%C3%ADguez_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez_2018.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Антон Зайцев",
+      "attribution_required": "true",
+      "checked": 1798853965.8054824
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Rolando Mandragora": {
     "qid": "Q18402294",
@@ -78215,7 +78409,18 @@
       "Q280658"
     ],
     "image_filename": "FC Salzburg gegen GNK Dinamo Zagreb (2024-10-23 Championsleague Dritte Runde) 73 (Sandro Kulenović).jpg",
-    "photo_checked": 1798255754.959474
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "FC Salzburg gegen GNK Dinamo Zagreb (2024-10-23 Championsleague Dritte Runde) 73 (Sandro Kulenović).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/FC_Salzburg_gegen_GNK_Dinamo_Zagreb_%282024-10-23_Championsleague_Dritte_Runde%29_73_%28Sandro_Kulenovi%C4%87%29.jpg/250px-FC_Salzburg_gegen_GNK_Dinamo_Zagreb_%282024-10-23_Championsleague_Dritte_Runde%29_73_%28Sandro_Kulenovi%C4%87%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_GNK_Dinamo_Zagreb_(2024-10-23_Championsleague_Dritte_Runde)_73_(Sandro_Kulenovi%C4%87).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Werner100359\" title=\"User:Werner100359\">Werner100359</a>",
+      "attribution_required": "true",
+      "checked": 1798853965.5897226
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Saúl Coco": {
     "qid": "Q38977285",
@@ -78271,7 +78476,18 @@
       "Q280658"
     ],
     "image_filename": "Aboukhlal asse tfc 2425.png",
-    "photo_checked": 1798259413.3438623
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Aboukhlal asse tfc 2425.png",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aboukhlal_asse_tfc_2425.png/250px-Aboukhlal_asse_tfc_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aboukhlal_asse_tfc_2425.png",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Pat%C3%A9_kroute\" title=\"User:Paté kroute\">Paté kroute</a>",
+      "attribution_required": "false",
+      "checked": 1798853965.3464503
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Alessandro Zanoli": {
     "qid": "Q108616460",
@@ -78429,7 +78645,18 @@
       "Q336286"
     ],
     "image_filename": "Lens B - Sedan (27-01-2018) 12 (cropped1).jpg",
-    "photo_checked": 1798259416.646483
+    "photo_checked": 1798853964.2602909,
+    "photo": {
+      "filename": "Lens B - Sedan (27-01-2018) 12 (cropped1).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Lens_B_-_Sedan_%2827-01-2018%29_12_%28cropped1%29.jpg/250px-Lens_B_-_Sedan_%2827-01-2018%29_12_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lens_B_-_Sedan_(27-01-2018)_12_(cropped1).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Supporterh%C3%A9ninois&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Supporterhéninois (page does not exist)\">Supporterhéninois</a>",
+      "attribution_required": "false",
+      "checked": 1798853965.8054729
+    },
+    "active_batch_checked": 1798853964.2602909
   },
   "Giorgi Chakvetadze": {
     "qid": "Q36641637",
@@ -78505,7 +78732,8 @@
       "Q1041"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Jakub Piotrowski": {
     "qid": "Q28059306",
@@ -78701,7 +78929,8 @@
       "Q145"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Maduka Okoye": {
     "qid": "Q66700393",
@@ -78750,7 +78979,8 @@
       "Q38"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798853964.2602909
   },
   "Mërgim Vojvoda": {
     "qid": "Q18589243",
