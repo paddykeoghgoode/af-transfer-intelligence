@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-02T01:43:43.613528+00:00",
+  "updated": "2027-01-02T01:46:44.199483+00:00",
   "retention_days": null,
   "max_rows": null,
   "rows": 21290,
@@ -13,7 +13,7 @@
       "file": "2027-01.json",
       "rows": 1911,
       "articles": 1591,
-      "sha256": "8ef6c2a7b2f9cd450311db0551d39b4b3a27fa88d9c121f0a651c97d73939919",
+      "sha256": "2f19ad142b9fcf91ebfe36eaf79a0510f1d30c8d884d757eb9b726169c2154b5",
       "first_published": "2027-01-01T00:00:00+00:00",
       "last_published": "2027-01-02T01:38:00+00:00"
     },
@@ -21,7 +21,7 @@
       "file": "2026-12.json",
       "rows": 19379,
       "articles": 16307,
-      "sha256": "3efabfae8eaca8d7ade85b8d7c4b4f7f8dba315da91398ee236dcf41e470ea02",
+      "sha256": "7400185b86e4da95bd881dc465941bc1492d8503d16c82da6f8e6c9301c034b6",
       "first_published": "2026-12-17T13:29:57+00:00",
       "last_published": "2026-12-31T23:54:33+00:00"
     }

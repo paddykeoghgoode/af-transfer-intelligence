@@ -961,6 +961,35 @@
       "date": "2026-12-30T06:21:35.668340+00:00"
     }
   },
+  "darwin nunez": {
+    "aliases": [
+      "Darwin Nunez",
+      "Darwin Núñez",
+      "Nunez"
+    ],
+    "clubs_linked": [
+      "Liverpool",
+      "Manchester United",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "darwin nunez",
+    "display_name": "Darwin Núñez",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T00:18:31+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "curated_seed": true,
+    "membership_claims": {
+      "football365.com": {
+        "club": "Liverpool",
+        "date": "2026-12-26T11:41:25+00:00",
+        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+        "evidence": "publisher_description"
+      }
+    }
+  },
   "ismael saibari": {
     "aliases": [
       "Ismael Saibari"
@@ -3695,35 +3724,6 @@
       "id": "wikidata:Q114924158",
       "club": "Atlético Madrid",
       "date": "2027-01-01T16:46:32.578776+00:00"
-    }
-  },
-  "darwin nunez": {
-    "aliases": [
-      "Darwin Nunez",
-      "Darwin Núñez",
-      "Nunez"
-    ],
-    "clubs_linked": [
-      "Liverpool",
-      "Manchester United",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "darwin nunez",
-    "display_name": "Darwin Núñez",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-01T20:35:43+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "curated_seed": true,
-    "membership_claims": {
-      "football365.com": {
-        "club": "Liverpool",
-        "date": "2026-12-26T11:41:25+00:00",
-        "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
-        "evidence": "publisher_description"
-      }
     }
   },
   "rui silva": {
