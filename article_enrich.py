@@ -62,8 +62,8 @@ def article_priority(row):
     # Prioritise unnamed players on the live English wire. Keep the existing
     # per-host limit, request budget and interleaving between club queues.
     vague = (not row.get('player_identity') and not row.get('player_evidence')
-             and row.get('language') == 'English' and re.search(
-                 r'\b(?:duo|veteran|teenager|marquee (?:summer )?signing|surprise (?:defensive )?transfer|'
+             and (row.get('language') or '').lower() in ('english','en','en-gb','en-us') and re.search(
+                 r'\b(?:(?:talks for|eyes?|targeting|pursuit of) (?:an? |£[\d.]+m |[A-Z]+ ){0,3}(?:midfielder|striker|defender|winger|forward|target|ace)|(?:striker|defender|winger) reunion|(?:PL|Premier League) ace|duo|veteran|teenager|marquee (?:summer )?signing|surprise (?:defensive )?transfer|'
                  r'(?:star|ace|striker|defender|winger|midfielder|forward|goalkeeper) (?:heads|set|as|linked|wanted))\b',
                  title, re.I))
     return (not vague, not transfer, bool(row.get('player_identity')), bool(row.get('snippet')))
@@ -229,7 +229,9 @@ def main():
             result=extract('<meta name="description" content="'+escape(entry['snippet'],quote=True)+'">',official_excerpt(excerpt),learned_excerpt(excerpt),extra_authors=[author] if author else ())
             if result.get('player') and not invalid_identity(result['player']):
                 entry.update(player=result['player'],evidence=['official_roster_article'] if result.get('identity') else ['learned_registry_article'] if result.get('learned_player') else ['article_role'],identity=result.get('identity'))
-        if entry.get('snippet'):
+        # A generic article description should not erase a more useful feed lead.
+        if entry.get('snippet') and (not row.get('snippet') or
+                (entry.get('player') and normalise(entry['player']) in normalise(entry['snippet']))):
             row['snippet']=entry['snippet']
             row['snippet_type']='publisher_description'
         if entry.get('player') and (not author_key or normalise(entry['player'])!=author_key):

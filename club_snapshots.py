@@ -190,7 +190,7 @@ CLUB_MATCHERS={club:re.compile(pattern,re.I) for club,pattern in CLUBS.items() i
 @lru_cache(maxsize=8192)
 def invalid_identity(name):
     key=norm(name)
-    if key in {'he already','michael owen','paul merson','teddy sheringham','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
+    if key in {'frank lampard','andoni iraola','david moyes','pep guardiola','he already','michael owen','paul merson','teddy sheringham','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
         return 'non_player'
     if re.search(r"^(?:ex[- ]|former |under |from |with |after |the |before |as |over |on |in |to |things )|\b(?:his|their|signature|striker|manager|coach|defender|midfielder|winger|already|considering|exit|christmas|verdict|close|move|review)\b",key):
         return 'headline_fragment'
@@ -457,6 +457,7 @@ def seed_player(row):
 
 def player_name(row):
     candidate=primary_name(row)
+    if candidate and invalid_identity(candidate)=='non_player':return ''
     if candidate and family_reference(candidate, (row.get("title") or "")+" "+(row.get("snippet") or "")):
         return ""
     return candidate
@@ -888,7 +889,7 @@ def lead_subject(row,index):
         if re.search(r'\b(?:not|never|against|deny|denies|replacement for|compared to|brother of)\b',words):continue
         if (re.search(person+r' (?:keen on joining|wants to join|agrees terms with|set to join)\b',words)
             or re.search(r'\b(?:eye|eyes|target|targeting|offered|in talks to sign|contact with \w+ over) '+person+r'(?: loan| deal| transfer|$)',words)
-            or re.search(r'\b(?:sign|signing|bid for|pursuit of) (?:\w+ ){0,3}(?:striker|midfielder|defender|winger|goalkeeper|forward) '+person+r'(?: in january| this summer)?$',words)):
+            or re.search(r'\b(?:sign|signing|bid for|pursuit of) (?:\w+ ){0,3}(?:striker|midfielder|defender|winger|goalkeeper|forward|(?:left|right|centre|full|wing) back) '+person+r'(?: in january| this summer| as .+)?$',words)):
             return name
     return ''
 
@@ -919,10 +920,11 @@ def summary_subject(row,index):
         if not isinstance(alias,str) or not alias:continue
         other=roster_key(alias)
         if key==other and old.get('name'):return row
-        if key!=other and ' '+other+' ' in context:return row
+        if key!=other and ' '+other+' ' in context and invalid_identity(alias)!='non_player':return row
     prefix=text.partition(' '+key+' ')[0]
     if re.search(r'\b(?:instead of|compared to|replacement for|rather than|according to|like|alongside)\b',prefix[-70:]):return row
-    direct=re.search(r'\b(?:sign|signing|pursuit of|race for|enquiries for|enquired about|bid for|interest in|contact with \w+ over) (?:[\w]+ ){0,3}(?:star|teenager|youngster|superstar|forward|attacker|midfielder|defender|winger|goalkeeper|striker|linked)$',prefix)
+    if ROUTE_NEGATIVE.search(prefix) or ROUTE_OPINION.search(prefix):return row
+    direct=re.search(r'\b(?:sign|signing|pursuit of|race for|enquiries for|enquired about|bid for|interest in|contact with \w+ over) (?:[\w]+ ){0,3}(?:star|teenager|youngster|superstar|forward|attacker|midfielder|defender|winger|goalkeeper|striker|linked|(?:left|right|centre|full|wing) back)$',prefix)
     direct=direct or re.search(r'\b(?:made |make )?(?:first |initial )?contact with \w+ over$',prefix)
     if not direct and ' '+key+' ' not in ' '+path+' ':return row
     clean={k:v for k,v in row.items() if k not in ('player_identity','identity_evidence','player_evidence',
