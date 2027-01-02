@@ -124,3 +124,18 @@ class NamedRouteTests(unittest.TestCase):
         self.assertFalse(player_name(row))
         row.update(title='Man Utd considering move for Bassey and Chelsea bid for Garnacho')
         self.assertFalse(player_name(row))
+
+class WireExamples(unittest.TestCase):
+    def test_talks_and_positions(self):
+        from club_snapshots import description_membership, reported_position, player_name
+        row=dict(title='Milan open talks to sign Amad Diallo',snippet_type='publisher_description',
+                 snippet='AC Milan have opened talks with Manchester United over a January move for winger Amad Diallo.')
+        self.assertEqual(explicit_named_targets(row,'Amad Diallo'),{'AC Milan':'headline_explicit'})
+        self.assertEqual(explicit_named_targets(dict(row,title='January update'),'Amad Diallo'),{'AC Milan':'publisher_description'})
+        row.update(title='Everton explore January move',snippet='Everton are reportedly pushing to sign Nottingham Forest right-back Ola Aina as David Moyes looks to strengthen his defence.')
+        self.assertEqual(description_membership(row,'Ola Aina'),'Nottingham Forest')
+        self.assertEqual(reported_position(row,'Ola Aina'),'DF')
+        self.assertIsNone(reported_position(row,'David Moyes'))
+        self.assertEqual(explicit_named_targets(row,'Ola Aina'),{'Everton':'publisher_description'})
+        self.assertFalse(player_name(dict(title='Arsenal eye £83m Rated Nusa Alternative',possible_players=['Rated Nusa Alternative'])))
+        self.assertFalse(explicit_named_targets(dict(title='Milan deny they opened talks to sign Amad Diallo'),'Amad Diallo'))
