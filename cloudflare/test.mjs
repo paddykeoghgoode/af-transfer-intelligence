@@ -220,3 +220,18 @@ test('same publisher redirects only, one hop and no forwarded validators',async(
     }
   }
 })
+
+import {matchRoute,rosterLookup} from './routes.mjs'
+test('live matches require one fresh unique full name and explicit buyer',()=>{
+  const roster={club:'Everton F.C.',players:['Jarrad Branthwaite'],observed_at:new Date(now).toISOString()}
+  const buyers=new Map([['man utd','Manchester United'],['everton','Everton']])
+  const match=(title,body='',data=[roster],author='')=>matchRoute(title,body,author,now,rosterLookup(data),buyers)
+  const title='Man Utd are reportedly prepared to make a move to sign Everton defender Jarrad Branthwaite'
+  assert.equal(match(title).from_club,'Everton')
+  assert.equal(match('New target',title).to_club,'Manchester United')
+  assert.equal(match(title,'',[roster,{...roster,club:'Liverpool'}]),undefined)
+  assert.equal(match(title,'',[{...roster,observed_at:new Date(now-8*86400000).toISOString()}]),undefined)
+  assert.equal(match(title,'',[roster],'Jarrad Branthwaite'),undefined)
+  for(const line of [title+'?',title+' as replacement',title+' but player refuses',title.replace('Jarrad ',''),'Everton want to sign Jarrad Branthwaite','Man Utd monitor Jarrad Branthwaite fitness'])
+    assert.equal(match(line),undefined)
+})

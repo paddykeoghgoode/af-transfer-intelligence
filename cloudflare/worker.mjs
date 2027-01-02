@@ -1,4 +1,7 @@
 import {setup,reserve,officialTick,changes} from './runtime.mjs'
+import squads from '../wiki-roster.json' with {type:'json'}
+import {matchRoute,rosterLookup} from './routes.mjs'
+let roster
 // Fixed publisher list. Neither HTTP clients nor feed entries select fetch targets.
 export const feeds = [
   ['The Peoples Person','https://thepeoplesperson.com/feed/','Manchester United'],
@@ -79,6 +82,7 @@ for (const [alias,club] of Object.entries({
   ipswich:'Ipswich Town',coventry:'Coventry City',psg:'Paris Saint-Germain',bayern:'Bayern Munich',
   dortmund:'Borussia Dortmund','atlético madrid':'Atletico Madrid','fenerbahçe':'Fenerbahce'
 })) aliases.set(alias,club)
+const buyers = new Map([...aliases,['southampton','Southampton'],['tottenham hotspur','Tottenham'],['man utd','Manchester United'],['man united','Manchester United']])
 const clubsPattern = new RegExp('\\b('+[...aliases.keys()].sort((a,b)=>b.length-a.length).join('|')+')\\b','gi')
 const foreignMove = /\b(?:fichaj\w*|traspaso\w*|cedido|mercato|transfert\w*|prêt|calciomercato|prestito|cessione|ingaggio|wechsel\w*|verpflicht\w*|leihe|overstap|huurtransfer|transferência|contrata\w*|empréstimo|bonservis|kiralık)\b/iu
 
@@ -129,18 +133,22 @@ export async function parse(xml,feed,now) {
     if (!url || !title || !Number.isFinite(published) || published > now + 10*minute) continue
     latest = Math.max(latest,published)
     if (published < now-windowMs || /\b(live blog|match report|match preview|highlights)\b/i.test(title)) continue
-    const transfer = foreignMove.test(title) || /\b(transfers?|signs?|signing|signed|bid|loan|contract|linked with|in talks|move for|targeting|monitoring|interested in|set to join)\b/i.test(title)
+    const snippet = field(block,'description|summary').slice(0,320)
+    const author = field(block,'dc:creator|author').slice(0,100)
+    const route = feed.language==='English' && matchRoute(title,snippet,author,now,roster??=rosterLookup(squads),buyers)
+    const transfer = !!route || foreignMove.test(title) || /\b(transfers?|signs?|signing|signed|bid|loan|contract|linked with|in talks|move for|targeting|monitoring|interested in|set to join)\b/i.test(title)
     const clubs = Array.from(title.matchAll(clubsPattern),m=>aliases.get(m[0].toLowerCase()))
     if (/\bman (utd|united)\b/i.test(title)) clubs.push('Manchester United')
     if (/\bbarça\b/i.test(title)) clubs.push('Barcelona')
+    if(route)clubs.push(route.to_club)
     if (feed.club && (!clubs.length || transfer)) clubs.push(feed.club)
     if (!clubs.length && transfer) clubs.push('Other clubs')
     for (const club of new Set(clubs)) {
       const id = await reportId(url+club)
       const row = {id,title,url,club,date:new Date(published).toISOString(),source:feed.title,
         language:feed.language,publisher_domain:new URL(url).hostname.replace(/^www\./,''),
-        author:field(block,'dc:creator|author').slice(0,100),kind:transfer?'transfer':'news'}
-      const snippet = field(block,'description|summary').slice(0,320)
+        author,kind:transfer?'transfer':'news'}
+      if(route)Object.assign(row,route)
       if (transfer && snippet && snippet !== title)
         Object.assign(row,{snippet,snippet_type:'publisher_description'})
       rows.set(id,row)

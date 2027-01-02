@@ -45,3 +45,13 @@ class ReportEvidence(unittest.TestCase):
         self.assertIsNone(intro_target(dict(row,title='Everton deny interest'),*args))
         self.assertEqual(roster_key('Andri Guðjohnsen'),roster_key('Andri Gudjohnsen'))
         self.assertTrue(off_topic_transfer({'title':'New Sunderland shop lodges bid to sell alcohol'}))
+
+    def test_direct_transfer_language(self):
+        from club_snapshots import explicit_named_targets
+        for line,name,club in [
+            ('Southampton want Daniel Jebbison as club favour quick deal','Daniel Jebbison','Southampton'),
+            ('Frank Lampard wants a reunion with Tammy Abraham at Coventry City','Tammy Abraham','Coventry City'),
+            ('Manchester United are reportedly closing in on RB Leipzig left-back David Raum','David Raum','Manchester United'),
+            ('Arsenal step up Alex Scott interest as Chelsea winger edges closer','Alex Scott','Arsenal')]:
+            self.assertEqual(set(explicit_named_targets({'title':line},name)),{club})
+            self.assertFalse(explicit_named_targets({'title':line+'?'},name))
