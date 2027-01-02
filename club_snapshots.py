@@ -522,6 +522,8 @@ ROUTE_CLUB_ALIASES = {
     'Wrexham': ('wrexham',),
     'Birmingham City': ('birmingham city',),
     'Hull City': ('hull city',),
+    'Galatasaray': ('galatasaray',),
+    'Blackburn Rovers': ('blackburn rovers','blackburn'),
     'Paris FC': ('paris fc',),
     'Cardiff City': ('cardiff city',),
     'Al-Hilal': ('al-hilal','al hilal','al hilal sfc'),
@@ -579,7 +581,7 @@ def route_club_patterns():
 # regex that happens to match a substring of it.
 ROUTE_PATTERNS=route_club_patterns()
 ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
-ROUTE_NEGATIVE=re.compile(r"\b(?:shut(?:s)? down|not (?:made|making|submitted|pursuing|planning|looking|going to|to sign|a target)|rebuffed|won't sell|will not sell|miss out on|dismiss(?:es|ed)? (?:speculation|reports|rumou?rs)|speculation dismissed|not interested|no interest|rules? out|not joining|deny|denies|denied|reject(?:s|ed)?|no offer|no bid|no agreement|no deal|failed medical|deal off|talks (?:collapse[ds]?|break down)|turned down|withdraw(?:n|s)?|pulled out|not leaving|won't join|will not join|not moving|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
+ROUTE_NEGATIVE=re.compile(r"\b(?:transfer (?:directly )?addressed|shut(?:s)? down|not (?:made|making|submitted|pursuing|planning|looking|going to|to sign|a target)|rebuffed|won't sell|will not sell|miss out on|dismiss(?:es|ed)? (?:speculation|reports|rumou?rs)|speculation dismissed|not interested|no interest|rules? out|not joining|deny|denies|denied|reject(?:s|ed)?|no offer|no bid|no agreement|no deal|failed medical|deal off|talks (?:collapse[ds]?|break down)|turned down|withdraw(?:n|s)?|pulled out|not leaving|won't join|will not join|not moving|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
 ROUTE_OPINION=re.compile(r"\b(?:pundit|feels? .{1,80} could be good|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
 
 ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
@@ -602,6 +604,18 @@ def compile_interest_rules():
             r'international|centre forward|(?:left|right|centre|full|wing) back) )?')
     obj = r'(?:'+club+r' (?:s )?)?'+role+'__player__'
     rules = [
+        'BUYER (?:registered their interest in signing|set out to sign|poised to turn their attention to|could soon launch an onslaught for|discussing a move for|back in for the potential transfer of) OBJECT',
+        'BUYER (?:eager to close the|concerned .{1,32} will hijack) PLAYER deal',
+        'BUYER (?:interested in|tracking|monitoring|targeting) (?:strikers |defenders |midfielders |wingers )?PLAYER',
+        'BUYER (?:transfer news )?PLAYER chase',
+        'BUYER (?:looking to|planning to) (?:improve|strengthen) their (?:defence|attack|midfield) (?:this january |this summer )?and they have set out to sign OBJECT',
+        'BUYER target PLAYER could be the key',
+        'BUYER (?:are )?trying to get ahead of CLUB as they aim to reach an agreement with PLAYER to sign him from CLUB',
+        'BUYER contacts PLAYER s (?:agents|representatives)',
+        'BUYER eyeing PLAYER as',
+        'PLAYER (?:is )?(?:now )?drawing (?:attention|interest) from (?:premier league strugglers )?BUYER',
+        'PLAYER is on BUYER s radar',
+        'PLAYER BUYER to offer MONEY',
         'BUYER (?:win|wins|won) PLAYER (?:transfer )?(?:battle|race)',
         'BUYER (?:make|making|made) (?:significant |good )?progress (?:in PLAYER talks|in talks with PLAYER|on a transfer deal for OBJECT)',
         'BUYER (?:open(?:s|ed)?|begun|begin|start(?:ed)?|hold|held)(?: initial| transfer)? talks (?:to (?:bring|sign|land)|with club to sign|with (?:the )?agent of|with CLUB (?:over|for)(?: a| an)?(?: loan| january| summer)?(?: move for| deal for| signing of)?) OBJECT',
@@ -677,7 +691,7 @@ def explicit_named_targets(row,name):
             and ' '+roster_key(name)+' ' in ' '+roster_key(row.get('snippet') or '')+' '):
         aliases += [norm(a) for a in identity.get('aliases') or []
                     if isinstance(a,str) and len(a)>=4 and len(a.split())==1]
-    aliases=[a.replace('ı','i') for a in aliases]
+    aliases=[fold_letters(a) for a in aliases]
     name_pattern=r'(?<!\w)(?:'+'|'.join(re.escape(a) for a in aliases if a)+r')(?!\w)'
     player=r'__player__'
     club=r'__club\d+__'
@@ -725,7 +739,7 @@ def explicit_named_targets(row,name):
     for line,evidence in lines:
         if '__' in line or '?' in line or ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line): continue
         if re.search(r"\b(?:never|unlikely|not|without|previously|formerly)\b",line): continue
-        line=re.sub(name_pattern,player,line.replace('ı','i'),re.I)
+        line=re.sub(name_pattern,player,fold_letters(line),re.I)
         if player not in line:continue
         mapping={}
         def replace_club(match):
@@ -803,11 +817,27 @@ def transfer_relationship(row, item, cached=None):
     """Only explicit named-player transfer wording establishes endpoints."""
     name=item.get('player_name')
     result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None,to_clubs=[],interested_clubs=[])
-    if not name or item.get('report_type')=='contract': return result
+    if not name or item.get('report_type')=='contract' or row.get('evidence_type')=='opinion': return result
     if re.search(r'\b'+re.escape(norm(name))+r' (?:alternative|replacement)\b',norm(row.get('title',''))):
         return result
     title=norm(row.get('title',''))
     player=r'\b'+re.escape(norm(name))+r'\b'
+    # A question alone cannot establish interest. Only accept a direct,
+    # independent assertion about this exact roster player in the summary.
+    if ('?' in title and item.get('report_type')!='pundit_suggestion'
+            and row.get('snippet_type')=='publisher_description'
+            and row.get('evidence_type')!='opinion' and not ROUTE_NEGATIVE.search(title)
+            and not ROUTE_OPINION.search(title) and len(name.split())>=2):
+        desc=norm(row.get('snippet') or '')
+        if (not ROUTE_NEGATIVE.search(desc) and not ROUTE_OPINION.search(desc) and '?' not in desc
+                and not re.search(r'\b(?:not|no|never|previously|against|unlikely|formerly)\b',desc)
+                and (re.search(player+r"'s proposed move to .{1,40} is .{1,90}in loan talks",desc)
+                     or re.search(r'\bare poised to turn their attention to .{1,55}'+player,desc))):
+            targets=explicit_named_targets({'title':desc},name)
+            agreed=[c for c in targets if any(route_canonical(m[0])==c for m in ROUTE_MATCHER.finditer(title))]
+            if len(agreed)==1:
+                result.update(to_club=agreed[0],to_clubs=agreed,interested_clubs=agreed,relationship_evidence='publisher_description')
+        return result
     if item.get('report_type')=='pundit_suggestion':
         for origin,pattern in CLUBS.items():
             if origin!=row.get('club') and re.search(r'\bcurrent\s+(?:'+pattern+r')\s+(?:deal|contract)\b',title,re.I):
@@ -816,6 +846,8 @@ def transfer_relationship(row, item, cached=None):
             result['to_clubs']=[row['club']]
         return result
     if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):return result
+    if row.get('object_targets') and ' instead of ' in title:
+        title=title.split(' instead of ',1)[0]
     if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title) or '?' in title:return result
     named={club for club,matcher in CLUB_MATCHERS.items() if matcher.search(title)}
     clubs=[(club,pattern) for club,pattern in CLUBS.items() if club in named]
@@ -860,6 +892,25 @@ def transfer_relationship(row, item, cached=None):
             for club,pattern in clubs:
                 if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
     named_targets=explicit_named_targets(row,name)
+    identity=row.get('player_identity') or {}
+    if row.get('snippet_type')=='publisher_description':
+        desc=norm(row.get('snippet') or '')
+        if (identity.get('source') in ('official_fpl','wikipedia_squad') and not ROUTE_NEGATIVE.search(desc)
+                and not ROUTE_OPINION.search(desc) and '?' not in desc
+                and not re.search(r'\b(?:not|no|never|unlikely|against)\b',desc)):
+            pair=re.search(r'\bas (.+?) and (.+?) consider move$',title)
+            if pair and re.search(r'\b(?:top scorer|striker|midfielder|defender) '+player+r'$',desc):
+                teams=[route_canonical(c) for c in pair.groups()]
+                if all(teams) and any(route_club_key(route_canonical(m[0]))==route_club_key(identity.get('current_club')) for m in ROUTE_MATCHER.finditer(title)):
+                    named_targets.update({c:'publisher_description' for c in teams})
+            enquiry=re.search(r'^(.+?): (.+?) enquire about (?:spectacular )?(.+?) transfer\b',title)
+            if (enquiry and len(enquiry[3].split())>=3 and norm(name).endswith(' '+enquiry[3])
+                    and route_canonical(enquiry[1]) and route_canonical(enquiry[2])
+                    and route_club_key(route_canonical(enquiry[1]))==route_club_key(identity.get('current_club'))
+                    and 'identified the '+enquiry[1]+' star as a top target' in desc):
+                named_targets[route_canonical(enquiry[2])]='publisher_description'
+    if row.get('object_targets') and row.get('possible_players')==[name]:
+        named_targets.update({t:'publisher_description' for t in row['object_targets']})
     if named_targets and row.get('snippet_type')=='publisher_description':
         identity=row.get('player_identity') or {}
         registered=identity.get('current_club')
@@ -950,6 +1001,10 @@ def description_membership(row, name):
         prefix=description[:match.start()]
         if re.search(r'\b(?:ex|former|on loan from)[ -]$',prefix):continue
         suffix=description[match.end():]
+        if re.match(r"(?: have| has)? demanded [£€$][0-9.]+(?:m| million) for (?:winger |forward |midfielder |defender )?"+player,suffix):
+            matches.add(route_canonical(match[0]))
+        if re.match(r"'s "+player+r" is on .{2,40}'s radar",suffix):
+            matches.add(route_canonical(match[0]))
         if (re.match(r"(?:['’]s)? (?:teenage |young |attacking |defensive )?"+roles+r" "+player,suffix)
                 or (prefix.endswith("terms with ") and re.match(r"['’]s "+player,suffix))):
             matches.add(route_canonical(match[0]))
@@ -958,17 +1013,30 @@ def description_membership(row, name):
 def learned_membership(entry, as_of):
     """Reuse recent, consistent claims only; never infer membership from linked clubs."""
     date=parse_date(as_of)
-    if not date: return None
+    if not date or entry.get('identity_status') in ('ambiguous','quarantined'):return None
+    changed=parse_date(entry.get('membership_reset'))
+    if changed and changed>date:return None
     claims=[]
     for host,claim in entry.get('membership_claims',{}).items():
         observed=parse_date(claim.get('date'))
         if observed and date-timedelta(days=30)<=observed<=date and claim.get('club') and claim.get('url'):
+            if (changed and observed<=changed) or not host or (urlsplit(claim['url']).hostname or '').removeprefix('www.')!=host:continue
             claims.append((host,claim))
     if len(claims)<2 or len({c['club'] for _,c in claims})!=1: return None
+    if len({c.get('excerpt_key') or c['url'] for _,c in claims})<2:return None
+    if any(m.get('current_club') and route_club_key(m['current_club'])!=route_club_key(claims[0][1]['club']) for m in entry.get('authoritative_identities',{}).values()):return None
+    if any(route_club_key(c)!=route_club_key(claims[0][1]['club']) for c in entry.get('wiki_memberships',{})):return None
     return {'club':claims[0][1]['club'],'sources':sorted({c['url'] for _,c in claims}), 'status':'corroborated_publisher_claim'}
 
+LETTER_MAP=str.maketrans({'ı':'i','ð':'d','æ':'ae','ø':'o','ł':'l','þ':'th'})
+
+
+def fold_letters(value):
+    return value.translate(LETTER_MAP)
+
+
 def roster_key(value):
-    return ' '.join(re.findall(r"[^\W_]+", norm(value).replace("ı","i")))
+    return ' '.join(re.findall(r"[^\W_]+", fold_letters(norm(value))))
 
 def roster_lookup(registry, now):
     """Build a bounded full-name index. A surname by itself never establishes identity."""
@@ -991,6 +1059,20 @@ def roster_lookup(registry, now):
             if not isinstance(alias,str): continue
             alias=roster_key(alias)
             if 2<=len(alias.split())<=6:index.setdefault(alias,set()).add(name)
+    # Resolve duplicate official and wiki spellings only where the two
+    # identities explicitly list each other and their clubs agree.
+    for key,names in index.items():
+        if len(names)!=2:continue
+        for canonical,other in (tuple(names),tuple(reversed(tuple(names)))):
+            first=registry.get(norm(canonical),{})
+            second=registry.get(norm(other),{})
+            a=next(iter(first.get('authoritative_identities',{}).values()),{})
+            b=next(iter(second.get('authoritative_identities',{}).values()),{})
+            if (a.get('source')=='official_fpl' and b.get('source')=='wikidata'
+                    and canonical in b.get('aliases',[]) and other in a.get('aliases',[])
+                    and len(second.get('wiki_memberships',{}))==1 and a.get('current_club')
+                    and route_club_key(a['current_club'])==route_club_key(next(iter(second['wiki_memberships'])))):
+                index[key]={canonical}
     return index
 
 def roster_names(text,index):
@@ -1008,6 +1090,79 @@ def roster_match(row,index):
     if len(matches)!=1:return ''
     name=matches.pop()
     return name if roster_key(name)!=roster_key(row.get('author') or '') else ''
+
+
+def named_objects(row,index):
+    """Return only explicit objects of transfer verbs, in publisher order."""
+    title=norm(row.get('title','')).split(' instead of ',1)[0]
+    if (not index or row.get('language','').lower() not in ('english','en','en-us','en-gb')
+            or row.get('evidence_type')=='opinion' or ROUTE_NEGATIVE.search(title)
+            or ROUTE_OPINION.search(title) or '?' in title):
+        return []
+    snippet=row.get('snippet','') if row.get('snippet_type')=='publisher_description' else ''
+    if ROUTE_NEGATIVE.search(norm(snippet)) or ROUTE_OPINION.search(norm(snippet)):return []
+    for line in (title,norm(re.split(r'(?<=[.!?])\s+',snippet)[0])):
+        if not line or re.search(r'\b(?:never|not|no|last year|former|previously|against|without|unlikely|should|urged)\b|\?',line):continue
+        # Do not let a second pursuit overwrite the object of the first offer.
+        lead=re.split(r'\b(?:as they also|while also|instead of|rather than)\b',line)[0]
+        words=roster_key(lead)
+        if not re.search(r'\b(?:eyeing|target|targeting|contacts|sign|signing|interest|interested|monitoring|tracking|for)\b',words):continue
+        names=roster_names(lead,index)
+        found=[]
+        for name in names:
+            key=roster_key(name)
+            if ' '+key+' ' not in ' '+words+' ':
+                parts=words.split()
+                aliases=[' '.join(parts[i:j]) for i in range(len(parts)) for j in range(i+2,min(len(parts),i+6)+1)
+                         if index.get(' '.join(parts[i:j]))=={name}]
+                if len(aliases)!=1:continue
+                key=aliases[0]
+            if (index.get(key)!={name} or key==roster_key(row.get('author',''))
+                    or family_reference(name,title+' '+snippet)):continue
+            person=r'\b'+re.escape(key)+r'\b'
+            if re.search(person+r' (?:replacement|alternative|s successor|s replacement)\b',words):continue
+            # A second object is only allowed in a coordinated list governed by one verb.
+            pair=re.search(r'\b(?:interested in|targeting|monitoring|tracking|looking to sign) (?:strikers |defenders |wingers |midfielders )?(.+?) and (.+?)(?: as they | this | in january|$)',words)
+            if pair and len(names)==2 and all(index.get(a) and len(index[a])==1 for a in pair.groups()) and key in pair.groups():
+                targets=explicit_named_targets({'title':words[:pair.start(1)]+key},name)
+            else:
+                if not re.search(r'\b(?:eyeing|target|targeting|contacts|sign|signing|interest in|interested in|monitoring|tracking|agreement with|for) (?:\w+ ){0,6}'+person,words):continue
+                targets=explicit_named_targets({'title':lead,'player_identity':{'name':name,'aliases':[key]}},name)
+            if targets:
+                found.append((words.find(key),name,sorted(targets)))
+        if found:
+            if len(found)>1 and (len(found)!=2 or not pair or found[0][2]!=found[1][2]):return []
+            return [(name,targets) for _,name,targets in sorted(found)]
+    return []
+
+
+def object_subject(row,objects):
+    if not objects:return row
+    name,targets=objects[0]
+    # Drop every inherited identity field if the old subject was a comparator.
+    old=player_name(row)
+    if old==name and len(objects)==1 and ' instead of ' not in norm(row.get('title','')):return row
+    if old and roster_key(old)!=roster_key(name):
+        line=norm(row.get('title','')+' '+row.get('snippet',''))
+        if not re.search(r'\b(?:a better fit than|as they aim to|alternative|instead of|as they also|while also|agents? as|representatives|better than|called a|replacement|compared to)\b',roster_key(line)):
+            return row
+    clean={k:v for k,v in row.items() if k not in ('player_identity','identity_evidence','article_direction','article_report_type')}
+    return dict(clean,possible_players=[name],player_evidence=['squad_description'],object_targets=targets)
+
+
+def second_object(objects,registry,now):
+    if len(objects)!=2:return []
+    name,targets=objects[1]
+    entry=registry.get(norm(name),{})
+    if entry.get('identity_status') in ('ambiguous','quarantined'):return []
+    clubs=[club for club,m in entry.get('wiki_memberships',{}).items() if m.get('source')
+           and (stamp:=parse_date(m.get('observed_at'))) and timedelta(0)<=now-stamp<=timedelta(days=7)]
+    if len(clubs)!=1:return []
+    origin=clean_club_name(clubs[0])
+    ids=entry.get('authoritative_identities',{})
+    if len(ids)>1 or any(m.get('current_club') and route_club_key(m['current_club'])!=route_club_key(origin) for m in ids.values()):return []
+    if any(route_club_key(t)==route_club_key(origin) for t in targets):return []
+    return [dict(name=name,player_id=next(iter(ids),''),from_club=origin,to_clubs=targets)]
 
 
 def lead_subject(row,index):
@@ -1281,6 +1436,13 @@ def build(data, registry=None, article_links=None):
     groups={}
     now=datetime.now(timezone.utc)
     index=roster_lookup(registry,now)
+    for full,clubs in linked_squads.items():
+        if len(clubs)==1:
+            membership=next(iter(clubs.values()))
+            stamp=parse_date(membership.get('observed_at'))
+            if stamp and timedelta(0)<=now-stamp<=timedelta(days=7):
+                name=unquote(membership['player_source_url'].split('/wiki/',1)[1]).replace('_',' ').split(' (')[0]
+                index.setdefault(roster_key(name),set()).add(name)
     profiles=season_index((data.get('player_metadata') or {}).get('players',[]),now)
     for r in data['items']:
         try:
@@ -1359,7 +1521,8 @@ def build(data, registry=None, article_links=None):
                     out[-1][text_field]=' '.join(html.unescape(out[-1][text_field]).split())
             if len(title)>=45 and len(excerpt)>=90 and r.get('snippet_type')=='publisher_description':
                 copies[fingerprint]=(date,out[-1])
-            r=summary_subject(r,index)
+            objects=named_objects(r,index)
+            r=object_subject(r,objects) if objects else summary_subject(r,index)
             if r.get('player_evidence')==['squad_description']:
                 out[-1]['possible_players']=r['possible_players']
                 for field in ('related_reports','related_publishers','earliest_detected_source','earliest_detected_url','earliest_detected_at'):
@@ -1452,7 +1615,7 @@ def build(data, registry=None, article_links=None):
                     out[-1]['from_club_evidence']='current_club_inferred'
             name=out[-1].get('player_name')
             learned=learned_membership(registry.get(norm(name),{}),r.get('date')) if name and not out[-1].get('current_club') else None
-            if learned:
+            if learned and not re.search(r'\b(?:loan|recall|joined|signed)\b',norm(r['title']+' '+(r.get('snippet') or ''))):
                 out[-1]['current_club']=learned['club']
                 out[-1]['current_club_evidence']=learned['status']
                 out[-1]['current_club_sources']=learned['sources']
@@ -1534,6 +1697,10 @@ def build(data, registry=None, article_links=None):
                             card.update(direction='arrival',report_type='reported_interest',direction_evidence=card.get('relationship_evidence'))
                         elif context==route_club_key(current):
                             card.update(direction='departure',report_type='reported_exit',direction_evidence=card.get('relationship_evidence'))
+            if r.get('object_targets') and card.get('from_club') and card.get('to_clubs'):
+                if ' instead of ' in norm(r['title']):card['resolved_comparison']=True
+                extra=second_object(objects,registry,now)
+                if extra:card['additional_moves']=extra
             # Preserve a fresh, unambiguous squad position before using a reported role.
             claim=card.get('player_identity') or {}
             if len(official)==1 and len(identities)==1 and entry.get('identity_status')=='verified':
@@ -1665,7 +1832,8 @@ def update_registry(rows, path=Path('player-registry.json')):
     registry=json.loads(path.read_text()) if path.exists() else {}
     roster=roster_lookup(registry,datetime.now(timezone.utc))
     for row in rows:
-        row=summary_subject(row,roster)
+        objects=named_objects(row,roster)
+        row=object_subject(row,objects) if objects else summary_subject(row,roster)
         names=row.get('possible_players') or []
         if row.get('kind')!='transfer': continue
         name=player_name(row)
@@ -1694,14 +1862,18 @@ def update_registry(rows, path=Path('player-registry.json')):
                 entry['membership_source']='official_fpl'
                 entry['membership_observed_at']=identity.get('observed_at')
                 entry['aliases']=sorted(set(entry['aliases']+identity.get('aliases',[])))[:20]
-        membership=description_membership(row,name)
+        if re.search(r'\b(?:on loan|loan return|recall(?:ed)?|has joined|signs for|has signed|completes (?:a |his )?move)\b',norm(row['title']+' '+(row.get('snippet') or ''))):
+            entry['membership_reset']=max(entry.get('membership_reset',''),row.get('date',''))
+            membership=None
+        else:
+            membership=description_membership(row,name) if row.get('snippet_type')=='publisher_description' else None
         if membership:
             claims=entry.setdefault('membership_claims',{})
             host=(urlsplit(row.get('url','')).hostname or '').removeprefix('www.')
             if host:
                 previous=claims.get(host,{})
                 if row.get('date','')>=previous.get('date',''):
-                    claims[host]=dict(club=membership,date=row.get('date',''),url=row.get('url',''),evidence='publisher_description')
+                    claims[host]=dict(club=membership,date=row.get('date',''),url=row.get('url',''),evidence='publisher_description',excerpt_key=roster_key(row.get('snippet',''))[:110])
         entry['last_report']=max(entry.get('last_report',''),row.get('date',''))
     if path == Path('player-registry.json'):
         # Import the entire cached official roster, not just players in news reports.

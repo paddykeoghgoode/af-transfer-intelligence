@@ -595,6 +595,8 @@ def off_topic_transfer(row):
 def topic_check(headline,snippet,club,direction):
     title=html.unescape(headline)
     summary=html.unescape(snippet)
+    if re.search(r'\b(?:bid to sell alcohol|licen[cs]e to sell alcohol|promotion bid back on track|sponsor issues|team of the year|likely lineups? .{0,6}tv info)\b',title,re.I):
+        return True
     if re.search(r'\bmarket[- ]value rankings?\b',title,re.I) and not re.search(
             r'\b(?:bid|offer|talks|targeting|interest in|move for|signing)\b',title,re.I):
         return True

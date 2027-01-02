@@ -113,7 +113,7 @@ def family_reference(key, text):
     kin=r'(?:brother|sister|son|daughter|cousin|father|mother|herman[oa]|hij[oa]|prim[oa]|padre|frere|soeur|fils|fille|pere|fratello|sorella|figli[oa]|irmao|irma|filh[oa]|pai|bruder|schwester|sohn|vater)'
     return bool(re.search(rf"\b{kin} (?:of |de |di |do |da |von |d['’]){person}\b|\b{person}(?:['’]s|s) (?:younger |older |little )?{kin}\b",normalise(text)))
 
-def extract(html, roster=(), learned=(), extra_authors=(), resolve_targets=None):
+def extract(html, roster=(), learned=(), extra_authors=(), resolve_targets=None, resolve_intro=None):
     parser=ArticleParser()
     parser.feed(html[:1000000])
     parser.structured_metadata()
@@ -186,4 +186,19 @@ def extract(html, roster=(), learned=(), extra_authors=(), resolve_targets=None)
     # Derive club names in memory. Never return article paragraphs.
     player=matched[0]['name'] if len(matched)==1 else None
     targets=resolve_targets(player,paragraphs[:6]) if player and resolve_targets else []
+    if resolve_intro and not targets and paragraphs:
+        # A unique target in the opening paragraphs can disambiguate a URL.
+        # The URL alone never creates a player or a destination.
+        lead=resolve_intro(paragraphs[:3])
+        if lead:
+            subject,clubs=lead
+            key=normalise(subject)
+            if (key not in authors and not relative(key)
+                    and (not player or normalise(player)==key or (not identity and not matched[0].get('evidence')))):
+                if not player or normalise(player)!=key:
+                    identity=role_player=None
+                    learned_player=subject
+                player=subject
+                matched=[{'name':subject}]
+                targets=clubs
     return {'article_targets':targets,'byline':byline,'matched_players':[v['name'] for v in matched],'learned_player':learned_player,'role_player':role_player,'identity':identity,'candidates':list(candidates.values()),'player':player,'headings':parser.headings[:8],'snippet':snippet}
