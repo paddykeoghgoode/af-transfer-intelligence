@@ -532,6 +532,26 @@ def feed_key(url):
     u=urllib.parse.urlsplit(url)
     return (u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),u.query)
 
+# Only dedicated club sections may supply a missing club. Regional football
+# pages still need an explicit club match. A section never proves a transfer.
+REGIONAL_FEEDS = (
+    ('The Leader · Wrexham AFC','English','https://www.leaderlive.co.uk/sport/wrexham_afc/rss/','Wrexham'),
+    ('North Wales Live · Wrexham','English','https://www.dailypost.co.uk/all-about/wrexham-afc?service=rss','Wrexham'),
+    ('Talking Wolves','English','https://talkingwolves.co.uk/feed/','Wolves'),
+    ('REAL TOTAL','German','https://www.realtotal.de/feed/','Real Madrid'),
+    ('Hull Live · Football','English','https://www.hulldailymail.co.uk/sport/football/?service=rss',None),
+    ('Coventry Live · Football','English','https://www.coventrytelegraph.net/sport/football/?service=rss',None),
+    ('Tutto Bologna Web','Italian','https://www.tuttobolognaweb.it/feed','Bologna'),
+    ('Firenze Viola','Italian','https://www.firenzeviola.it/rss/','Fiorentina'),
+    ('Calcio Napoli 1926','Italian','https://www.calcionapoli1926.it/feed','Napoli'),
+    ('FC Inter 1908','Italian','https://www.fcinter1908.it/feed','Inter Milan'),
+    ('FootMarseille','French','https://www.footmarseille.com/feed','Marseille'),
+    ('Fútbol Francés','Spanish','https://www.futbolfrances.com/feed/',None),
+)
+for label, language, endpoint, team in REGIONAL_FEEDS:
+    FEEDS.append((label,language,endpoint))
+    if team: FEED_CLUB_CONTEXT[endpoint]=team
+
 _existing_keys={feed_key(url) for _,_,url in FEEDS} | {feed_key(url) for _,url,_ in CLUB_DESKS}
 EXTRA_DESKS=[desk for desk in league_desks() if feed_key(desk[1]) not in _existing_keys]
 CLUB_DESKS.extend(EXTRA_DESKS)
@@ -545,6 +565,9 @@ CONTEXT={feed_key(url):team for url,team in FEED_CLUB_CONTEXT.items()}
 
 EXTRA_KEYS={feed_key(url) for _,url,_ in EXTRA_DESKS}
 DESK_KEYS={feed_key(url) for _,url,_ in CLUB_DESKS}
+REGIONAL_KEYS={feed_key(url) for _,_,url,_ in REGIONAL_FEEDS}
+DESK_KEYS.update(REGIONAL_KEYS)
+EXTRA_KEYS.update(REGIONAL_KEYS)
 # Carry the desk only to its reviewed replacement, never to the entire host.
 for old_url, replacement in ALTERNATIVES.items():
     if old_url in FEED_CLUB_CONTEXT:
