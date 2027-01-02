@@ -235,3 +235,39 @@ test('live matches require one fresh unique full name and explicit buyer',()=>{
   for(const line of [title+'?',title+' as replacement',title+' but player refuses',title.replace('Jarrad ',''),'Everton want to sign Jarrad Branthwaite','Man Utd monitor Jarrad Branthwaite fitness'])
     assert.equal(match(line),undefined)
 })
+
+import {replayMappings} from './worker.mjs'
+import {setup,state} from './runtime.mjs'
+test('versioned replay emits changes once, respects limits and retracts obsolete routes',async()=>{
+  const {DB,sql}=fixture()
+  await setup(DB)
+  const names=rosterLookup([{club:'Manchester United',players:['Amad Diallo'],observed_at:new Date(now).toISOString()}])
+  const put=sql.prepare('INSERT INTO pilot_items VALUES(?,?,?)')
+  for(const [id,title] of ['AC Milan make move to sign Amad Diallo from Chelsea',
+    'AC Milan make move to sign Amad Diallo from Manchester United',
+    'AC Milan want to sign Amad Diallo','AC Milan in talks to sign Amad Diallo'].entries()){
+    put.run(String(id),now,JSON.stringify({title,kind:'transfer',language:'English',date:new Date(now).toISOString()}))
+  }
+  const seq=()=>sql.prepare('SELECT max(rowid) AS n FROM pilot_items').get().n
+  await replayMappings(DB,now,names)
+  assert.equal(seq(),6)
+  await replayMappings(DB,now,names)
+  assert.equal(seq(),7)
+  assert.equal((await state(DB,'mapping')).done,true)
+  await replayMappings(DB,now,names)
+  assert.equal(seq(),7)
+  await replayMappings(DB,now,names,100)
+  assert.equal(seq(),7)
+  await replayMappings(DB,now,new Map(),101)
+  await replayMappings(DB,now,new Map(),101)
+  assert.equal(seq(),10)
+  assert.equal(sql.prepare("SELECT count(*) n FROM pilot_items WHERE json_extract(payload,'$.to_club') IS NOT NULL").get().n,0)
+})
+test('publisher talks bind to a matching seller, with denials and rivals excluded',()=>{
+  const roster=rosterLookup([{club:'Manchester United',players:['Amad Diallo'],observed_at:new Date(now).toISOString()}])
+  const match=summary=>matchRoute('Milan transfer update',summary,'',now,roster,new Map([['ac milan','AC Milan']]))
+  const story='By: Oliver Fisher AC Milan have made contact with Manchester United to discuss the feasibility of a deal for Amad Diallo, Fabrizio Romano reports.'
+  assert.equal(match(story).to_club,'AC Milan')
+  assert.equal(match(story.replace('Manchester United','Chelsea')),undefined)
+  assert.equal(match(story+' Reports denied.'),undefined)
+})

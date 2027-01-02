@@ -1,4 +1,4 @@
-import {setup,reserve,officialTick,changes} from './runtime.mjs'
+import {state,setup,reserve,officialTick,changes} from './runtime.mjs'
 import squads from '../wiki-roster.json' with {type:'json'}
 import {matchRoute,rosterLookup} from './routes.mjs'
 let roster
@@ -245,6 +245,36 @@ async function sources(db) {
   return feeds.map(feed=>({...feed,...results.find(row=>row.url===feed.url)}))
 }
 
+// Increment when matching semantics change. Walk the pre-deployment rows
+// backwards so advancing rowid for the WP changes feed cannot create a loop.
+export const mappingVersion = 2
+export async function replayMappings(db,now,names,version=mappingVersion){
+  const progress=await state(db,'mapping')
+  if(progress.version===version && progress.done)return
+  const before=progress.version===version?progress.before:Number.MAX_SAFE_INTEGER
+  const rows=(await db.prepare('SELECT rowid AS seq,payload FROM pilot_items WHERE rowid<? ORDER BY rowid DESC LIMIT 40').bind(before).all()).results
+  const writes=[]
+  let cursor=before
+  for(const {seq,payload} of rows){
+    cursor=seq
+    const row=JSON.parse(payload)
+    if(row.language!=='English' || row.kind!=='transfer' || Date.parse(row.date)<now-archiveMs)continue
+    if(row.relationship_evidence && row.relationship_evidence!=='direct_squad_match')continue
+    const route=matchRoute(row.title,row.snippet||'',row.author||'',now,names,buyers)
+    if(!route && !row.relationship_evidence)continue
+    if(route && Object.keys(route).every(k=>route[k]===row[k]))continue
+    for(const k of ['player_candidate','from_club','to_club','squad_observed','relationship_evidence'])delete row[k]
+    Object.assign(row,route)
+    writes.push(db.prepare('UPDATE pilot_items SET rowid=(SELECT max(rowid)+1 FROM pilot_items),payload=? WHERE rowid=? AND payload=?')
+      .bind(JSON.stringify(row),seq,payload))
+    if(writes.length===2)break
+  }
+  const done=rows.length<40 && (!rows.length || cursor===rows.at(-1).seq)
+  writes.push(db.prepare("INSERT INTO af_runtime VALUES('mapping',?) ON CONFLICT(name) DO UPDATE SET payload=excluded.payload")
+    .bind(JSON.stringify({version,before:cursor,done})))
+  await db.batch(writes)
+}
+
 export async function tick(env,now,request=fetch) {
   if (env.ENABLED !== 'true') return
   const db = env.DB
@@ -262,6 +292,7 @@ export async function tick(env,now,request=fetch) {
   const batch = due.slice(0,env.FAST_POLL==='true'?4:3)
   await Promise.all(batch.map((feed,i)=>poll(db,feed,now,request,
     batch.length===4 ? 2 : batch.length < 3 ? 4 : i === slot%3 ? 2 : 3)))
+  if(slot%2===0)await replayMappings(db,now,roster??=rosterLookup(squads))
 }
 
 const iso = value=>value ? new Date(value).toISOString() : null

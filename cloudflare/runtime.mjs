@@ -38,8 +38,8 @@ export async function allowance(db,now){
 // Upper-bound reservations for this collector, not account-wide billing figures.
 export async function reserve(db,now,poll){
   const usage=await allowance(db,now)
-  const next={date:usage.date,requests:usage.requests+(poll?9:1),writes:usage.writes+(poll?54:2),
-    reads:usage.reads+(poll?1450:650),cycles:usage.cycles+Number(poll),imports:usage.imports+Number(!poll)}
+  const next={date:usage.date,requests:usage.requests+(poll?9:1),writes:usage.writes+(poll?(Math.floor(now/60000)%2===0?61:54):2),
+    reads:usage.reads+(poll?1500:650),cycles:usage.cycles+Number(poll),imports:usage.imports+Number(!poll)}
   if(next.requests>15000||next.writes>89000||next.reads>4000000)return false
   await save(db,'usage',next)
   return true
