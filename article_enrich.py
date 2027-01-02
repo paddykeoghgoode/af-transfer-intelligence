@@ -10,7 +10,7 @@ from article_extract import extract, normalise
 from html import escape
 from fpl_identity import identity_index
 from club_snapshots import player_name, invalid_identity
-from club_snapshots import classify, article_targets
+from club_snapshots import classify, article_targets, roster_lookup, roster_names, roster_key, ROUTE_NEGATIVE, ROUTE_OPINION
 from enrich import norm
 from history import read_archive, write_archive, parse_date, article_key
 from datetime import datetime, timezone, timedelta
@@ -55,6 +55,29 @@ def season_record(player,team):
     return dict(record,team=team['short_name'])
 
 
+def intro_target(row,paragraphs,index):
+    title=norm(row.get('title',''))
+    if ('?' in title or ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title)
+            or re.search(r'\b(?:roundup|live|predictions|poll|contract extension)\b',title)):
+        return None
+    path=roster_key(urlsplit(row.get('url','')).path)
+    text=' '.join(paragraphs)
+    hits=roster_names(text,index)
+    named=roster_names(title,index)
+    if named and not named<=hits:return None
+    found=[]
+    for name in hits:
+        key=roster_key(name)
+        if index.get(key)!={name} or key==roster_key(row.get('author','')):continue
+        targets=article_targets(row,name,paragraphs)
+        if targets:found.append((name,targets))
+    if len(found)==1:
+        name,targets=found[0]
+        if (name in named or ' '+roster_key(name)+' ' in ' '+path+' ') and (not named or named=={name}):
+            return name,targets
+    return None
+
+
 def article_priority(row):
     # Spend scarce fetches on incomplete transfer reports before routine renewals.
     title=row.get('title','')
@@ -66,6 +89,12 @@ def article_priority(row):
                  r'\b(?:(?:talks for|eyes?|targeting|pursuit of) (?:an? |£[\d.]+m |[A-Z]+ ){0,3}(?:midfielder|striker|defender|winger|forward|target|ace)|(?:striker|defender|winger) reunion|(?:PL|Premier League) ace|duo|veteran|teenager|marquee (?:summer )?signing|surprise (?:defensive )?transfer|'
                  r'(?:star|ace|striker|defender|winger|midfielder|forward|goalkeeper) (?:heads|set|as|linked|wanted))\b',
                  title, re.I))
+    if (transfer and (row.get('language') or '').lower() in ('english','en','en-gb','en-us')
+            and re.search(r'\b(?:talks|enquir\w+|target|pursuit|reunion|move for|approach|shortlist|interest)\b',title,re.I)
+            and not (ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title))
+            and not re.search(r'\b(?:roundup|live|poll|contract extension)\b',title,re.I)
+            and not row.get('to_clubs') and not row.get('player_identity')):
+        vague=True
     return (not vague, not transfer, bool(row.get('player_identity')), bool(row.get('snippet')))
 
 
@@ -81,7 +110,7 @@ def pending_articles(rows,cache,now):
         seen.add(url)
         entry=cache.get(url)
         if entry and (now-entry['checked']<=86400 or
-                      (entry.get('player') and 'headings' in entry and 'snippet' in entry)):
+                      (entry.get('player') and 'headings' in entry and 'snippet' in entry and (entry.get('intro_checked') or entry.get('article_targets') or article_priority(row)[0]))):
             continue
         queues[int(row.get('club') not in PRIORITY_CLUBS)].append(row)
     for queue in queues:
@@ -129,6 +158,7 @@ def main():
         pass
     registry_path=Path('player-registry.json')
     registry=json.loads(registry_path.read_text()) if registry_path.exists() else {}
+    subject_index=roster_lookup(registry,datetime.now(timezone.utc))
     learned=[entry for entry in registry.values() if not invalid_identity(entry.get('display_name','')) and entry.get('identity_status')!='quarantined' and entry.get('learning_status')=='corroborated' and len(entry.get('article_sources',{}))>=2 and len(entry.get('authoritative_identities',{}))<=1]
     now=time.time()
     cache={k:v for k,v in cache.items() if now-v.get('checked',0)<14*86400}
@@ -144,7 +174,7 @@ def main():
     for row in pending_articles(rows,cache,now):
         url=row.get('url','')
         entry=cache.get(url)
-        if not entry or ((not entry.get('player') or 'headings' not in entry or 'snippet' not in entry) and now-entry['checked']>86400):
+        if not entry or now-entry['checked']>86400:
             if attempted>=12 or time.monotonic()-started>=85: break
             host=urlsplit(url).hostname
             if not host or host in hosts: continue
@@ -167,9 +197,11 @@ def main():
                     time.sleep(1)
                     author=row.get('author') or ''
                     result=extract(fetch(url,1000000),roster,learned,extra_authors=[author] if author else (),
-                                   resolve_targets=lambda name, paragraphs: article_targets(row,name,paragraphs))
+                                   resolve_targets=lambda name, paragraphs: article_targets(row,name,paragraphs),
+                                   resolve_intro=lambda paragraphs: intro_target(row,paragraphs,subject_index))
                     for key in ('player','evidence','identity'):
                         entry.pop(key,None)
+                    entry['intro_checked']=True
                     if result['article_targets']:
                         entry.update(article_targets=result['article_targets'],target_headline=norm(row['title']))
                     for key in ('player','article_targets','byline','snippet'):
