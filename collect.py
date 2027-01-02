@@ -577,6 +577,14 @@ for old_url, replacement in ALTERNATIVES.items():
 
 def off_topic_transfer(row):
     """Apply the same checks to incoming, retained and historical feed rows."""
+    # These general publishers return their whole news feed on transfer tag URLs.
+    host = (urllib.parse.urlsplit(row.get("url") or "").hostname or "").removeprefix("www.")
+    if host in {"bhaz.com.br", "ndmais.com.br", "nation.cymru", "nationcymru.dev"}:
+        text = (row.get("title") or "") + " " + (row.get("snippet") or "")
+        if not (is_transfer(text, row.get("url") or "") or re.search(
+                r"\b(?:contrata(?:ção|ções|r|do)?|reforço|empréstimo|renova|negocia|assina|transferência|acerto)\b",
+                text, re.I)):
+            return True
     return topic_check(row.get('title') or '',row.get('snippet') or '',row.get('club'),row.get('article_direction'))
 
 @lru_cache(maxsize=65536)
@@ -612,6 +620,18 @@ def topic_check(headline,snippet,club,direction):
     # Feed tags alone cannot add a third club to a two-club story.
     if direction in ('arrival','departure'):return False
     return sum(bool(m.search(title)) for m in STORY_TEAMS)>=2
+
+# Unambiguous local names. Keep generic nicknames out of the global matcher.
+for team, local in {
+    "Juventus":r"\bjuve\b|ユヴェントス|ユーヴェ",
+    "Bayern Munich":"バイエルン",
+    "Liverpool":"リヴァプール|リバプール",
+    "Arsenal":"アーセナル",
+    "Manchester United":"マンチェスター・ユナイテッド",
+    "Manchester City":"マンチェスター・シティ",
+    "Real Madrid":"レアル・マドリード",
+}.items():
+    CLUBS[team] += "|" + local
 
 STORY_TEAMS=[re.compile(p,re.I) for c,p in CLUBS.items() if c!='Other clubs']
 
@@ -674,7 +694,7 @@ def merge_report(previous,current):
 FEEDS = list({feed[2].rstrip("/"): feed for feed in FEEDS}.values())
 
 
-def retain_reports(rows, limit=10000):
+def retain_reports(rows, limit=10000, stats=None):
     # Feed timestamps can represent the same instant in different time zones.
     # Deduplicate newest first and re-evaluate the retained news backlog too.
     seen=set()
@@ -694,6 +714,9 @@ def retain_reports(rows, limit=10000):
             articles[identity] = row
         elif row["kind"] == "transfer" and "/reactions/" not in urllib.parse.urlsplit(articles[identity]["url"]).path:
             articles[identity] = dict(articles[identity], kind="transfer")
+    if stats is not None:
+        stats.update(limit=limit, eligible=len(articles), dropped=max(0,len(articles)-limit),
+                     transfers_dropped=max(0,sum(x["kind"]=="transfer" for x in articles.values())-limit))
     ranked=sorted(articles.values(),key=lambda x:x["kind"]!="transfer")
     # Keep one transfer per named club before filling a saturated edition.
     # Never displace a transfer with general news or exceed the caller's cap.
@@ -886,10 +909,11 @@ def main(publish_health=False):
         if x.get("kind")=="transfer" and off_topic_transfer(x): continue
         d=date(x.get("date",""))
         if d and NOW-dt.timedelta(days=3)<=d<=NOW+dt.timedelta(minutes=10): rows[x["id"]]=merge_report(rows.get(x["id"]),x)
-    retained=retain_reports(rows.values())
+    retention={}
+    retained=retain_reports(rows.values(),stats=retention)
     if not retained or not any(batch for batch,_ in results):
         raise SystemExit('No usable RSS reports; preserving existing data')
-    snapshot=dict(demo=False,updated=NOW.isoformat(),items=retained,sources=all_sources,source_health=health,
+    snapshot=dict(retention=retention,demo=False,updated=NOW.isoformat(),items=retained,sources=all_sources,source_health=health,
                   collection=dict(mode='rotation' if skipped else 'full',checked=len(order),total=len(FEEDS),
                                   last_full=old['collection']['last_full'] if skipped else NOW.isoformat()))
     for meta_key in ("player_metadata","article_extraction_summary","discovery_summary"):

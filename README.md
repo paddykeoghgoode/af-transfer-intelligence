@@ -9,6 +9,9 @@ This is the current checklist. Checked implementation items refer to main. Produ
 - [ ] Verify the deployed Worker version, cron, D1 writes and consumer cursor. Compare source arrival, Worker ingestion, Actions start, snapshot publication and WordPress visibility in UTC. Target 5–10 minutes for new reports. On 1 January refresh commits were 140 minutes apart at 18:12 and 20:32 UTC. Commit gaps alone cannot establish Worker downtime.
 - [ ] Verify [watchdog dispatch](ops/README.md), GitHub fallback, concurrent writes, retries and alert delivery after 30 minutes of stale data.
 
+- [x] Configure the separate watchdog in `ops/` to check every five minutes and dispatch at five minutes of snapshot age. The linked one-minute D1 Worker uses the root configuration and does not publish to GitHub Pages. Deploy the watchdog separately and verify both paths.
+- [x] Test fresh, stale, unavailable and invalid publication markers locally. The small [edition marker](https://paddykeoghgoode.github.io/af-transfer-intelligence/clubs/edition.json) falls back to the full snapshot on older deployments.
+
 ### 2. Documentation
 
 - [x] Separate merged changes from production checks and consolidate January priorities here.
@@ -21,12 +24,23 @@ This is the current checklist. Checked implementation items refer to main. Produ
 - [ ] Compare successive snapshots for missing translations by language, queue age, oldest report, 72-hour coverage, overflow, unmatched clubs and duplicates. Verify 30-day D1 retention separately.
 - [ ] Publish per-feed last success, errors, transfer yield and duplicate share. Separate inactive feeds from broken endpoints.
 
+- [x] Compare two [1 January](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/dc5b7000e16dac46f8ca1b571cd79abf31e7390b) [editions](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/2928249909eb30fd79157151d1040178d07fab59). Counts below use transfer rows, including separate club associations.
+
+| UTC | Transfer rows | Distinct URLs | Missing English / foreign | Other clubs | Failed feeds | Reachable with zero transfers |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22:46 | 6,016 | 5,058 | 3,142 / 3,883 | 2,005 | 32 | 228 |
+| 23:34 | 6,049 | 5,081 | 2,818 / 3,906 | 2,018 | 31 | 230 |
+
+Italian accounted for 1,326 missing translations in the later edition, French 350 and Portuguese 311. The oldest transfer was 71 hours 42 minutes old. The edition hit 10,000 rows. Earlier snapshots lack drop counters, so the time span alone cannot prove complete retention. Check the [coverage dashboard](https://paddykeoghgoode.github.io/af-transfer-intelligence/clubs/freshness.html) for future counts. Distinct URLs can cover several clubs and do not measure syndication.
+
 ### 4. Feed expansion
 
-- [ ] Reconcile [#103](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/103) with current feeds and validate deduplication and club context before merging.
+- [x] Reconcile [#103](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/103) with current feeds and validate deduplication and club context before merging.
 - [ ] Prioritise English local and Championship coverage, then regional sources in Italy, Spain, Germany, France, Portugal, the Netherlands and Turkey. Test Brazilian and Argentine outlets and official club announcements against coverage gaps.
 
 ### 5. Identification and story quality
+
+- [x] Add Italian and Japanese club aliases, filter multilingual transfer vocabulary from name candidates, normalise additional tracking URLs and require transfer evidence on three mixed-news publishers. Replay on the later snapshot flags 409 rows from these publishers for exclusion. Review future samples for false positives.
 
 - [ ] Improve multilingual player and club matching, preserve ambiguous cases and check loan versus parent club.
 - [ ] Group syndicated stories and repeated quotes while retaining original sources and independent reports. Test rejected bids, negotiations, medicals, agreements and confirmed moves.
@@ -73,7 +87,7 @@ The four P0 checklist items below remain **unchecked until production acceptance
 - [ ] In ChatGPT **Settings → Plugins**, check that Cloudflare is connected and enabled for the relevant workspace/chat. If it is connected elsewhere, establish access in a session that exposes Cloudflare deployment tools; do not assume a ChatGPT account connection grants repository/Worker deployment privileges.
 - [ ] If no Cloudflare integration is exposed, use the manual instructions in [ops/README.md](ops/README.md) from the owner's authenticated Cloudflare account. Confirm the configured Worker name and cron schedule against the repository before deployment.
 - [ ] Store the GitHub token **only** as a Cloudflare Worker secret named `GITHUB_TOKEN`, with narrowly scoped repository permissions. **Never paste credentials into chat, README, source code, issues, command output or logs.** Do not treat a token existing in GitHub as proof it is configured in Cloudflare.
-- [ ] Deploy the Worker, enable the 10-minute scheduled trigger and verify at least one successful `collect-only` dispatch through GitHub Actions. Check Worker logs, Action run type, publication timestamps, fallback and stale alerts as detailed above.
+- [ ] Deploy the Worker, enable the five-minute watchdog trigger and verify at least one successful `collect-only` dispatch through GitHub Actions. Check Worker logs, Action run type, publication timestamps, fallback and stale alerts as detailed above.
 - [ ] After obtaining access or completing manual deployment, record evidence and the deployed Worker/commit in a dated verification note. Until then, keep **Collection** P0 unchecked.
 
 **3. Translation — remaining checks (owner: pipeline operations):**

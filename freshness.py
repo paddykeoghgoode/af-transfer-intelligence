@@ -1,3 +1,5 @@
+import json
+from collections import Counter
 """Public coverage timestamps and action summary for each successful edition."""
 from html import escape
 from pathlib import Path
@@ -31,6 +33,13 @@ def coverage(snapshot, now):
 
 
 def report(snapshot,now,path=Path('clubs/freshness.html')):
+    transfers = [r for r in snapshot["items"] if r.get("kind") == "transfer"]
+    missing = Counter(r["language"] for r in transfers if r.get("language")
+                      and r["language"] != "English" and not r.get("title_en"))
+    edition = dict(updated=snapshot["updated"], transfers=len(transfers),
+                   untranslated=dict(missing), retention=snapshot.get("retention"),
+                   unmatched=sum(r.get("club")=="Other clubs" for r in transfers))
+    path.with_name("edition.json").write_text(json.dumps(edition), encoding="utf-8")
     rows=sorted(coverage(snapshot,now),key=lambda r:(r[0],r[2]=='OK',r[2],r[1]))
     def fmt(n):
         return '—' if n is None else f'{n//60}h {n%60}m'
@@ -43,6 +52,12 @@ def report(snapshot,now,path=Path('clubs/freshness.html')):
           '<p id="edition">GitHub edition · '+now.strftime('%d %b %Y %H:%M UTC')+'</p>',
           '<p>Ages at collection. Clubs are flagged after six hours without a story or twelve without a transfer. Publishers are overdue after an hour without a check and quiet after a day without a dated entry. Quiet periods can occur naturally.</p>',
           '<label>Find a club, publisher or status <input type="search" id="filter"></label>']
+    page.append('<h2>Transfer coverage</h2><p>'+str(len(transfers))+' transfer rows · '+
+                str(edition["unmatched"])+' unmatched · '+str(sum(missing.values()))+' awaiting translation</p>')
+    page.append('<p>'+escape(', '.join(f'{k} {v}' for k,v in missing.most_common()))+'</p>')
+    if edition['retention']:
+        page.append('<p>Rows beyond cap · '+str(int(edition['retention']['dropped']))+
+                    ' including '+str(int(edition['retention']['transfers_dropped']))+' transfers</p>')
     for group,headers in [('Club',['Latest story','Latest transfer']),('Publisher',['Last check','Latest entry'])]:
         page.append('<h2>'+group+'s</h2><table><tr><th>'+group+'</th><th>Status</th><th>'+'</th><th>'.join(headers)+'</th></tr>')
         for kind,name,status,a,b in rows:
@@ -50,6 +65,12 @@ def report(snapshot,now,path=Path('clubs/freshness.html')):
             style='bad' if status.startswith(('Failed','Overdue')) else 'warn' if status!='OK' else ''
             page.append('<tr class="'+style+'">'+''.join(map(cell,[name,status,fmt(a),fmt(b)]))+'</tr>')
         page.append('</table>')
+    page.append('<h2>Feed yield at last check</h2><table><tr><th>Publisher</th><th>Last success (UTC)</th><th>Transfer URLs</th><th>Unique URLs</th></tr>')
+    for source in snapshot['sources']:
+        values = [source.get('title','')+' · '+source['url'], source.get('last_success') or '—',
+                  source.get('transfer_reports','—'),source.get('unique_reports','—')]
+        page.append('<tr class="yield">'+''.join(map(cell,values))+'</tr>')
+    page.append('</table>')
     page.append('<script>if(Date.now()-'+str(int(now.timestamp()*1000))+'>3600000)document.querySelector("#edition").prepend("Edition overdue · ");document.querySelector("#filter").oninput=function(){for(const r of document.querySelectorAll("tr[class]"))r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase())}</script>')
     path.write_text('\n'.join(page),encoding='utf-8')
     problems=sum(r[2].startswith(('Failed','Overdue')) for r in rows)
