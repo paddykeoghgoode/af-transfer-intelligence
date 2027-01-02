@@ -139,8 +139,8 @@ def extract(html, roster=(), learned=(), extra_authors=(), resolve_targets=None)
         matched=[v for k,v in candidates.items() if re.search(r'\b'+re.escape(k)+r'\b',intro)]
     # Explicit positional descriptions in the introduction identify the footballer,
     # not the pundit or coach quoted in the headline.
-    intro=' '.join(paragraphs+parser.descriptions[:1])
-    role_names=re.findall(r"\b(?i:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|full-back|delantero|defensa|centrocampista|portero|attaquant|milieu de terrain|défenseur|gardien|attaccante|difensore|centrocampista|portiere|atacante|zagueiro|goleiro|stürmer|verteidiger|torwart)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
+    intro=' . '.join(paragraphs+parser.descriptions[:2])
+    role_names=re.findall(r"\b(?i:defender|midfielder|striker|winger|goalkeeper|forward|centre[- ]back|full[- ]back|(?:left|right|wing)[- ]back|delantero|defensa|centrocampista|portero|attaquant|milieu de terrain|défenseur|gardien|attaccante|difensore|centrocampista|portiere|atacante|zagueiro|goleiro|stürmer|verteidiger|torwart)\s+([A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*(?:\s+[A-ZÀ-ÖØ-Þ][^\W\d_]+(?:[-’'][^\W\d_]+)*){1,3})",intro)
     role_names=list({normalise(n):n for n in role_names if normalise(n) not in authors and not relative(normalise(n))}.values())
     role_player=role_names[0] if len(role_names)==1 else None
     if role_player and not matched:
