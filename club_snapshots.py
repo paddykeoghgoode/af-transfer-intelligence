@@ -458,7 +458,10 @@ def seed_player(row):
     return next(iter(matches)) if len(matches)==1 else ''
 
 def player_name(row):
-    candidate=primary_name(row)
+    if row.get('player_evidence')==['squad_description'] and len(row.get('possible_players') or [])==1:
+        candidate=row['possible_players'][0]
+    else:
+        candidate=primary_name(row)
     if candidate and invalid_identity(candidate)=='non_player':return ''
     if candidate and family_reference(candidate, (row.get("title") or "")+" "+(row.get("snippet") or "")):
         return ""
@@ -519,6 +522,9 @@ ROUTE_CLUB_ALIASES = {
     'Wrexham': ('wrexham',),
     'Birmingham City': ('birmingham city',),
     'Hull City': ('hull city',),
+    'Paris FC': ('paris fc',),
+    'Cardiff City': ('cardiff city',),
+    'Al-Hilal': ('al-hilal','al hilal','al hilal sfc'),
     'Coventry City': ('coventry city',),
     'Ipswich Town': ('ipswich town',),
     'Burnley': ('burnley',),
@@ -573,8 +579,8 @@ def route_club_patterns():
 # regex that happens to match a substring of it.
 ROUTE_PATTERNS=route_club_patterns()
 ROUTE_COMBINED='(?:'+'|'.join(pattern for _,pattern in ROUTE_PATTERNS)+')'
-ROUTE_NEGATIVE=re.compile(r"\b(?:not interested|no interest|rules? out|not joining|deny|denies|denied|reject(?:s|ed)?|no offer|no bid|no agreement|no deal|failed medical|deal off|talks (?:collapse[ds]?|break down)|turned down|withdraw(?:n|s)?|pulled out|not leaving|won't join|will not join|not moving|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
-ROUTE_OPINION=re.compile(r"\b(?:pundit|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
+ROUTE_NEGATIVE=re.compile(r"\b(?:shut(?:s)? down|not (?:made|making|submitted|pursuing|planning|looking|going to|to sign|a target)|rebuffed|won't sell|will not sell|miss out on|dismiss(?:es|ed)? (?:speculation|reports|rumou?rs)|speculation dismissed|not interested|no interest|rules? out|not joining|deny|denies|denied|reject(?:s|ed)?|no offer|no bid|no agreement|no deal|failed medical|deal off|talks (?:collapse[ds]?|break down)|turned down|withdraw(?:n|s)?|pulled out|not leaving|won't join|will not join|not moving|ruled out|not targeted|not in talks|not for sale|no plans to|won't sign|will not sign|pulls? out of|no longer (?:interested|pursuing)|instead of|round[- ]?up|and more|previously linked|last summer|last year|former interest|had been linked|were strongly linked)\b",re.I)
+ROUTE_OPINION=re.compile(r"\b(?:pundit|feels? .{1,80} could be good|should (?:sign|target|move)|must sign|would be perfect|tipped to sign|calls for|urges)\b",re.I)
 
 ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
 
@@ -583,11 +589,95 @@ ROUTE_MATCHER=re.compile(ROUTE_COMBINED,re.I)
 def route_canonical(text):
     return next((club for club,pattern in ROUTE_PATTERNS if re.fullmatch(pattern,text,re.I)),None)
 
+# Match only a verb attached to the subject. Club and player names have
+# already been replaced with tokens, so a descriptor cannot absorb a rival.
+def compile_interest_rules():
+    club = r'__club\d+__'
+    buyer = r'(?P<buyer>'+club+r'(?: (?:and |or )?'+club+r'){0,3})'
+    modifiers = r' (?:(?:have|has|is|are|both|reportedly|allegedly|also|now|could|already) ){0,4}'
+    money = r'\d+(?: \d+)?(?:m|million|k| million| billion)'
+    role = (r'(?:(?:young|teenage|wonderkid|holding|attacking|defensive|international|'
+            r'nigerian|spanish|super eagles|in demand|english|french|german|brazilian|portuguese) ){0,3}'
+            r'(?:(?:striker|midfielder|defender|winger|goalkeeper|forward|attacker|star|'
+            r'international|centre forward|(?:left|right|centre|full|wing) back) )?')
+    obj = r'(?:'+club+r' (?:s )?)?'+role+'__player__'
+    rules = [
+        'BUYER (?:win|wins|won) PLAYER (?:transfer )?(?:battle|race)',
+        'BUYER (?:make|making|made) (?:significant |good )?progress (?:in PLAYER talks|in talks with PLAYER|on a transfer deal for OBJECT)',
+        'BUYER (?:open(?:s|ed)?|begun|begin|start(?:ed)?|hold|held)(?: initial| transfer)? talks (?:to (?:bring|sign|land)|with club to sign|with (?:the )?agent of|with CLUB (?:over|for)(?: a| an)?(?: loan| january| summer)?(?: move for| deal for| signing of)?) OBJECT',
+        'BUYER (?:contact(?:s|ed)?|in contact with) CLUB (?:about signing|over|for) PLAYER',
+        'BUYER (?:make|makes|made) PLAYER (?:transfer )?(?:enquiry|inquiry)',
+        'BUYER (?:get|given|receive|received) (?:the )?green light to sign OBJECT',
+        'BUYER (?:step(?:s|ped)? up|intensif(?:y|ies|ied)|revisit|rekindle) (?:their |its )?(?:pursuit of|interest in) OBJECT',
+        'BUYER (?:reignite(?:s|d)? |renew(?:s|ed)? )?interest in OBJECT',
+        'BUYER (?:working on (?:a )?(?:deal|move) to|(?:lead|leads|leading|enter|entered|join|joined) (?:the )?race to|(?:exploring|explore|eyeing) (?:a )?(?:january |summer |loan )?move to|in talks to|agree(?:s|d)? (?:a )?deal to|want to|pushing to|battling to|looking to|keen on|keen to) (?:re )?sign OBJECT',
+        'BUYER (?:looking at|eyeing|keen on|tracking|monitoring|targeting|interested in (?:a potential (?:transfer )?move for|signing)|in the race for|in the chase for|vying for) OBJECT',
+        'BUYER (?:eyeing|exploring|considering|weighing up|eye|consider|make|made|making) (?:a |an )?(?:january |summer |fresh )?(?:loan )?(?:move|approach|enquiry) for OBJECT',
+        'BUYER (?:launch(?:es|ed)?|prepare|preparing|ready|table[ds]?|submit(?:s|ted)?|make|makes|made) (?:a |an )?(?:formal |new |record |second |opening |initial |transfer )?(?:MONEY )?(?:bid|offer) (?:to sign|for) OBJECT',
+        'BUYER (?:bid|bids|bidding) MONEY for OBJECT',
+        'BUYER told to pay MONEY to sign OBJECT',
+        'BUYER (?:react after being offered|agree(?:s|d)? personal terms with) OBJECT',
+        'BUYER (?:transfer )?enquiry for PLAYER',
+        'BUYER (?:are |is )?battling with CLUB over a deal to sign OBJECT',
+        'BUYER (?:transfer news )?(?:set to )?(?:open(?:s|ed)?|held) (?:transfer )?talks with CLUB over OBJECT',
+        'BUYER (?:s )?(?:audacious |formal )?PLAYER (?:move|bid|approach|pursuit)',
+        'PLAYER (?:favours|eyes|keen on|wants|to consider) (?:a )?BUYER (?:switch|transfer|move)',
+        'PLAYER (?:is )?(?:a |the )?(?:top |priority |key |leading )?(?:transfer )?target for BUYER',
+        'PLAYER (?:is |has been )?(?:linked with|keen on|eyes) (?:a )?(?:[a-z]+ )?reunion (?:at|with) BUYER',
+        'PLAYER (?:is |has been )?(?:keen on joining|dreams of joining|favours a move to|in talks to join|in talks to sign for|reaches decision on joining|linked with a move to|agrees terms with|agrees a move to) BUYER',
+        'PLAYER (?:is )?on BUYER s (?:four man |three man )?(?:january |summer |transfer )?shortlist',
+        'PLAYER BUYER transfer rumour',
+        'BUYER s (?:pursuit of|interest in) OBJECT',
+        'BUYER (?:granted permission to speak to|set to hold talks with|made enquiries about signing|retain an interest in signing|prepared to accelerate their efforts to sign|among the front runners to snap up) OBJECT',
+        'BUYER (?:view|see|identify) OBJECT as (?:a |an )?(?:ideal |top |key )?target',
+        'BUYER (?:have |has )?an agreement in principle on personal terms in place with PLAYER',
+        'BUYER (?:kicked off|started|begun) talks with CLUB to sign PLAYER',
+        'BUYER willing to wait until the end of the season to sign OBJECT',
+        'BUYER (?:agree|agreed|agreeing) (?:a )?deal to sign PLAYER',
+        'BUYER (?:entered|join|joined) the race to sign OBJECT',
+        'BUYER (?:transfer )?suitors for OBJECT',
+        'BUYER (?:launch|submit|make) (?:a )?(?:fresh |formal )?(?:bid|offer) (?:to sign|for) OBJECT',
+        'PLAYER s proposed move to BUYER',
+        'PLAYER (?:agrees|has agreed) to join BUYER',
+        'PLAYER (?:s )?(?:transfer |move )?from CLUB to BUYER',
+    ]
+    for rule in rules:
+        if rule.startswith('BUYER '):
+            rule=buyer+modifiers+rule[6:]
+        yield re.compile(r'\b'+rule.replace('BUYER',buyer).replace('OBJECT',obj)
+                         .replace('MONEY',money).replace('CLUB',club).replace('PLAYER','__player__')+r'\b')
+
+
+INTEREST_RULES = tuple(compile_interest_rules())
+
+
+def interest_clubs(line, mapping):
+    # A collapsed rival deal can follow a positive clause. Never attach the
+    # failed move or an unrelated player's bid to this subject.
+    line = ' '.join(re.findall(r'\w+', line))
+    for rule in INTEREST_RULES:
+        match = rule.search(line)
+        if match:
+            for token in re.findall(r'__club\d+__', match['buyer']):
+                if token in mapping:
+                    yield mapping[token]
+
+
 def explicit_named_targets(row,name):
     """Recognise narrow subject/verb/player phrases in original English text."""
     title=norm(html.unescape(row.get('title','')))
     if ROUTE_NEGATIVE.search(title) or ROUTE_OPINION.search(title) or '?' in title:return {}
     aliases=route_player_aliases(row,name)
+    identity=row.get('player_identity') or {}
+    # Only use a short roster alias when this report independently names
+    # the full player. Never resolve a bare surname across the league.
+    if (identity.get('source') in ('official_fpl','wikipedia_squad')
+            and norm(identity.get('name') or '')==norm(name)
+            and row.get('snippet_type')=='publisher_description'
+            and ' '+roster_key(name)+' ' in ' '+roster_key(row.get('snippet') or '')+' '):
+        aliases += [norm(a) for a in identity.get('aliases') or []
+                    if isinstance(a,str) and len(a)>=4 and len(a.split())==1]
+    aliases=[a.replace('ı','i') for a in aliases]
     name_pattern=r'(?<!\w)(?:'+'|'.join(re.escape(a) for a in aliases if a)+r')(?!\w)'
     player=r'__player__'
     club=r'__club\d+__'
@@ -634,7 +724,8 @@ def explicit_named_targets(row,name):
         lines.extend((norm(html.unescape(line)),'publisher_description') for line in re.split(r'(?<=[.!?])\s+',row.get('snippet') or '') if line)
     for line,evidence in lines:
         if '__' in line or '?' in line or ROUTE_NEGATIVE.search(line) or ROUTE_OPINION.search(line): continue
-        line=re.sub(name_pattern,player,line,re.I)
+        if re.search(r"\b(?:never|unlikely|not|without|previously|formerly)\b",line): continue
+        line=re.sub(name_pattern,player,line.replace('ı','i'),re.I)
         if player not in line:continue
         mapping={}
         def replace_club(match):
@@ -645,6 +736,8 @@ def explicit_named_targets(row,name):
             return token
         line=ROUTE_MATCHER.sub(replace_club,line)
         if not mapping:continue
+        for canonical in interest_clubs(line,mapping):
+            targets.setdefault(canonical,evidence)
         for pattern in patterns:
             for match in re.finditer(pattern,line,re.I):
                 for team in re.finditer(club,match.group('clubs'),re.I):
@@ -711,6 +804,8 @@ def transfer_relationship(row, item, cached=None):
     name=item.get('player_name')
     result=dict(current_club=None,from_club=None,to_club=None,relationship_evidence=None,to_clubs=[],interested_clubs=[])
     if not name or item.get('report_type')=='contract': return result
+    if re.search(r'\b'+re.escape(norm(name))+r' (?:alternative|replacement)\b',norm(row.get('title',''))):
+        return result
     title=norm(row.get('title',''))
     player=r'\b'+re.escape(norm(name))+r'\b'
     if item.get('report_type')=='pundit_suggestion':
@@ -765,6 +860,26 @@ def transfer_relationship(row, item, cached=None):
             for club,pattern in clubs:
                 if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
     named_targets=explicit_named_targets(row,name)
+    if named_targets and row.get('snippet_type')=='publisher_description':
+        identity=row.get('player_identity') or {}
+        registered=identity.get('current_club')
+        if registered and identity.get('source') in ('official_fpl','wikipedia_squad'):
+            for alias in route_player_aliases(row,name):
+                source=re.search(r'\b(?:to sign|signing) '+re.escape(alias)+r' from (.+)',norm(row.get('snippet') or ''))
+                seller=ROUTE_MATCHER.match(source[1]) if source else None
+                if seller and route_club_key(route_canonical(seller[0]))!=route_club_key(registered):
+                    return result
+    if named_targets and not result['from_club']:
+        # A player joining a named club from another one also establishes
+        # the origin when an intervening phrase separates him from the verb.
+        for alias in route_player_aliases(row,name):
+            match=re.search(r'\b'+re.escape(alias)+r' (?:reaches decision on |in talks about )?joining (.+?) from (.+)$',title)
+            if match:
+                source=ROUTE_MATCHER.match(match[2])
+                if source and route_canonical(match[1]) in named_targets:
+                    origin=route_canonical(source[0])
+                    result.update(from_club=origin,current_club=origin,current_club_evidence='headline_explicit')
+                    break
     # Some headlines describe only a former club. Require the same buying
     # phrase in the headline and slug, plus the squad player's full name.
     identity=row.get('player_identity') or {}
@@ -829,12 +944,15 @@ def description_membership(row, name):
     player=r'\b'+re.escape(norm(name))+r'\b'
     roles=POSITION_PATTERN
     if not re.search(player,description,re.I):return None
+    if row.get('snippet_type','publisher_description')!='publisher_description':return None
     matches=set()
-    for club,matcher in CLUB_MATCHERS.items():
-        if not matcher.search(description):continue
-        pattern=matcher.pattern
-        if re.search(r'(?:'+pattern+r")(?:['’]s)?\s+"+roles+r'\s+'+player,description,re.I):
-            matches.add(club)
+    for match in ROUTE_MATCHER.finditer(description):
+        prefix=description[:match.start()]
+        if re.search(r'\b(?:ex|former|on loan from)[ -]$',prefix):continue
+        suffix=description[match.end():]
+        if (re.match(r"(?:['’]s)? (?:teenage |young |attacking |defensive )?"+roles+r" "+player,suffix)
+                or (prefix.endswith("terms with ") and re.match(r"['’]s "+player,suffix))):
+            matches.add(route_canonical(match[0]))
     return next(iter(matches)) if len(matches)==1 else None
 
 def learned_membership(entry, as_of):
@@ -926,6 +1044,18 @@ def summary_subject(row,index):
             or (row.get('language') or '').lower() not in ('en','english','en-gb','en-us')):return row
     summary=row.get('snippet') or ''
     names=roster_names(summary,index)
+    if len(names)>1 and not roster_names(row.get('title',''),index):
+        # A lead offer and a secondary pursuit are two different stories.
+        # Resolve the object of the first offer and remove the other player's
+        # cached identity before applying the ordinary roster checks.
+        lead=re.split(r'\bas they also\b|\bwhile also\b',summary,maxsplit=1,flags=re.I)
+        if len(lead)==2 and len(primary:=roster_names(lead[0],index))==1:
+            name=primary.pop()
+            if (not row.get('player_identity') and not family_reference(name,summary)
+                    and roster_key(name)!=roster_key(row.get('author') or '')
+                    and re.search(r'\b(?:bid|offer) to sign (?:\w+ ){1,5}'+re.escape(roster_key(name))+r'$',roster_key(lead[0]))
+                    and explicit_named_targets(dict(row,snippet=lead[0]),name)):
+                return dict(row,possible_players=[name],player_evidence=['squad_description'])
     if len(names)>1 or len(roster_names(row.get('title',''),index))>1:
         target=lead_subject(row,index)
         if not target:return row

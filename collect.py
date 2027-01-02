@@ -115,6 +115,10 @@ SHORTLIST = re.compile(r"\b(?:shortlist(?:ed|s|ing)?|short list)\b",re.I)
 NON_TRANSFER_LIST = re.compile(r"\b(?:award|prize|ballon d.or|manager|coach|managerial|squad|player of the|goal of the|young player of)\b",re.I)
 
 def is_transfer(title,url="",feed_url=""):
+    # Keep the publisher description and send these items to player
+    # enrichment instead of dropping the only named subject as general news.
+    if re.search(r"\b(?:explore|explores|exploring|weigh up|weighing up|consider|considering|eye|eyeing|make|making) (?:a |an )?(?:january |summer |loan )?(?:move|bid|offer|approach) for\b",title,re.I):
+        return True
     if (SHORTLIST.search(title) and not NON_TRANSFER_LIST.search(title)
             and any(p.search(title) for p in STORY_TEAMS)):
         return True
