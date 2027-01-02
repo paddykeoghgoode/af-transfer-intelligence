@@ -604,6 +604,15 @@ def compile_interest_rules():
             r'international|centre forward|(?:left|right|centre|full|wing) back) )?')
     obj = r'(?:'+club+r' (?:s )?)?'+role+'__player__'
     rules = [
+        'BUYER (?:closing in on|keen to land|prepared to make a move to sign|keen on acquiring the services of|finalising (?:a )?deal for) OBJECT',
+        'BUYER want(?:s)? PLAYER as (?:club|they|manager)',
+        'BUYER win MONEY PLAYER transfer battle',
+        'BUYER step(?:s|ped)? up PLAYER interest',
+        r'BUYER (?:have )?opened \d{4} by asking about PLAYER',
+        'BUYER (?:have )?identified OBJECT as (?:a )?(?:potential )?alternative to',
+        'BUYER will need to pay at least MONEY to sign OBJECT',
+        'PLAYER is reportedly being targeted in a loan to buy transfer deal by BUYER',
+        'wants a reunion with PLAYER at BUYER',
         'BUYER (?:registered their interest in signing|set out to sign|poised to turn their attention to|could soon launch an onslaught for|discussing a move for|back in for the potential transfer of) OBJECT',
         'BUYER (?:eager to close the|concerned .{1,32} will hijack) PLAYER deal',
         'BUYER (?:interested in|tracking|monitoring|targeting) (?:strikers |defenders |midfielders |wingers )?PLAYER',
@@ -1106,7 +1115,7 @@ def named_objects(row,index):
         # Do not let a second pursuit overwrite the object of the first offer.
         lead=re.split(r'\b(?:as they also|while also|instead of|rather than)\b',line)[0]
         words=roster_key(lead)
-        if not re.search(r'\b(?:eyeing|target|targeting|contacts|sign|signing|interest|interested|monitoring|tracking|for)\b',words):continue
+        if not re.search(r'\b(?:identified|eyeing|target|targeting|contacts|sign|signing|interest|interested|monitoring|tracking|for)\b',words):continue
         names=roster_names(lead,index)
         found=[]
         for name in names:
@@ -1126,7 +1135,7 @@ def named_objects(row,index):
             if pair and len(names)==2 and all(index.get(a) and len(index[a])==1 for a in pair.groups()) and key in pair.groups():
                 targets=explicit_named_targets({'title':words[:pair.start(1)]+key},name)
             else:
-                if not re.search(r'\b(?:eyeing|target|targeting|contacts|sign|signing|interest in|interested in|monitoring|tracking|agreement with|for) (?:\w+ ){0,6}'+person,words):continue
+                if not re.search(r'\b(?:identified|eyeing|target|targeting|contacts|sign|signing|interest in|interested in|monitoring|tracking|agreement with|for) (?:\w+ ){0,6}'+person,words):continue
                 targets=explicit_named_targets({'title':lead,'player_identity':{'name':name,'aliases':[key]}},name)
             if targets:
                 found.append((words.find(key),name,sorted(targets)))
