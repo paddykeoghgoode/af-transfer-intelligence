@@ -1,4 +1,43 @@
 # AF | Transfer Intelligence
+## January priorities · 2 January 2027
+
+This is the current checklist. Checked implementation items refer to main. Production checks require separate evidence. The December sections below preserve test procedures and historical baselines. PRs #2 and #54 are closed.
+
+### 1. Collection frequency
+
+- [x] Add incremental polling, official club rotation and 30-day D1 storage ([#108](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/108)), expand Worker coverage to 63 feeds ([#109](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/109)) and add freshness monitoring ([#110](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/110)).
+- [ ] Verify the deployed Worker version, cron, D1 writes and consumer cursor. Compare source arrival, Worker ingestion, Actions start, snapshot publication and WordPress visibility in UTC. Target 5–10 minutes for new reports. On 1 January refresh commits were 140 minutes apart at 18:12 and 20:32 UTC. Commit gaps alone cannot establish Worker downtime.
+- [ ] Verify [watchdog dispatch](ops/README.md), GitHub fallback, concurrent writes, retries and alert delivery after 30 minutes of stale data.
+
+### 2. Documentation
+
+- [x] Separate merged changes from production checks and consolidate January priorities here.
+- [ ] Record deployed revisions and dated results for each production check.
+
+### 3. Coverage audit
+
+- [x] Prioritise transfer translations and apply late translations to profiles ([#112](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/112)). Translation cache commits appeared on 1 January at 18:09 and 23:33 UTC.
+- [x] Add portrait diagnostics and extend verified Commons checks ([#111](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/111), [#113](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/113)).
+- [ ] Compare successive snapshots for missing translations by language, queue age, oldest report, 72-hour coverage, overflow, unmatched clubs and duplicates. Verify 30-day D1 retention separately.
+- [ ] Publish per-feed last success, errors, transfer yield and duplicate share. Separate inactive feeds from broken endpoints.
+
+### 4. Feed expansion
+
+- [ ] Reconcile [#103](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/103) with current feeds and validate deduplication and club context before merging.
+- [ ] Prioritise English local and Championship coverage, then regional sources in Italy, Spain, Germany, France, Portugal, the Netherlands and Turkey. Test Brazilian and Argentine outlets and official club announcements against coverage gaps.
+
+### 5. Identification and story quality
+
+- [ ] Improve multilingual player and club matching, preserve ambiguous cases and check loan versus parent club.
+- [ ] Group syndicated stories and repeated quotes while retaining original sources and independent reports. Test rejected bids, negotiations, medicals, agreements and confirmed moves.
+
+### WordPress and follow-up features
+
+- [ ] Verify profile canonicals, redirects, invalid IDs and sitemap entries using the December checks.
+- [ ] Review compact profiles, verified portraits and crests, ranked destinations, latest changes above timelines, grouped cards, mobile filters and removal of empty metrics. Use 100+ for capped club counts.
+- [ ] Verify incoming, outgoing and confirmed club views, a confirmed transfers directory, watchlists, changes since last visit and opt-in alerts.
+- [ ] Track momentum across independent publishers, daily changes, original sources and complete transfer histories. Measure journalist accuracy only after recording outcomes. Add squad needs and FPL implications.
+
 ## Player directory and profile experience · 31 December 2026
 
 The public transfer-rumour player directory lives at [Attacking Football](https://www.attackingfootball.com/transfer-rumours/players/). Individual profiles use stable player identifiers in their URLs (for example, [a player profile](https://www.attackingfootball.com/transfer-rumours/players/q96755/)). The WordPress-facing implementation is maintained in [FPL-plugins](https://github.com/paddykeoghgoode/FPL-plugins), separately from this repository's collection and archive pipeline.
@@ -84,12 +123,12 @@ The four P0 checklist items below remain **unchecked until production acceptance
 ### P0 · Prove coverage and profile continuity
 
 - [ ] **P0-04 · Audit two scheduled [collections](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml).** Record run URLs, UTC observation times and counts by club and publisher. Separate failed, stale, undated and recent feeds from distinct accepted articles. Compare the six priority desks with the other clubs. Trace a failed feed through recovery and confirm Club Hubs shows the correct last good edition while stale.
-- [ ] **P0-07 · Reconcile [open PR #2](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/2) with main.** Main already tests [10,001 registry entries](tests/test_registry_retention.py) and [permanent paginated history](tests/test_permanent_archive.py). Replay arrivals, departures and unclassified reports across club and player pages. Confirm aliases resolve to the same player in Club Hubs, including a club change. Isolate any missing behaviour before deciding what to keep from the PR.
+- [ ] **P0-07 · Reconcile [historical PR #2](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/2) with main.** Main already tests [10,001 registry entries](tests/test_registry_retention.py) and [permanent paginated history](tests/test_permanent_archive.py). Replay arrivals, departures and unclassified reports across club and player pages. Confirm aliases resolve to the same player in Club Hubs, including a club change. Isolate any missing behaviour before deciding what to keep from the PR.
 - [ ] Run the [Python and Node suites](#tests) and supply current and previous snapshots to the WordPress tests. Include a conflicting player ID and a truncated page. Verify rejection preserves the last valid timeline and a valid retry restores it.
 
 ### P1 · Publish repeatable coverage figures
 
-- [ ] Reconcile [open PR #54](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/54) with this checklist. Keep its 24 December baseline dated. Generate counts after collection and [verification](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) with source revision, UTC time and denominators. Separate verified identities from current squad membership, ambiguous names, stale squads, licensed photos and published files.
+- [ ] Reconcile [historical PR #54](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/54) with this checklist. Keep its 24 December baseline dated. Generate counts after collection and [verification](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) with source revision, UTC time and denominators. Separate verified identities from current squad membership, ambiguous names, stale squads, licensed photos and published files.
 - [ ] Prioritise gaps by missing club coverage and unresolved reports. Check loan and parent club separately. Before indexing profiles, verify canonical links, attribution, photos and mobile timelines on an approved installation.
 
 **2026-12-27T09:58:49Z · AF-07.02 / AF-07.03 — Deduplicate articles and align FPL roster IDs**
