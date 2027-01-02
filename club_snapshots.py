@@ -686,6 +686,52 @@ def interest_clubs(line, mapping):
                     yield mapping[token]
 
 
+def negotiation_targets(row, name):
+    """Match a named player in a direct publisher assertion against a known squad."""
+    identity=row.get('player_identity') or {}
+    if (identity.get('source') not in ('official_fpl','wikipedia_squad')
+            or roster_key(identity.get('name') or '')!=roster_key(name)
+            or not identity.get('current_club') or len(name.split())<2
+            or row.get('snippet_type')!='publisher_description'):
+        return {}
+    title=norm(row.get('title',''))
+    first=norm(html.unescape(re.split(r'(?<=[.!?])\s+',row.get('snippet') or '')[0]))
+    text=title+' '+first
+    if ('?' in text or ROUTE_NEGATIVE.search(text) or ROUTE_OPINION.search(text)
+            or re.search(r"\b(?:if|would|might|should|could|previously|formerly|never|not|no|denial|denies|against|unlikely|instead|replacement|alternative|failed|withdrawn|last season|loan|return|contract|rejected|refused|dismissed|without)\b",text)):
+        return {}
+    seller=route_club_key(identity['current_club'])
+    player=re.escape(roster_key(name))
+    line=roster_key(first)
+    # A byline may precede the buying club. Do not treat other prose as a byline.
+    line=re.sub(r'^by [a-z]+ [a-z]+ ', '', line)
+    buyer=r'(?P<buyer>[\w ]{2,36}?) '
+    origin=r'(?P<origin>[\w ]{2,36}?) '
+    # Require the player and current club in the same assertion.
+    scouting=re.fullmatch(r'new targets are emerging all the time for ([\w ]{2,32}) and the latest is ([\w ]{2,32}) talent '+player,line)
+    if scouting and route_club_key(scouting[2])==seller and ' scouting ' in title:
+        target=route_canonical(scouting[1])
+        if target and route_club_key(target)!=seller:return {target:'publisher_description'}
+    interest=re.search(r" amid ([\w ]{2,32}) s rumoured interest in signing "+player+r" with a bid reportedly being made recently$",line)
+    if interest and interest[1]+' plot '+roster_key(name)+' transfer' in roster_key(title):
+        target=route_canonical(interest[1])
+        if target and route_club_key(target)!=seller:return {target:'publisher_description'}
+    patterns=[
+        buyer+r'have made contact with '+origin+r'to discuss the feasibility of a deal for '+player,
+        buyer+r'(?:allegedly |reportedly )?open discussions regarding a potential deal for '+origin+r'(?:defender|midfielder|winger|striker|forward) '+player,
+        buyer+r'have reportedly reached a preliminary agreement with '+player+r' s representatives',
+        buyer+r'are reportedly battling with (?P<second>[\w ]{2,30}) and (?P<third>[\w ]{2,30}) over a deal to sign '+origin+r'(?:defender|midfielder|winger|striker|forward) '+player,
+    ]
+    for pattern in patterns:
+        match=re.fullmatch(pattern+r'(?: as per [\w ]+| fabrizio romano reports| reports [\w ]+)?',line)
+        if not match:continue
+        fields=match.groupdict()
+        if 'origin' in fields and route_club_key(fields.pop('origin'))!=seller:continue
+        clubs=[route_canonical(c) for c in fields.values()]
+        if all(clubs) and all(route_club_key(c)!=seller for c in clubs):
+            return dict.fromkeys(clubs,'publisher_description')
+    return {}
+
 def explicit_named_targets(row,name):
     """Recognise narrow subject/verb/player phrases in original English text."""
     title=norm(html.unescape(row.get('title','')))
@@ -813,7 +859,7 @@ def named_move(row, name):
         r'__player__ (?:(?:will|could|may|set to|is set to|has agreed to) )?(?:join[s]?|signs? for|move[s]? to) '+target+r' (?:on loan )?from '+origin,
         r'__player__ (?:on loan |loan |transfer |move )?from '+origin+' to '+target,
         target+r' (?:(?:have|are|has|is) )?(?:hold talks with|in talks with|agree(?:s|d)? (?:a )?(?:fee|deal) with) '+origin+r' (?:for|to sign|to loan) __player__',
-        target+r' (?:(?:have|are|has|is) )?(?:signs?|signing|agreed to sign|in talks to sign|loan(?:s|ed)?|close to signing) __player__ (?:on loan )?from '+origin,
+        target+r' (?:(?:have|are|has|is) )?(?:signs?|signing|make (?:a )?move to sign|agreed to sign|in talks to sign|loan(?:s|ed)?|close to signing) __player__ (?:on loan )?from '+origin,
         origin+r' (?:agree(?:s|d)? to )?(?:sell[s]?|loan[s]?|loan out) __player__ to '+target,
     ):
         for match in re.finditer(pattern,title):
@@ -900,7 +946,7 @@ def transfer_relationship(row, item, cached=None):
         for match in re.finditer(r'(?P<clubs>'+group+r')\s+(?:(?:are|is|both|reportedly)\s+){0,4}(?:interested in signing|keen to sign|monitoring|tracking|targeting|eyeing|linked with)\s+'+player,title,re.I):
             for club,pattern in clubs:
                 if re.search(pattern,match.group('clubs'),re.I): interested.add(club)
-    named_targets=explicit_named_targets(row,name)
+    named_targets=explicit_named_targets(row,name) or negotiation_targets(row,name)
     identity=row.get('player_identity') or {}
     if row.get('snippet_type')=='publisher_description':
         desc=norm(row.get('snippet') or '')
