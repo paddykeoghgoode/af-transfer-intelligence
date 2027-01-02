@@ -281,7 +281,7 @@
     "status": "unverified"
   },
   "calciomercato.com": {
-    "checked": 1798808430.4243665,
+    "checked": 1798898415.975501,
     "status": "unverified"
   },
   "efotbal.cz": {
@@ -336,7 +336,7 @@
     "status": "validated"
   },
   "fussball.news": {
-    "checked": 1798808442.5488472,
+    "checked": 1798898416.356432,
     "status": "unverified"
   },
   "fussballtransfers.com": {
@@ -366,7 +366,7 @@
     "status": "unverified"
   },
   "meczyki.pl": {
-    "checked": 1798808425.778325,
+    "checked": 1798898415.6530197,
     "status": "unverified"
   },
   "ojogo.pt": {
@@ -382,7 +382,7 @@
     "status": "unverified"
   },
   "tycsports.com": {
-    "checked": 1798808426.1321578,
+    "checked": 1798898415.6915047,
     "status": "unverified"
   },
   "ua-football.com": {
@@ -3200,7 +3200,7 @@
     "status": "checked"
   },
   "extra:footballscotland.co.uk": {
-    "checked": 1798388964.9872594,
+    "checked": 1798898431.1699195,
     "status": "checked"
   },
   "feed:https://footballtoday.com/rss": {
@@ -3213,7 +3213,7 @@
     "status": "validated"
   },
   "extra:footballtoday.com": {
-    "checked": 1798388964.9872658,
+    "checked": 1798898431.1699302,
     "status": "checked"
   },
   "feed:https://footballtransfertavern.com/feed/": {
@@ -3226,7 +3226,7 @@
     "status": "validated"
   },
   "extra:footballtransfertavern.com": {
-    "checked": 1798388964.987272,
+    "checked": 1798898431.2287204,
     "status": "checked"
   },
   "extra:footmercato.net": {
@@ -6743,7 +6743,7 @@
     "status": "checked"
   },
   "rss.maxifoot.com": {
-    "checked": 1798808420.9449754,
+    "checked": 1798898414.9347184,
     "status": "unverified"
   },
   "rr.pt": {
@@ -11189,7 +11189,7 @@
     "status": "unverified"
   },
   "chippaunitedfc.co.za": {
-    "checked": 1797963459.583287,
+    "checked": 1798898420.0637264,
     "status": "unverified"
   },
   "sekhukhuneunitedfc.co.za": {
@@ -11221,7 +11221,7 @@
     "status": "unverified"
   },
   "ismailyclub.org": {
-    "checked": 1797963457.5301988,
+    "checked": 1798898416.3339822,
     "status": "unverified"
   },
   "almasryclub.com": {
@@ -11233,7 +11233,7 @@
     "status": "unverified"
   },
   "zamalektoday.com": {
-    "checked": 1797963457.9839823,
+    "checked": 1798898416.2507694,
     "status": "unverified"
   },
   "raja.ma": {
@@ -11266,11 +11266,11 @@
     "status": "unverified"
   },
   "esperance-de-tunis.net": {
-    "checked": 1797963458.1922698,
+    "checked": 1798898416.3476005,
     "status": "unverified"
   },
   "clubafricain.com": {
-    "checked": 1797963458.6589284,
+    "checked": 1798898415.8741972,
     "status": "unverified"
   },
   "etoile-du-sahel.com": {
@@ -14226,6 +14226,15 @@
       "football-espana.net",
       "English",
       "https://football-espana.net/feed/"
+    ],
+    "status": "validated"
+  },
+  "feed:https://footballtoday.com/tag/transfer-news/feed/": {
+    "checked": 1798898424.5284162,
+    "feed": [
+      "footballtoday.com",
+      "English",
+      "https://footballtoday.com/tag/transfer-news/feed/"
     ],
     "status": "validated"
   }

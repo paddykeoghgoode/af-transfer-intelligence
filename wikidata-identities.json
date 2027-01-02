@@ -11273,7 +11273,18 @@
     ],
     "position_ids": [],
     "image_filename": "RC Lens - USL Dunkerque (08-07-2023) 46.jpg",
-    "photo_checked": 1798125580.6626236
+    "photo_checked": 1798898459.3272495,
+    "photo": {
+      "filename": "RC Lens - USL Dunkerque (08-07-2023) 46.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/RC_Lens_-_USL_Dunkerque_%2808-07-2023%29_46.jpg/250px-RC_Lens_-_USL_Dunkerque_%2808-07-2023%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_USL_Dunkerque_(08-07-2023)_46.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Supporterh%C3%A9ninois&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Supporterhéninois (page does not exist)\">Supporterhéninois</a>",
+      "attribution_required": "false",
+      "checked": 1798898459.861558
+    },
+    "active_batch_checked": 1798898459.3272495
   },
   "Gaku Nawata": {
     "qid": "Q120243936",
@@ -12026,7 +12037,8 @@
       "Q29"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798898459.3272495
   },
   "Juan Berrocal": {
     "qid": "Q39189395",
@@ -40701,7 +40713,8 @@
       "Q262"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798898459.3272495
   },
   "Antoine Mille": {
     "qid": "Q108638951",
@@ -45179,7 +45192,18 @@
       "Q336286"
     ],
     "image_filename": "Diogo Leite.jpg",
-    "photo_checked": 1798215299.6212099
+    "photo_checked": 1798898459.3272495,
+    "photo": {
+      "filename": "Diogo Leite.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Diogo_Leite.jpg/250px-Diogo_Leite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diogo_Leite.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Елена Рыбакова",
+      "attribution_required": "true",
+      "checked": 1798898459.861542
+    },
+    "active_batch_checked": 1798898459.3272495
   },
   "Edoardo Motta": {
     "qid": "Q137906799",
@@ -47007,7 +47031,8 @@
       "Q280658"
     ],
     "image_filename": "Assane Diao France v Senegal 16 June 2026-241.jpg",
-    "photo_checked": 1798215919.8585327
+    "photo_checked": 1798215919.8585327,
+    "active_batch_checked": 1798898459.3272495
   },
   "Edoardo Goldaniga": {
     "qid": "Q17198160",
@@ -81772,7 +81797,18 @@
     "position_ids": [
       "Q201330"
     ],
-    "photo_checked": 1798108951.2837102
+    "photo_checked": 1798898459.3272495,
+    "photo": {
+      "filename": "Rome-Jayden Owusu-Oduro.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Rome-Jayden_Owusu-Oduro.jpg/250px-Rome-Jayden_Owusu-Oduro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rome-Jayden_Owusu-Oduro.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Biso\" title=\"User:Biso\">Biso</a>",
+      "attribution_required": "true",
+      "checked": 1798898459.861562
+    },
+    "active_batch_checked": 1798898459.3272495
   },
   "Seiya Maikuma": {
     "image_filename": "Seiya Maikuma 2024 (cropped).jpg",
@@ -87396,7 +87432,18 @@
     "position_ids": [
       "Q193592"
     ],
-    "photo_checked": 1798274093.9116197
+    "photo_checked": 1798898459.3272495,
+    "photo": {
+      "filename": "Engels, Mario FSV Frankfurt 15-16 WP.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Engels%2C_Mario_FSV_Frankfurt_15-16_WP.jpg/250px-Engels%2C_Mario_FSV_Frankfurt_15-16_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Engels,_Mario_FSV_Frankfurt_15-16_WP.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Northside\" title=\"User:Northside\">Northside</a>",
+      "attribution_required": "true",
+      "checked": 1798898459.8615491
+    },
+    "active_batch_checked": 1798898459.3272495
   },
   "Mike te Wierik": {
     "image_filename": "Mike te Wierik.jpg",
@@ -92570,7 +92617,8 @@
     "nationality_ids": [
       "Q145"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "active_batch_checked": 1798898459.3272495
   },
   "João Veloso": {
     "image_filename": null,
@@ -105325,7 +105373,8 @@
     ],
     "position_ids": [
       "Q201330"
-    ]
+    ],
+    "active_batch_checked": 1798898459.3272495
   },
   "Yeferson Soteldo": {
     "image_filename": "Yeferson Soteldo 2017.jpg",
