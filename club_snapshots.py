@@ -190,6 +190,8 @@ CLUB_MATCHERS={club:re.compile(pattern,re.I) for club,pattern in CLUBS.items() i
 @lru_cache(maxsize=8192)
 def invalid_identity(name):
     key=norm(name)
+    if re.search(r'\b(?:rated|alternative|replacement|wonderkid|target)\b',key):
+        return 'headline_fragment'
     if key in {'frank lampard','andoni iraola','david moyes','pep guardiola','he already','michael owen','paul merson','teddy sheringham','roberto de zerbi','xabi alonso','bryan king','david ornstein','fabrizio romano','most likely','la masia','kano pillars'}:
         return 'non_player'
     if re.search(r"^(?:ex[- ]|former |under |from |with |after |the |before |as |over |on |in |to |things )|\b(?:his|their|signature|striker|manager|coach|defender|midfielder|winger|already|considering|exit|christmas|verdict|close|move|review)\b",key):
@@ -505,6 +507,9 @@ def primary_name(row):
 # a feed tag, a rival mention, or a historical club alone is not evidence.
 ROUTE_CLUB_ALIASES = {
     'Espanyol': ('espanyol','rcd espanyol'),
+    'AC Milan': ('ac milan','milan'),
+    'Torino': ('torino','torino fc'),
+    'Trabzonspor': ('trabzonspor','trabzonspor sk','trabzonspor s.k.'),
     'Como': ('como','como 1907'),
     'Rosenborg': ('rosenborg','rosenborg bk'),
     'Bournemouth': ('bournemouth','afc bournemouth'),
@@ -588,10 +593,11 @@ def explicit_named_targets(row,name):
     club=r'__club\d+__'
     group=club+r'(?:\s*(?:,|and|&|or|rivals?|competing with|battling with|battle with)\s*'+club+r'){0,5}'
     # Allow a short positional description immediately before the named player.
-    role=r'(?:(?:[\w£€.-]+\s+){0,5}(?:striker|midfielder|defender|winger|goalkeeper|forward|centre-back|center-back|full-back|attacker|international)\s+)?'
-    verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|held talks to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
+    role=r'(?:(?:[\w£€.-]+\s+){0,5}(?:striker|midfielder|defender|winger|goalkeeper|forward|centre-back|center-back|full-back|(?:right|left|wing)[- ]back|attacker|international)\s+)?'
+    verbs=r'(?:join(?:s|ed)? (?:the )?race to sign|in pole position to sign|look(?:s)? to sign|eye(?:s)?|in the running to sign|in (?:a )?(?:transfer )?tussle to sign|keen (?:on signing|to sign|on)|interested in(?: signing)?|show(?:s|ing)? (?:a )?(?:genuine )?interest in signing|keeping tabs on|keep(?:s)? tabs on|ready to (?:sign|buy)|want(?:s)? to sign|in talks to sign|(?:open(?:s|ed)?|held|begin|began|start(?:s|ed)?) talks to sign|pushing to sign|set to sign|close in on|monitoring|tracking|targeting|eyeing|linked with|make(?:s)? (?:contact|an approach) to sign|made (?:contact|an approach) to sign|make(?:s)? (?:enquiries|inquiries) over (?:a )?(?:revival of )?|line(?:s)? up (?:a )?(?:january |summer )?(?:loan )?move for|weigh(?:s|ing)? up (?:a )?swoop for|initiate(?:s)? move to sign|making moves to sign|in (?:the )?pursuit of|pursuit of|battle for|battling for|compete for|race for|weighing up a move for|submit(?:s|ted)? (?:a )?bid for|enquire(?:s|d)? about|asked about|identified)'
     prefix=r'(?:(?:are|is|have|has|both|reportedly|now|also|could be|could|will)\s+){0,4}'
     patterns=[
+        r'(?P<clubs>'+club+r')\s+'+prefix+r'(?:open(?:s|ed)?|hold|held|start(?:s|ed)?) talks with '+club+r' (?:over|about) (?:a |an )?(?:january |summer |loan )?(?:move|deal) for '+role+player,
         r'(?P<clubs>'+group+r')\s+'+prefix+r'shortlist(?:s|ed)?\s+'+role+player,
         r'(?P<clubs>'+group+r')\s+'+prefix+r'(?:place[d]?|put|add(?:s|ed)?)\s+'+role+player+r' (?:on|to) (?:their |the |its )?short ?list\b',
         player+r' (?:has been |is )?shortlisted by (?P<clubs>'+group+r')',
@@ -797,12 +803,31 @@ def transfer_relationship(row, item, cached=None):
     return result
 
 
+POSITION_WORDS={
+    'GK':r'goalkeeper',
+    'DF':r'defender|(?:centre|center|full|left|right|wing)[- ]back',
+    'MF':r'midfielder',
+    'FW':r'striker|winger|forward|attacker',
+}
+POSITION_PATTERN='(?:'+'|'.join(POSITION_WORDS.values())+')'
+
+def reported_position(row,name):
+    # Use only explicit labels adjacent to this player's full name.
+    if not name or len(name.split())<2:return None
+    lines=[row.get('title') or '']
+    if row.get('snippet_type')=='publisher_description':lines.append(row.get('snippet') or '')
+    person=re.escape(norm(name))
+    codes={code for line in lines for code,roles in POSITION_WORDS.items()
+           if re.search(r'\b(?:'+roles+r')\s+'+person+r'\b',norm(line))}
+    return next(iter(codes)) if len(codes)==1 else None
+
+
 def description_membership(row, name):
     """A named positional description is a reported membership, not verified roster data."""
     if not name: return None
     description=norm(row.get('snippet') or '')
     player=r'\b'+re.escape(norm(name))+r'\b'
-    roles=r'(?:defender|midfielder|striker|winger|goalkeeper|forward|centre-back|center-back|full-back)'
+    roles=POSITION_PATTERN
     if not re.search(player,description,re.I):return None
     matches=set()
     for club,matcher in CLUB_MATCHERS.items():
@@ -1379,6 +1404,9 @@ def build(data, registry=None, article_links=None):
                             card.update(direction='arrival',report_type='reported_interest',direction_evidence=card.get('relationship_evidence'))
                         elif context==route_club_key(current):
                             card.update(direction='departure',report_type='reported_exit',direction_evidence=card.get('relationship_evidence'))
+            if not card.get('player_position'):
+                position=reported_position(r,card.get('player_name'))
+                if position:card.update(player_position=position,position_evidence='reported_role')
             if card.get('current_club'):
                 card['current_club']=clean_club_name(card['current_club'])
             if card.get('from_club'):
