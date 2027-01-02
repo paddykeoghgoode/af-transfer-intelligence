@@ -47,7 +47,7 @@ test('disabled by default, three priority sources, duplicate minute ignored, ret
   assert.equal(data.sources[0].status,'failed')
   assert.equal(data.sources[1].status,'reachable')
   assert.equal(env.sql.prepare('SELECT due FROM pilot_sources WHERE failures=1').get().due,now+10*minute)
-  for(let i=1;i<=15;i++) await tick(env,now+i*minute,request)
+  for(let i=1;i<Math.ceil(feeds.length/3);i++) await tick(env,now+i*minute,request)
   assert.equal(new Set(seen).size,feeds.length)
 })
 
@@ -74,7 +74,10 @@ test('backlog, validators, 304, corrections, expiry and protected export',async(
   assert.equal(corrected[0].title,'Manchester United sign striker')
   assert.equal(corrected.length,6)
   assert.equal((await worker.fetch(new Request('https://pilot.example/pilot/data.json'),env)).status,401)
-  assert.equal((await ask(now+4*86400000,()=>new Response('bad'))).length,0)
+  await ask(now+4*86400000,()=>new Response('bad'))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,6)
+  await ask(now+31*86400000,()=>new Response('bad'))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,0)
 })
 
 test('Atom, related clubs, unsafe and oversized feeds',async()=>{
@@ -89,13 +92,15 @@ test('Atom, related clubs, unsafe and oversized feeds',async()=>{
 
 test('existing Python snapshot builder consumes the Worker output',async()=>{
   const env=fixture()
-  await tick(env,now,async()=>new Response(feed()))
+  await tick(env,now,async()=>new Response(feed(1,'Manchester United interested in signing Jean-Philippe Mateta')))
   const result=spawnSync('python3',['-c',`
 import tempfile, json, sys
 from pathlib import Path
 from cloudflare.export import export
 with tempfile.TemporaryDirectory() as d:
     export(json.load(sys.stdin),Path(d))
+    rows=json.loads((Path(d)/'data.json').read_text())['items']
+    assert any('Jean-Philippe Mateta' in row.get('possible_players',[]) for row in rows), rows[0]
     assert json.loads((Path(d)/'clubs/manchester-united.json').read_text())['items']
 `],{input:await (await get(env)).text(),cwd:new URL('../',import.meta.url),encoding:'utf8'})
   assert.equal(result.status,0,result.stderr)
@@ -113,7 +118,7 @@ test('all league desks, European language labels, cross-club aliases and bounded
   assert.equal(teams.length,20)
   for(const name of teams) assert.ok(feeds.some(f=>f.club===name),name)
   assert.equal(new Set(feeds.map(f=>f.url)).size,feeds.length)
-  assert.ok(feeds.reduce((sum,f)=>sum+1/f.interval,0)<3)
+  assert.ok(feeds.reduce((sum,f)=>sum+1/f.interval,0)<3.8)
   const spanish=feeds.find(f=>f.title==='Fichajes')
   const {rows}=await parse(feed(1,'Fichaje de Man City y Spurs'),spanish,now)
   assert.deepEqual(rows.map(x=>x.club),['Manchester City','Tottenham'])
@@ -121,4 +126,97 @@ test('all league desks, European language labels, cross-club aliases and bounded
   const env=fixture()
   await tick(env,now,async url=>new Response(feed(10).replaceAll('example.org',new URL(url).hostname)))
   assert.equal(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n,8)
+})
+
+test('private export pages keep equal timestamps and reject malformed cursors',async()=>{
+  const env=fixture()
+  const put=env.sql.prepare('INSERT INTO pilot_items VALUES(?,?,?)')
+  for(let i=0;i<605;i++){
+    const id=i.toString(16).padStart(20,'0')
+    put.run(id,now-Math.floor(i/400),JSON.stringify({id}))
+  }
+  const page=cursor=>worker.fetch(new Request('https://pilot.example/pilot/data.json?cursor='+cursor,
+    {headers:{Authorization:'Bearer test'}}),env)
+  const a=await (await get(env)).json()
+  const b=await (await page(a.next_cursor)).json()
+  const c=await (await page(b.next_cursor)).json()
+  assert.deepEqual([a.items.length,b.items.length,c.items.length],[300,300,5])
+  assert.equal(new Set([...a.items,...b.items,...c.items].map(r=>r.id)).size,605)
+  assert.equal(c.next_cursor,null)
+  assert.equal((await page('bad')).status,400)
+})
+
+import {official,headlines} from './official.mjs'
+const delta=(env,args='')=>worker.fetch(new Request('https://pilot.example/pilot/changes'+args,
+  {headers:{Authorization:'Bearer test'}}),env)
+test('exclude archived items from live edition and page corrections by ingestion order',async()=>{
+  const env=fixture()
+  const put=env.sql.prepare('INSERT INTO pilot_items VALUES(?,?,?)')
+  put.run('old',now-5*86400000,JSON.stringify({id:'old'}))
+  assert.equal((await (await get(env)).json()).items.length,0)
+  for(let i=0;i<305;i++)put.run(String(i),now,JSON.stringify({id:String(i)}))
+  const a=await (await delta(env,'?after=0')).json()
+  assert.equal(a.more,true)
+  const b=await (await delta(env,'?after='+a.next)).json()
+  assert.equal(b.items.length,6)
+  assert.equal(b.more,false)
+  assert.equal((await delta(env,'?after=-2')).status,400)
+  assert.equal((await worker.fetch(new Request('https://pilot.example/pilot/changes'),env)).status,401)
+})
+test('official listings keep only dated club articles, never a speaker or a player status',()=>{
+  assert.equal(official.length,20)
+  const source=official.find(([club])=>club==='EVE')
+  const item={postTitle:'Team news ahead of Leeds',postSlug:'/news/everton-preview',publishedDateTime:new Date(now).toISOString(),postStatus:'Published'}
+  const data=[{}, {postSlug:'https://example.net/news/foo'}, {publishedDateTime:''},{postTitle:'Women’s team news'}].map(x=>({attributes:{...item,...x}}))
+  const items=headlines(source,JSON.stringify({data}),now)
+  assert.equal(items.length,1)
+  assert.ok(items[0].topics.includes('team-news'))
+  assert.equal(items[0].players,undefined)
+})
+test('bounded production cycle, active sources and budget guard',async()=>{
+  const env={...fixture(),FAST_POLL:'true',OFFICIAL_NEWS:'true'}
+  let calls=0
+  await tick(env,now,async()=>{calls++;return new Response(feed(10))})
+  assert.equal(calls,5)
+  assert.ok(env.sql.prepare('SELECT count(*) n FROM pilot_items').get().n<=8)
+  const data=await (await delta(env)).json()
+  assert.equal(data.news.length,1)
+  env.sql.prepare("UPDATE af_runtime SET payload=? WHERE name='usage'").run(JSON.stringify({...data.usage,writes:89000}))
+  assert.equal((await delta(env)).status,429)
+})
+
+test('production rotation covers all publishers and all official clubs within the request cap',async()=>{
+  const env={...fixture(),FAST_POLL:'true',OFFICIAL_NEWS:'true'}
+  const seen=new Set()
+  assert.equal(feeds.length,63)
+  for(let i=0;i<20;i++){
+    let calls=0
+    await tick(env,now+i*minute,async url=>{
+      calls++
+      seen.add(url)
+      return new Response(feed())
+    })
+    assert.ok(calls<=5)
+  }
+  assert.ok(feeds.every(f=>seen.has(f.url)))
+  assert.equal(env.sql.prepare('SELECT count(*) n FROM af_runtime WHERE length(name)=3').get().n,20)
+})
+
+import {publisherRequest} from './worker.mjs'
+test('same publisher redirects only, one hop and no forwarded validators',async()=>{
+  for(const [location,ok] of [['https://www.example.org/rss',true],['/rss',true],['http://example.org/',false],['https://evil.example.org',false],['https://example.org:8080',false]]){
+    const calls=[]
+    const run=()=>publisherRequest('https://example.org/feed',{headers:{'User-Agent':'reader','If-None-Match':'a'},redirect:'manual'},async(u,o)=>{
+      calls.push(o)
+      return new Response(null,{status:308,headers:{location}})
+    })
+    if(ok){
+      await run()
+      assert.equal(calls.length,2)
+      assert.deepEqual(calls[1].headers,{'User-Agent':'reader'})
+    }else{
+      await assert.rejects(run)
+      assert.equal(calls.length,1)
+    }
+  }
 })

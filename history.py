@@ -116,6 +116,8 @@ def merge_row(old, new):
     # A missing translation or byline must not erase information we've retained.
     merged = dict(old)
     merged.update({k: v for k, v in new.items() if v not in (None, "", [])})
+    if new.get("title") and new["title"] != old.get("title") and not new.get("title_en"):
+        merged.pop("title_en", None)
     for field in ("title", "title_en", "snippet", "author"):
         if isinstance(merged.get(field), str) and merged[field]:
             merged[field] = " ".join(html.unescape(merged[field]).split())

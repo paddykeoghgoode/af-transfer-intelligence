@@ -4,7 +4,7 @@
   "compatibility_date": "2026-01-01",
   "build": { "command": "node cloudflare/assets.mjs" },
   "assets": { "directory": "./cloudflare/out/static" },
-  "vars": { "ENABLED": "true" },
+  "vars": { "ENABLED": "true", "FAST_POLL": "true", "OFFICIAL_NEWS": "true" },
   "triggers": { "crons": ["* * * * *"] },
   "d1_databases": [{
     "binding": "DB",
@@ -13,3 +13,4 @@
   }],
   "previews": { "vars": { "ENABLED": "false" } }
 }
+

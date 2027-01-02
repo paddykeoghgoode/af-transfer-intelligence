@@ -98,7 +98,7 @@ def write_moves(folder, items, name, extract, slug):
             code = slug(event['club'])
             if not code:
                 continue
-            report = {k: row[k] for k in ('date','url','source','title','author','title_en') if row.get(k)}
+            report = {k: row[k] for k in ('date','url','source','title','author','title_en','language','translation_source') if row.get(k)}
             report.update(event)
             groups[code].append(report)
 

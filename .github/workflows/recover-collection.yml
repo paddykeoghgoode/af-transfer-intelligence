@@ -1,0 +1,43 @@
+name: Recover delayed transfer collection
+on:
+  workflow_run:
+    workflows: ["Translate recent headlines", "Verify players and publish"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: af-transfer-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Request a collection only after 30 minutes without a successful deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import subprocess
+
+          endpoint = f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/collect.yml"
+          runs = json.loads(subprocess.check_output(
+              ['gh', 'api', endpoint + '/runs?branch=main&per_page=50']
+          ))['workflow_runs']
+          if any(run['status'] != 'completed' for run in runs):
+              print('Collection already queued or running.')
+          elif any(run['conclusion'] == 'success' and
+                   dt.datetime.fromisoformat(run['updated_at'].replace('Z', '+00:00')) >
+                   dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=30)
+                   for run in runs):
+              print('Recent successful collection.')
+          else:
+              subprocess.run(['gh', 'api', '--method', 'POST', endpoint + '/dispatches',
+                              '-f', 'ref=main'], check=True)
+              print('Requested a fresh collection on main.')
+          PY

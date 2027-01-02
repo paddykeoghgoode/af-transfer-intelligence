@@ -59,7 +59,14 @@ def article_priority(row):
     # Spend scarce fetches on incomplete transfer reports before routine renewals.
     title=row.get('title','')
     transfer=bool(re.search(r'\b(?:bid|striker|defender|midfielder|winger|sign|signing|shortlist|interest|target|move|loan|talks|offer|deal)\b',title,re.I))
-    return (not transfer, bool(row.get('player_identity')), bool(row.get('snippet')))
+    # Prioritise unnamed players on the live English wire. Keep the existing
+    # per-host limit, request budget and interleaving between club queues.
+    vague = (not row.get('player_identity') and not row.get('player_evidence')
+             and row.get('language') == 'English' and re.search(
+                 r'\b(?:duo|veteran|teenager|marquee (?:summer )?signing|surprise (?:defensive )?transfer|'
+                 r'(?:star|ace|striker|defender|winger|midfielder|forward|goalkeeper) (?:heads|set|as|linked|wanted))\b',
+                 title, re.I))
+    return (not vague, not transfer, bool(row.get('player_identity')), bool(row.get('snippet')))
 
 
 def pending_articles(rows,cache,now):

@@ -21,6 +21,7 @@ def clean_club_name(name):
     if not isinstance(name,str): return name
     return re.sub(r'\s*\((?:football(?: club)?|soccer)\)\s*$','',name).strip()
 
+@lru_cache(maxsize=4096)
 def slug(name):
     s=re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower()).strip('-')
     return {'tottenham':'tottenham-hotspur','west-ham':'west-ham-united','brighton-and-hove-albion':'brighton','wolverhampton-wanderers':'wolves','newcastle':'newcastle-united','paris-saint-germain':'psg','republic-of-ireland':'ireland','category-premier-league-crystal-palace':'crystal-palace'}.get(s,s)
@@ -79,6 +80,7 @@ CLUB_ALIASES = (
     ('benfica','sl benfica'), ('porto','fc porto'),
     ('ajax','afc ajax'), ('psv','psv eindhoven'),
 )
+@lru_cache(maxsize=4096)
 def club_headline_aliases(name):
     key=norm(clean_club_name(name))
     return next((group for group in CLUB_ALIASES if key in group), (key,))
@@ -87,6 +89,10 @@ def classify(row):
     """Classify explicit headline relationships relative to the associated club."""
     title=norm(html.unescape(row.get('title','')))
     club=norm(row.get('club',''))
+    return classify_title(title,club)
+
+@lru_cache(maxsize=65536)
+def classify_title(title,club):
     names=club_headline_aliases(club)
     if not club: return 'unclassified','unclassified'
     if club in ('inter','inter milan','internazionale'):
@@ -94,55 +100,62 @@ def classify(row):
     if club in ('newcastle','newcastle united'):
         title=re.sub(r'\bnewcastle (?:united )?jets\b','',title)
     c=r'\b(?:'+ '|'.join(re.escape(x) for x in sorted(names,key=len,reverse=True))+r')\b'
-    if re.search(r'\b(?:pundit|gary neville teases|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
+    if headline_search(r'\b(?:pundit|gary neville teases|urges|should sign|calls for|told to sign|tipped to sign|recommended to sign)\b',title):
         return 'unclassified','pundit_suggestion'
-    if re.search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
+    if headline_search(r'\b(?:new contract|contract extension|contract renewal|renew his contract)\b',title):
         return 'unclassified','contract'
-    arrival=bool(re.search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)? to sign|ready to sign|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for)\b',title))
-    arrival = arrival or bool(re.search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
-    arrival = arrival or bool(re.search(c+r'\s+wants?\s+(?:[\w-]+\s+){0,3}(?:star|striker|winger|defender|midfielder|goalkeeper|forward|player|ace)\b',title))
-    arrival = arrival or bool(re.search(r'\b(?:wants?|pushing)\s+'+c+r'\s+to\s+sign\b',title))
-    arrival = arrival or bool(re.search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
-    arrival = arrival or bool(re.search(r'\b(?:joining|to join)\s+'+c,title))
-    arrival = arrival or bool(re.search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
-    arrival = arrival or bool(re.search(c+r'\s+(?:(?:have|has|now|reportedly)\s+){0,2}(?:open(?:s|ed)? talks to sign|submit(?:s|ted)? (?:a |an )?(?:bid|offer) for|make(?:s)? (?:an )?approach to sign|agree(?:s|d)? (?:a )?deal to sign)\b',title))
-    arrival |= bool(re.search(c + r"\s+(?:(?:have|has|are|is|reportedly|now)\s+){0,3}(?:explor(?:e|es|ing) (?:a )?(?:deal|move) for|closing in on (?:a )?(?:deal to sign|move for|signing)|table(?:s|d)? (?:an? )?(?:bid|offer) for|agree(?:s|d)? personal terms with|complete(?:s|d)? the signing of|announce(?:s|d)? the signing of)\b", title))
-    arrival |= bool(re.search(r"\b(?:signs for|signed for|agrees? personal terms with|joins|completes (?:a )?move to)\s+" + c, title))
+    arrival=bool(headline_search(c+r'\s+(?:(?:are|is|reportedly|now|also)\s+){0,3}(?:interested in(?: signing)?|keen to sign|want(?:s)? to sign|ready to sign|line\s*up(?:\s+\w+){0,3}\s+move|weighing up a move for|monitoring|tracking|targeting|eye(?:ing)?(?:\s+(?:a\s+)?move\s+(?:to sign|for))?|considering a move for|revive pursuit of|revives pursuit of|renew pursuit of|renewed interest in|rekindle interest in|set to sign|close to signing|in talks to sign|make a move for|made(?:\s+\w+){0,2}\s+(?:move|bid|offer)\s+for|plotting a move for|pursuing|chasing|linked with|among(?:\s+\w+){0,2}\s+suitors\s+for)\b',title))
+    arrival = arrival or bool(headline_search(c+r"(?:['’]s)?\s+(?:(?:potential|proposed|january|summer|transfer)\s+){0,3}(?:move|bid|offer|deal|interest)\s+(?:to sign|for|in)\b",title))
+    arrival = arrival or bool(headline_search(c+r'\s+wants?\s+(?:[\w-]+\s+){0,3}(?:star|striker|winger|defender|midfielder|goalkeeper|forward|player|ace)\b',title))
+    arrival = arrival or bool(headline_search(r'\b(?:wants?|pushing)\s+'+c+r'\s+to\s+sign\b',title))
+    arrival = arrival or bool(headline_search(r'\b(?:selling|offer(?:ed|ing)?|join(?:ing)?)\b.{0,40}\bto\s+'+c,title))
+    arrival = arrival or bool(headline_search(r'\b(?:joining|to join)\s+'+c,title))
+    arrival = arrival or bool(headline_search(r'\bto\s+'+c+r'\s+(?:transfer|move|loan|switch)\b',title))
+    arrival = arrival or bool(headline_search(c+r'\s+(?:(?:have|has|now|reportedly)\s+){0,2}(?:open(?:s|ed)? talks to sign|submit(?:s|ted)? (?:a |an )?(?:bid|offer) for|make(?:s)? (?:an )?approach to sign|agree(?:s|d)? (?:a )?deal to sign)\b',title))
+    arrival |= bool(headline_search(c + r"\s+(?:(?:have|has|are|is|reportedly|now)\s+){0,3}(?:explor(?:e|es|ing) (?:a )?(?:deal|move) for|closing in on (?:a )?(?:deal to sign|move for|signing)|table(?:s|d)? (?:an? )?(?:bid|offer) for|agree(?:s|d)? personal terms with|complete(?:s|d)? the signing of|announce(?:s|d)? the signing of)\b", title))
+    arrival |= bool(headline_search(r"\b(?:signs for|signed for|agrees? personal terms with|joins|completes (?:a )?move to)\s+" + c, title))
     # A rival mentioned in a race does not establish an arrival direction.
-    departure=bool(re.search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
-    departure = departure or bool(re.search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
-    departure = departure or bool(re.search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
-    departure = departure or bool(re.search(c+r'\s+put\b.{0,45}\bup\s+for\s+sale\b',title))
-    departure = departure or bool(re.search(c+r'\s+(?:(?:are|is|now|reportedly)\s+){0,2}(?:ready to sell|agree(?:s|d)? to sell|willing to sell|open to selling|looking to sell|set to sell)\b',title))
-    departure = departure or bool(re.search(r'\b(?:considering|eyes|weighs up|wants|seeks) '+c+r' (?:exit|departure)\b',title))
-    arrival = arrival or bool(re.search(c+r' (?:opens? talks for|establish(?:es)? contact for|close in on)\b',title))
-    if re.search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):
+    departure=bool(headline_search(r'\b(?:leave|leaving|depart|departing|away from)\s+'+c,title))
+    departure = departure or bool(headline_search(r'\b(?:enquire|enquiry|inquire|bid|offer)\s+(?:about|for)\s+'+c+r'\b',title))
+    departure = departure or bool(headline_search(r'\bwant(?:s)?\s+to\s+sign\s+wantaway\s+'+c+r'\b',title))
+    departure = departure or bool(headline_search(c+r'\s+put\b.{0,45}\bup\s+for\s+sale\b',title))
+    departure = departure or bool(headline_search(c+r'\s+(?:(?:are|is|now|reportedly)\s+){0,2}(?:ready to sell|agree(?:s|d)? to sell|willing to sell|open to selling|looking to sell|set to sell)\b',title))
+    departure = departure or bool(headline_search(r'\b(?:considering|eyes|weighs up|wants|seeks) '+c+r' (?:exit|departure)\b',title))
+    arrival = arrival or bool(headline_search(c+r' (?:opens? talks for|establish(?:es)? contact for|close in on)\b',title))
+    if headline_search(r"\b(?:not interested|no interest|rules? out|not joining|denies|won't sign|will not sign)\b",title):
         return 'unclassified','unclassified'
-    departure |= bool(re.search(c + r"\s+(?:(?:have|has|are|is|reportedly)\s+){0,2}(?:agree(?:s|d)? (?:a )?deal to sell|list(?:s|ed)? .{1,40} for sale|accept(?:s|ed)? (?:an? )?(?:bid|offer) for|ready to loan out|prepared to sell)\b", title))
-    departure |= bool(re.search(r"\b(?:leaves|has left|exits|on loan from|signed from|set to quit)\s+" + c, title))
-    if re.search(r"\b(?:no plans to|not for sale|not leaving|won.t leave|will not leave|denied|dismisses|never signed|has not|have not|rejects? chance to)\b",title):
+    departure |= bool(headline_search(c + r"\s+(?:(?:have|has|are|is|reportedly)\s+){0,2}(?:agree(?:s|d)? (?:a )?deal to sell|list(?:s|ed)? .{1,40} for sale|accept(?:s|ed)? (?:an? )?(?:bid|offer) for|ready to loan out|prepared to sell)\b", title))
+    departure |= bool(headline_search(r"\b(?:leaves|has left|exits|on loan from|signed from|set to quit)\s+" + c, title))
+    if headline_search(r"\b(?:no plans to|not for sale|not leaving|won.t leave|will not leave|denied|dismisses|never signed|has not|have not|rejects? chance to)\b",title):
         return 'unclassified','unclassified'
     # Treat explicit transfer language as reported interest only. A price,
     # an unspecified target, a pundit's suggestion or a rejected move is insufficient.
-    if re.search(r"\b(?:no longer|ruled out|not keen|won't join|will not join|not willing|not prepared|not ready|den(?:y|ied)|snub(?:s|bed)?|turns? down|decide[sd]? against)\b",title):
+    if headline_search(r"\b(?:no longer|ruled out|not keen|won't join|will not join|not willing|not prepared|not ready|den(?:y|ied)|snub(?:s|bed)?|turns? down|decide[sd]? against)\b",title):
         return 'unclassified','unclassified'
-    arrival |= bool(re.search(c+r"\s+(?:(?:are|is|now|reportedly|have|has)\s+){0,3}(?:ready to buy|keen on signing|in pole position to sign|hold(?:s|ing)? talks (?:over|about) signing|make(?:s)? (?:formal )?enquir(?:y|ies) (?:over|about) (?:a )?deal to sign|rival(?:s)? [\w -]{2,30} for (?:the )?transfer of)\b",title))
-    arrival |= bool(re.search(r"\b(?:linked with (?:a )?move to|set for (?:a )?move to|on loan to)\s+"+c,title))
-    departure |= bool(re.search(c+r"\s+(?:(?:are|is|now|reportedly)\s+){0,3}(?:ready to offload|willing to offload|looking to offload|prepared to offload|agree(?:s|d)? to loan out)\b",title))
-    departure |= bool(re.search(r"\b(?:set for|pushing for|closing in on) (?:a |an )?"+c+r" exit\b",title))
-    departure |= bool(re.search(r"\b(?:want(?:s)? to sign|make(?:s)? contact to sign|bid for) (?:[£€$][\d.]+m(?:illion)? |versatile )?"+c+r" (?:star|striker|player|winger|defender|midfielder|goalkeeper|forward|ace)\b(?! (?:target|replacement))",title))
+    arrival |= bool(headline_search(c+r"\s+(?:(?:are|is|now|reportedly|have|has)\s+){0,3}(?:ready to buy|keen on signing|in pole position to sign|hold(?:s|ing)? talks (?:over|about) signing|make(?:s)? (?:formal )?enquir(?:y|ies) (?:over|about) (?:a )?deal to sign|rival(?:s)? [\w -]{2,30} for (?:the )?transfer of)\b",title))
+    arrival |= bool(headline_search(r"\b(?:linked with (?:a )?move to|set for (?:a )?move to|on loan to)\s+"+c,title))
+    departure |= bool(headline_search(c+r"\s+(?:(?:are|is|now|reportedly)\s+){0,3}(?:ready to offload|willing to offload|looking to offload|prepared to offload|agree(?:s|d)? to loan out)\b",title))
+    departure |= bool(headline_search(r"\b(?:set for|pushing for|closing in on) (?:a |an )?"+c+r" exit\b",title))
+    departure |= bool(headline_search(r"\b(?:want(?:s)? to sign|make(?:s)? contact to sign|bid for) (?:[£€$][\d.]+m(?:illion)? |versatile )?"+c+r" (?:star|striker|player|winger|defender|midfielder|goalkeeper|forward|ace)\b(?! (?:target|replacement))",title))
     if not ROUTE_NEGATIVE.search(title) and not ROUTE_OPINION.search(title) and '?' not in title:
-        arrival |= bool(re.search(c+r"\s+(?:(?:are|is|reportedly|now)\s+){0,3}"+WINDOW_INTEREST+r"\b",title))
-        if club=='aston villa' and re.search(r"\bwants? to leave villa in (?:january|the summer)\b",title):
+        arrival |= bool(headline_search(c+r"\s+(?:(?:are|is|reportedly|now)\s+){0,3}"+WINDOW_INTEREST+r"\b",title))
+        if club=='aston villa' and headline_search(r"\bwants? to leave villa in (?:january|the summer)\b",title):
             departure=True
-        departure |= bool(re.search(r"\bwants? "+c+r" exit in (?:january|the summer)\b",title))
-        arrival |= bool(re.search(c+r"\s+(?:(?:have|has|are|is|now|reportedly)\s+){0,3}(?:weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|make(?:s)? contact to sign|enquiry for|held talks with .{1,55} agent)\b",title))
-        arrival |= bool(re.search(r"\b(?:targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+"+c,title))
-        departure |= bool(re.search(r"\b(?:transfer from|move from)\s+"+c+r"\s+to\b",title))
-        departure |= bool(re.search(c+r"\s+(?:exit talks|reach(?:es|ed)? (?:a )?decision on selling|(?:first-team )?(?:stars?|players?) to leave in (?:january|the summer))\b",title))
+        departure |= bool(headline_search(r"\bwants? "+c+r" exit in (?:january|the summer)\b",title))
+        arrival |= bool(headline_search(c+r"\s+(?:(?:have|has|are|is|now|reportedly)\s+){0,3}(?:weigh(?:s|ing)? up (?:a )?(?:january |summer )?move for|make(?:s)? (?:an )?approach for|make(?:s)? contact to sign|enquiry for|held talks with .{1,55} agent)\b",title))
+        arrival |= bool(headline_search(r"\b(?:targeted by|linked with (?:a )?(?:january |summer )?switch to)\s+"+c,title))
+        departure |= bool(headline_search(r"\b(?:transfer from|move from)\s+"+c+r"\s+to\b",title))
+        departure |= bool(headline_search(c+r"\s+(?:exit talks|reach(?:es|ed)? (?:a )?decision on selling|(?:first-team )?(?:stars?|players?) to leave in (?:january|the summer))\b",title))
     if arrival and not departure: return 'arrival','reported_interest'
     if departure and not arrival: return 'departure','reported_exit'
     return 'unclassified','unclassified'
+
+# The classifier has dozens of patterns per club, exceeding the shared
+# regex cache. Keep compiled expressions across unrelated publishers.
+headline_pattern=lru_cache(maxsize=8192)(re.compile)
+
+def headline_search(pattern,text,flags=0):
+    return headline_pattern(pattern,flags).search(text)
 
 def incidental_club(row):
     """Exclude explicit historical comparisons, not ambiguous active links."""
@@ -1113,16 +1126,16 @@ def build(data, registry=None, article_links=None):
     index=roster_lookup(registry,now)
     profiles=season_index((data.get('player_metadata') or {}).get('players',[]),now)
     for r in data['items']:
+        try:
+            date=datetime.fromisoformat(r['date'].replace('Z','+00:00'))
+            if date.tzinfo is None or not now-timedelta(days=7) <= date <= now+timedelta(minutes=10): continue
+        except (ValueError,KeyError,TypeError): continue
         r=normalize_publisher(r)
         if r.get('kind') not in ('transfer','news'): continue
         if r['kind']=='transfer' and incidental_club(r): continue
         club=slug(r.get('club',''))
         u=urlsplit(r.get('url',''))
         if not club or club=='other-clubs' or u.scheme not in ('http','https') or not u.hostname or not r.get('title') or not r.get('source'): continue
-        try:
-            date=datetime.fromisoformat(r['date'].replace('Z','+00:00'))
-            if date.tzinfo is None or not now-timedelta(days=7) <= date <= now+timedelta(minutes=10): continue
-        except (ValueError,KeyError,TypeError): continue
         if u.hostname.lower().removeprefix('www.')=='attackingfootball.com': continue
         language = r.get('language')
         if not isinstance(language, str) or not language.strip():
@@ -1716,6 +1729,9 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
     registry=registry or {}
     import hashlib
     from history import atomic_write
+    from translate import archive_translation
+    cache_path=Path('translation-cache.json')
+    translations=json.loads(cache_path.read_text()) if cache_path.exists() else {}
     groups={}
     linked={}
     group_names={}
@@ -1736,6 +1752,7 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
                 row[text_field]=' '.join(html.unescape(row[text_field]).split())
         if off_topic_transfer(row):continue
         seen.add((club,key))
+        archive_translation(row,translations)
         row=summary_subject(archive_subject(row,registry),roster)
         row['direction'],row['report_type']=classify(row)
         row['players']=player_links(row,registry)
@@ -1810,6 +1827,13 @@ def publish_history_indexes(rows, dest=Path('archive-index'), registry=None):
             indexes.setdefault('fpl_codes',{})[str(code)]=key
             latest=groups['players',key][0]['player_identity']
             info['fpl_code']=code
+            # Reuse the feed's verified club + identity bridge, never a name-only photo.
+            entry=registry.get(norm(info['name']),{})
+            if latest.get('current_club') and latest.get('player_code')==code:
+                card=dict(player_metadata_source='official_fpl',player_id=latest.get('player_id'),
+                          player_current_club=latest['current_club'])
+                portrait=verified_portrait(card,entry,datetime.now(timezone.utc))
+                if portrait:info['portrait_id']=portrait
             info['squad']={'club':latest.get('current_club'),'position':latest.get('position'),
                            'observed':latest.get('observed_at'),'source':'FPL'}
             continue
@@ -1872,10 +1896,20 @@ def main():
         links={url:record for url,record in json.loads(cache_path.read_text()).items()
                if isinstance(record,dict) and record.get('article_targets')
                and 0 <= now.timestamp()-record.get('checked',0) <= 7*86400}
-    feeds=build(data,registry,article_links=links)
-    publish_history_indexes(data['items'],registry=registry)
+    # Both builds read the same frozen inputs and write to independent directories.
+    from concurrent.futures import ProcessPoolExecutor
+    from time import monotonic
+    started=monotonic()
+    with ProcessPoolExecutor(max_workers=1) as pool:
+        archive_job=pool.submit(publish_history_indexes,data['items'],registry=registry)
+        feeds=build(data,registry,article_links=links)
+        print('Live club build seconds',round(monotonic()-started,1))
+        archive_job.result()
+    print('Combined build seconds',round(monotonic()-started,1))
     if not feeds: raise ValueError('No valid club feeds')
     dest=Path('clubs'); dest.mkdir(exist_ok=True)
+    from freshness import report
+    report(data,collected)
     from transfer_ledger import publish
     publish(dest/'verified')
     from transfer_observations import capture

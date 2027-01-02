@@ -1,3 +1,4 @@
+from functools import lru_cache
 import json,re,unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -42,6 +43,7 @@ def report_league(row):
         return LEAGUE[row["club"]] if LEAGUE.get(row["club"])=="NWSL" else "Women's football / unclassified"
     canonical={"West Ham United":"West Ham","Tottenham Hotspur":"Tottenham","AFC Bournemouth":"Bournemouth"}
     return LEAGUE.get(canonical.get(row["club"],row["club"]),"Other / unclassified")
+@lru_cache(maxsize=65536)
 def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.lower().replace("’","'")) if not unicodedata.combining(c))
 # Capitalized-word runs with optional surname particles; still a heuristic, not entity verification.
 NAME_PARTICLES={"de","da","do","dos","das","del","di","van","von","der","den","al","bin","la","le","du"}
@@ -91,9 +93,16 @@ def attribute_group(club, player, rows):
 
 
 def main():
-    p=Path("data.json"); d=json.loads(p.read_text()); groups=defaultdict(list)
+    p=Path("data.json"); d=json.loads(p.read_text())
     state=Path("discovery-state.json")
     discovery=json.loads(state.read_text()) if state.exists() else {}
+    enrich_data(d, discovery)
+    p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
+
+
+def enrich_data(d, discovery):
+    """Apply identical headline analysis to the public wire and private snapshots."""
+    groups=defaultdict(list)
     for s in d["sources"]:
         h=(urlsplit(s["url"]).hostname or "").removeprefix("www.")
         s["country"]=publisher_country(h)
@@ -120,5 +129,5 @@ def main():
     for (club,player),rows in groups.items():
         attribute_group(club,player,rows)
     d["discovery_summary"]={"tested":len(discovery),"validated":sum(bool(v.get("feed")) for v in discovery.values())}
-    p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
+
 if __name__=="__main__": main()

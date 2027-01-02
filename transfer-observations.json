@@ -65,6 +65,17 @@
     "source": "https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:364|liverpool|fiorentina": {
+    "buyer": "fiorentina",
+    "byline": "zachary lewis",
+    "observed": "2026-12-31T23:53:12.965608+00:00",
+    "player_id": "fpl:2026-27:364",
+    "reported_at": "2026-12-31T20:50:32+00:00",
+    "review_after": "2027-03-01T23:53:12.965608+00:00",
+    "seller": "liverpool",
+    "source": "https://anfieldindex.com/104788/journalist-liverpool-ready-to-sell-star-in-january.html",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:367|liverpool|tottenham-hotspur": {
     "buyer": "tottenham-hotspur",
     "byline": "keshav awasty",
@@ -205,6 +216,28 @@
     "source": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:473|nottingham-forest|everton": {
+    "buyer": "everton",
+    "byline": "keshav awasty",
+    "observed": "2027-01-01T11:06:49.725372+00:00",
+    "player_id": "fpl:2026-27:473",
+    "reported_at": "2027-01-01T06:30:44+00:00",
+    "review_after": "2027-03-02T11:06:49.725372+00:00",
+    "seller": "nottingham-forest",
+    "source": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest/",
+    "status": "awaiting_review"
+  },
+  "fpl:2026-27:503|tottenham-hotspur|barcelona": {
+    "buyer": "barcelona",
+    "byline": "james chettle",
+    "observed": "2027-01-01T20:32:28.054909+00:00",
+    "player_id": "fpl:2026-27:503",
+    "reported_at": "2027-01-01T18:49:43+00:00",
+    "review_after": "2027-03-02T20:32:28.054909+00:00",
+    "seller": "tottenham-hotspur",
+    "source": "https://www.sportsjoe.ie/football/micky-van-de-ven-barcelona-368583",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:519|tottenham-hotspur|crystal-palace": {
     "buyer": "crystal-palace",
     "byline": "daniel feliciano",
@@ -249,6 +282,17 @@
     "source": "https://www.givemesport.com/newcastle-finally-replace-isak-with-ollie-watkins/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:69|bournemouth|arsenal": {
+    "buyer": "arsenal",
+    "byline": "keshav awasty",
+    "observed": "2027-01-01T11:06:49.725372+00:00",
+    "player_id": "fpl:2026-27:69",
+    "reported_at": "2027-01-01T06:36:02+00:00",
+    "review_after": "2027-03-02T11:06:49.725372+00:00",
+    "seller": "bournemouth",
+    "source": "https://thehardtackle.com/transfer-news/2027/01/01/arsenal-make-move-to-beat-chelsea-liverpool-in-alex-scott-chase/",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:78|bournemouth|manchester-city": {
     "buyer": "manchester-city",
     "byline": "david tully",
@@ -268,6 +312,17 @@
     "review_after": "2027-02-25T11:58:50.491130+00:00",
     "seller": "brentford",
     "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q113472436|psv|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "jit",
+    "observed": "2026-12-31T23:48:55.641574+00:00",
+    "player_id": "wikidata:Q113472436",
+    "reported_at": "2026-12-31T20:30:17+00:00",
+    "review_after": "2027-03-01T23:48:55.641574+00:00",
+    "seller": "psv",
+    "source": "https://football-talk.co.uk/241532/man-utd-keen-on-signing-psv-eindhovens-ruben-van-bommel/",
     "status": "awaiting_review"
   },
   "wikidata:Q121946144|feyenoord|newcastle-united": {
@@ -301,6 +356,17 @@
     "review_after": "2027-02-28T08:31:53.093501+00:00",
     "seller": "ac-milan",
     "source": "https://www.givemesport.com/man-utd-offered-fikayo-tomori-romano-transfer-update/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q28561068|inter-milan|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "daniel feliciano",
+    "observed": "2026-12-31T23:48:55.641574+00:00",
+    "player_id": "wikidata:Q28561068",
+    "reported_at": "2026-12-31T19:15:18+00:00",
+    "review_after": "2027-03-01T23:48:55.641574+00:00",
+    "seller": "inter-milan",
+    "source": "https://www.givemesport.com/man-utd-make-contact-alessandro-bastoni-best-signing-since-fernandes/",
     "status": "awaiting_review"
   }
 }

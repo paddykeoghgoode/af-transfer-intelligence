@@ -1,9 +1,92 @@
 # AF | Transfer Intelligence
+## January priorities · 2 January 2027
+
+This is the current checklist. Checked implementation items refer to main. Production checks require separate evidence. The December sections below preserve test procedures and historical baselines. PRs #2 and #54 are closed.
+
+### 1. Collection frequency
+
+- [x] Add incremental polling, official club rotation and 30-day D1 storage ([#108](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/108)), expand Worker coverage to 63 feeds ([#109](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/109)) and add freshness monitoring ([#110](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/110)).
+- [ ] Verify the deployed Worker version, cron, D1 writes and consumer cursor. Compare source arrival, Worker ingestion, Actions start, snapshot publication and WordPress visibility in UTC. Target 5–10 minutes for new reports. On 1 January refresh commits were 140 minutes apart at 18:12 and 20:32 UTC. Commit gaps alone cannot establish Worker downtime.
+- [ ] Verify [watchdog dispatch](ops/README.md), GitHub fallback, concurrent writes, retries and alert delivery after 30 minutes of stale data.
+
+### 2. Documentation
+
+- [x] Separate merged changes from production checks and consolidate January priorities here.
+- [ ] Record deployed revisions and dated results for each production check.
+
+### 3. Coverage audit
+
+- [x] Prioritise transfer translations and apply late translations to profiles ([#112](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/112)). Translation cache commits appeared on 1 January at 18:09 and 23:33 UTC.
+- [x] Add portrait diagnostics and extend verified Commons checks ([#111](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/111), [#113](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/113)).
+- [ ] Compare successive snapshots for missing translations by language, queue age, oldest report, 72-hour coverage, overflow, unmatched clubs and duplicates. Verify 30-day D1 retention separately.
+- [ ] Publish per-feed last success, errors, transfer yield and duplicate share. Separate inactive feeds from broken endpoints.
+
+### 4. Feed expansion
+
+- [ ] Reconcile [#103](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/103) with current feeds and validate deduplication and club context before merging.
+- [ ] Prioritise English local and Championship coverage, then regional sources in Italy, Spain, Germany, France, Portugal, the Netherlands and Turkey. Test Brazilian and Argentine outlets and official club announcements against coverage gaps.
+
+### 5. Identification and story quality
+
+- [ ] Improve multilingual player and club matching, preserve ambiguous cases and check loan versus parent club.
+- [ ] Group syndicated stories and repeated quotes while retaining original sources and independent reports. Test rejected bids, negotiations, medicals, agreements and confirmed moves.
+
+### WordPress and follow-up features
+
+- [ ] Verify profile canonicals, redirects, invalid IDs and sitemap entries using the December checks.
+- [ ] Review compact profiles, verified portraits and crests, ranked destinations, latest changes above timelines, grouped cards, mobile filters and removal of empty metrics. Use 100+ for capped club counts.
+- [ ] Verify incoming, outgoing and confirmed club views, a confirmed transfers directory, watchlists, changes since last visit and opt-in alerts.
+- [ ] Track momentum across independent publishers, daily changes, original sources and complete transfer histories. Measure journalist accuracy only after recording outcomes. Add squad needs and FPL implications.
+
+## Player directory and profile experience · 31 December 2026
+
+The public transfer-rumour player directory lives at [Attacking Football](https://www.attackingfootball.com/transfer-rumours/players/). Individual profiles use stable player identifiers in their URLs (for example, [a player profile](https://www.attackingfootball.com/transfer-rumours/players/q96755/)). The WordPress-facing implementation is maintained in [FPL-plugins](https://github.com/paddykeoghgoode/FPL-plugins), separately from this repository's collection and archive pipeline.
+
+The reader-facing design direction is a compact, searchable player directory and clearer profile pages, taking inspiration from card-based football player pages without copying their branding. Priorities are player photos where licensed and available, current-club and position details only when verified, linked clubs, recent transfer reports, original publisher links, and a mobile-friendly timeline or news-card layout. Player watchlists should work without requiring registration, and search should tolerate accents in names. Keep uncertain reporting clearly labelled as rumours; multiple articles may repeat one underlying claim.
+
+Avoid decorative aggregate totals (such as overall moves, reports and clubs) in the main hub header. Prefer useful navigation, search, filters and directly accessible player profiles. Do not put an individual's name into generic directory headings or shared UI copy.
+
+**Release boundary:** A UI change in FPL-plugins is not automatically deployed by this repository. Verify the WordPress release and public pages independently before marking reader-facing work complete. Existing player URLs must remain functional if human-readable slugs are introduced; test redirects, canonicals, internal links and sitemaps.
+
 ## January window delivery checklist · 31 December 2026
 
 Mark items complete after production verification. Keep the existing engine and WordPress data contracts compatible.
 
 ### P0 · Reliability and player pages
+
+#### P0 implementation status and outstanding production checks
+
+The four P0 checklist items below remain **unchecked until production acceptance**, not because all implementation is missing. The merged changes are documented in [FPL-plugins #250](https://github.com/paddykeoghgoode/FPL-plugins/pull/250) (player archive isolation and social URL) and [transfer-intelligence #101](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/101) (10,000-row/72-hour cap, scheduled translation, collect-only dispatch handler and Cloudflare Worker). PR #101 passed local/synthetic tests but explicitly did **not** perform live dispatch or publication; PR #250 also calls for post-release WordPress checks. Do not equate merged code with an enabled Worker or a successful public release.
+
+**1. WordPress player routes — remaining checks (owner: WordPress deployment):**
+- [ ] Confirm the relevant FPL-plugins release is deployed; clear WordPress, CDN and page caches before testing both cold and warm responses while logged out.
+- [ ] Visit two known player profiles (including Amad and Rashford), an invalid player ID, and `/blog/`. Inspect rendered HTML, not just the visible page: exactly one player-profile H1, no blog listing above it, canonical and `og:url` both pointing to the actual profile, a genuine HTTP 404 for an unknown ID, and unchanged blog listing/canonical.
+- [ ] Verify internal player links, old-ID URL compatibility/redirects where applicable, and sitemap entries. Capture URLs, response codes, canonical values and test date in a release note before ticking the parent item.
+
+**2. Cloudflare collection and freshness — remaining checks (owner: infrastructure):**
+- [ ] Follow [ops/README.md](ops/README.md): create/configure the Worker, provide a GitHub token with only the required repository permissions as a Cloudflare secret (never commit or paste it into logs), deploy the Worker and enable its cron trigger. Confirm the repository-dispatch event actually starts **collect-only** runs.
+- [ ] Keep the existing GitHub Actions schedule as fallback until the new trigger is proven. Verify concurrent invocations cannot publish overlapping/stale writes; inspect Actions history for dispatch failures, queueing and run duration.
+- [ ] Record trigger time, workflow start, publication commit and publicly visible snapshot time across several consecutive runs, including at least one failure/retry scenario. Configure and test stale-publication alert routing, threshold and acknowledgement; check Worker logs and GitHub API errors. Only mark complete when alerting and fallback have been demonstrated, not merely configured.
+
+**Cloudflare access and deployment handoff (31 December 2026):** The account owner reports that Cloudflare is connected to ChatGPT, but Cloudflare tools were **not available to the assistant in this conversation**; the available plugin connection listing was empty and a Cloudflare plugin search returned no result. This does **not** prove Cloudflare is unconnected elsewhere in the owner's account, and no deployment, secret creation or production verification was performed here.
+
+- [ ] In ChatGPT **Settings → Plugins**, check that Cloudflare is connected and enabled for the relevant workspace/chat. If it is connected elsewhere, establish access in a session that exposes Cloudflare deployment tools; do not assume a ChatGPT account connection grants repository/Worker deployment privileges.
+- [ ] If no Cloudflare integration is exposed, use the manual instructions in [ops/README.md](ops/README.md) from the owner's authenticated Cloudflare account. Confirm the configured Worker name and cron schedule against the repository before deployment.
+- [ ] Store the GitHub token **only** as a Cloudflare Worker secret named `GITHUB_TOKEN`, with narrowly scoped repository permissions. **Never paste credentials into chat, README, source code, issues, command output or logs.** Do not treat a token existing in GitHub as proof it is configured in Cloudflare.
+- [ ] Deploy the Worker, enable the 10-minute scheduled trigger and verify at least one successful `collect-only` dispatch through GitHub Actions. Check Worker logs, Action run type, publication timestamps, fallback and stale alerts as detailed above.
+- [ ] After obtaining access or completing manual deployment, record evidence and the deployed Worker/commit in a dated verification note. Until then, keep **Collection** P0 unchecked.
+
+**3. Translation — remaining checks (owner: pipeline operations):**
+- [ ] Confirm the independent scheduled translation workflow runs automatically in production and does not delay or block collect-only publication. Inspect queue bounds, retry/backoff behaviour and cached-translation reuse.
+- [ ] Capture before/after counts of non-English reports with missing English headlines **by language**, plus newly translated, failed and deferred counts across multiple scheduled cycles. Check a sample of published English text against its source.
+- [ ] Simulate or observe a translation failure and verify the collection/publishing pipeline still completes and untranslated original-language content remains available. Do not tick the parent based only on the existence of the schedule.
+
+**4. Retention and pagination — remaining checks (owner: data pipeline + WordPress):**
+- [ ] Inspect several production snapshots during a busy period: oldest/newest report timestamps, number of rows within the intended rolling 72-hour window, any cap-driven drops and compressed/uncompressed payload size. The implementation allows **up to 10,000 rows**, but that alone does not prove a full 72-hour window under peak load.
+- [ ] Verify overflow is logged and alertable, and that data-contract compatibility and WordPress reader pagination still work with large datasets; test next-page navigation and load time rather than returning all reports at once.
+- [ ] Repeat at or above the observed peak ingest rate (or use a representative staging replay) and document evidence that the full window survives, or explicitly record any remaining capacity limit before checking off the parent.
+
+**Sign-off rule:** For each parent P0 checkbox, add a dated production-verification note (environment, deployed version/commit, sample run or URL, observed result and remaining issues). If an acceptance criterion fails or cannot be measured, leave it unchecked.
 
 - [ ] WordPress · isolate player requests from the posts archive. Check Amad and Rashford logged out with warm and cold caches. Require one profile H1, no blog feed, matching canonical and og:url, a real 404 for unknown IDs and an unchanged blog.
 - [ ] Collection · trigger collect-only runs from Cloudflare, retain a fallback schedule, avoid overlapping writers and alert on stale publication. Compare trigger, start, publish and public snapshot times.
@@ -11,6 +94,15 @@ Mark items complete after production verification. Keep the existing engine and 
 - [ ] Retention · protect the 72-hour report window under peak load. Measure oldest retained report, dropped rows and payload size. Keep reader responses paginated.
 
 ### P1 · Reader experience and coverage
+
+**Verified completed groundwork (merged into main):**
+
+- [x] Separate collection from maintenance work and reduce maintenance batch contention ([#91](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/91)).
+- [x] Prioritise six club desks for source checks ([#92](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/92)).
+- [x] Prioritise uncached articles and improve missing publisher byline recovery ([#93](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/93)).
+- [x] Reuse parsed RSS responses when a successful feed response is unchanged ([#94](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/94)).
+
+**Still open:** The broader checklist items below require end-to-end verification, including the deployed WordPress experience. A merged implementation alone does not establish that all acceptance criteria passed.
 
 - [ ] Group verified players before pagination. Keep stage, time and publisher counts per destination. Show headline and direct profile link, collapse details and empty stats, move signup after five cards.
 - [ ] Add multilingual stage tests for submitted, planned, denied and rejected bids. Hide unknown badges. Clean CDATA, redirect the old Palace slug and distinguish capped counts.
@@ -31,12 +123,12 @@ Mark items complete after production verification. Keep the existing engine and 
 ### P0 · Prove coverage and profile continuity
 
 - [ ] **P0-04 · Audit two scheduled [collections](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/collect.yml).** Record run URLs, UTC observation times and counts by club and publisher. Separate failed, stale, undated and recent feeds from distinct accepted articles. Compare the six priority desks with the other clubs. Trace a failed feed through recovery and confirm Club Hubs shows the correct last good edition while stale.
-- [ ] **P0-07 · Reconcile [open PR #2](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/2) with main.** Main already tests [10,001 registry entries](tests/test_registry_retention.py) and [permanent paginated history](tests/test_permanent_archive.py). Replay arrivals, departures and unclassified reports across club and player pages. Confirm aliases resolve to the same player in Club Hubs, including a club change. Isolate any missing behaviour before deciding what to keep from the PR.
+- [ ] **P0-07 · Reconcile [historical PR #2](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/2) with main.** Main already tests [10,001 registry entries](tests/test_registry_retention.py) and [permanent paginated history](tests/test_permanent_archive.py). Replay arrivals, departures and unclassified reports across club and player pages. Confirm aliases resolve to the same player in Club Hubs, including a club change. Isolate any missing behaviour before deciding what to keep from the PR.
 - [ ] Run the [Python and Node suites](#tests) and supply current and previous snapshots to the WordPress tests. Include a conflicting player ID and a truncated page. Verify rejection preserves the last valid timeline and a valid retry restores it.
 
 ### P1 · Publish repeatable coverage figures
 
-- [ ] Reconcile [open PR #54](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/54) with this checklist. Keep its 24 December baseline dated. Generate counts after collection and [verification](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) with source revision, UTC time and denominators. Separate verified identities from current squad membership, ambiguous names, stale squads, licensed photos and published files.
+- [ ] Reconcile [historical PR #54](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/54) with this checklist. Keep its 24 December baseline dated. Generate counts after collection and [verification](https://github.com/paddykeoghgoode/af-transfer-intelligence/actions/workflows/verify-players.yml) with source revision, UTC time and denominators. Separate verified identities from current squad membership, ambiguous names, stale squads, licensed photos and published files.
 - [ ] Prioritise gaps by missing club coverage and unresolved reports. Check loan and parent club separately. Before indexing profiles, verify canonical links, attribution, photos and mobile timelines on an approved installation.
 
 **2026-12-27T09:58:49Z · AF-07.02 / AF-07.03 — Deduplicate articles and align FPL roster IDs**
