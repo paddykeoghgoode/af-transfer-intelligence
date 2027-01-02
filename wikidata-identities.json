@@ -151238,5 +151238,40 @@
     "position_ids": [
       "Q11681748"
     ]
+  },
+  "André Luiz (footballer, born 2006)": {
+    "image_filename": "André Luiz 2026.jpg",
+    "qid": "Q136393833",
+    "name": "André Luiz",
+    "aliases": [
+      "André Luiz Santos Dias"
+    ],
+    "source_url": "https://www.wikidata.org/wiki/Q136393833",
+    "checked": 1798889332.1791575,
+    "birth_dates": [
+      {
+        "time": "+2006-06-20T00:00:00Z",
+        "timezone": 0,
+        "before": 0,
+        "after": 0,
+        "precision": 11,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      }
+    ],
+    "nationality_ids": [
+      "Q155"
+    ],
+    "position_ids": [],
+    "photo": {
+      "filename": "André Luiz 2026.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andr%C3%A9_Luiz_2026.jpg/250px-Andr%C3%A9_Luiz_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Luiz_2026.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://youtube.com/@centraldotimaotv?si=YNaZLb7WzHl8Y3TV\">TV Central do Timão</a>",
+      "attribution_required": "true",
+      "checked": 1798889345.809214
+    },
+    "photo_checked": 1798889345.8092208
   }
 }
