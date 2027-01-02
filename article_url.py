@@ -11,7 +11,7 @@ def article_key(url):
         host = u.hostname.lower().removeprefix("www.")
         query = urlencode(sorted(
             ((k, v) for k, v in parse_qsl(u.query, keep_blank_values=True)
-             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid", "msclkid", "mc_cid", "mc_eid", "dclid")),
+             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid", "msclkid", "mc_cid", "mc_eid", "dclid", "igshid", "srsltid", "wbraid", "gbraid")),
             key=lambda p: p[0],
         ))
         return host + u.path.rstrip("/") + ("?" + query if query else "")
