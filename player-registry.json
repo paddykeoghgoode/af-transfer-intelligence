@@ -1,4 +1,225 @@
 {
+  "amad diallo": {
+    "aliases": [
+      "Amad",
+      "Amad Diallo"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Arsenal",
+      "Aston Villa",
+      "Atletico Madrid",
+      "Juventus",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Rangers",
+      "Real Madrid",
+      "Roma",
+      "Sunderland",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "amad diallo",
+    "display_name": "Amad Diallo",
+    "current_club": "Man Utd",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T08:31:27+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:431": {
+        "player_id": "fpl:2026-27:431",
+        "player_code": 493250,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Amad Diallo",
+        "aliases": [
+          "Amad",
+          "Amad Diallo"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-02T08:29:43.218677+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
+    "curated_seed": true,
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
+        "position": "FW"
+      }
+    },
+    "membership_claims": {
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T16:50:00+00:00",
+        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
+        "evidence": "publisher_description"
+      },
+      "utdreport.co.uk": {
+        "club": "Manchester United",
+        "date": "2027-01-01T08:57:35+00:00",
+        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
+        "evidence": "publisher_description"
+      },
+      "sempremilan.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T10:30:00+00:00",
+        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
+        "evidence": "publisher_description"
+      },
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T16:07:57+00:00",
+        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "sportsmole.co.uk": {
+        "club": "Manchester United",
+        "date": "2027-01-01T09:59:00+00:00",
+        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/january-departure-why-amads-chances-of-leaving-man-utd-have-increased_612284.html",
+        "evidence": "publisher_description"
+      },
+      "eyefootball.com": {
+        "club": "Manchester United",
+        "date": "2027-01-01T00:08:32+00:00",
+        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T06:03:03+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
+        "evidence": "publisher_description"
+      },
+      "getfootballnewsfrance.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T10:08:10+00:00",
+        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
+        "evidence": "publisher_description"
+      },
+      "football365.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T13:14:28+00:00",
+        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "evidence": "publisher_description"
+      },
+      "arsenalnews.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-29T21:11:00+00:00",
+        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Manchester United",
+        "date": "2027-01-02T06:25:54+00:00",
+        "url": "https://www.caughtoffside.com/2027/01/02/fabrizio-romano-on-amad-diallo-ac-milan-transfer/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-30T13:52:11+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+        "evidence": "publisher_description"
+      },
+      "football-talk.co.uk": {
+        "club": "Manchester United",
+        "date": "2026-12-31T07:20:42+00:00",
+        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
+        "evidence": "publisher_description"
+      },
+      "thebusbybabe.sbnation.com": {
+        "club": "Manchester United",
+        "date": "2027-01-01T22:07:17+00:00",
+        "url": "https://thebusbybabe.sbnation.com/manchester-united-transfer-rumors-news/36859/amad-linked-with-amorim-reunion-at-ac-milan",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q72603655",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
+  "yankuba minteh": {
+    "aliases": [
+      "Minteh",
+      "Yankuba Minteh"
+    ],
+    "clubs_linked": [
+      "Brighton",
+      "Liverpool",
+      "Manchester United",
+      "Other clubs",
+      "Paris Saint-Germain"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "yankuba minteh",
+    "display_name": "Yankuba Minteh",
+    "current_club": "Brighton",
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "authoritative_identities": {
+      "fpl:2026-27:122": {
+        "player_id": "fpl:2026-27:122",
+        "player_code": 592031,
+        "club_id": "fpl:2026-27:team:5",
+        "club_code": 36,
+        "name": "Yankuba Minteh",
+        "aliases": [
+          "Minteh",
+          "Yankuba Minteh"
+        ],
+        "current_club": "Brighton",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-02T08:29:43.218677+00:00"
+      }
+    },
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
+    "last_report": "2027-01-02T08:30:00+00:00",
+    "wiki_memberships": {
+      "Brighton & Hove Albion F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+        "observed_at": "2026-12-31T02:41:24.933644+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Yankuba_Minteh",
+        "position": "MF"
+      }
+    },
+    "membership_claims": {
+      "football365.com": {
+        "club": "Brighton",
+        "date": "2026-12-28T11:14:54+00:00",
+        "url": "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale",
+        "evidence": "publisher_description"
+      },
+      "anfieldindex.com": {
+        "club": "Brighton",
+        "date": "2026-12-26T15:50:34+00:00",
+        "url": "https://anfieldindex.com/104610/liverpool-ready-to-reignite-interest-in-electric-forward.html",
+        "evidence": "publisher_description"
+      },
+      "sportsmole.co.uk": {
+        "club": "Brighton",
+        "date": "2026-12-26T08:11:05+00:00",
+        "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-transfer-stance-on-minteh-revealed-after-fresh-inquiry_611821.html",
+        "evidence": "publisher_description"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q115399505",
+      "club": "Brighton & Hove Albion F.C.",
+      "date": "2026-12-31T02:41:24.933644+00:00"
+    }
+  },
   "jj gabriel": {
     "aliases": [
       "JJ Gabriel"
@@ -342,154 +563,6 @@
       "id": "wikidata:Q59381180",
       "club": "Atlético Madrid",
       "date": "2027-01-01T16:46:32.578776+00:00"
-    }
-  },
-  "amad diallo": {
-    "aliases": [
-      "Amad",
-      "Amad Diallo"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Arsenal",
-      "Aston Villa",
-      "Atletico Madrid",
-      "Juventus",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Rangers",
-      "Real Madrid",
-      "Roma",
-      "Sunderland",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "amad diallo",
-    "display_name": "Amad Diallo",
-    "current_club": "Man Utd",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-02T08:12:46+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:431": {
-        "player_id": "fpl:2026-27:431",
-        "player_code": 493250,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Amad Diallo",
-        "aliases": [
-          "Amad",
-          "Amad Diallo"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-02T08:29:43.218677+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
-    "curated_seed": true,
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Amad_Diallo",
-        "position": "FW"
-      }
-    },
-    "membership_claims": {
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T16:50:00+00:00",
-        "url": "https://manutdnews.com/amad-diallo-opens-door-to-psg-switch-as-manchester-united-weigh-up-january-exit/",
-        "evidence": "publisher_description"
-      },
-      "utdreport.co.uk": {
-        "club": "Manchester United",
-        "date": "2027-01-01T08:57:35+00:00",
-        "url": "https://utdreport.co.uk/2027/01/01/milan-ruben-amorim-amad-diallo-endrick-man-utd/",
-        "evidence": "publisher_description"
-      },
-      "sempremilan.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T10:30:00+00:00",
-        "url": "https://sempremilan.com/milan-psg-atletico-diallo-enquiry-amorim",
-        "evidence": "publisher_description"
-      },
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T16:07:57+00:00",
-        "url": "https://www.completesports.com/two-european-giants-considering-january-move-for-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "sportsmole.co.uk": {
-        "club": "Manchester United",
-        "date": "2027-01-01T09:59:00+00:00",
-        "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/january-departure-why-amads-chances-of-leaving-man-utd-have-increased_612284.html",
-        "evidence": "publisher_description"
-      },
-      "eyefootball.com": {
-        "club": "Manchester United",
-        "date": "2027-01-01T00:08:32+00:00",
-        "url": "https://www.eyefootball.com/news/64528/Man-Utd-winger--AC-Milan.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T06:03:03+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/29/psg-join-ac-milan-in-race-to-sign-amad-diallo-deal-possible/",
-        "evidence": "publisher_description"
-      },
-      "getfootballnewsfrance.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T10:08:10+00:00",
-        "url": "https://www.getfootballnewsfrance.com/2026/manchester-uniteds-amad-diallo-open-to-psg-move/",
-        "evidence": "publisher_description"
-      },
-      "football365.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T13:14:28+00:00",
-        "url": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
-        "evidence": "publisher_description"
-      },
-      "arsenalnews.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-29T21:11:00+00:00",
-        "url": "https://arsenalnews.co.uk/2026/12/29/arsenal-emerge-as-surprise-contenders-to-sign-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Manchester United",
-        "date": "2027-01-02T06:25:54+00:00",
-        "url": "https://www.caughtoffside.com/2027/01/02/fabrizio-romano-on-amad-diallo-ac-milan-transfer/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-30T13:52:11+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-        "evidence": "publisher_description"
-      },
-      "football-talk.co.uk": {
-        "club": "Manchester United",
-        "date": "2026-12-31T07:20:42+00:00",
-        "url": "https://football-talk.co.uk/241419/arsenal-eyeing-surprise-swoop-for-amad-diallo/",
-        "evidence": "publisher_description"
-      },
-      "thebusbybabe.sbnation.com": {
-        "club": "Manchester United",
-        "date": "2027-01-01T22:07:17+00:00",
-        "url": "https://thebusbybabe.sbnation.com/manchester-united-transfer-rumors-news/36859/amad-linked-with-amorim-reunion-at-ac-milan",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q72603655",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
   "gianluigi donnarumma": {
@@ -4173,79 +4246,6 @@
       "id": "wikidata:Q28973866",
       "club": "Real Madrid CF",
       "date": "2027-01-01T22:44:39.874973+00:00"
-    }
-  },
-  "yankuba minteh": {
-    "aliases": [
-      "Minteh",
-      "Yankuba Minteh"
-    ],
-    "clubs_linked": [
-      "Brighton",
-      "Liverpool",
-      "Manchester United",
-      "Other clubs",
-      "Paris Saint-Germain"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "yankuba minteh",
-    "display_name": "Yankuba Minteh",
-    "current_club": "Brighton",
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "authoritative_identities": {
-      "fpl:2026-27:122": {
-        "player_id": "fpl:2026-27:122",
-        "player_code": 592031,
-        "club_id": "fpl:2026-27:team:5",
-        "club_code": 36,
-        "name": "Yankuba Minteh",
-        "aliases": [
-          "Minteh",
-          "Yankuba Minteh"
-        ],
-        "current_club": "Brighton",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-02T08:29:43.218677+00:00"
-      }
-    },
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
-    "last_report": "2027-01-02T05:33:00+00:00",
-    "wiki_memberships": {
-      "Brighton & Hove Albion F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
-        "observed_at": "2026-12-31T02:41:24.933644+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Yankuba_Minteh",
-        "position": "MF"
-      }
-    },
-    "membership_claims": {
-      "football365.com": {
-        "club": "Brighton",
-        "date": "2026-12-28T11:14:54+00:00",
-        "url": "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale",
-        "evidence": "publisher_description"
-      },
-      "anfieldindex.com": {
-        "club": "Brighton",
-        "date": "2026-12-26T15:50:34+00:00",
-        "url": "https://anfieldindex.com/104610/liverpool-ready-to-reignite-interest-in-electric-forward.html",
-        "evidence": "publisher_description"
-      },
-      "sportsmole.co.uk": {
-        "club": "Brighton",
-        "date": "2026-12-26T08:11:05+00:00",
-        "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-transfer-stance-on-minteh-revealed-after-fresh-inquiry_611821.html",
-        "evidence": "publisher_description"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q115399505",
-      "club": "Brighton & Hove Albion F.C.",
-      "date": "2026-12-31T02:41:24.933644+00:00"
     }
   },
   "patrick dorgu": {
@@ -312844,6 +312844,24 @@
       "date": "2027-01-02T03:29:05.556124+00:00"
     }
   },
+  "sheffield wednesday": {
+    "aliases": [
+      "Sheffield Wednesday"
+    ],
+    "clubs_linked": [
+      "Leeds United",
+      "Other clubs",
+      "Tottenham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "sheffield wednesday",
+    "display_name": "Sheffield Wednesday",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T08:30:18+00:00"
+  },
   "kenan yildiz": {
     "aliases": [
       "Kenan Yildiz"
@@ -313586,6 +313604,38 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-02T06:16:10+00:00"
+  },
+  "svolta esposito": {
+    "aliases": [
+      "Svolta Esposito"
+    ],
+    "clubs_linked": [
+      "Napoli"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "svolta esposito",
+    "display_name": "Svolta Esposito",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T06:15:54+00:00"
+  },
+  "da stankovic": {
+    "aliases": [
+      "Da Stankovic"
+    ],
+    "clubs_linked": [
+      "Inter Milan"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "da stankovic",
+    "display_name": "Da Stankovic",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T06:15:01+00:00"
   },
   "kim hellberg": {
     "aliases": [
@@ -315741,22 +315791,6 @@
     "learning_status": "provisional",
     "last_report": "2027-01-01T16:16:59+00:00"
   },
-  "svolta esposito": {
-    "aliases": [
-      "Svolta Esposito"
-    ],
-    "clubs_linked": [
-      "Napoli"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "svolta esposito",
-    "display_name": "Svolta Esposito",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T16:15:54+00:00"
-  },
   "andrea bonanomi": {
     "aliases": [
       "Andrea Bonanomi"
@@ -316312,22 +316346,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-01T13:06:56+00:00"
-  },
-  "da stankovic": {
-    "aliases": [
-      "Da Stankovic"
-    ],
-    "clubs_linked": [
-      "Inter Milan"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "da stankovic",
-    "display_name": "Da Stankovic",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2027-01-01T13:04:01+00:00"
   },
   "clinton morrison": {
     "aliases": [
@@ -331800,23 +331818,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-29T08:46:00+00:00"
-  },
-  "sheffield wednesday": {
-    "aliases": [
-      "Sheffield Wednesday"
-    ],
-    "clubs_linked": [
-      "Leeds United",
-      "Tottenham"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "sheffield wednesday",
-    "display_name": "Sheffield Wednesday",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "last_report": "2026-12-29T08:40:14+00:00"
   },
   "everything scott parker": {
     "aliases": [
