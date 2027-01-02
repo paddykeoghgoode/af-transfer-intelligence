@@ -1404,6 +1404,19 @@ def build(data, registry=None, article_links=None):
                             card.update(direction='arrival',report_type='reported_interest',direction_evidence=card.get('relationship_evidence'))
                         elif context==route_club_key(current):
                             card.update(direction='departure',report_type='reported_exit',direction_evidence=card.get('relationship_evidence'))
+            # Preserve a fresh, unambiguous squad position before using a reported role.
+            claim=card.get('player_identity') or {}
+            if len(official)==1 and len(identities)==1 and entry.get('identity_status')=='verified':
+                claim=official[0][1]
+            observed=parse_date(claim.get('observed_at'))
+            if (not card.get('player_position') and observed and timedelta(0)<=now-observed<=timedelta(days=7)
+                    and entry.get('identity_status') not in ('ambiguous','quarantined')
+                    and claim.get('source') in ('official_fpl','wikipedia_squad')
+                    and claim.get('player_id') and card.get('player_id',claim['player_id'])==claim['player_id']
+                    and claim.get('position') in ('GK','DF','MF','FW')
+                    and norm(name or '') in {norm(n) for n in [claim.get('name')]+(claim.get('aliases') or []) if isinstance(n,str)}
+                    and route_club_key(claim.get('current_club'))==route_club_key(card.get('current_club') or card.get('player_current_club'))):
+                card['player_position']=claim['position']
             if not card.get('player_position'):
                 position=reported_position(r,card.get('player_name'))
                 if position:card.update(player_position=position,position_evidence='reported_role')
