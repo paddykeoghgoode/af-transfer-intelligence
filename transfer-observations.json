@@ -370,6 +370,17 @@
     "source": "https://footballwhispers.com/blog/coventry-transfer-news-frank-lampard-eyes-striker-reunion/",
     "status": "awaiting_review"
   },
+  "fpl:2026-27:608|bournemouth|southampton": {
+    "buyer": "southampton",
+    "byline": "jacob potter",
+    "observed": "2027-01-02T09:58:25.965780+00:00",
+    "player_id": "fpl:2026-27:608",
+    "reported_at": "2027-01-01T10:51:40+00:00",
+    "review_after": "2027-03-03T09:58:25.965780+00:00",
+    "seller": "bournemouth",
+    "source": "https://footballleagueworld.co.uk/southampton-submit-enquiry-to-sign-83m-rated-striker/",
+    "status": "awaiting_review"
+  },
   "fpl:2026-27:69|bournemouth|arsenal": {
     "buyer": "arsenal",
     "byline": "keshav awasty",
@@ -435,6 +446,17 @@
     "source": "https://football-talk.co.uk/241532/man-utd-keen-on-signing-psv-eindhovens-ruben-van-bommel/",
     "status": "awaiting_review"
   },
+  "wikidata:Q116896436|monaco|chelsea": {
+    "buyer": "chelsea",
+    "byline": "mark brus",
+    "observed": "2027-01-02T09:58:25.965780+00:00",
+    "player_id": "wikidata:Q116896436",
+    "reported_at": "2027-01-01T11:51:44+00:00",
+    "review_after": "2027-03-03T09:58:25.965780+00:00",
+    "seller": "monaco",
+    "source": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer/",
+    "status": "awaiting_review"
+  },
   "wikidata:Q121946144|feyenoord|newcastle-united": {
     "buyer": "newcastle-united",
     "byline": "keshav awasty",
@@ -466,6 +488,17 @@
     "review_after": "2027-02-28T08:31:53.093501+00:00",
     "seller": "ac-milan",
     "source": "https://www.givemesport.com/man-utd-offered-fikayo-tomori-romano-transfer-update/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q27469970|atletico-madrid|inter-milan": {
+    "buyer": "inter-milan",
+    "byline": "janko glavonji\u0107",
+    "observed": "2027-01-02T09:58:25.965780+00:00",
+    "player_id": "wikidata:Q27469970",
+    "reported_at": "2027-01-01T13:00:14+00:00",
+    "review_after": "2027-03-03T09:58:25.965780+00:00",
+    "seller": "atletico-madrid",
+    "source": "https://www.soccernews.com/inter-robin-le-normand-atletico-madrid-john-stones-transfer/411038/",
     "status": "awaiting_review"
   },
   "wikidata:Q28561068|inter-milan|manchester-united": {

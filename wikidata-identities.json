@@ -43207,7 +43207,18 @@
       "Q201330"
     ],
     "image_filename": "Josep Martinez in Wembley.jpg",
-    "photo_checked": 1798209780.785387
+    "photo_checked": 1798883906.4185593,
+    "photo": {
+      "filename": "Josep Martinez in Wembley.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Josep_Martinez_in_Wembley.jpg/250px-Josep_Martinez_in_Wembley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Josep_Martinez_in_Wembley.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Byxelized&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Byxelized (page does not exist)\">Byxelized</a>",
+      "attribution_required": "true",
+      "checked": 1798883906.6555371
+    },
+    "active_batch_checked": 1798883906.4185593
   },
   "Lautaro Martínez": {
     "qid": "Q21484126",
@@ -56863,7 +56874,18 @@
       "Q9731197"
     ],
     "image_filename": "Andri gudjohnsen chelsea gent 2024.jpg",
-    "photo_checked": 1798228889.1680462
+    "photo_checked": 1798883906.4185593,
+    "photo": {
+      "filename": "Andri gudjohnsen chelsea gent 2024.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Andri_gudjohnsen_chelsea_gent_2024.jpg/250px-Andri_gudjohnsen_chelsea_gent_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andri_gudjohnsen_chelsea_gent_2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Oscar0123&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Oscar0123 (page does not exist)\">Oscar0123</a>",
+      "attribution_required": "true",
+      "checked": 1798883906.6555305
+    },
+    "active_batch_checked": 1798883906.4185593
   },
   "Augustus Kargbo": {
     "qid": "Q61694519",
@@ -105439,7 +105461,8 @@
     ],
     "position_ids": [
       "Q336286"
-    ]
+    ],
+    "active_batch_checked": 1798883906.4185593
   },
   "Cauan Barros": {
     "image_filename": null,
@@ -142244,7 +142267,8 @@
     "nationality_ids": [
       "Q20"
     ],
-    "position_ids": []
+    "position_ids": [],
+    "active_batch_checked": 1798883906.4185593
   },
   "Samukele Kabini": {
     "image_filename": null,
