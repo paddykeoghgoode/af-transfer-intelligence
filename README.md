@@ -33,9 +33,14 @@ This is the current checklist. Checked implementation items refer to main. Produ
 
 Italian accounted for 1,326 missing translations in the later edition, French 350 and Portuguese 311. The oldest transfer was 71 hours 42 minutes old. The edition hit 10,000 rows. Earlier snapshots lack drop counters, so the time span alone cannot prove complete retention. Check the [coverage dashboard](https://paddykeoghgoode.github.io/af-transfer-intelligence/clubs/freshness.html) for future counts. Distinct URLs can cover several clubs and do not measure syndication.
 
+- [x] Verify cap counters in the [2 January 01:43 UTC snapshot](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/620777169a4276ecf4025557d00b0c15abd4e125). Of 11,467 eligible rows, 1,467 general news rows and zero transfer rows were dropped. The oldest transfer was 71 hours 43 minutes old. Of 5,753 transfer rows, 1,617 lacked a club and 2,701 of 3,645 foreign-language rows lacked English titles. This is one edition. Repeat at peak load.
+- [x] Verify the full club build locally against that snapshot. The [publication fix](https://github.com/paddykeoghgoode/af-transfer-intelligence/commit/fb6d18939c4b5b93ffff70e8a2f4a8ec4acb0df4) writes the marker after cleanup and excludes archive rows from live counts.
+- [ ] Investigate the 32 failed sources, including FootMarseille. Check translation throughput for Italian first (1,391 missing titles).
+
 ### 4. Feed expansion
 
 - [x] Reconcile [#103](https://github.com/paddykeoghgoode/af-transfer-intelligence/pull/103) with current feeds and validate deduplication and club context before merging.
+- [x] Verify all 12 regional endpoints appeared in the 01:43 UTC collection. Eleven responded and eight returned transfer matches. FootMarseille returned a URL error.
 - [ ] Prioritise English local and Championship coverage, then regional sources in Italy, Spain, Germany, France, Portugal, the Netherlands and Turkey. Test Brazilian and Argentine outlets and official club announcements against coverage gaps.
 
 ### 5. Identification and story quality
