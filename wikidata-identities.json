@@ -43972,7 +43972,18 @@
       "Q280658"
     ],
     "image_filename": "Rasmus Højlund with a fan.jpg",
-    "photo_checked": 1798214648.9359362
+    "photo_checked": 1798878657.9132178,
+    "photo": {
+      "filename": "Rasmus Højlund with a fan.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rasmus_H%C3%B8jlund_with_a_fan.jpg/250px-Rasmus_H%C3%B8jlund_with_a_fan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rasmus_H%C3%B8jlund_with_a_fan.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:VietnamJ25\" title=\"User:VietnamJ25\">VietnamJ25</a>",
+      "attribution_required": "false",
+      "checked": 1798878658.5552883
+    },
+    "active_batch_checked": 1798878657.9132178
   },
   "Sam Beukema": {
     "qid": "Q40854589",
@@ -57098,7 +57109,18 @@
       "Q336286"
     ],
     "image_filename": "Hayden Carter 14032026 (1).jpg",
-    "photo_checked": 1798228893.453685
+    "photo_checked": 1798878657.9132178,
+    "photo": {
+      "filename": "Hayden Carter 14032026 (1).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hayden_Carter_14032026_%281%29.jpg/250px-Hayden_Carter_14032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hayden_Carter_14032026_(1).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Timmy96\" title=\"User:Timmy96\">Timmy96</a>",
+      "attribution_required": "false",
+      "checked": 1798878658.55527
+    },
+    "active_batch_checked": 1798878657.9132178
   },
   "Jack Barrett (footballer, born 2002)": {
     "qid": "Q125923948",
@@ -73587,7 +73609,8 @@
     "position_ids": [
       "Q280658"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798878657.9132178
   },
   "Yanis Massolin": {
     "qid": "Q114840161",
@@ -108638,7 +108661,18 @@
     "position_ids": [
       "Q18691898"
     ],
-    "photo_checked": 1798284672.1433508
+    "photo_checked": 1798878657.9132178,
+    "photo": {
+      "filename": "Mauro Arambarri.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mauro_Arambarri.jpg/250px-Mauro_Arambarri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mauro_Arambarri.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author_html": "Soccer.ru",
+      "attribution_required": "true",
+      "checked": 1798878658.555282
+    },
+    "active_batch_checked": 1798878657.9132178
   },
   "Nicolás Otamendi": {
     "image_filename": "Nicolas Otamendi Argentina v Egypt 7 July 2026-030.jpg",
@@ -122433,7 +122467,8 @@
     ],
     "position_ids": [
       "Q18691898"
-    ]
+    ],
+    "active_batch_checked": 1798878657.9132178
   },
   "Costinha (footballer, born 2000)": {
     "image_filename": null,
