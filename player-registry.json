@@ -1,4 +1,83 @@
 {
+  "emerson palmieri": {
+    "aliases": [
+      "Emerson Palmieri"
+    ],
+    "clubs_linked": [
+      "Atalanta",
+      "Fiorentina",
+      "Juventus",
+      "Manchester United",
+      "Marseille",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Porto",
+      "Roma",
+      "Tottenham"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "emerson palmieri",
+    "display_name": "Emerson Palmieri",
+    "current_club": "Olympique de Marseille",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T15:46:11+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Olympique de Marseille": {
+        "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+        "observed_at": "2027-01-02T03:29:04.923225+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Emerson_Palmieri",
+        "position": "DF"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q5370912": {
+        "qid": "Q5370912",
+        "name": "Emerson Palmieri",
+        "aliases": [
+          "Emerson Palmieri dos Santos"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q5370912",
+        "checked": 1798107171.8044298,
+        "birth_dates": [
+          {
+            "time": "+1994-08-03T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q155",
+          "Q38"
+        ],
+        "position_ids": [
+          "Q336286"
+        ],
+        "player_id": "wikidata:Q5370912",
+        "source": "wikidata",
+        "observed_at": "2026-12-24T10:09:09.011424+00:00"
+      }
+    },
+    "membership_claims": {
+      "getfootballnewsfrance.com": {
+        "club": "Marseille",
+        "date": "2026-12-24T12:16:11+00:00",
+        "url": "https://www.getfootballnewsfrance.com/2026/marseille-left-back-emerson-palmieri-set-sights-on-santos-homecoming/",
+        "evidence": "publisher_description",
+        "excerpt_key": "olympique de marseille left back emerson palmieri 32 would like to leave the ligue 1 club in order to return t"
+      }
+    },
+    "portrait_claim": {
+      "id": "wikidata:Q5370912",
+      "club": "Olympique de Marseille",
+      "date": "2027-01-02T03:29:04.923225+00:00"
+    }
+  },
   "andri guðjohnsen": {
     "aliases": [
       "Andri Guðjohnsen"
@@ -656,85 +735,6 @@
       "id": "wikidata:Q26259982",
       "club": "Manchester United F.C.",
       "date": "2027-01-02T11:28:43.788420+00:00"
-    }
-  },
-  "emerson palmieri": {
-    "aliases": [
-      "Emerson Palmieri"
-    ],
-    "clubs_linked": [
-      "Atalanta",
-      "Fiorentina",
-      "Juventus",
-      "Manchester United",
-      "Marseille",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Porto",
-      "Roma",
-      "Tottenham"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "emerson palmieri",
-    "display_name": "Emerson Palmieri",
-    "current_club": "Olympique de Marseille",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-02T15:29:09+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Olympique de Marseille": {
-        "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
-        "observed_at": "2027-01-02T03:29:04.923225+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Emerson_Palmieri",
-        "position": "DF"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q5370912": {
-        "qid": "Q5370912",
-        "name": "Emerson Palmieri",
-        "aliases": [
-          "Emerson Palmieri dos Santos"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q5370912",
-        "checked": 1798107171.8044298,
-        "birth_dates": [
-          {
-            "time": "+1994-08-03T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q155",
-          "Q38"
-        ],
-        "position_ids": [
-          "Q336286"
-        ],
-        "player_id": "wikidata:Q5370912",
-        "source": "wikidata",
-        "observed_at": "2026-12-24T10:09:09.011424+00:00"
-      }
-    },
-    "membership_claims": {
-      "getfootballnewsfrance.com": {
-        "club": "Marseille",
-        "date": "2026-12-24T12:16:11+00:00",
-        "url": "https://www.getfootballnewsfrance.com/2026/marseille-left-back-emerson-palmieri-set-sights-on-santos-homecoming/",
-        "evidence": "publisher_description",
-        "excerpt_key": "olympique de marseille left back emerson palmieri 32 would like to leave the ligue 1 club in order to return t"
-      }
-    },
-    "portrait_claim": {
-      "id": "wikidata:Q5370912",
-      "club": "Olympique de Marseille",
-      "date": "2027-01-02T03:29:04.923225+00:00"
     }
   },
   "mason greenwood": {
@@ -7346,10 +7346,10 @@
       },
       "caughtoffside.com": {
         "club": "Bournemouth",
-        "date": "2026-12-31T15:09:57+00:00",
-        "url": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool/",
+        "date": "2027-01-02T11:12:58+00:00",
+        "url": "https://www.caughtoffside.com/2027/01/02/arsenal-eye-alex-scott-transfer-as-trio-could-leave/",
         "evidence": "publisher_description",
-        "excerpt_key": "arsenal are emerging as serious contenders to sign bournemouth midfielder alex scott with mikel arteta s side "
+        "excerpt_key": "arsenal reportedly have a genuine interest in bournemouth midfielder alex scott though any deal would likely r"
       },
       "mirror.co.uk": {
         "club": "Bournemouth",
@@ -314071,6 +314071,24 @@
     "learning_status": "provisional",
     "last_report": "2027-01-02T14:30:00+00:00"
   },
+  "le normand": {
+    "aliases": [
+      "Le Normand"
+    ],
+    "clubs_linked": [
+      "Atletico Madrid",
+      "Inter Milan",
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "le normand",
+    "display_name": "Le Normand",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T14:19:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "we know": {
     "aliases": [
       "We Know"
@@ -314355,24 +314373,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-02T13:30:23+00:00"
-  },
-  "le normand": {
-    "aliases": [
-      "Le Normand"
-    ],
-    "clubs_linked": [
-      "Atletico Madrid",
-      "Inter Milan",
-      "Other clubs"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "le normand",
-    "display_name": "Le Normand",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-02T13:30:16+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "moses dyer": {
     "aliases": [

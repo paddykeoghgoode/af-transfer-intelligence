@@ -435,6 +435,17 @@
     "source": "https://www.eyefootball.com/news/64479/Arsenal-monitoring-German-winger-ahead-January.html",
     "status": "awaiting_review"
   },
+  "wikidata:Q110463620|psv|liverpool": {
+    "buyer": "liverpool",
+    "byline": "dominic lund",
+    "observed": "2027-01-02T15:51:40.167962+00:00",
+    "player_id": "wikidata:Q110463620",
+    "reported_at": "2026-12-31T18:42:18+00:00",
+    "review_after": "2027-03-03T15:51:40.167962+00:00",
+    "seller": "psv",
+    "source": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool/",
+    "status": "awaiting_review"
+  },
   "wikidata:Q113184832|juventus|arsenal": {
     "buyer": "arsenal",
     "byline": "raman",
@@ -490,6 +501,17 @@
     "source": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united/",
     "status": "awaiting_review"
   },
+  "wikidata:Q19599124|inter-milan|manchester-united": {
+    "buyer": "manchester-united",
+    "byline": "vishal singh",
+    "observed": "2027-01-02T15:51:40.167962+00:00",
+    "player_id": "wikidata:Q19599124",
+    "reported_at": "2027-01-01T21:44:06+00:00",
+    "review_after": "2027-03-03T15:51:40.167962+00:00",
+    "seller": "inter-milan",
+    "source": "https://thepeoplesperson.com/2027/01/01/man-united-in-benjamin-pavard-talks-with-inter-milan-326726/",
+    "status": "awaiting_review"
+  },
   "wikidata:Q20807270|burnley|west-ham-united": {
     "buyer": "west-ham-united",
     "byline": "pete hanson",
@@ -532,6 +554,17 @@
     "review_after": "2027-03-01T23:48:55.641574+00:00",
     "seller": "inter-milan",
     "source": "https://www.givemesport.com/man-utd-make-contact-alessandro-bastoni-best-signing-since-fernandes/",
+    "status": "awaiting_review"
+  },
+  "wikidata:Q59381180|atletico-madrid|arsenal": {
+    "buyer": "arsenal",
+    "byline": "michelle",
+    "observed": "2027-01-02T15:51:40.167962+00:00",
+    "player_id": "wikidata:Q59381180",
+    "reported_at": "2027-01-01T18:00:00+00:00",
+    "review_after": "2027-03-03T15:51:40.167962+00:00",
+    "seller": "atletico-madrid",
+    "source": "https://www.justarsenal.com/arsenal-reignites-interest-in-world-cup-winner-and-is-willing-to-do-a-swap-deal/428836",
     "status": "awaiting_review"
   }
 }
