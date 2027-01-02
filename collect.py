@@ -591,6 +591,9 @@ def off_topic_transfer(row):
 def topic_check(headline,snippet,club,direction):
     title=html.unescape(headline)
     summary=html.unescape(snippet)
+    if re.search(r'\bmarket[- ]value rankings?\b',title,re.I) and not re.search(
+            r'\b(?:bid|offer|talks|targeting|interest in|move for|signing)\b',title,re.I):
+        return True
     # An article in a transfer section still needs to be about a current move.
     if re.search(r"\b(?:red card tackle|duels won|finest game|(?:breathless|goalless) draw|recurring [\w ]+ problem|things (?:we )?(?:spotted|learned)|player ratings|match reaction|post[- ]match verdict|highlights? and goals|starting (?:xi|line[- ]?up)|predicted (?:xi|line[- ]?up)|player of the match)\b",title,re.I):
         if (not is_transfer(title) and not is_transfer(summary)
