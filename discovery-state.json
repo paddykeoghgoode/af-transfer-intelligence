@@ -277,7 +277,7 @@
     "status": "unverified"
   },
   "unitedrant.co.uk": {
-    "checked": 1798760728.880283,
+    "checked": 1798854109.099193,
     "status": "unverified"
   },
   "calciomercato.com": {
@@ -10825,7 +10825,7 @@
     "status": "unverified"
   },
   "fkradnicki.com": {
-    "checked": 1797936524.0978417,
+    "checked": 1798854109.9726808,
     "status": "unverified"
   },
   "fck.dk": {
@@ -10849,7 +10849,7 @@
     "status": "unverified"
   },
   "ksdh.dk": {
-    "checked": 1797936529.0685935,
+    "checked": 1798854110.9947689,
     "status": "unverified"
   },
   "fcm.dk": {
@@ -10885,7 +10885,7 @@
     "status": "unverified"
   },
   "vff.dk": {
-    "checked": 1797936527.8498456,
+    "checked": 1798854110.0350008,
     "status": "unverified"
   },
   "silkeborgif.com": {
@@ -10921,15 +10921,15 @@
     "status": "unverified"
   },
   "dif.se": {
-    "checked": 1797936525.2877543,
+    "checked": 1798854109.7097065,
     "status": "unverified"
   },
   "djurgardsfamiljen.se": {
-    "checked": 1797936523.3843327,
+    "checked": 1798854109.0796196,
     "status": "unverified"
   },
   "hammarbyfotboll.se": {
-    "checked": 1797936525.9097495,
+    "checked": 1798854109.1484022,
     "status": "unverified"
   },
   "bajenfans.se": {
@@ -10961,7 +10961,7 @@
     "status": "unverified"
   },
   "mjallbyaif.se": {
-    "checked": 1797936522.1972997,
+    "checked": 1798854101.487575,
     "status": "unverified"
   },
   "halmstadsbk.se": {
@@ -10981,7 +10981,7 @@
     "status": "unverified"
   },
   "helsingborgsif.se": {
-    "checked": 1797936525.9833977,
+    "checked": 1798854101.6374822,
     "status": "unverified"
   },
   "rbk.no": {
@@ -14177,6 +14177,31 @@
   },
   "extra:slasknet.com": {
     "checked": 1798822232.785109,
+    "status": "checked"
+  },
+  "footmarseille.com": {
+    "checked": 1798854109.6809056,
+    "status": "unverified"
+  },
+  "feed:https://leaderlive.co.uk/sport/football/rss": {
+    "checked": 1798854115.8732421,
+    "feed": [
+      "leaderlive.co.uk",
+      "English",
+      "https://leaderlive.co.uk/sport/football/rss"
+    ],
+    "status": "validated"
+  },
+  "extra:leaderlive.co.uk": {
+    "checked": 1798854115.8734121,
+    "status": "checked"
+  },
+  "extra:dailypost.co.uk": {
+    "checked": 1798854121.8387747,
+    "status": "checked"
+  },
+  "extra:talkingwolves.co.uk": {
+    "checked": 1798854126.0168455,
     "status": "checked"
   }
 }
