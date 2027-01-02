@@ -1,4 +1,196 @@
 {
+  "alejandro garnacho": {
+    "aliases": [
+      "Alejandro Garnacho"
+    ],
+    "clubs_linked": [
+      "Aston Villa",
+      "Bayern Munich",
+      "Chelsea",
+      "Fenerbahce",
+      "Galatasaray",
+      "Juventus",
+      "Leeds United",
+      "Manchester United",
+      "Napoli",
+      "Other clubs",
+      "Roma"
+    ],
+    "identity_status": "verified",
+    "candidate_key": "alejandro garnacho",
+    "display_name": "Alejandro Garnacho",
+    "current_club": "Aston Villa F.C.",
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T08:52:11+00:00",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "wiki_memberships": {
+      "Aston Villa F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+        "observed_at": "2026-12-31T02:41:21.131330+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Garnacho",
+        "position": "FW"
+      }
+    },
+    "membership_source": "wikipedia_squad",
+    "authoritative_identities": {
+      "wikidata:Q111366053": {
+        "image_filename": "Alejandro Garnacho 7 August 2022 (cropped).jpg",
+        "qid": "Q111366053",
+        "name": "Alejandro Garnacho",
+        "aliases": [
+          "Alejandro Garnacho Ferreyra"
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q111366053",
+        "checked": 1798229533.7015285,
+        "birth_dates": [
+          {
+            "time": "+2004-07-01T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          }
+        ],
+        "nationality_ids": [
+          "Q29",
+          "Q414"
+        ],
+        "position_ids": [
+          "Q8025128"
+        ],
+        "player_id": "wikidata:Q111366053",
+        "source": "wikidata",
+        "observed_at": "2026-12-25T16:14:21.803752+00:00"
+      },
+      "fpl:2026-27:160": {
+        "aliases": [
+          "Alejandro Garnacho",
+          "Alejandro Garnacho Ferreyra",
+          "Garnacho"
+        ],
+        "club_code": 7,
+        "club_id": "fpl:2026-27:team:2",
+        "current_club": "Aston Villa",
+        "name": "Alejandro Garnacho Ferreyra",
+        "observed_at": "2027-01-02T08:29:43.218677+00:00",
+        "player_code": 493105,
+        "player_id": "fpl:2026-27:160",
+        "position": "Midfielder",
+        "source": "official_fpl"
+      }
+    },
+    "membership_claims": {
+      "turkish-football.com": {
+        "club": "Aston Villa",
+        "date": "2026-12-26T13:48:38+00:00",
+        "url": "https://turkish-football.com/fenerbahce-offered-chelsea-winger-loan-option-ahead-of-january-window/",
+        "evidence": "publisher_description"
+      },
+      "caughtoffside.com": {
+        "club": "Chelsea",
+        "date": "2027-01-01T09:17:51+00:00",
+        "url": "https://www.caughtoffside.com/2027/01/01/alejandro-garnacho-transfer-eyed-by-roma/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true
+  },
+  "marcus rashford": {
+    "aliases": [
+      "Marcus Rashford",
+      "Rashford"
+    ],
+    "clubs_linked": [
+      "Arsenal",
+      "Bayern Munich",
+      "Galatasaray",
+      "Liverpool",
+      "Manchester United",
+      "Monaco",
+      "Nottingham Forest",
+      "Other clubs",
+      "Paris Saint-Germain",
+      "Real Madrid",
+      "Sunderland"
+    ],
+    "identity_status": "verified",
+    "display_name": "Marcus Rashford",
+    "candidate_key": "marcus rashford",
+    "authoritative_identities": {
+      "fpl:2026-27:429": {
+        "player_id": "fpl:2026-27:429",
+        "player_code": 176297,
+        "club_id": "fpl:2026-27:team:16",
+        "club_code": 1,
+        "name": "Marcus Rashford",
+        "aliases": [
+          "Marcus Rashford",
+          "Rashford"
+        ],
+        "current_club": "Man Utd",
+        "position": "Midfielder",
+        "source": "official_fpl",
+        "observed_at": "2027-01-02T08:29:43.218677+00:00"
+      }
+    },
+    "current_club": "Man Utd",
+    "membership_source": "official_fpl",
+    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
+    "wiki_memberships": {
+      "Manchester United F.C.": {
+        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "observed_at": "2026-12-30T21:22:34.522077+00:00",
+        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
+        "position": "FW"
+      }
+    },
+    "evidence_status": "article_inferred",
+    "article_sources": {
+      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
+    },
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T08:50:37+00:00",
+    "membership_claims": {
+      "completesports.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T03:18:41+00:00",
+        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
+        "evidence": "publisher_description"
+      },
+      "espn.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T14:01:44+00:00",
+        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+        "evidence": "publisher_description"
+      },
+      "manutdnews.com": {
+        "club": "Manchester United",
+        "date": "2026-12-29T05:00:00+00:00",
+        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
+        "evidence": "publisher_description"
+      },
+      "eplindex.com": {
+        "club": "Manchester United",
+        "date": "2026-12-27T21:50:00+00:00",
+        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
+        "evidence": "publisher_description"
+      },
+      "thehardtackle.com": {
+        "club": "Manchester United",
+        "date": "2026-12-28T05:52:10+00:00",
+        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
+        "evidence": "publisher_description"
+      }
+    },
+    "curated_seed": true,
+    "portrait_claim": {
+      "id": "wikidata:Q22951255",
+      "club": "Manchester United F.C.",
+      "date": "2026-12-30T21:22:34.522077+00:00"
+    }
+  },
   "amad diallo": {
     "aliases": [
       "Amad",
@@ -769,100 +961,6 @@
       "id": "wikidata:Q116060328",
       "club": "Al-Ittihad Club (Jeddah)",
       "date": "2026-12-31T02:41:29.284860+00:00"
-    }
-  },
-  "marcus rashford": {
-    "aliases": [
-      "Marcus Rashford",
-      "Rashford"
-    ],
-    "clubs_linked": [
-      "Arsenal",
-      "Bayern Munich",
-      "Galatasaray",
-      "Liverpool",
-      "Manchester United",
-      "Monaco",
-      "Nottingham Forest",
-      "Other clubs",
-      "Paris Saint-Germain",
-      "Real Madrid",
-      "Sunderland"
-    ],
-    "identity_status": "verified",
-    "display_name": "Marcus Rashford",
-    "candidate_key": "marcus rashford",
-    "authoritative_identities": {
-      "fpl:2026-27:429": {
-        "player_id": "fpl:2026-27:429",
-        "player_code": 176297,
-        "club_id": "fpl:2026-27:team:16",
-        "club_code": 1,
-        "name": "Marcus Rashford",
-        "aliases": [
-          "Marcus Rashford",
-          "Rashford"
-        ],
-        "current_club": "Man Utd",
-        "position": "Midfielder",
-        "source": "official_fpl",
-        "observed_at": "2027-01-02T08:29:43.218677+00:00"
-      }
-    },
-    "current_club": "Man Utd",
-    "membership_source": "official_fpl",
-    "membership_observed_at": "2027-01-02T08:29:43.218677+00:00",
-    "wiki_memberships": {
-      "Manchester United F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-        "observed_at": "2026-12-30T21:22:34.522077+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Marcus_Rashford",
-        "position": "FW"
-      }
-    },
-    "evidence_status": "article_inferred",
-    "article_sources": {
-      "eyefootball.com": "https://www.eyefootball.com/news/64500/Man-Utd-Rashford-decision-Bayern-approach.html"
-    },
-    "learning_status": "provisional",
-    "last_report": "2027-01-02T08:10:57+00:00",
-    "membership_claims": {
-      "completesports.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T03:18:41+00:00",
-        "url": "https://www.completesports.com/bayern-hold-preliminary-talks-over-deal-to-sign-rashford-in-january/",
-        "evidence": "publisher_description"
-      },
-      "espn.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T14:01:44+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-        "evidence": "publisher_description"
-      },
-      "manutdnews.com": {
-        "club": "Manchester United",
-        "date": "2026-12-29T05:00:00+00:00",
-        "url": "https://manutdnews.com/lothar-matthaus-backs-bayern-munich-to-sign-marcus-rashford-over-robert-lewandowski/",
-        "evidence": "publisher_description"
-      },
-      "eplindex.com": {
-        "club": "Manchester United",
-        "date": "2026-12-27T21:50:00+00:00",
-        "url": "https://eplindex.com/154442/european-giants-considering-january-move-for-manchester-united-star.html",
-        "evidence": "publisher_description"
-      },
-      "thehardtackle.com": {
-        "club": "Manchester United",
-        "date": "2026-12-28T05:52:10+00:00",
-        "url": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true,
-    "portrait_claim": {
-      "id": "wikidata:Q22951255",
-      "club": "Manchester United F.C.",
-      "date": "2026-12-30T21:22:34.522077+00:00"
     }
   },
   "will lankshear": {
@@ -1836,104 +1934,6 @@
       "club": "Bayer 04 Leverkusen",
       "date": "2027-01-01T22:44:51.567912+00:00"
     }
-  },
-  "alejandro garnacho": {
-    "aliases": [
-      "Alejandro Garnacho"
-    ],
-    "clubs_linked": [
-      "Aston Villa",
-      "Bayern Munich",
-      "Chelsea",
-      "Fenerbahce",
-      "Galatasaray",
-      "Juventus",
-      "Leeds United",
-      "Manchester United",
-      "Napoli",
-      "Other clubs",
-      "Roma"
-    ],
-    "identity_status": "verified",
-    "candidate_key": "alejandro garnacho",
-    "display_name": "Alejandro Garnacho",
-    "current_club": "Aston Villa F.C.",
-    "evidence_status": "headline_candidate",
-    "last_report": "2027-01-02T07:51:36+00:00",
-    "article_sources": {},
-    "learning_status": "provisional",
-    "wiki_memberships": {
-      "Aston Villa F.C.": {
-        "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
-        "observed_at": "2026-12-31T02:41:21.131330+00:00",
-        "player_source_url": "https://en.wikipedia.org/wiki/Alejandro_Garnacho",
-        "position": "FW"
-      }
-    },
-    "membership_source": "wikipedia_squad",
-    "authoritative_identities": {
-      "wikidata:Q111366053": {
-        "image_filename": "Alejandro Garnacho 7 August 2022 (cropped).jpg",
-        "qid": "Q111366053",
-        "name": "Alejandro Garnacho",
-        "aliases": [
-          "Alejandro Garnacho Ferreyra"
-        ],
-        "source_url": "https://www.wikidata.org/wiki/Q111366053",
-        "checked": 1798229533.7015285,
-        "birth_dates": [
-          {
-            "time": "+2004-07-01T00:00:00Z",
-            "timezone": 0,
-            "before": 0,
-            "after": 0,
-            "precision": 11,
-            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-          }
-        ],
-        "nationality_ids": [
-          "Q29",
-          "Q414"
-        ],
-        "position_ids": [
-          "Q8025128"
-        ],
-        "player_id": "wikidata:Q111366053",
-        "source": "wikidata",
-        "observed_at": "2026-12-25T16:14:21.803752+00:00"
-      },
-      "fpl:2026-27:160": {
-        "aliases": [
-          "Alejandro Garnacho",
-          "Alejandro Garnacho Ferreyra",
-          "Garnacho"
-        ],
-        "club_code": 7,
-        "club_id": "fpl:2026-27:team:2",
-        "current_club": "Aston Villa",
-        "name": "Alejandro Garnacho Ferreyra",
-        "observed_at": "2027-01-02T08:29:43.218677+00:00",
-        "player_code": 493105,
-        "player_id": "fpl:2026-27:160",
-        "position": "Midfielder",
-        "source": "official_fpl"
-      }
-    },
-    "membership_claims": {
-      "turkish-football.com": {
-        "club": "Aston Villa",
-        "date": "2026-12-26T13:48:38+00:00",
-        "url": "https://turkish-football.com/fenerbahce-offered-chelsea-winger-loan-option-ahead-of-january-window/",
-        "evidence": "publisher_description"
-      },
-      "caughtoffside.com": {
-        "club": "Chelsea",
-        "date": "2027-01-01T09:17:51+00:00",
-        "url": "https://www.caughtoffside.com/2027/01/01/alejandro-garnacho-transfer-eyed-by-roma/",
-        "evidence": "publisher_description"
-      }
-    },
-    "curated_seed": true
   },
   "alejandro garnacho ferreyra": {
     "aliases": [
@@ -312844,6 +312844,41 @@
       "date": "2027-01-02T03:29:05.556124+00:00"
     }
   },
+  "zbigniew boniek": {
+    "aliases": [
+      "Zbigniew Boniek"
+    ],
+    "clubs_linked": [
+      "Other clubs"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "zbigniew boniek",
+    "display_name": "Zbigniew Boniek",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T08:49:38+00:00"
+  },
+  "il mattino": {
+    "aliases": [
+      "Il Mattino"
+    ],
+    "clubs_linked": [
+      "AC Milan",
+      "Besiktas",
+      "Napoli",
+      "Palmeiras"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "il mattino",
+    "display_name": "Il Mattino",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "last_report": "2027-01-02T08:45:00+00:00",
+    "article_sources": {},
+    "learning_status": "provisional"
+  },
   "sheffield wednesday": {
     "aliases": [
       "Sheffield Wednesday"
@@ -312861,6 +312896,22 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2027-01-02T08:30:18+00:00"
+  },
+  "west ham's reported": {
+    "aliases": [
+      "West Ham’s Reported"
+    ],
+    "clubs_linked": [
+      "West Ham"
+    ],
+    "identity_status": "unverified",
+    "candidate_key": "west ham's reported",
+    "display_name": "West Ham’s Reported",
+    "current_club": null,
+    "evidence_status": "headline_candidate",
+    "article_sources": {},
+    "learning_status": "provisional",
+    "last_report": "2027-01-02T08:30:10+00:00"
   },
   "kenan yildiz": {
     "aliases": [
@@ -336290,24 +336341,6 @@
     "article_sources": {},
     "learning_status": "provisional",
     "last_report": "2026-12-28T08:17:56+00:00"
-  },
-  "il mattino": {
-    "aliases": [
-      "Il Mattino"
-    ],
-    "clubs_linked": [
-      "AC Milan",
-      "Besiktas",
-      "Napoli"
-    ],
-    "identity_status": "unverified",
-    "candidate_key": "il mattino",
-    "display_name": "Il Mattino",
-    "current_club": null,
-    "evidence_status": "headline_candidate",
-    "last_report": "2026-12-28T08:15:00+00:00",
-    "article_sources": {},
-    "learning_status": "provisional"
   },
   "gustavo stelitano": {
     "aliases": [
