@@ -18394,7 +18394,18 @@
       "Q280658"
     ],
     "image_filename": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01) 29 (cropped).jpg",
-    "photo_checked": 1798145121.5783055
+    "photo_checked": 1798889617.7633917,
+    "photo": {
+      "filename": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01) 29 (cropped).jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_29_%28cropped%29.jpg/250px-FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Linzer_ASK_(2022-10-01)_29_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Werner100359\" title=\"User:Werner100359\">Werner100359</a>",
+      "attribution_required": "true",
+      "checked": 1798889617.940807
+    },
+    "active_batch_checked": 1798889617.7633917
   },
   "Marvin Friedrich": {
     "qid": "Q18031864",
@@ -30936,7 +30947,8 @@
     "position_ids": [
       "Q336286"
     ],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798889617.7633917
   },
   "Brendan Chardonnet": {
     "qid": "Q19894452",
@@ -39127,7 +39139,18 @@
       "Q280658"
     ],
     "image_filename": "Lens - Orléans (09-03-2020) 46.jpg",
-    "photo_checked": 1798196880.6702936
+    "photo_checked": 1798889617.7633917,
+    "photo": {
+      "filename": "Lens - Orléans (09-03-2020) 46.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lens_-_Orl%C3%A9ans_%2809-03-2020%29_46.jpg/250px-Lens_-_Orl%C3%A9ans_%2809-03-2020%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lens_-_Orl%C3%A9ans_(09-03-2020)_46.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Supporterh%C3%A9ninois&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Supporterhéninois (page does not exist)\">Supporterhéninois</a>",
+      "attribution_required": "false",
+      "checked": 1798889617.9408195
+    },
+    "active_batch_checked": 1798889617.7633917
   },
   "Ludovic Blas": {
     "qid": "Q22003400",
@@ -64585,7 +64608,8 @@
       "Q280658"
     ],
     "image_filename": "Lyndon Dykes Scotland v Bolivia 6 June 2026-65.jpg",
-    "photo_checked": 1798240455.5899312
+    "photo_checked": 1798240455.5899312,
+    "active_batch_checked": 1798889617.7633917
   },
   "Mark Sykes (footballer)": {
     "qid": "Q57249687",
@@ -73756,7 +73780,8 @@
       "Q45"
     ],
     "position_ids": [],
-    "image_filename": null
+    "image_filename": null,
+    "active_batch_checked": 1798889617.7633917
   },
   "Alessandro Marcandalli": {
     "qid": "Q125925137",
